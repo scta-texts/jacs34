@@ -1,0 +1,560 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 2</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 2</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="324"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w28959"><!-- sent-l3d23q2 -->
+        <head xml:id="jacs34-w28959-Hd1e101">Quaestio 2</head>
+        <head xml:id="jacs34-w28959-Hd1e103" type="question-title">
+          Utrum 
+          quilibet actus producat 
+          habitum et utrum 
+          quilibet actus virtuosus
+          quantuncumque intensus vel 
+          remissus sufficiat producere illam qualitatem quam 
+          est habitus vel partem eius vel aliquid 
+          eius<pb ed="#P" n="325"/>
+          <cb ed="#P" n="a"/>dem speciei cum habitu
+        </head>
+        <p xml:id="jacs34-w28959-d1e110">
+          <lb ed="#C" n="83"/>¶ Questio secunda. 
+        </p>
+        <p xml:id="jacs34-w28959-d1e115">
+          <lb ed="#C" n="84"/>QVERITVR 
+          SECVN<lb ed="#C" n="85" break="no"/>do consequenter de 
+          pro<lb ed="#C" n="86" break="no"/>ductione habitus. Vtrum 
+          <lb ed="#C" n="87"/>quilibet actus producat 
+          <lb ed="#C" n="88"/>habitum. &amp; vtrum 
+          qui<lb ed="#C" n="89" break="no"/>libet actus virtuosus
+          quan<lb ed="#C" n="90" break="no"/>tuncunque intensus vel 
+          re<lb ed="#C" n="91" break="no"/>missus sufficiat producere illam qualitatem quam 
+          <lb ed="#C" n="92"/>est habitus vel partem eius: vel aliquid 
+          eius<pb ed="#P" n="325"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1" break="no"/>dem speciei cum habitu.
+        </p>
+        <p xml:id="jacs34-w28959-d1e144">
+          ¶ Resolutio 
+          anti<lb ed="#C" n="2" break="no"/>quorum vt Tho. &amp; aliorum est quod primi 
+          a<lb ed="#C" n="3" break="no"/>ctus nihil penitus producunt: nisi sint 
+          val<lb ed="#C" n="4" break="no"/>de intensi: sed actus vigesimus vel 
+          centesi<lb ed="#C" n="5" break="no"/>mus sequens magnam multitudinem prius 
+          <lb ed="#C" n="6"/>elicitam in virtute primorum producit 
+          ha<lb ed="#C" n="7" break="no"/>bitum / &amp; exemplificatur de prima gutta 
+          <lb ed="#C" n="8"/>que nihil cauat de lapide: neque secunda / sed 
+          <lb ed="#C" n="9"/>forte centesima in virtute primarum que 
+          <lb ed="#C" n="10"/>ceciderunt super lapidem.
+        </p>
+        <p xml:id="jacs34-w28959-d1e167">
+          ¶ Sed mihi vide 
+          <lb ed="#C" n="11"/>tur sufficiens quod quilibet actus quantuncunque 
+          <lb ed="#C" n="12"/>remissus dummodo non ponatur 
+          resisten<lb ed="#C" n="13" break="no"/>tia in passo: est sufficiens producere aliquid 
+          <lb ed="#C" n="14"/>eiusdem speciei cum habitu &amp; 
+          intensiora<lb ed="#C" n="15" break="no"/>ctus intensiorem partem / &amp; remissior 
+          remis<lb ed="#C" n="16" break="no"/>siorem. &amp; ratio Ocham ad hoc probandum 
+          <lb ed="#C" n="17"/>est. Quandocumque sunt duo eiusdem 
+          speciei<lb ed="#C" n="18" break="no"/>specialissime differentia solum gradualiter 
+          se<lb ed="#C" n="19" break="no"/>cundum magis / &amp; minus: &amp; vnum 
+          inten<lb ed="#C" n="20" break="no"/>sius potest in aliquem effectum tunc 
+          remis<lb ed="#C" n="21" break="no"/>sius potest in effectum eiusdem speciei / quam 
+          <lb ed="#C" n="22"/>uis remissiorem: sed sic est quod actus valde 
+          in<lb ed="#C" n="23" break="no"/>tensus producit vnum habitum vel aliquid 
+          <lb ed="#C" n="24"/>habitus quamuis sit primus: ergo valde 
+          te<lb ed="#C" n="25" break="no"/>missus sufficit producere aliquam partem 
+          <lb ed="#C" n="26"/>eiusdem speciei cum illo: vt si actus intensus 
+          <lb ed="#C" n="27"/>vt duo producat duos gradus: actus 
+          inten<lb ed="#C" n="28" break="no"/>sus vt vnum producet vnum gradum 
+          dun<lb ed="#C" n="29" break="no"/>modo in illo subiecto non ponatur resisten 
+          <lb ed="#C" n="30"/>tia. Nam est aliquis calor sufficiens 
+          produ<lb ed="#C" n="31" break="no"/>cere calorem in passo: tamenca lor 
+          remissi<lb ed="#C" n="32" break="no"/>or non sufficiet producere in tali passo sic 
+          <lb ed="#C" n="33"/>disposito: quia forsan esset maior 
+          resisten<lb ed="#C" n="34" break="no"/>tia quam actiuiras parui caloris. Sit sortes 
+          neu<lb ed="#C" n="35" break="no"/>ter ad actum temperantie &amp; intemperantie non 
+          <lb ed="#C" n="36"/>habens habitum nec ad vnum nec ad 
+          alte<lb ed="#C" n="37" break="no"/>rum elicit actum temperantie / quero vel 
+          il<lb ed="#C" n="38" break="no"/>le actus aliquid causat vel non: quod 
+          rema<lb ed="#C" n="39" break="no"/>neat ipso transeunte. si nihil causat: ergo eo 
+          <lb ed="#C" n="40"/>dem modo secundus eque intensus 
+          nichil<lb ed="#C" n="41" break="no"/>causabit: quia subiectum non est magis 
+          dis<lb ed="#C" n="42" break="no"/>positum quando nihil penitus est in subie 
+          <lb ed="#C" n="43"/>cto quando est secundus actus quam erat 
+          quan<lb ed="#C" n="44" break="no"/>do fuit primus actus: &amp; sic per illos actus 
+          e<lb ed="#C" n="45" break="no"/>quales nunquam causabitur habitus. 
+          <lb ed="#C" n="46"/>SCSi dicas primus actus aliquid causat quod 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>remanet transeunte actu: quero quod est 
+          il<lb ed="#C" n="48" break="no"/>lud cum non sit actus / nec passio / nec 
+          habi<lb ed="#C" n="49" break="no"/>tus perte: &amp; nihil ponatur in anima nisi 
+          il<lb ed="#C" n="50" break="no"/>la tria: oportet de necessitate dicere quod sit 
+          e<lb ed="#C" n="51" break="no"/>iusdem speciei specialissime cum habitu. 
+          <lb ed="#C" n="52"/>Et argumentum videtur mihi concludere: 
+          <lb ed="#C" n="53"/>&amp; sic quilibet actus quantuncunque remissus 
+          <lb ed="#C" n="54"/>sufficit causare vnam partem habitus. 
+        </p>
+        <p xml:id="jacs34-w28959-d1e267">
+          <lb ed="#C" n="55"/>¶ Contra. Nc ticia intuitiua de 
+          propinquo<lb ed="#C" n="56" break="no"/>sufficit causare iudicium de sorte quod sit 
+          ho<lb ed="#C" n="57" break="no"/>mo: &amp; tamen noticia intuitiua a remotis non 
+          <lb ed="#C" n="58"/>causat iudicium nec intensum / nec remissum: 
+          <lb ed="#C" n="59"/>quo iudico quod sit homo: ergo dantur duo 
+          <lb ed="#C" n="60"/>eiusdem speciei specialissime: &amp; vnum 
+          suffi<lb ed="#C" n="61" break="no"/>cit causare vnum effectum eiusdem speciei: 
+          <lb ed="#C" n="62"/>&amp; tamen aliud non potest: puta intensa 
+          no<lb ed="#C" n="63" break="no"/>ticia intuitiua causat iudicium quod est 
+          ho<lb ed="#C" n="64" break="no"/>mo: &amp; remissa non potest: quamuis causet 
+          iu<lb ed="#C" n="65" break="no"/>dicium: quod est ens: ergo illa maxima 
+          vi<lb ed="#C" n="66" break="no"/>detur falsa: &amp; est magna apparentia in 
+          ar<lb ed="#C" n="67" break="no"/>gumento.
+        </p>
+        <p xml:id="jacs34-w28959-d1e298">
+          ¶ Item intensus calor sufficit 
+          pro<lb ed="#C" n="68" break="no"/>ducere formam substantialem ignis: sed 
+          re<lb ed="#C" n="69" break="no"/>missus per se non sufficit: quamuis non 
+          ha<lb ed="#C" n="70" break="no"/>beat resistentiam: quia non sufficit 
+          produ<lb ed="#C" n="71" break="no"/>cere dispositionem: ergo illa propositio est 
+          <lb ed="#C" n="72"/>falsa: videlicet quandocunque sunt duo 
+          eius<lb ed="#C" n="73" break="no"/>dem speciei: in quodcunque potest vnum &amp; 
+          <lb ed="#C" n="74"/>aliud eiusdem speciei.
+        </p>
+        <p xml:id="jacs34-w28959-d1e316">
+          ¶ Quantum ad 
+          pri<lb ed="#C" n="75" break="no"/>mum dicit Ocham ad iudicium contingens 
+          <lb ed="#C" n="76"/>causatum de re ccgnita non concurrit 
+          so<lb ed="#C" n="77" break="no"/>lum noticia intuitiua cum intellectu: sed 
+          <lb ed="#C" n="78"/>etiam concurrit obiedum: ideo sortes 
+          con<lb ed="#C" n="79" break="no"/>currit partialiter ad illud iudicium. 
+          Quan<lb ed="#C" n="80" break="no"/>do enim est agens partialiter concurrens ad 
+          <lb ed="#C" n="81"/>duos effectus stat bene quod possit ad vnum se 
+          <lb ed="#C" n="82"/>cundum aliquam distantiam &amp; non ad 
+          al<lb ed="#C" n="83" break="no"/>terum: vt ignis concurrit partialiter ad 
+          illu<lb ed="#C" n="84" break="no"/>minandum &amp; calefaciendum: &amp; ad maiorem 
+          <lb ed="#C" n="85"/>distantiam illuminat quam calefaciat. Eodem 
+          <lb ed="#C" n="86"/>modo sortes partialiter concurrens ad 
+          iudi<lb ed="#C" n="87" break="no"/>cia ista / hoc est homo: hoc est ens ad 
+          maio<lb ed="#C" n="88" break="no"/>rem distantiam concurrit ad illud / hoc est 
+          <lb ed="#C" n="89"/>ens: quam ad istud hoc est homo. Licet ergo 
+          in<lb ed="#C" n="90" break="no"/>tuitiua intensa vel remissa secundum 
+          distan<lb ed="#C" n="91" break="no"/>tiam / vel propinquitatem concurrat ad 
+          diuersa<lb ed="#C" n="92" break="no"/>iudicia: hoc non est quod concurrat ad contraria: sed 
+          <pb ed="#P" n="326"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>quia defficit vna causarum concurrentium cum illa. 
+        </p>
+        <p xml:id="jacs34-w28959-d1e364">
+          <lb ed="#C" n="2"/>¶ Correlarie sequitur quod si videretur sortes 
+          <lb ed="#C" n="3"/>ita remisse quando est prope: sicut quando 
+          <lb ed="#C" n="4"/>est longe: nichilominus iudicaretur quod hoc 
+          <lb ed="#C" n="5"/>est homo. Et si videretur ita intense quando 
+          <lb ed="#C" n="6"/>est remotus sicut videtur quando est prope. 
+          <lb ed="#C" n="7"/>Ratio / vna causarum requisitarum ad illud 
+          <lb ed="#C" n="8"/>iudicium non est sufficiens.
+        </p>
+        <p xml:id="jacs34-w28959-d1e382">
+          ¶ Quantum ad 
+          <lb ed="#C" n="9"/>secundum de intenso calore est dubium vtrum 
+          <lb ed="#C" n="10"/>actiue concurrat ad producendum formam 
+          <lb ed="#C" n="11"/>substantialem. Scotus dicit quod non: sed 
+          sup<lb ed="#C" n="12" break="no"/>ponamus quod sic cum Ocham. dico quod forma 
+          <lb ed="#C" n="13"/>substantialis non est intensibilis nec 
+          remis<lb ed="#C" n="14" break="no"/>sibilis: &amp; cum dicitur Quandocumque duo 
+          a<lb ed="#C" n="15" break="no"/>gentia differunt solum secundum magis &amp; 
+          <lb ed="#C" n="16"/>minus. &amp; maius potest in effectum intentem 
+          <lb ed="#C" n="17"/>sum: minus potest in effectum remissum. 
+          <lb ed="#C" n="18"/>Dico quod si tale maius possit in effectum non 
+          <lb ed="#C" n="19"/>suscipientem magis nec minus: non 
+          opor<lb ed="#C" n="20" break="no"/>tet quod minus possit in effectum remissiorem 
+          <lb ed="#C" n="21"/>Habemus ergo quod qulibet actus sufficit 
+          pro<lb ed="#C" n="22" break="no"/>ducere aliquid eiusdem speciei 
+          specialissi<lb ed="#C" n="23" break="no"/>me cum habitu.
+        </p>
+        <p xml:id="jacs34-w28959-d1e418">
+          ¶ Iam queritur. Vtrum 
+          il<lb ed="#C" n="24" break="no"/>lud quod producitur a primo actu sufficiat 
+          <lb ed="#C" n="25"/>denominari habitus Dico quod difficultas est 
+          <lb ed="#C" n="26"/>ad nomem. Nam illud paruum causatum ab 
+          <lb ed="#C" n="27"/>vno paruo actu facile potest corrumpi per 
+          <lb ed="#C" n="28"/>actum contrarium. Ergo non est 
+          denomi<lb ed="#C" n="29" break="no"/>nandum habitus / nec virtus. Ex quo 
+          sequi<lb ed="#C" n="30" break="no"/>tur quod illi termini habitus &amp; virtus non 
+          si<lb ed="#C" n="31" break="no"/>gnificant illas qualitates absolute / sed 
+          con<lb ed="#C" n="32" break="no"/>notatiue. &amp; ille qualitates actualiter sunt 
+          vir<lb ed="#C" n="33" break="no"/>tus / &amp; habitus &amp; extrinsece.
+        </p>
+        <p xml:id="jacs34-w28959-d1e442">
+          ¶ Difficultas 
+          <lb ed="#C" n="34"/>est vtrum sicut quicumque quantuncunque 
+          remis<lb ed="#C" n="35" break="no"/>sus reperiens subiectum neutrum producit 
+          <lb ed="#C" n="36"/>habitum vel aliquid eiusdem speciei cum 
+          ha<lb ed="#C" n="37" break="no"/>bitu. Vtrum etiam quicunque actus sufficiat 
+          <lb ed="#C" n="38"/>intendere illum habitum. Vnde dicit sanctus 
+          <lb ed="#C" n="39"/>Thomas in prima secunde quando querit 
+          <lb ed="#C" n="40"/>vtrum a quolibet actu generetur habitus. 
+          <lb ed="#C" n="41"/>dicit quod non. Ratio sua est / &amp; credo quod ita est 
+          <lb ed="#C" n="42"/>guandocumque est agens approximatum 
+          pas<lb ed="#C" n="43" break="no"/>so: &amp; non reperit effectum quem posset 
+          to<lb ed="#C" n="44" break="no"/>tum: etiam tantum quantum posset 
+          produ<lb ed="#C" n="45" break="no"/>cere: illud agens nichil agit de nouo in illo 
+          <lb ed="#C" n="46"/>passo. Exemplum sit ferrum applicatum. a. 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>igni: &amp; in ferro est tantus calor quantus 
+          pro<lb ed="#C" n="48" break="no"/>ducere potest / as / ignis. Dico quod / a / ignis 
+          ni<lb ed="#C" n="49" break="no"/>chil producit in ferro: quia nullum agens 
+          <lb ed="#C" n="50"/>reperiens tantum effectum in passo quantum 
+          <lb ed="#C" n="51"/>producere potest agit in illud. hoc 
+          suppo<lb ed="#C" n="52" break="no"/>sito actus / a / temperantie aliquam quantita 
+          <lb ed="#C" n="53"/>tem de habitu: &amp; vltra illam non potest: quia 
+          <lb ed="#C" n="54"/>est finite actiuitatis: si ergo reperiat tantam 
+          <lb ed="#C" n="55"/>productam quantam producere potest: 
+          ni<lb ed="#C" n="56" break="no"/>chil agit de nouo: ergo si habituatus eliciat 
+          <lb ed="#C" n="57"/>pearuum actum nihil producit de nouo. 
+          <lb ed="#C" n="58"/>Dicit ergo Thomas nisi actus excedat 
+          habi<lb ed="#C" n="59" break="no"/>tum a quo procedit: nichil producit in 
+          pas<lb ed="#C" n="60" break="no"/>sum: sicut de calore ignis: &amp; illud videtur 
+          <lb ed="#C" n="61"/>mihi certum: &amp; probabilius.
+        </p>
+        <p xml:id="jacs34-w28959-d1e507">
+          ¶ De 
+          subie<lb ed="#C" n="62" break="no"/>cto virtutis in qua potentia sit loquor de 
+          vir<lb ed="#C" n="63" break="no"/>tute morali. Sanctus Tho. in secunda 
+          secun<lb ed="#C" n="64" break="no"/>de / questione quinquagesimasexta non 
+          po<lb ed="#C" n="65" break="no"/>nit virtutem in voluntate nisi charitatem aut 
+          <lb ed="#C" n="66"/>iusticiam. Ponit in voluntate virtutem que 
+          <lb ed="#C" n="67"/>est ad alterum: vt charitas ad deum: &amp; 
+          iusti<lb ed="#C" n="68" break="no"/>cia ad proximum: sed virtutes que refrenant 
+          <lb ed="#C" n="69"/>passiones ponit in sensu / &amp; nullo modo in 
+          <lb ed="#C" n="70"/>voluntate. Q sint ponende in sensu patet 
+          <lb ed="#C" n="71"/>sic. Quandocunque a potentia vt mota ab 
+          al<lb ed="#C" n="72" break="no"/>tera potentia procedit aliquis effectus: vt 
+          il<lb ed="#C" n="73" break="no"/>le effectus sit perfectus requiritur vtriusque 
+          po<lb ed="#C" n="74" break="no"/>tentie &amp; m ouentis / &amp; mote perfectio / id est 
+          <lb ed="#C" n="75"/>bona dispositio: vt sortes artifex a quo 
+          me<lb ed="#C" n="76" break="no"/>diante securi producitur effectus: si sortes 
+          <lb ed="#C" n="77"/>non erit bonus art ifex non erit effectus 
+          bo<lb ed="#C" n="78" break="no"/>nus: &amp; si instrumentum non sic bonum: 
+          ef<lb ed="#C" n="79" break="no"/>fectus non erit bonus
+        </p>
+        <p xml:id="jacs34-w28959-d1e549">
+          ¶ Sed sic est quod ab 
+          ap<lb ed="#C" n="80" break="no"/>petitu sensitiuo / vt moto ab ipsa ratione 
+          <lb ed="#C" n="81"/>procedit effectus temperantie / aut 
+          fortitu<lb ed="#C" n="82" break="no"/>dinis: ergo vt ille effectus sit perfectus 
+          opor<lb ed="#C" n="83" break="no"/>tet quod ratio perficiatur / &amp; potentia 
+          sensiti<lb ed="#C" n="84" break="no"/>ua. lllud per quod perficitur potentia sensi 
+          <lb ed="#C" n="85"/>tiua scilicet irascibilis vel concupiscibilis est 
+          <lb ed="#C" n="86"/>virtus: ergo virtus est ponenda in potentia 
+          <lb ed="#C" n="87"/>sensitiua.
+        </p>
+        <p xml:id="jacs34-w28959-d1e569">
+          ¶ Ocham tamen est opinionis 
+          <lb ed="#C" n="88"/>contrarie. Bene dicit quod in sensu est ponen¬¬ 
+          <lb ed="#C" n="89"/>dus habitus: quia sensus vt probatum est 
+          <lb ed="#C" n="90"/>secundum diuersas motiones potest 
+          pro<lb ed="#C" n="91" break="no"/>ducere actus sensitiuos contrarios / scilicet 
+          <lb ed="#C" n="92"/>fugere &amp; prosequi. ergosensus non est de¬ 
+          <pb ed="#P" n="327"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>determinatus ad vnum actum: &amp; secundum 
+          <lb ed="#C" n="2"/>Ocham habitus in sensu est extrinsecus 
+          respectu<lb ed="#C" n="3" break="no"/>voluntatis: &amp; illud quod est in sensunon 
+          <lb ed="#C" n="4"/>dicitur virtus / nisi propter illud quod est 
+          <lb ed="#C" n="5"/>virtus in voluntate: quod est de directo 
+          con<lb ed="#C" n="6" break="no"/>tra Thomam.
+        </p>
+        <p xml:id="jacs34-w28959-d1e600">
+          ¶ Item nichil denominatur in 
+          <lb ed="#C" n="7"/>sensu nisi per deriuationem ad illud quod 
+          <lb ed="#C" n="8"/>est in voluntate. Patet sic: sicut se habet acus 
+          <lb ed="#C" n="9"/>potentie sensitiue ad actum voluntatis: ita 
+          <lb ed="#C" n="10"/>habitus ad habitum: sed actus potencie 
+          sen<lb ed="#C" n="11" break="no"/>sitiue non est bonus &amp; laudabilis nisi 
+          pro<lb ed="#C" n="12" break="no"/>pter conformitatem ad actum voluntatis / 
+          <lb ed="#C" n="13"/>ergo similiter habitus potentiue sensitiue 
+          <lb ed="#C" n="14"/>non denominatur virtus / aut vitium: 
+          nisi<lb ed="#C" n="15" break="no"/>propter habitum ipsius voluntatis. Patet 
+          <lb ed="#C" n="16"/>primum: actus potentie sensitiue non est 
+          li<lb ed="#C" n="17" break="no"/>ber / nisi ab actu voluntatis: quia sensus est 
+          <lb ed="#C" n="18"/>potentia pure naturalis: ergo non est virtus 
+          <lb ed="#C" n="19"/>nisi ab actu voluntatis. Consequentia patet: 
+          <lb ed="#C" n="20"/>quia ad actum virtutis requiritur quod sit ex 
+          ele<lb ed="#C" n="21" break="no"/>aione id est ex libera elicitione.
+        </p>
+        <p xml:id="jacs34-w28959-d1e636">
+          ¶ Secundo. actus 
+          <lb ed="#C" n="22"/>appetitiue potentie sensitiue non refertur in 
+          <lb ed="#C" n="23"/>finem: nisi per actum voluntatis. Patet / 
+          po<lb ed="#C" n="24" break="no"/>tentia sensitiua preceptiua non potest appre 
+          <lb ed="#C" n="25"/>hendere finem virtutis cum finis non sit 
+          ob<lb ed="#C" n="26" break="no"/>iectum sensitiue: ergo non potest ferri in 
+          fi<lb ed="#C" n="27" break="no"/>nem virtutis: ergo nec potest referre actum 
+          <lb ed="#C" n="28"/>in virtutem: &amp; sic quelibet relatio actus 
+          po<lb ed="#C" n="29" break="no"/>tentie sensitiue in finem virtutis est p actum 
+          <lb ed="#C" n="30"/>voluntatis: sed a tali relatione consurgit 
+          bo<lb ed="#C" n="31" break="no"/>nitas / vel malicia: ergo quelibet bonitas 
+          a<lb ed="#C" n="32" break="no"/>ctus potentie sensitiue est abonitate actus 
+          vo<lb ed="#C" n="33" break="no"/>luntatis.
+        </p>
+        <p xml:id="jacs34-w28959-d1e665">
+          ¶ Ex quo sequitur quod quilibet actus 
+          <lb ed="#C" n="34"/>potentie sensitiue qui nunc est bonus: 
+          po<lb ed="#C" n="35" break="no"/>test effici malus: vt sortes refugit 
+          volupta<lb ed="#C" n="36" break="no"/>tem propter deum: ista fuga quare refugit 
+          <lb ed="#C" n="37"/>non habet deum pro obiecto: quia sicut 
+          vo<lb ed="#C" n="38" break="no"/>luntas non fertur in incognitum: ita nec 
+          sen<lb ed="#C" n="39" break="no"/>sitiua in illud quod non est sensatum: sed 
+          <lb ed="#C" n="40"/>deus non potest esse obiectum sensus: ergo. 
+          <lb ed="#C" n="41"/>Tunc dico si refugiat voluptatem eandem 
+          <lb ed="#C" n="42"/>propter vanam gloriam est idem actus 
+          po<lb ed="#C" n="43" break="no"/>tentie sensitiue: quamuis sit alius actus 
+          volun<lb ed="#C" n="44" break="no"/>tatis: quia omne illud quod cadebat sub 
+          obse<lb ed="#C" n="45" break="no"/>cto potentie sensitiue adhuc cadit: ergo omnis 
+          <lb ed="#C" n="46"/>actus qui est in appetitu sensitiuo potest esse 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>malus: etiam ponendo actus sntrinsece 
+          bo<lb ed="#C" n="48" break="no"/>nos: ergo nullus est actus in appetitu 
+          sensi<lb ed="#C" n="49" break="no"/>tiuo bonus nisi propter conformitatem ad 
+          <lb ed="#C" n="50"/>actum voluntatis.
+        </p>
+        <p xml:id="jacs34-w28959-d1e707">
+          ¶ Eodem modo 
+          dicen<lb ed="#C" n="51" break="no"/>dum est de habitu quod non est bonus: nisi 
+          pro<lb ed="#C" n="52" break="no"/>pter assistentiam &amp; conformitatem habitus 
+          <lb ed="#C" n="53"/>voluntatis qui est bonus: ergo in vnoquoque 
+          <lb ed="#C" n="54"/>genere virtutis primaria virtus / &amp; principa 
+          <lb ed="#C" n="55"/>lis collocanda est in voluntate. Et videtur 
+          <lb ed="#C" n="56"/>michi multum difficile saluari Thomam. 
+        </p>
+        <p xml:id="jacs34-w28959-d1e723">
+          <lb ed="#C" n="57"/>¶ Ecce ergo in qua potentia pronenda est 
+          vir<lb ed="#C" n="58" break="no"/>tus primarie in volurstate: &amp; quod est virtus se 
+          <lb ed="#C" n="59"/>cundario in sensu.
+        </p>
+        <p xml:id="jacs34-w28959-d1e732">
+          ¶ Nota tamen pro 
+          opi<lb ed="#C" n="60" break="no"/>nione sancti Thome quod voluntas est 
+          sufficien<lb ed="#C" n="61" break="no"/>ter inclinata ad bonum proprium: &amp; non indiget 
+          <lb ed="#C" n="62"/>habitu: sed respectu alterius indiget 
+          habitu<lb ed="#C" n="63" break="no"/>sed sensus non est sufficienter dispositus ad 
+          bo<lb ed="#C" n="64" break="no"/>num proprium. immo aliquando inclinatur 
+          <lb ed="#C" n="65"/>ad malum: &amp; sic indiget habitu. &amp; sic patet 
+          <lb ed="#C" n="66"/>de generatione &amp; augmento virtutis ex 
+          <lb ed="#C" n="67"/>actibus virtuosis.
+        </p>
+        <p xml:id="jacs34-w28959-d1e752">
+          ¶ Dubitatur sexto qumo 
+          vir<lb ed="#C" n="68" break="no"/>tus &amp; genealiter hbintus corrumpitu. Vtrum per 
+          solan<lb ed="#C" n="69" break="no"/>cessationem ab actu: &amp; non per contrarium actum. 
+        </p>
+        <p xml:id="jacs34-w28959-d1e760">
+          <lb ed="#C" n="70"/>¶ Respondetur a Gabriele quod habitus 
+          vir<lb ed="#C" n="71" break="no"/>tuosus corrumpitur effectiue per habitum 
+          <lb ed="#C" n="72"/>vitiosum sibi oppositum: sed hoc est falsum/ 
+          <lb ed="#C" n="73"/>quia nunquam corrupitione successiua aliquid 
+          <lb ed="#C" n="74"/>ab altero corrumpitur quin simul sit pro 
+          eo<lb ed="#C" n="75" break="no"/>dem tempore.
+        </p>
+        <p xml:id="jacs34-w28959-d1e776">
+          ¶ Quantum ad aliam partem 
+          <lb ed="#C" n="76"/>saltem certum est quod habitus qui non est: non 
+          <lb ed="#C" n="77"/>concurrit: puta habitus vitiosus. Sed dico a 
+          <lb ed="#C" n="78"/>quod causatur actus qui naturaliter producit 
+          <lb ed="#C" n="79"/>habitum contrarium: &amp; si reperiat habitum 
+          <lb ed="#C" n="80"/>contrarium corrumpit naturaliter: &amp; 
+          habi<lb ed="#C" n="81" break="no"/>tu corrupto introducit habitum quem 
+          na<lb ed="#C" n="82" break="no"/>turaliter producit: vt a producente formam 
+          <lb ed="#C" n="83"/>substantialem. Eodem modo actus virtuo 
+          <lb ed="#C" n="84"/>sus prius natura / &amp; tempore corrumpit 
+          ha<lb ed="#C" n="85" break="no"/>bitum virtutis: postea producit habitum 
+          vi<lb ed="#C" n="86" break="no"/>tiosum. non corrumpitur ergo ab 
+          habitu<lb ed="#C" n="87" break="no"/>contrario: sed a causis productiuis 
+          habi<lb ed="#C" n="88" break="no"/>tus que non sunt contrarie virtualiter sed 
+          for<lb ed="#C" n="89" break="no"/>maliter.
+        </p>
+        <p xml:id="jacs34-w28959-d1e809">
+          ¶ Sed tota difficultas. Vtrum 
+          ha<lb ed="#C" n="90" break="no"/>bitus corrumpi possit per solam 
+          cessatio<lb ed="#C" n="91" break="no"/>nem sine actu contrario: &amp; de habitu 
+          lo<lb ed="#C" n="92" break="no"/>quor qui est in pura anima rationali: scili¬ 
+          <pb ed="#P" n="328"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>cet intellectu vel voluntate: quia in brutis 
+          <lb ed="#C" n="2"/>per corruptionem subiecti corrumpitur 
+          ha<lb ed="#C" n="3" break="no"/>bitus.
+        </p>
+        <p xml:id="jacs34-w28959-d1e829">
+          ¶ Ad difficultatem dicunt Ocham 
+          <lb ed="#C" n="4"/>&amp; Thomas quod non / nisi superueniat aliquid 
+          <lb ed="#C" n="5"/>contrarium. Ratio est: nunquam corrumpitur 
+          <lb ed="#C" n="6"/>effectus nisi per contrariam virtutem: id est 
+          <lb ed="#C" n="7"/>per causam contrarii producentem contrarium / aut 
+          <lb ed="#C" n="8"/>per cessationem necessario requisiti: aut per 
+          <lb ed="#C" n="9"/>corruptionem subiecti. Exemplum primi: 
+          <lb ed="#C" n="10"/>vt corrumpitur calor a suo contrario. Een 
+          <lb ed="#C" n="11"/>plum secundi: vt corrumpitur lumen per 
+          ab<lb ed="#C" n="12" break="no"/>sentiam corporis luminosi. Exemplum 
+          ter<lb ed="#C" n="13" break="no"/>tii: vt corrumpuntur accidentia anime 
+          ipsa<lb ed="#C" n="14" break="no"/>corrupta. llle habitus non corrumpitur per 
+          <lb ed="#C" n="15"/>corruptionem subiecti: nec per contrarium 
+          <lb ed="#C" n="16"/>formaliter vel virtualiter si nun quam eliciatur: 
+          <lb ed="#C" n="17"/>neque per cessationem / vel remotionem 
+          ali<lb ed="#C" n="18" break="no"/>cuius necessario conseruantis. Patet / sit sortes 
+          <lb ed="#C" n="19"/>qui ex multis actibus habet habitum 
+          trans<lb ed="#C" n="20" break="no"/>euntibus omnibus actibus: adhuc est 
+          habi<lb ed="#C" n="21" break="no"/>tus: ergo actusnon necessario requiritur ad 
+          <lb ed="#C" n="22"/>conseruationem habitus per primam 
+          ho<lb ed="#C" n="23" break="no"/>ram: ita quod remanet totus: nec per secundam 
+          <lb ed="#C" n="24"/>neque per tertiam. certum est quod ea que 
+          conser<lb ed="#C" n="25" break="no"/>uant in vna hora prima non sunt minoris 
+          <lb ed="#C" n="26"/>actiuitatis ad conseruandum in prima quam in 
+          <lb ed="#C" n="27"/>secunda: &amp;c. ergo si habitus conseruatur in 
+          <lb ed="#C" n="28"/>prima sine actu etiam in secunda: &amp; sic 
+          consequen<lb ed="#C" n="29" break="no"/>ter: ergo si sit aliquod corruptiuum: non quia 
+          <lb ed="#C" n="30"/>generatiuum contrarium: sequitur quod ille 
+          ha<lb ed="#C" n="31" break="no"/>bitus nunquam corrumpetur. Dicit Thomas / 
+          <lb ed="#C" n="32"/>quod habitus corrumpitur per cessationem: sed 
+          <lb ed="#C" n="33"/>hoc intelligitur per accidens: quia cessans 
+          <lb ed="#C" n="34"/>ab actu frequenter inducit contrarium actum 
+          <lb ed="#C" n="35"/>sed sitalis cessatio non indicat actum contra 
+          <lb ed="#C" n="36"/>rium nunquam corrumpitur.
+        </p>
+        <p xml:id="jacs34-w28959-d1e903">
+          ¶ Contra. Si non 
+          <lb ed="#C" n="37"/>recordetur de conclusione / nihilominus 
+          fu<lb ed="#C" n="38" break="no"/>xo magno tempore non poterit 
+          recordari<lb ed="#C" n="39" break="no"/>de illa: ergo ille habitus est corruptus. 
+          Di<lb ed="#C" n="40" break="no"/>cit Ocham quod hoc est propter cessationem 
+          <lb ed="#C" n="41"/>alicuius existentis in fantasia quod est 
+          cor<lb ed="#C" n="42" break="no"/>ruptum per alterum quod requiritur 
+          neces<lb ed="#C" n="43" break="no"/>sario ad speculandum: &amp; non est per 
+          cessa<lb ed="#C" n="44" break="no"/>tionem ab habitu. Gabriel dicit oppositum. 
+          <lb ed="#C" n="45"/>Dico quod nunquam corrumpitur per cessationem 
+          <lb ed="#C" n="46"/>uisi superueniat contrarium.
+        </p>
+        <p xml:id="jacs34-w28959-d1e927">
+          ¶ Dubitatur 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>septimo. vtrum rectitudo &amp; difform 
+          <lb ed="#C" n="48"/>differant a substantia actus. Sco. dicit 
+          a<lb ed="#C" n="49" break="no"/>formitas est carentia rectitudinis debite in 
+          <lb ed="#C" n="50"/>actui: &amp; quod distiguitur ab actu. Actus 
+          eni<lb ed="#C" n="51" break="no"/>non est sibimet rectitudo. Hoc impugnat 
+          <lb ed="#C" n="52"/>Ocham. vnde Scotus in secundo sententia 
+          <lb ed="#C" n="53"/>tum &amp; in quarto circa finem dicit quod 
+          rectitu<lb ed="#C" n="54" break="no"/>do est aliquid inherens actui &amp; est 
+          confor<lb ed="#C" n="55" break="no"/>mitas ad dicamen rectum &amp; ceteras 
+          circun<lb ed="#C" n="56" break="no"/>stantias: &amp; est respectus. Et difformitas est 
+          <lb ed="#C" n="57"/>carentia illius rectitudinis.
+        </p>
+        <p xml:id="jacs34-w28959-d1e957">
+          ¶ Dicit Ocham 
+          <lb ed="#C" n="58"/>capio odium dei eius difformitas est 
+          caren<lb ed="#C" n="59" break="no"/>tia rectitudinis debite inesse actui. Quero 
+          <lb ed="#C" n="60"/>vel est carentia rectitudinis debite inesse 
+          isti<lb ed="#C" n="61" break="no"/>actui vel alteri. non primum: quia isti actui 
+          <lb ed="#C" n="62"/>impossibiliter daretur rectitudo: ergo non 
+          <lb ed="#C" n="63"/>teneoristi actui dare rectitudinem: quia 
+          nul<lb ed="#C" n="64" break="no"/>lus tenetur ad impossibile / ergo non est 
+          de<lb ed="#C" n="65" break="no"/>bitum quodisti actui scilicet odio dei insit 
+          recti<lb ed="#C" n="66" break="no"/>tudo.
+        </p>
+        <p xml:id="jacs34-w28959-d1e979">
+          ¶ Si dicas est carentia rectitudinis 
+          de<lb ed="#C" n="67" break="no"/>bite inesse actui non in isto indiuiduo sed 
+          <lb ed="#C" n="68"/>in genere: puta inesse actui contrario. 
+          Con<lb ed="#C" n="69" break="no"/>tra / non video quod hoc sit verum: certum est 
+          <lb ed="#C" n="70"/>quod possum elicere istum actum pro 
+          tempore<lb ed="#C" n="71" break="no"/>quo non teneor elicere contrarium sicut 
+          di<lb ed="#C" n="72" break="no"/>cit Ocham / ergo pro isto tempore non est 
+          <lb ed="#C" n="73"/>debitum quod insit rectitudo: &amp; tamem pro isto 
+          <lb ed="#C" n="74"/>tempore est carentia rectitudinis. 
+          <lb ed="#C" n="75"/>Dices apud Scotistas: quod hoc intelligitur 
+          <lb ed="#C" n="76"/>quod pro isto temporesi eliciam actum 
+          teneor<lb ed="#C" n="77" break="no"/>elicere cum illa rectitudine. Contra / Scotus 
+          <lb ed="#C" n="78"/>ponit actum indifferentem: ergo ista 
+          condi<lb ed="#C" n="79" break="no"/>tionalis est falsa. Si eliciam actum teneor 
+          eli<lb ed="#C" n="80" break="no"/>cere illum cum illa rectitudiner. Vnde dicit 
+          <lb ed="#C" n="81"/>resolutorie Ocham quod difformitas actus non 
+          <lb ed="#C" n="82"/>est carentia rectitudinis debite inesse actui: 
+          <lb ed="#C" n="83"/>nec debite inesse voluntati: quia possem 
+          eli<lb ed="#C" n="84" break="no"/>cere actum malum pro tempore quo 
+          volun<lb ed="#C" n="85" break="no"/>tas non tenetur ad contrarium vt possem 
+          eli<lb ed="#C" n="86" break="no"/>cere velle furari: vel pro nunc odire deum: 
+          <lb ed="#C" n="87"/>&amp; pro nunc non tenetur voluntas habere 
+          <lb ed="#C" n="88"/>rectitudinem: quia pro nunc non tenetur 
+          ha<lb ed="#C" n="89" break="no"/>bere actum: ergo difformitas non est 
+          caren<lb ed="#C" n="90" break="no"/>tia rectitudinis debite inesse voluntati. 
+          <lb ed="#C" n="91"/>Sed dicit Ocham aliquando difformitas 
+          vo<lb ed="#C" n="92" break="no"/>luntatis est carentia rectitudinis vt in pecca¬ 
+          <pb ed="#P" n="329"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>to omissionis: aliquando difformitas volum 
+          <lb ed="#C" n="2"/>tatis non est carentia: sed est actus purus 
+          eli<lb ed="#C" n="3" break="no"/>citus difformiter ad rectam rationem. 
+        </p>
+        <p xml:id="jacs34-w28959-d1e1049">
+          <lb ed="#C" n="4"/>¶ Sed apud holcot aliter solueretur. queren 
+          <lb ed="#C" n="5"/>do quam res sit rectitudo voluntatis: dicit Hol 
+          <lb ed="#C" n="6"/>cot quod rectitudo voluntatis nihil aliud est 
+          <lb ed="#C" n="7"/>quam status voluntatis conformis voluntati 
+          di<lb ed="#C" n="8" break="no"/>uine / saltem preceptiue. Nam quandocun 
+          <lb ed="#C" n="9"/>que voluntas taliter vult qualiter deus vult 
+          il<lb ed="#C" n="10" break="no"/>lam velle status ille est rectitudo / ergo 
+          sta<lb ed="#C" n="11" break="no"/>tus est actus positiuus: aliquando est pura 
+          <lb ed="#C" n="12"/>carentia: eodemmon dico difformitas est actus 
+          <lb ed="#C" n="13"/>positiuus quam opponitur prime rectitudinii 
+          <lb ed="#C" n="14"/>aliquando est pura carentia. &amp;c. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

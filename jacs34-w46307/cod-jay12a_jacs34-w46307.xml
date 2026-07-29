@@ -1,0 +1,242 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="403"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w46307"><!-- sent-l3d38q1 -->
+        <head xml:id="jacs34-w46307-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w46307-Hd1e103" type="question-title">
+          Utrum omne mendacium sit peccatum
+        </head>
+        <p xml:id="jacs34-w46307-d1e106">
+          <lb ed="#C" n="4"/>¶ Distinctio. xxxviii.
+        </p>
+        <p xml:id="jacs34-w46307-d1e111">
+          <lb ed="#C" n="5"/>CIrca distinctionem 
+          trigesi<lb ed="#C" n="6" break="no"/>mam octauam: queritur 
+          <lb ed="#C" n="7"/>vtrum omne mendatium 
+          <lb ed="#C" n="8"/>sit peccatum. pro 
+          declara<lb ed="#C" n="9" break="no"/>tione notatur quod veritas &amp; 
+          <lb ed="#C" n="10"/>falsitas sermonis 
+          duplici<lb ed="#C" n="11" break="no"/>ter attendi possunt. Vno 
+          <lb ed="#C" n="12"/>modo secundum quod sermo potest referri ad 
+          <lb ed="#C" n="13"/>rem significatam vel ad intentionem 
+          proferen<lb ed="#C" n="14" break="no"/>tis. Primo modo si fuerit adequatio rei ad 
+          <lb ed="#C" n="15"/>signum ita quod res ita se habeat sicut significatur 
+          <lb ed="#C" n="16"/>se habere dicitur sermo verus / si non dicitur 
+          <lb ed="#C" n="17"/>falsus. Sed comparando ad intentionem 
+          pro<lb ed="#C" n="18" break="no"/>ferentis sermo dicitur verax si intendat 
+          men<lb ed="#C" n="19" break="no"/>te credendo quod verba foris sonant. Si ali 
+          <lb ed="#C" n="20"/>quid credat dicitur falax quamuis aliquando ve / 
+          <lb ed="#C" n="21"/>rum fuerit vt putans falsum illud quod 
+          ve<lb ed="#C" n="22" break="no"/>rum est &amp; asserens pro vero / fallax est illa 
+          as<lb ed="#C" n="23" break="no"/>sentio licet sit vera / &amp; mendatium vttamque 
+          <lb ed="#C" n="24"/>falsitatem dicit scilicet inadequationem 
+          sermo<lb ed="#C" n="25" break="no"/>nis ad res &amp; ad proferentis intentonem. 
+          men<lb ed="#C" n="26" break="no"/>tiri vero tantum vnam importat falsitatem scilicet inade 
+          <lb ed="#C" n="27"/>quationem sermonis ad intentionem mentis 
+          <lb ed="#C" n="28"/>&amp; sic stat aliquem verum dicendo 
+          mentiri<lb ed="#C" n="29" break="no"/>&amp; falsum dicendo non mentiri. sequitur etiam 
+          <lb ed="#C" n="30"/>quod non omnis ment iens dicit mendatium 
+          <lb ed="#C" n="31"/>Vnde mendatium secundum augustinum 
+          <lb ed="#C" n="32"/>est falsa vocis significatio cum intentione 
+          <lb ed="#C" n="33"/>fallendi. in qua lyvocis capitur pro 
+          quoli<lb ed="#C" n="34" break="no"/>bet signo significatino. nam vt ait Ambro. 
+          <lb ed="#C" n="35"/>non solum in verbis falsis sed &amp; in 
+          simula<lb ed="#C" n="36" break="no"/>tis operibus est mendatium. dicitur cum in 
+          <lb ed="#C" n="37"/>tentione fallendi id est falsum dicendi. non enim 
+          <lb ed="#C" n="38"/>in omni mendatio est intentio 
+          decipiendi<lb ed="#C" n="39" break="no"/>auditorem. vt patet in locoso. Notandum 
+          <lb ed="#C" n="40"/>vltra quod triplex est mendatium scilicet 
+          pernicio<lb ed="#C" n="41" break="no"/>sum iocosum &amp; officiosum. pernitiosum 
+          <lb ed="#C" n="42"/>dicit Sncotus est quod est nociuum ex se vel 
+          <lb ed="#C" n="43"/>nocet cui mentior vel de quo mentior 
+          pu<lb ed="#C" n="44" break="no"/>ta quia est circa materiam nociuam. Vnde 
+          <lb ed="#C" n="45"/>vtile &amp; nociuum quodammodo opponuntur 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="46"/>adinuicem &amp; etiam necessarium &amp; nociuum 
+          <lb ed="#C" n="47"/>Ideo illa materia opposita vtili &amp; nobis 
+          ne<lb ed="#C" n="48" break="no"/>cessario est nociua / vt credere est vtile &amp; 
+          ne<lb ed="#C" n="49" break="no"/>cessarium. Ideo mendatium circa materiam 
+          <lb ed="#C" n="50"/>fidei &amp; circa bonos mores dicitur pernitio 
+          <lb ed="#C" n="51"/>sum / fit etiam circa quancumque materiam per 
+          <lb ed="#C" n="52"/>quam fit diuisio / odium / separatio / &amp; dannum 
+          <lb ed="#C" n="53"/>vt ille qui mentitur ponens diuisionem in 
+          <lb ed="#C" n="54"/>ter virum &amp; vxorem. Aliud est officiosum 
+          <lb ed="#C" n="55"/>quod alicui prodest &amp; nulli nocet. 
+          nullisu<lb ed="#C" n="56" break="no"/>ple nocet quo ad botsa exteriora vel persone 
+          <lb ed="#C" n="57"/>cui mentitur. vel de qua mentitur / nocet 
+          ta<lb ed="#C" n="58" break="no"/>men illi qui mentitur / quia peccat venialiter. 
+          <lb ed="#C" n="59"/>locosum est quod fit ad recreationem sine 
+          <lb ed="#C" n="60"/>deceptione eius cui profertur vel cum 
+          de<lb ed="#C" n="61" break="no"/>ceptione sine nocumento notabili. Vtrum 
+          <lb ed="#C" n="62"/>ioseph mentitus fuerit pernitiose dicendo 
+          <lb ed="#C" n="63"/>fratribus exploratores estis. videtur quod sic / 
+          <lb ed="#C" n="64"/>quia illud ex natura actus erat damnosum 
+          <lb ed="#C" n="65"/>dico tamen quod non dicebat nisi coram ipsis 
+          <lb ed="#C" n="66"/>fratribus / &amp; iocose neque intendebat eis 
+          no<lb ed="#C" n="67" break="no"/>cere. ideo aspiciendum ad triplicem intentionem 
+          <lb ed="#C" n="68"/>in mendatio pernitiososcilicet ad intentionem 
+          <lb ed="#C" n="69"/>fallendi / decipiendi &amp; nocendi / quia multum 
+          <lb ed="#C" n="70"/>confert ad cognoscendum materiam 
+          men<lb ed="#C" n="71" break="no"/>datii pernitiosi. Vtrum mendatia officiosa 
+          <lb ed="#C" n="72"/>&amp; iocosa in viris perfectis sint mortalia / 
+          pro<lb ed="#C" n="73" break="no"/>solutione duplex est homo perfectus / 
+          qui<lb ed="#C" n="74" break="no"/>dem est perfectus quia est in statu perfectio 
+          <lb ed="#C" n="75"/>nis exercende sicut sunt prelati &amp; curati / 
+          obli<lb ed="#C" n="76" break="no"/>gantur enim ex officio exercere actus 
+          hierar<lb ed="#C" n="77" break="no"/>cos scilicet purgare: illuminare: docere: Alii di / 
+          <lb ed="#C" n="78"/>cuntur esse perfecti id est in statu perfectionis 
+          <lb ed="#C" n="79"/>acquirende vt religiosi. Vnde charitas non 
+          <lb ed="#C" n="80"/>facit statum perfectionis de quo loquimur 
+          <lb ed="#C" n="81"/>quia paruulus innocens est in charitate non 
+          <lb ed="#C" n="82"/>tamen dicitur esse in statu perfectionis nec 
+          <lb ed="#C" n="83"/>exercende / nec acquirende. Ista questio 
+          dif<lb ed="#C" n="84" break="no"/>ficultatem habet. Nam illud quod est 
+          veni<lb ed="#C" n="85" break="no"/>ale in aliquo non videtur effici mortale in 
+          <lb ed="#C" n="86"/>alio propter aliquam circunstantiam 
+          per<lb ed="#C" n="87" break="no"/>sone nisi sit obligatus ad illud. Ideo ponitur 
+          <lb ed="#C" n="88"/>ista propositio a gabriele / mendatium 
+          offi<lb ed="#C" n="89" break="no"/>ciosum &amp; iocosum neque in perfectis neque in 
+          <lb ed="#C" n="90"/>in perfectis ex natura actus est mortale sed 
+          <lb ed="#C" n="91"/>tantum veniale peccatum / quia neutrum est 
+          <pb ed="#P" n="404"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>ex se contra charitatem neque deineque proximi. 
+          <lb ed="#C" n="2"/>dicitur ex natura actus quia mendatium io 
+          <lb ed="#C" n="3"/>cosum &amp; officiosum potest perfectis esse 
+          mor<lb ed="#C" n="4" break="no"/>tale per accidens sicut quodlibet veniale 
+          po<lb ed="#C" n="5" break="no"/>test fieri mortale vt si fieret ex contemptu. 
+          <lb ed="#C" n="6"/>vtrum autem veniale possit esse mortale 
+          vi<lb ed="#C" n="7" break="no"/>deatur in preludiis moralibus circa finem 
+          <lb ed="#C" n="8"/>capi. xxi. Vnde dicunt doctores quod si per men 
+          <lb ed="#C" n="9"/>datium iocosum aut officiosum auferatur 
+          <lb ed="#C" n="10"/>in doctrina iudicio &amp; similibus ad officium 
+          <lb ed="#C" n="11"/>perfectorum pertinentibus auctoritas &amp; 
+          vti<lb ed="#C" n="12" break="no"/>litas doctrine quam predicant essent morta 
+          <lb ed="#C" n="13"/>lia peccata. nam vt Augustinus ait / si 
+          scrip<lb ed="#C" n="14" break="no"/>ture sacre admisceatur aliquod mendatium 
+          <lb ed="#C" n="15"/>nihil soliditatis mamebit in scriptura suple 
+          con<lb ed="#C" n="16" break="no"/>tra hereticos &amp; aduersarios. Similiter si 
+          men<lb ed="#C" n="17" break="no"/>datium iocosum misceatur in predicatione 
+          <lb ed="#C" n="18"/>in doctrina nostra non cognitum esse tale 
+          <lb ed="#C" n="19"/>nichil soliditatis manebit inpraoedicatione 
+          dicen<lb ed="#C" n="20" break="no"/>tis / secus esset si tales viri perfecti dicerent io 
+          <lb ed="#C" n="21"/>cosa in actibus aliis non exercendo actus 
+          ie<lb ed="#C" n="22" break="no"/>rarchicos. Sed quid dicendum de perfectis 
+          <lb ed="#C" n="23"/>in statu perfectionis acquirende: id est qui 
+          <lb ed="#C" n="24"/>non exercent actus ierarchicos neque tenentur 
+          <lb ed="#C" n="25"/>exercere. Eodemmodo dicendum sicut 
+          de<lb ed="#C" n="26" break="no"/>prelatis / quia tales exercendo actus 
+          perfecti<lb ed="#C" n="27" break="no"/>onis vel alios actus non tamen ex 
+          obligati<lb ed="#C" n="28" break="no"/>one miscendo mendatium iocosum non 
+          ta<lb ed="#C" n="29" break="no"/>men cognitum esse tale peccant mortaliter 
+          <lb ed="#C" n="30"/>vnde licet non sint in statu perfectionis 
+          ex<lb ed="#C" n="31" break="no"/>ercende possunt tamen actus perfectionis 
+          <lb ed="#C" n="32"/>ex ercende exercere. Item etiam perfectus 
+          di<lb ed="#C" n="33" break="no"/>cendo mendatium iocosum extra actus per 
+          <lb ed="#C" n="34"/>fectionis peccaret si tale mendatium esset 
+          scan<lb ed="#C" n="35" break="no"/>dalum / calis enim plus scandalisaret quam 
+          ho<lb ed="#C" n="36" break="no"/>mo commuins / quia magis de eo existimatur 
+          <lb ed="#C" n="37"/>&amp; de vita &amp; de doctrina eius quam de homine 
+          <lb ed="#C" n="38"/>communi. &amp; hoc proferendo mendatium 
+          <lb ed="#C" n="39"/>iocosum non cognitum esse tale. Scandalum 
+          <lb ed="#C" n="40"/>enim est dictum vel factum minus rectum 
+          pre<lb ed="#C" n="41" break="no"/>bens occasionem ruine id est peccati. &amp; duplex 
+          <lb ed="#C" n="42"/>est scilicet actiuum &amp; passiuum siue datum &amp; 
+          ac<lb ed="#C" n="43" break="no"/>ceptum. pharisei ex doctrinia christi scandalisa 
+          <lb ed="#C" n="44"/>ti sunt / habuerunt scandalum acceptum &amp; 
+          <lb ed="#C" n="45"/>non datum. Nam christus predicando non 
+          <lb ed="#C" n="46"/>faciebat factum aut dictum minus rectum. 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>igitur &amp;c. omne scandalum est fugiendum 
+          <lb ed="#C" n="48"/>primio scandalum passiuum est peccatum 
+          <lb ed="#C" n="49"/>&amp; actiuum est minus rectum Ideo fugiendum 
+          <lb ed="#C" n="50"/>nisi in tribus casibus. vnde ista propositio 
+          <lb ed="#C" n="51"/>ve homini per quem scandalum venit 
+          ha<lb ed="#C" n="52" break="no"/>bet exceptionemscilicet seruata veritate vite / 
+          do<lb ed="#C" n="53" break="no"/>ctrine / &amp; iusticie / Christus enim sciebat 
+          <lb ed="#C" n="54"/>quod populus scandalisaretur / nichilominus 
+          <lb ed="#C" n="55"/>predicabat / quia veritas doctrine non est 
+          <lb ed="#C" n="56"/>dimitenda propter scandalum / similiter neque 
+          <lb ed="#C" n="57"/>veritas vite / vt si aliquis scandalisatur 
+          pro<lb ed="#C" n="58" break="no"/>pterea quia sorres facit ea que tenetur facere. 
+          <lb ed="#C" n="59"/>puta ineiunat / abstinet a peccato &amp;c. tunc 
+          pr<lb ed="#C" n="60" break="no"/>pter hoc non debet dimittere bonam vitam 
+          <lb ed="#C" n="61"/>suam. Dicit preterea Sco. quod scandalum sequens 
+          <lb ed="#C" n="62"/>nunquam mutat naturam actus quantum est ex 
+          na<lb ed="#C" n="63" break="no"/>tura actus. ideo si aliquis actus qui ex 
+          natu<lb ed="#C" n="64" break="no"/>ra sua est veniale sit mortale propter 
+          scan<lb ed="#C" n="65" break="no"/>dalum sequens / hoc est solum de peraccidens 
+          <lb ed="#C" n="66"/>ideo ponitur regula / scandalum actiuum 
+          sup<lb ed="#C" n="67" break="no"/>ponit pro aliquo actu vel facto qui de se non 
+          <lb ed="#C" n="68"/>esset mortale nisi respectu audientis. Ideo 
+          scan<lb ed="#C" n="69" break="no"/>dalum semper connotat aliquod extrinsecum 
+          <lb ed="#C" n="70"/>&amp; difficile est cognoscere actus qui ex 
+          natu<lb ed="#C" n="71" break="no"/>ra eorum sunt scandalum. Ideo respicienda 
+          <lb ed="#C" n="72"/>est conditio populi coram quo aliquid 
+          lo<lb ed="#C" n="73" break="no"/>quimur vel facimus / patet quid mendatium 
+          <lb ed="#C" n="74"/>&amp; de diuisione mendatii. vnde multa alia 
+          <lb ed="#C" n="75"/>distinguntur genera mendatii. sed nuc 
+          suf<lb ed="#C" n="76" break="no"/>ficiat ista triplex diuisio scilicet in pernitosum / 
+          <lb ed="#C" n="77"/>iocosum / &amp; officiosum / &amp; conueniunt 
+          om<lb ed="#C" n="78" break="no"/>nes quod quodlibet mendatium est peccatum 
+          su<lb ed="#C" n="79" break="no"/>ple mortale vel veniale / vtrum autem 
+          inclu<lb ed="#C" n="80" break="no"/>dat de ordinationem ex se malam gabriel ad 
+          <lb ed="#C" n="81"/>ducit multas opiniones Gregorii Thome 
+          <lb ed="#C" n="82"/>Bonauenture / &amp; Scoti vide ibi. &amp; hec 
+          de<lb ed="#C" n="83" break="no"/>questione pauca sufficiant. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

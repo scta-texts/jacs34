@@ -1,0 +1,480 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaesito 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaesito 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="393"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w44379"><!-- sent-l3d34q1 -->
+        <head xml:id="jacs34-w44379-Hd1e101">Quaesito 1</head>
+        <head xml:id="jacs34-w44379-Hd1e103" type="question-title">
+          Queritur vtrum virtutes 
+          dona fructus et 
+          beatitudines sint idem habitus 
+          inter se
+        </head>
+        <p xml:id="jacs34-w44379-d1e106">
+          <lb ed="#C" n="84"/>¶ Distinctio. vxxiiii. 
+          <lb ed="#C" n="85"/>QVeritur vtrum / virtutes 
+          <lb ed="#C" n="86"/>dona / fructus / &amp; 
+          beatitu<lb ed="#C" n="87" break="no"/>dines / sint idem habitus 
+          <lb ed="#C" n="88"/>inter se. Tota ista 
+          que<lb ed="#C" n="89" break="no"/>stio stat in duobus 
+          pun<lb ed="#C" n="90" break="no"/>ctis &amp; in ea non est magna 
+          <lb ed="#C" n="91"/>difficultas. Sed hic 
+          poni<lb ed="#C" n="92" break="no"/>tur distinctio donorum a virtutibus. Dicit 
+          <pb ed="#P" n="394"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>enim. S. Tho. loquendo de ista materia quod 
+          <lb ed="#C" n="2"/>intellectus potest moueri ad bonum &amp; ad 
+          <lb ed="#C" n="3"/>malum. A duobus autem potest anima 
+          moue<lb ed="#C" n="4" break="no"/>ri ad bonum. Primum a ratione humana 
+          pu<lb ed="#C" n="5" break="no"/>ta secundum dictamen naturalis rationis. 
+          <lb ed="#C" n="6"/>Et ad hoc disponendum ponuntur in 
+          ani<lb ed="#C" n="7" break="no"/>ma virtutes Morales que naturaliter 
+          incli<lb ed="#C" n="8" break="no"/>nant animam ad conformiter agendum ad 
+          <lb ed="#C" n="9"/>dictamem rectum naturaliter cognitum 
+          secun<lb ed="#C" n="10" break="no"/>dum quod stando in puris naturalibus homo 
+          <lb ed="#C" n="11"/>cognoscere potest.
+        </p>
+        <p xml:id="jacs34-w44379-d1e156">
+          ¶ Secundo / mouetur 
+          <lb ed="#C" n="12"/>anima ab ipso eleuante ipsam animam ad 
+          <lb ed="#C" n="13"/>bonum supernaturale seu ad bonum quod 
+          <lb ed="#C" n="14"/>ratione naturali cognosci non potest. Et ad 
+          <lb ed="#C" n="15"/>disponendum ipsam animam ad tale bonum 
+          <lb ed="#C" n="16"/>deus infundit dona. Et ista est ratio que 
+          mo<lb ed="#C" n="17" break="no"/>uet. b. Thomam ad ponendum dona 
+          distin<lb ed="#C" n="18" break="no"/>cta a virtutibus moralibus. sed eius ratio non 
+          <lb ed="#C" n="19"/>estmultum apparens / quia per virtutes 
+          theo<lb ed="#C" n="20" break="no"/>logicas potest anima eleuari ad bonum 
+          su<lb ed="#C" n="21" break="no"/>pernaturale.
+        </p>
+        <p xml:id="jacs34-w44379-d1e180">
+          ¶ Pro impugnatione istius 
+          <lb ed="#C" n="22"/>opinionis. notandum primo quod virtus &amp; 
+          ha<lb ed="#C" n="23" break="no"/>bitus non sunt species specialissime: sed 
+          ge<lb ed="#C" n="24" break="no"/>nera subalterna. Habitus enim prima sui 
+          di<lb ed="#C" n="25" break="no"/>uisione diuiditur per habitum 
+          intellectua<lb ed="#C" n="26" break="no"/>lem &amp; habitum affectiuum seu voluntatis. 
+          <lb ed="#C" n="27"/>Et vlterius vtrumque istorum membrorum 
+          tan<lb ed="#C" n="28" break="no"/>intellectus quam affectiui diuiditur in habitum 
+          <lb ed="#C" n="29"/>infusum &amp; habitum acquisitum. Dicit enim 
+          <lb ed="#C" n="30"/>scotus quod ad iuuandum potentiam intuitsuam 
+          <lb ed="#C" n="31"/>seu apprsehensiuam ponitur habitus infusus &amp; 
+          <lb ed="#C" n="32"/>acquisitus. Et virtus affectiua diuiditur: quia 
+          <lb ed="#C" n="33"/>quedam est circa operationem ad se: &amp; 
+          que<lb ed="#C" n="34" break="no"/>dam circa operationem ad proximum. Et 
+          <lb ed="#C" n="35"/>dicit Scotus quod virtutum affectiuarum que 
+          <lb ed="#C" n="36"/>respiciunt obiectum creatum / quedam sunt 
+          <lb ed="#C" n="37"/>ad se vt fortitudo / temperantia: quedam ad 
+          <lb ed="#C" n="38"/>proximum vt iusticia: iusticia etiam 
+          secun<lb ed="#C" n="39" break="no"/>dum Scotum subdiuiditur secundum quod quis 
+          <lb ed="#C" n="40"/>potest se habere ad alterum dupliciter Primo 
+          <lb ed="#C" n="41"/>modo communicando se illi per amicitiam. 
+          <lb ed="#C" n="42"/>Secundomodo communicando ei aliquid 
+          <lb ed="#C" n="43"/>aliud a se. vnde virtus inclinans ad primum 
+          <lb ed="#C" n="44"/>dicitur amicitia: quia quis seipsum diu 
+          pro<lb ed="#C" n="45" break="no"/>ximo potest dare: &amp; hec amicitia est 
+          perfectis<lb ed="#C" n="46" break="no"/>sima species iusticie. Si autem communicet 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>proximo aliquid aliud a se: aut ergo 
+          bona<lb ed="#C" n="48" break="no"/>extrinseca: puta quantum ad ea quibus 
+          homi<lb ed="#C" n="49" break="no"/>nes indigent communicare / &amp; talis dicitur 
+          <lb ed="#C" n="50"/>iusticia commutatiua vt in contractibus 
+          <lb ed="#C" n="51"/>Si autem communicet aliquid necessarium 
+          <lb ed="#C" n="52"/>ad conuictum &amp; simul pacifice habitandum. 
+          <lb ed="#C" n="53"/>Et hoc dupliciter: quia quantum ad debitum 
+          re<lb ed="#C" n="54" break="no"/>gimem / vel quantum ad debitam subiectionem: 
+          <lb ed="#C" n="55"/>prima potest vocari dominatiua vt in 
+          prin<lb ed="#C" n="56" break="no"/>cipe: &amp; subiectiua vt in subditis. Et sic sunt 
+          <lb ed="#C" n="57"/>tres virtutes morales pertinentes ad iusticiam: 
+          <lb ed="#C" n="58"/>scilicet amicitia. Vnde ad hoc quod homo per 
+          <lb ed="#C" n="59"/>fecte se habeat circa quodlibet obiectum 
+          suffi<lb ed="#C" n="60" break="no"/>cit habere istas virtutes puta theologas &amp; 
+          <lb ed="#C" n="61"/>morales. Nam ad diligendum deum sunfficit 
+          <lb ed="#C" n="62"/>charitas / similiter prudentia perficit 
+          intel<lb ed="#C" n="63" break="no"/>lectum sufficienter ad hoc quod recte se habeat 
+          <lb ed="#C" n="64"/>circa quodcunque agibile. Similiter morales 
+          <lb ed="#C" n="65"/>sufficienter perficiunt voluntatem ad hoc 
+          <lb ed="#C" n="66"/>quod recte se habeat circa se &amp; proximum suum 
+          <lb ed="#C" n="67"/>Ex quo sequitur quod non sunt ponenda 
+          do<lb ed="#C" n="68" break="no"/>na quod sint alii habitus distincti ab illis 
+          virtu<lb ed="#C" n="69" break="no"/>tibus ista quod omne donum vel erit prudentia 
+          <lb ed="#C" n="70"/>vel iusticia: &amp;c. Nam sunt aliqua dona in 
+          <lb ed="#C" n="71"/>intellectu / aliqua in voluntate. que sunt in 
+          <lb ed="#C" n="72"/>intellectu non distinguuntur a virtutibus 
+          <lb ed="#C" n="73"/>intellectus. nec que in voluntate a virtutibus 
+          <lb ed="#C" n="74"/>voluntatis. Vnde certum est quod homo 
+          suffi<lb ed="#C" n="75" break="no"/>cienter perficitur quo ad intellectum &amp; 
+          vo<lb ed="#C" n="76" break="no"/>luntatem per habitus supradictos / &amp; dato 
+          <lb ed="#C" n="77"/>quod sint alii habitus quia tot possunt esse 
+          ha<lb ed="#C" n="78" break="no"/>bitus distincti quot sunt propositiones 
+          ter<lb ed="#C" n="79" break="no"/>mino vel terminis differentes / tamen isti 
+          ha<lb ed="#C" n="80" break="no"/>bitus sufficiunt ad hoc quod homo sit perfectus 
+          <lb ed="#C" n="81"/>quo ad beatitudinem habendam / &amp; alii 
+          hi<lb ed="#C" n="82" break="no"/>tus non sunt necessarii ad beatitudinem 
+          eter<lb ed="#C" n="83" break="no"/>nam. cum igitur sufficienter perficiatur 
+          ho<lb ed="#C" n="84" break="no"/>mo in via in ordine ad deum pear tres virtutes theo 
+          <lb ed="#C" n="85"/>logas &amp; per quattuor virtutes cardinales ad 
+          <lb ed="#C" n="86"/>se &amp; ad proximum non videtur necessarium 
+          <lb ed="#C" n="87"/>ponere alios habitus. Vnde exprimuntur 
+          <lb ed="#C" n="88"/>in se vel in suis speciebus per beatitudines 
+          <lb ed="#C" n="89"/>dona &amp; fructus vt patet discurrendo / siue 
+          ma<lb ed="#C" n="90" break="no"/>uis dicere beatitudines dona &amp; fructus sunt 
+          <lb ed="#C" n="91"/>vel virtutes theologice vel morales vl 
+          pas<lb ed="#C" n="92" break="no"/>siones sequentes ad illas. Nam beatitudines 
+          <pb ed="#P" n="395"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>quas ponit lesus Mathei. v. non sunt habi 
+          <lb ed="#C" n="2"/>tus distincti a virtutibus moralibus vlr 
+          theo<lb ed="#C" n="3" break="no"/>logicis: imo Omnis beatitudo est aliqua 
+          <lb ed="#C" n="4"/>illarum virtutum vel species illius virtutis 
+          <lb ed="#C" n="5"/>Dices / quare ergo vocantur beatitudines si non 
+          <lb ed="#C" n="6"/>distinguntur a virtutibus. Dico quod 
+          vocan<lb ed="#C" n="7" break="no"/>tur beatitudines non quia formaliter sint bea 
+          <lb ed="#C" n="8"/>titudines quia non sunt clara visio &amp; 
+          dile<lb ed="#C" n="9" break="no"/>ctino dei: sed vocantur beatitudines 
+          merito<lb ed="#C" n="10" break="no"/>rie / quia sunt merita per que meremur illam 
+          <lb ed="#C" n="11"/>beatitudinem formalem eternam. Vnde 
+          bea<lb ed="#C" n="12" break="no"/>titudines octo exprimuntur sic / beatiti 
+          <lb ed="#C" n="13"/>pauperes spiritu / beati mundo corde / 
+          bea<lb ed="#C" n="14" break="no"/>ci qui persecutionem patiuntur / beati mites / 
+          <lb ed="#C" n="15"/>beati pacifici / beati misericordes / beati 
+          qui<lb ed="#C" n="16" break="no"/>esuriunt &amp; sitiunt iustitiam / beati qui lugent 
+          <lb ed="#C" n="17"/>In quibus exprimuntur due virtutes infuse 
+          <lb ed="#C" n="18"/>theologice / &amp; tres morales i se vel in suis 
+          spe<lb ed="#C" n="19" break="no"/>ciebus. Hoc declaratur per ordinem / primo 
+          <lb ed="#C" n="20"/>duebeatitudines continentur sub 
+          temperan<lb ed="#C" n="21" break="no"/>tia: &amp; sunt species eius: scilicet beati 
+          paupe<lb ed="#C" n="22" break="no"/>res spiritu intelligitur vna species 
+          temperen<lb ed="#C" n="23" break="no"/>tie / scilicet humilitas. pauperes enim 
+          spi<lb ed="#C" n="24" break="no"/>ritu sunt humiles / alia est beatitudo: scilicet 
+          <lb ed="#C" n="25"/>beati mundo corde / &amp; illi vocantur 
+          mun<lb ed="#C" n="26" break="no"/>do corde qua sunt immunes ab omni 
+          volupta<lb ed="#C" n="27" break="no"/>te inordinata: ideo est species temperentie. 
+          <lb ed="#C" n="28"/>Non enim habere aliquam voluptatem 
+          inor<lb ed="#C" n="29" break="no"/>dinatam pertinet ad temperantiam. 
+          Eorti<lb ed="#C" n="30" break="no"/>titudo ex primitur in patientia que est eius 
+          <lb ed="#C" n="31"/>potissima species. lbi beati qui 
+          persecutio<lb ed="#C" n="32" break="no"/>nem patiuntur propter iustitiam. Item 
+          iusti<lb ed="#C" n="33" break="no"/>tia exprimitur in amicitia ibi beati mites: nam 
+          <lb ed="#C" n="34"/>mititas est species iustitie qua quis dat se 
+          al<lb ed="#C" n="35" break="no"/>teri quo modo potest se dare / &amp; sic exprimitur 
+          <lb ed="#C" n="36"/>amicitia qua quis proximo se communicat: 
+          <lb ed="#C" n="37"/>vnde dicit Sco. quod sunt tres beatitudines quam 
+          <lb ed="#C" n="38"/>pertinent ad iusticiam / vna exprimitur cum 
+          <lb ed="#C" n="39"/>dicit beati mites / alia in alia specie exprimitur 
+          <lb ed="#C" n="40"/>que diuiditur in dominationem iustam &amp; 
+          <lb ed="#C" n="41"/>obedientiam cum dicitur beati pacifici. 
+          pax<lb ed="#C" n="42" break="no"/>enim seruatur cum presidens recte regit &amp; sub 
+          <lb ed="#C" n="43"/>ditus recte obedit: &amp; tertia species iustitie 
+          <lb ed="#C" n="44"/>exprimitur que est quantum ad exteriora 
+          com<lb ed="#C" n="45" break="no"/>municando cum dicitur beati misericordes 
+          <lb ed="#C" n="46"/>caritas autem exprimitur ibi beati qui esuri 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>unt &amp; sitiunt iustitiam / caritas enim vie est 
+          <lb ed="#C" n="48"/>habitus quo esurimus iustitiam &amp; diligere 
+          <lb ed="#C" n="49"/>deum in se qui est vera iustitia. Spes exprimitur 
+          <lb ed="#C" n="50"/>ibi beati qui lugent / per luctum enim seruatur 
+          <lb ed="#C" n="51"/>habitus quo desideramus &amp; concupiscimus 
+          <lb ed="#C" n="52"/>deum nobis. Ex his igitur patet quod in octo 
+          <lb ed="#C" n="53"/>beatitudinibus exprimuntur virtutes 
+          apmpore<lb ed="#C" n="54" break="no"/>titiue tam morales quam theologice vel in se 
+          vl<lb ed="#C" n="55" break="no"/>in suis speciebus. due autem virtutes intelle 
+          <lb ed="#C" n="56"/>ctuales vna acquisita: scilicet prudentia alia 
+          <lb ed="#C" n="57"/>infusa: scilicet fides non exprimuntur nec in 
+          <lb ed="#C" n="58"/>se nec in suis speciebus: sed satis dantur 
+          intel<lb ed="#C" n="59" break="no"/>ligi per appetitiuas. voluntas enim non est 
+          <lb ed="#C" n="60"/>optime disposita sine virtutibus 
+          intellectua<lb ed="#C" n="61" break="no"/>libus. Dona autem spiritussancti que sunt 
+          <lb ed="#C" n="62"/>septem nullo modo distinguntur a septem 
+          virtu<lb ed="#C" n="63" break="no"/>tibus imo quodlibet donum est aliqua illa 
+          <lb ed="#C" n="64"/>rum virtutum vel prudentia vel fortitudo 
+          <lb ed="#C" n="65"/>&amp;c. Et dicuntur dona spiritussancti: quia 
+          dan<lb ed="#C" n="66" break="no"/>tur a spiritusancto: non tamen sicut 
+          virtu<lb ed="#C" n="67" break="no"/>tes theologice / quia licet dentur a 
+          spiritusan<lb ed="#C" n="68" break="no"/>cto: tamen similes in specie possumus 
+          acqui<lb ed="#C" n="69" break="no"/>rere. Primum donum spiritussancti est 
+          con<lb ed="#C" n="70" break="no"/>silium &amp; est prudentia: quia consilium est 
+          <lb ed="#C" n="71"/>iudicium practicum de aliquo faciendo vel 
+          <lb ed="#C" n="72"/>non faciendo vt assensus quo iudico deum 
+          <lb ed="#C" n="73"/>esse diligendum est prudentia / consilium 
+          ca<lb ed="#C" n="74" break="no"/>pitur dupliciter: vno modo pro 
+          inuestiga<lb ed="#C" n="75" break="no"/>tione quia inquirimus / quid agendum sit 
+          <lb ed="#C" n="76"/>&amp; ista inuestigatio proprie vocatur 
+          consi<lb ed="#C" n="77" break="no"/>lium / aliomodo pro. iuditio sequente istam 
+          <lb ed="#C" n="78"/>inuestigationem. Eortitudo suo nomine 
+          <lb ed="#C" n="79"/>exprimitur. Temperantia exprimitur in 
+          ti<lb ed="#C" n="80" break="no"/>more: ideo timor non capitur in propria 
+          si<lb ed="#C" n="81" break="no"/>gnificatione: sed capitur pro humilitate vt 
+          <lb ed="#C" n="82"/>est donum. iustitia exprimitur in sua specie 
+          <lb ed="#C" n="83"/>scilicet in pietate que dicitur mia / caritas in 
+          sa<lb ed="#C" n="84" break="no"/>pientia / caritas est habitus quo sapit 
+          mihi<lb ed="#C" n="85" break="no"/>deus in se seu quo placet mihi eius bonitas 
+          <lb ed="#C" n="86"/>in qua etiam intelligitur spes que est 
+          habi<lb ed="#C" n="87" break="no"/>tus quo ipsum obiectum sapidum mihi volo. 
+          <lb ed="#C" n="88"/>donum scientie &amp; intellectus reducuntur ad 
+          <lb ed="#C" n="89"/>ipsam fidem: ita quod sunt fides / differunt tamen 
+          <lb ed="#C" n="90"/>sicut perfectum &amp; imperfectum / sed 
+          perfe<lb ed="#C" n="91" break="no"/>ctum &amp; imperfectum non variant speciem 
+          <lb ed="#C" n="92"/>Vnde donum intellectus est fides de primis 
+          <pb ed="#P" n="396"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>articul &amp; donum scientie est de spianlibus 
+          articu<lb ed="#C" n="2" break="no"/>lis. primi articuli sunt illi ad quos obligabantur 
+          <lb ed="#C" n="3"/>omnes in quocunque statu sicut quod deus est 
+          ere<lb ed="#C" n="4" break="no"/>ator remun erator / deo est obediendum &amp;c. 
+          <lb ed="#C" n="5"/>fructus vero sunt. xiiscilicet charitas / gaudium / 
+          <lb ed="#C" n="6"/>pax / pacientia / benignitas / bonitas / longa 
+          <lb ed="#C" n="7"/>nimitas / mansuetudo / fides / modestia / 
+          con<lb ed="#C" n="8" break="no"/>tinentia / castitas / de quibus determinat 
+          ap<lb ed="#C" n="9" break="no"/>postolus ad gala. quinto. Vnde isti fructus 
+          <lb ed="#C" n="10"/>sic se habent quod omnes sunt virtutes 
+          supra<lb ed="#C" n="11" break="no"/>dicte puta vel morales vel theologice vel 
+          <lb ed="#C" n="12"/>passiones sequentes sicut gaudium: quod non 
+          <lb ed="#C" n="13"/>est actus sed passio. Similiter pax capitur 
+          pro<lb ed="#C" n="14" break="no"/>securitate &amp; est passio intellectus que passio 
+          <lb ed="#C" n="15"/>sequitur iudicium certum de aliquo / sicut 
+          bea<lb ed="#C" n="16" break="no"/>ti ex reuelatione habent iudicium certum 
+          de<lb ed="#C" n="17" break="no"/>perpetuitate beatitudins / quia assentiunt isti 
+          <lb ed="#C" n="18"/>quod beatitudo erit perpetua / quod iudicium 
+          <lb ed="#C" n="19"/>sequitur vna passio que vocatur securitas. 
+          <lb ed="#C" n="20"/>non omnis ergo fructus est virtus sed est 
+          vir<lb ed="#C" n="21" break="no"/>tus vel passio &amp; ista patent. Vnde notan dum 
+          <lb ed="#C" n="22"/>quod longanimitas non est nisi animosa 
+          expe<lb ed="#C" n="23" break="no"/>ctatio alicuius sicut patres in libo habebant 
+          <lb ed="#C" n="24"/>longanimitatem id est animosam 
+          expectatio<lb ed="#C" n="25" break="no"/>nem redemptoris &amp; vocatur spes. Castitas 
+          <lb ed="#C" n="26"/>que triplex estscilicet virginalis: comuniugalis: &amp; 
+          vi<lb ed="#C" n="27" break="no"/>dualis reducitur ad temperantiam. 
+          Fortitu<lb ed="#C" n="28" break="no"/>do exprimitur in pacientia. charitas: &amp; fides 
+          <lb ed="#C" n="29"/>nomine proprio. lusticia in misericordia quam 
+          <lb ed="#C" n="30"/>dicitur bonitas &amp; amicitia que vocatur 
+          be<lb ed="#C" n="31" break="no"/>nignitas ac in specie pertinente ad 
+          regimen<lb ed="#C" n="32" break="no"/>&amp; subiectionem cum dicitur mansuetudo. 
+          <lb ed="#C" n="33"/>Mansuetus is dicitur qui obsequitur sine 
+          mu<lb ed="#C" n="34" break="no"/>nere / sed prouidentia in modestia 
+          exprimi<lb ed="#C" n="35" break="no"/>tur propterea dicitur modestus qui debitum 
+          <lb ed="#C" n="36"/>modum obseruat. Resolutio ex dictis est quod 
+          <lb ed="#C" n="37"/>dona / fructus: &amp; beatitudines non sunt 
+          alii<lb ed="#C" n="38" break="no"/>habitus ab habitibus virtutum vel ipsarum 
+          <lb ed="#C" n="39"/>specierum. Vltimo notandum quod virtutes 
+          <lb ed="#C" n="40"/>dicuntur dona / quia a deo liberaliter 
+          confe<lb ed="#C" n="41" break="no"/>runtur. theologice enim sunt habitus a deo 
+          <lb ed="#C" n="42"/>infusi / &amp; morales licet ex actibus generentur 
+          <lb ed="#C" n="43"/>nichilominus tamen dicuntur dona dei 
+          pro<lb ed="#C" n="44" break="no"/>eo quod concurrit cum libero arbitrio vt 
+          cau<lb ed="#C" n="45" break="no"/>sa principalis per liberalem &amp; beniuolam 
+          <lb ed="#C" n="46"/>cooperationem. Nemo enim sicut dicit sa¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>piens potest esse continens nisi deus dede 
+          <lb ed="#C" n="48"/>rit. Dicuntur etiam fructus propter 
+          spiritua<lb ed="#C" n="49" break="no"/>lem refectionem &amp; dulcedinem sibi annexam. 
+          <lb ed="#C" n="50"/>&amp; dicuntur beatitudines in spoe vel merito 
+          <lb ed="#C" n="51"/>quia per ipsas meremur vitam eternam. 
+        </p>
+        <p xml:id="jacs34-w44379-d1e662">
+          <lb ed="#C" n="52"/>¶ Prima conclusio / viator sufficienterper 
+          <lb ed="#C" n="53"/>ficitur in via per habitus septem virtutum 
+          <lb ed="#C" n="54"/>ad quoslibet actus saluti necessarios 
+          elicien<lb ed="#C" n="55" break="no"/>dum. Nam in ordine ad deum per tres 
+          the<lb ed="#C" n="56" break="no"/>ologas sufficienter perficitur. in ordine 
+          ve<lb ed="#C" n="57" break="no"/>ro ad se &amp; ad proximum per humanas. id 
+          <lb ed="#C" n="58"/>est quatuor cardinales virtutes. hec proba 
+          <lb ed="#C" n="59"/>tur. soli habitus siue virtutes sunt ponende 
+          <lb ed="#C" n="60"/>quibus debet per fici viator circa omne 
+          ob<lb ed="#C" n="61" break="no"/>iectum quantum ad actus eliciendos circa quod 
+          <lb ed="#C" n="62"/>perfici potestin via / sed huiusmodi habitus 
+          <lb ed="#C" n="63"/>sunt septem virtutes in genere. Nam 
+          omne<lb ed="#C" n="64" break="no"/>obiectum circa quod perfici potest viator 
+          <lb ed="#C" n="65"/>aut est deus / aut creatura / sed circa deum 
+          suffi<lb ed="#C" n="66" break="no"/>cienter perficitur tribus theologicis: puta 
+          <lb ed="#C" n="67"/>vt intelligat eum / &amp; eum super omnia 
+          dili<lb ed="#C" n="68" break="no"/>gat: &amp; illum speret vt sibi commodum / quia 
+          <lb ed="#C" n="69"/>alios actus ordinatos circa deum habere non 
+          <lb ed="#C" n="70"/>potest quam intelligere &amp; diligere deum in se. 
+          <lb ed="#C" n="71"/>&amp; ipsum vt sibi commodum appetere. &amp; quam 
+          <lb ed="#C" n="72"/>tum ad primum sufficienter per fidem 
+          per<lb ed="#C" n="73" break="no"/>ficitur quo ad secundum per charitatem &amp; 
+          <lb ed="#C" n="74"/>quo ad tertium per spem / sed quod sufficienter 
+          <lb ed="#C" n="75"/>perficiatur viator quo ad se / &amp; proximum 
+          <lb ed="#C" n="76"/>per quatuor cardinales apparet. intellectus 
+          <lb ed="#C" n="77"/>enim sufficienter per prudentiam perficitur / 
+          <lb ed="#C" n="78"/>quia per illam cognoscit omnia agibilia&amp; 
+          <lb ed="#C" n="79"/>fugibilia circa creaturas. Similiter ipse 
+          appe<lb ed="#C" n="80" break="no"/>titus perficitur quantum ad se / &amp; ad alterum 
+          ap<lb ed="#C" n="81" break="no"/>petendum / diligendum / vel fugiendum 
+          per<lb ed="#C" n="82" break="no"/>tres virtutes morales vt satis intuenti patet / 
+          <lb ed="#C" n="83"/>dicitur ad quoslibet actus saluti 
+          necessari<lb ed="#C" n="84" break="no"/>os / quia praeter illos septem habitus plures sunt 
+          <lb ed="#C" n="85"/>habitus speculatiui &amp; practici vt 
+          methaphi<lb ed="#C" n="86" break="no"/>sicales / mathematicales &amp; naturales &amp; 
+          simi<lb ed="#C" n="87" break="no"/>les qui non sunt ad salutem necessarii. non 
+          <lb ed="#C" n="88"/>enim est de necessitate salutis quod sortes sit 
+          ma<lb ed="#C" n="89" break="no"/>thematicus vel phisicus / patet. Igitur quod non est 
+          <lb ed="#C" n="90"/>necesse ponere alios habitus. Ex dictis infertur 
+          <lb ed="#C" n="91"/>secunda conclusio quod beatitudines &amp; 
+          donam<lb ed="#C" n="92" break="no"/>spiussancti non distinguntur realiter a supra¬ 
+          <pb ed="#P" n="397"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>dictis separtem virtutibus. quod patet: nam 
+          do<lb ed="#C" n="2" break="no"/>na &amp; beatitudines sunt habitus quodem perficientes 
+          <lb ed="#C" n="3"/>potentias anime quantum ad ea quam partinent ad eius 
+          salu<lb ed="#C" n="4" break="no"/>tem: sed tales hbintus coprehenduntur sub illis 
+          sep<lb ed="#C" n="5" break="no"/>tem virtutibus / vt prius declaratum est / ergo non 
+          <lb ed="#C" n="6"/>distinguntur ab eis realiter. Ex quo infertur 
+          Ter<lb ed="#C" n="7" break="no"/>tia propote quod perfectio donorum &amp; beatitudinum 
+          <lb ed="#C" n="8"/>non mutat speciem virtutum: nam perfectio hiruum &amp; 
+          <lb ed="#C" n="9"/>actuum attenditur penes intentionem gradualem quam non 
+          <lb ed="#C" n="10"/>mutat speciem: igitu. Quarta propote: quamuis res 
+          si<lb ed="#C" n="11" break="no"/>gnificate per dona beatitudines &amp; fructus non 
+          <lb ed="#C" n="12"/>distinguntur realrab hbintibus virtutum differunt. camen 
+          <lb ed="#C" n="13"/>ratione hec noninia donum / beatitudo / &amp; virtus 
+          <lb ed="#C" n="14"/>primum / patet. quia oe donum &amp; omnis beatitudo 
+          <lb ed="#C" n="15"/>est virtus / secundum patet. inferius distinguitur 
+          ra<lb ed="#C" n="16" break="no"/>tione a suo supriore: sed dona &amp; 
+          beatitudi<lb ed="#C" n="17" break="no"/>nes sunt inferiora ad virtutem. Nam hoc nomen 
+          vir<lb ed="#C" n="18" break="no"/>tus importat omnem hbintum inclinantem ad actum 
+          vir<lb ed="#C" n="19" break="no"/>tuosum siue infusum siue acquisitum: donum autem tantum 
+          <lb ed="#C" n="20"/>hintum infusum / beatitudo in proposito hitum 
+          infu<lb ed="#C" n="21" break="no"/>sum &amp; perfectum / nec in omnibus illis quaerenda est realis 
+          di<lb ed="#C" n="22" break="no"/>stinctio: quamuis diuersis nominibus exprimentur 
+          <lb ed="#C" n="23"/>quare numerus octo beatitudinum donorum &amp; 
+          fru<lb ed="#C" n="24" break="no"/>ctuum non importat realem distinctionema se 
+          ptemna<lb ed="#C" n="25" break="no"/>rio numero virtutum / cum enim sint hbntus perficientes 
+          <lb ed="#C" n="26"/>hominem in suis operationibus necessariis ad 
+          sa<lb ed="#C" n="27" break="no"/>lutem non distinguntura virtutibus.
+        </p>
+        <p xml:id="jacs34-w44379-d1e816">
+          ¶ Circa 
+          di<lb ed="#C" n="28" break="no"/>stinctionem trigesimam quintam quaeritur: an sapientia / 
+          <lb ed="#C" n="29"/>scientia / intellectus / &amp; consilium sint hbintus 
+          intelle<lb ed="#C" n="30" break="no"/>ctuales: nam dictum est quod sapientia erat charitas: 
+          <lb ed="#C" n="31"/>ideo videtur quod sit in voluntate. Pro solutione 
+          no<lb ed="#C" n="32" break="no"/>tandum quod sapientia capiatur dupliciter: vno 
+          mo<lb ed="#C" n="33" break="no"/>do vt est vnus de quique habitibus 
+          intellectu<lb ed="#C" n="34" break="no"/>alibus positis ab Aristo. vi. Ethico. &amp; hoc 
+          <lb ed="#C" n="35"/>modo est circa causas altissimas. Alio modo capitur 
+          <lb ed="#C" n="36"/>large pro cognitione rerum diuinarum &amp; humanarum 
+          <lb ed="#C" n="37"/>&amp; istis duobus modis non capritur in proposito: 
+          <lb ed="#C" n="38"/>sed vt dictum est sapientia est charitas quam est habitus 
+          ap<lb ed="#C" n="39" break="no"/>petitiuus: nam bonauentura dicit quod sapientia 
+          <lb ed="#C" n="40"/>vt est donum in cognitione &amp; affectione eternorum 
+          <lb ed="#C" n="41"/>consistit / &amp; sic incsudit fidem tamquam preuium sicut 
+          ac<lb ed="#C" n="42" break="no"/>tus voluntatis praesupponit actum intellectus: &amp; 
+          <lb ed="#C" n="43"/>ex consequenti dat intelligere spem. Intellectus 
+          <lb ed="#C" n="44"/>autem est cognitio veri eterni secundum conditiones 
+          <lb ed="#C" n="45"/>creaturarum id est secundum quod ex conditionibus 
+          <lb ed="#C" n="46"/>creaturarum nosci potest: &amp; sic in duobus a sapien¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>tia differt / primo quia intellectus ad solum 
+          <lb ed="#C" n="48"/>intellectum pertinet / sapientia autem ad 
+          in<lb ed="#C" n="49" break="no"/>tellectum &amp; affectum / lecundo quia 
+          sapien<lb ed="#C" n="50" break="no"/>tia est cognitio &amp; amor dei secundum 
+          pro<lb ed="#C" n="51" break="no"/>prias conditiones deo competentes / 
+          intel<lb ed="#C" n="52" break="no"/>lectus vero secundum conditiones deo &amp; 
+          <lb ed="#C" n="53"/>creature communes. Scientia vero est 
+          co<lb ed="#C" n="54" break="no"/>gnitio practica dirigens actionem secundum 
+          <lb ed="#C" n="55"/>regulam fidei. Consilium est cognitio 
+          pra<lb ed="#C" n="56" break="no"/>ctica dirigens in eligendis &amp; fugiendis 
+          se<lb ed="#C" n="57" break="no"/>cundum regulam diuini iuris que sunt 
+          spe<lb ed="#C" n="58" break="no"/>tialis arduitatis: &amp; sic consilium videretur 
+          <lb ed="#C" n="59"/>species scientie. Sed est difficultas 
+          quomo<lb ed="#C" n="60" break="no"/>do scientia &amp; intellectus dicantur esse fides 
+          <lb ed="#C" n="61"/>&amp; quod sunt vnus habitus: &amp; quod solum 
+          distin<lb ed="#C" n="62" break="no"/>guntur prout sunt dona secundum 
+          perfe<lb ed="#C" n="63" break="no"/>ctum &amp; imperfectum. Contra / in noticiis 
+          ac<lb ed="#C" n="64" break="no"/>quisitis scientia &amp; intellectus sunt habitus 
+          <lb ed="#C" n="65"/>alterius rationis / ergo vbi etiam erunt 
+          ha<lb ed="#C" n="66" break="no"/>bitus infusi. Respondetur quam intellectus &amp; 
+          <lb ed="#C" n="67"/>scientia in noticiis acquisitis distinguntur 
+          <lb ed="#C" n="68"/>specie &amp; sunt alterius rationis. Nam est alia 
+          <lb ed="#C" n="69"/>euidentia principiorum &amp; conclusionis. 
+          prin<lb ed="#C" n="70" break="no"/>cipia enim habent suam euidentiam a 
+          noti<lb ed="#C" n="71" break="no"/>tiis incomplexis terminorum &amp; euidentia 
+          <lb ed="#C" n="72"/>conclusionis est ab extrinseco puta ab euiden 
+          <lb ed="#C" n="73"/>tia pricipiorum. Sed quando sunt dona: puta 
+          <lb ed="#C" n="74"/>intellectus &amp; scientia habent vnam euidentiam: 
+          pu<lb ed="#C" n="75" break="no"/>ta veritatem reuelantis cui veritati assentimus 
+          <lb ed="#C" n="76"/>vnde tota fides hent vnam euidentiam vnde intellectus 
+          <lb ed="#C" n="77"/>qu est donum smpitus scti est fides de primis articulis 
+          <lb ed="#C" n="78"/>&amp; scuninia est fides de illis quam onnduntur &amp; deducuntur 
+          ex<lb ed="#C" n="79" break="no"/>ill principiis vt illa quam deducuntur ex duodecin 
+          ar<lb ed="#C" n="80" break="no"/>ticul vrex primo artido sunt assensus quo 
+          assen<lb ed="#C" n="81" break="no"/>tio mediante auctoritate reuelantis. vndo licet 
+          in<lb ed="#C" n="82" break="no"/>tellectus &amp; scnia vt sunt dona sint fides tamen 
+          spen<lb ed="#C" n="83" break="no"/>distinguntur: ido non sunt vna fides in numero vle in spese 
+          <lb ed="#C" n="84"/>sed sunt vna fides in gene. Nam intellectus 
+          suppo<lb ed="#C" n="85" break="no"/>nit per fide quam habetur de articulis &amp; scnia pro illis quam 
+          <lb ed="#C" n="86"/>deducuntur ex articur&amp; hbent suam euidentiam ex 
+          au<lb ed="#C" n="87" break="no"/>ctoritate reuelantis. Ex dictis sequitur condo. 
+          Sapien<lb ed="#C" n="88" break="no"/>tia / consilium / scnia / &amp; intellectus put sunt dona spius 
+          <lb ed="#C" n="89"/>sancti realiter inter se differunt: patet. omnis hbntus 
+          <lb ed="#C" n="90"/>diuer sorum obiectorum &amp; actuum realiter 
+          distin<lb ed="#C" n="91" break="no"/>guntur. nihil enim arguit distinctionem hintuum quam 
+          <lb ed="#C" n="92"/>distinctio actuum &amp; obiectorum: sed illa quancenus 
+          <pb ed="#P" n="398"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>sunt dona spitus sancti sunt diuersorum acuum &amp; 
+          <lb ed="#C" n="2"/>obiectorum: igitur &amp;c. &amp; hec sufficiant de donis 
+          <lb ed="#C" n="3"/>beatitudinibus / &amp; fructibus. In sequenti 
+          di<lb ed="#C" n="4" break="no"/>stinctione scilicet xxx v. tractatur de connectione virtutum 
+          <lb ed="#C" n="5"/>anscilicet virtutes in gene sint adinuicem connexe quam 
+          <lb ed="#C" n="6"/>materiam in praeludiis moralibus ad longum tracta 
+          <lb ed="#C" n="7"/>ui: &amp; de gradibus virtutum quare illuc 
+          recur<lb ed="#C" n="8" break="no"/>rendum o ina enim in omnibus docere locis 
+          mutacita<lb ed="#C" n="9" break="no"/>tis potius quam doctrine proprium est: ideo transeo 
+          <lb ed="#C" n="10"/>ad trigesimam septimam distinctionem. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

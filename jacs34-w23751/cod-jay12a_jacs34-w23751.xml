@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="300"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w23751"><!-- sent-l3d20q1 -->
+        <head xml:id="jacs34-w23751-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w23751-Hd1e103" type="question-title">
+          Utrum 
+          necessario fuerit facta reparatio 
+          generis humani
+        </head>
+        <p xml:id="jacs34-w23751-d1e106">
+          <lb ed="#C" n="91"/>¶ Distinctio vigesima.
+        </p>
+        <p xml:id="jacs34-w23751-d1e111">
+          <pb ed="#P" n="301"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>QVeritur. vtrum 
+          necessa<lb ed="#C" n="2" break="no"/>rio fuerit facta reparatio 
+          <lb ed="#C" n="3"/>generis humani. 
+        </p>
+        <p xml:id="jacs34-w23751-d1e124">
+          Ad hoc 
+          <lb ed="#C" n="4"/>Anselmus in libro cur 
+          de<lb ed="#C" n="5" break="no"/>us homo. Ponit quanttuor 
+          <lb ed="#C" n="6"/>per que respondet ad 
+          qua<lb ed="#C" n="7" break="no"/>stionem. primum est: 
+          ne<lb ed="#C" n="8" break="no"/>cesse fuit hominem creatum ad beatitudinem 
+          <lb ed="#C" n="9"/>lapsum a iusticia reparari. Secundum / illa 
+          re<lb ed="#C" n="10" break="no"/>paratio non potuit fieri absque satisfactone. 
+          <lb ed="#C" n="11"/>Tertium / illa satisfactio non potuit fieri per 
+          <lb ed="#C" n="12"/>purum hominem: ergo oportuit per deum 
+          <lb ed="#C" n="13"/>hominem. Quartum / oportuit eam fieri per 
+          <lb ed="#C" n="14"/>deum qui esset homo. Scotus ipugnat An 
+          <lb ed="#C" n="15"/>seluum: &amp; falsum est primum quod dicit An 
+          <lb ed="#C" n="16"/>selmus capiendo ly necesse sipliciter. Deus 
+          <lb ed="#C" n="17"/>enim potuit annichilare omnes homines: 
+          <lb ed="#C" n="18"/>secundo simpliciter &amp; absolute ipsis non an 
+          <lb ed="#C" n="19"/>nichilatis potuit eos eternaliter punire: 
+          er<lb ed="#C" n="20" break="no"/>go simpliciter &amp; absolute falsum est quod 
+          ne<lb ed="#C" n="21" break="no"/>cesse fuit hominem reparari. Item falsum est 
+          <lb ed="#C" n="22"/>quod necesse fuit illam reparationem fieri per 
+          sa<lb ed="#C" n="23" break="no"/>tisfactionem aut passionem: quia deus libere 
+          <lb ed="#C" n="24"/>similiter &amp; absolute potuit condonare &amp; 
+          <lb ed="#C" n="25"/>mere liberaliter remittere: ergo. Item falsum 
+          <lb ed="#C" n="26"/>est quod non potuit fieri per purum hominem: 
+          <lb ed="#C" n="27"/>nam sicut deus acceptat illam passionem christi 
+          <lb ed="#C" n="28"/>pro reparatione: ita de potentia absoluta 
+          po<lb ed="#C" n="29" break="no"/>tuit acceptare passionem alterius hominis 
+          <lb ed="#C" n="30"/>puri: qauis non fuerit condigna: ergo si Ansel 
+          <lb ed="#C" n="31"/>mus est intelligendus debet intelligi: vt 
+          ly<lb ed="#C" n="32" break="no"/>necesse non dicit necessitatem simpliciter: sed 
+          <lb ed="#C" n="33"/>magnam congruentiam &amp; conuenientiam. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

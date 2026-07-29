@@ -1,0 +1,422 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 2</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 2</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="529"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w73651"><!-- sent-l4d16q2 -->
+        <head xml:id="jacs34-w73651-Hd1e101">Quaestio 2</head>
+        <head xml:id="jacs34-w73651-Hd1e103" type="question-title">
+          Utrum remissio culpae praecedat infusionem gratiae, vel utrum sit unica 
+          mutatio vel plures; utrum remissio culpae sit mutatio realis; utrum remissio 
+          culpae praecedat infusionem gratiae vel contra 
+          vel utrum nullum praecedat alterum sed sit 
+          simul
+        </head>
+        <p xml:id="jacs34-w73651-d1e106">
+          <lb ed="#C" n="49"/>¶ Distin. xvi. Questio. ii.
+        </p>
+        <p xml:id="jacs34-w73651-d1e111">
+          <lb ed="#C" n="50"/>SECVNDA QVESTIO. Vtrum 
+          <lb ed="#C" n="51"/>remissio culpe precedat infusionem 
+          <lb ed="#C" n="52"/>gratie. vel vtrum sit vnica 
+          muta<lb ed="#C" n="53" break="no"/>tio vel plures. Secundo vtrum 
+          re<lb ed="#C" n="54" break="no"/>missio culpe sit mutatio realis. Tertio / 
+          <lb ed="#C" n="55"/>quod istorum precedit / vtrum remissio 
+          cul<lb ed="#C" n="56" break="no"/>pe precedat infusionem gratie vel contra 
+          <lb ed="#C" n="57"/>vel vtrum nullum precedat alterum sed sit 
+          <lb ed="#C" n="58"/>simul?
+        </p>
+        <p xml:id="jacs34-w73651-d1e133">
+          ¶ In ista questione est magna 
+          alter<lb ed="#C" n="59" break="no"/>catio inter doct. &amp; parua difficultas &amp; 
+          vti<lb ed="#C" n="60" break="no"/>litas. &amp; pro solutione ponit doctor aliquans 
+          <lb ed="#C" n="61"/>conclusiones. Prima conclusio talis est. 
+          <lb ed="#C" n="62"/>Remissio culpe &amp; infusio gratie non sunt 
+          <lb ed="#C" n="63"/>vna mutatio. Contra arguitur apparenter 
+          <lb ed="#C" n="64"/>expulsio priuationis habitus &amp; 
+          introdu<lb ed="#C" n="65" break="no"/>ctio habitus contrarii non est nisi vnica 
+          mu<lb ed="#C" n="66" break="no"/>tatio sicut expulsio tenebrarum &amp; 
+          illumi<lb ed="#C" n="67" break="no"/>natio aeris non est nisi vnica mutatio. Igitur 
+          <lb ed="#C" n="68"/>videtur quod conclusio doctoris sit falsa. Pro 
+          <lb ed="#C" n="69"/>bat consequenter doctor / quod infusio gratie 
+          <lb ed="#C" n="70"/>&amp; expulsio culpe non sunt vna mutatio / 
+          <lb ed="#C" n="71"/>Patet non est possibile quod vnum &amp; idem 
+          mus<lb ed="#C" n="72" break="no"/>tiplicetur &amp; non multiplicetur / &amp; hec 
+          maior<lb ed="#C" n="73" break="no"/>est per se nota / quia contradictoria non 
+          <lb ed="#C" n="74"/>possunt de eodem verificari: sed aliquando 
+          <lb ed="#C" n="75"/>multiplicatur remissio culpe &amp; non multi 
+          <lb ed="#C" n="76"/>plicatur infusio gratie. patet de illo cui 
+          re<lb ed="#C" n="77" break="no"/>mittuntur multa peccata in illo sunt 
+          plu<lb ed="#C" n="78" break="no"/>res remissiones culpe / &amp; non est nisi 
+          vnica<lb ed="#C" n="79" break="no"/>infusio gratie / quod autem sint plures 
+          re<lb ed="#C" n="80" break="no"/>missiones culparum patet / nam est vna 
+          re<lb ed="#C" n="81" break="no"/>missio superbie alia a remissione culpe 
+          a<lb ed="#C" n="82" break="no"/>uaritie / vel luxurie. nam fuisset eadem 
+          remis<lb ed="#C" n="83" break="no"/>sio auaritie si solum haberet auaritiam sicut 
+          <lb ed="#C" n="84"/>nunc est cum habet alia peccata. Secundo 
+          <lb ed="#C" n="85"/>arguitur &amp; apparentius / illa distinguuntur quam 
+          <lb ed="#C" n="86"/>penest abinuicem separari: sed remissio 
+          culpe<lb ed="#C" n="87" break="no"/>&amp; infusio gratie sunt huiusmodi / patet 
+          a<lb ed="#C" n="88" break="no"/>pud illos qui dicunt angelos &amp; primum 
+          ho<lb ed="#C" n="89" break="no"/>minem fuisse creatos in puris naturalibus 
+          <lb ed="#C" n="90"/>fuit infusio gratie antequam peccassent absque 
+          re<lb ed="#C" n="91" break="no"/>missione culpe / &amp; est possibile culpam 
+          re<lb ed="#C" n="92" break="no"/>mitti sine infusione gratie / patet si deus cre¬ 
+          <pb ed="#P" n="530"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>aret hominem in puris naturalibus est 
+          pos<lb ed="#C" n="2" break="no"/>sibile illum peccare &amp; post peccatum posset 
+          <lb ed="#C" n="3"/>deus illum reducere ad priorem statum 
+          pu<lb ed="#C" n="4" break="no"/>rum naturalem sine infusione gratie / lgitur. 
+          <lb ed="#C" n="5"/>Tertio. culpa &amp; gratia non opponuntur 
+          for<lb ed="#C" n="6" break="no"/>maliter. nam dicit doctor. quod peccatum &amp; 
+          <lb ed="#C" n="7"/>gratia de potentia absoluta possunt se compati. 
+          <lb ed="#C" n="8"/>quod autem peccatum repugnet gratie / hoc 
+          so<lb ed="#C" n="9" break="no"/>lum est ex pactto dei &amp; statuto / nam 
+          statu<lb ed="#C" n="10" break="no"/>it quod existenti in culpa non conferret 
+          grati<lb ed="#C" n="11" break="no"/>am &amp; nullum habentem gratim deacceptaret / 
+          <lb ed="#C" n="12"/>quod non opponitur formaliter patet / quia 
+          <lb ed="#C" n="13"/>si sic quicunque habet efficientiam super vnum 
+          <lb ed="#C" n="14"/>oppositorum contrariorum habet similem 
+          ef<lb ed="#C" n="15" break="no"/>ficientiam super corruptionem alterius / quia 
+          <lb ed="#C" n="16"/>contraria efficienter se ex pellunt / ergo qui 
+          <lb ed="#C" n="17"/>habet efficentiam introducendo vnum 
+          ha<lb ed="#C" n="18" break="no"/>bet efficientiam super corruptionem alterius 
+          <lb ed="#C" n="19"/>sed homo habet efficientiam super peccatum / 
+          <lb ed="#C" n="20"/>ergo haberet efficientiam super corruptionem 
+          <lb ed="#C" n="21"/>gratie / quod est falsum / quia sicut gratia 
+          a<lb ed="#C" n="22" break="no"/>solo deo creatur ita a solo deo corrumpitur 
+          <lb ed="#C" n="23"/>ergo ex natura rei gratia &amp; peccatum non 
+          <lb ed="#C" n="24"/>habent contrarietatem formaliter: sed solum 
+          <lb ed="#C" n="25"/>ex statuto legis diuine. ergo peccatum &amp; 
+          <lb ed="#C" n="26"/>gratia ex natura rei possunt se compati. 
+        </p>
+        <p xml:id="jacs34-w73651-d1e271">
+          <lb ed="#C" n="27"/>¶ Contra: ergo aliquis esset dignus vita eter 
+          <lb ed="#C" n="28"/>na &amp; indignus illa / consequens est falsum 
+          <lb ed="#C" n="29"/>igitur. patet antecedens cum illa duo non 
+          repu<lb ed="#C" n="30" break="no"/>gnent. tunc bene sequitur habet gratiam / ergo 
+          <lb ed="#C" n="31"/>est dignus vita eterna / similiter habet 
+          pec<lb ed="#C" n="32" break="no"/>catum / ergo est obligatus ad penam eternam 
+          <lb ed="#C" n="33"/>&amp; sensus &amp; damni / ergo est indignus vita 
+          <lb ed="#C" n="34"/>eterna / sed illa contradicunt. igitur &amp; 
+          cete<lb ed="#C" n="35" break="no"/>ra. Ad dicit Gerson / quod gratia potest 
+          dupli<lb ed="#C" n="36" break="no"/>citer capi. vnomodo connotatiue 
+          connotan<lb ed="#C" n="37" break="no"/>do quod simus mediante ipsa deo chari &amp; grati 
+          <lb ed="#C" n="38"/>ad vitam eternam / &amp; tunc bene sequitur iste 
+          <lb ed="#C" n="39"/>est in gratia. ergo est dignus vita eterna. &amp; 
+          <lb ed="#C" n="40"/>tunc non est possibile quod sit in gratia &amp; 
+          pec<lb ed="#C" n="41" break="no"/>cato capiendo gatiam connotatiue / aliquam 
+          <lb ed="#C" n="42"/>do capitut gratia absolute pro illa qualita 
+          <lb ed="#C" n="43"/>te / &amp; potest deus facere quod illa qualitas que 
+          <lb ed="#C" n="44"/>est gratia remaneat in peccatore &amp; non 
+          vo<lb ed="#C" n="45" break="no"/>cabitur gratia connotatiue sed absolute 
+          pro<lb ed="#C" n="46" break="no"/>tali forma &amp; specie / &amp; tunc non sequitur. lste 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>habet gratiam / ergo est dignus vita eterna&amp; 
+          <lb ed="#C" n="48"/>talis qualitas remanet cum peccato: sed non est 
+          <lb ed="#C" n="49"/>amplius charitas connotatiue. Ideo gratia &amp; 
+          <lb ed="#C" n="50"/>peccatum repugnant quantum ad 
+          denomina<lb ed="#C" n="51" break="no"/>tiones sed non quantum ad qualitates apparetr 
+          <lb ed="#C" n="52"/>mihi quod non est eadem mutatio in 
+          nume<lb ed="#C" n="53" break="no"/>ro expulsio culpe &amp; infusio gratie.
+        </p>
+        <p xml:id="jacs34-w73651-d1e334">
+          ¶ 
+          Secun<lb ed="#C" n="54" break="no"/>da conclusio: infusio gratie &amp; remissio cul 
+          <lb ed="#C" n="55"/>pe non sunt due mutationes reales neque stant 
+          <lb ed="#C" n="56"/>simul / neque opponuntur formaliter / postea 
+          <lb ed="#C" n="57"/>diffinit mutationem realem &amp; rationis: 
+          pri<lb ed="#C" n="58" break="no"/>mo ens reale est quod habet esse preter 
+          o<lb ed="#C" n="59" break="no"/>perationem nostri intellectus. Sed ens 
+          rati<lb ed="#C" n="60" break="no"/>onis quod habet esse solum per 
+          operatio<lb ed="#C" n="61" break="no"/>nem intellectus / hoc supposito nititur 
+          osten<lb ed="#C" n="62" break="no"/>dere quod non sunt due mutationes reales quia 
+          <lb ed="#C" n="63"/>mutatio que est deperditio culpe non est 
+          <lb ed="#C" n="64"/>realis / ergo non sunt due mutationes reales 
+          <lb ed="#C" n="65"/>&amp; arguit sic doctor. si culpa esset aliquod 
+          <lb ed="#C" n="66"/>ens in anima / tunc remissio culpe esset respectus 
+          <lb ed="#C" n="67"/>realis: sed culpa seu malitia non est priuatio 
+          <lb ed="#C" n="68"/>boni naturalis. quia illud non potest corrum 
+          <lb ed="#C" n="69"/>pi / nec est priuatio alicuius rectitudinis 
+          quam<lb ed="#C" n="70" break="no"/>tunc habeat vel tenatur habere anima. quia 
+          <lb ed="#C" n="71"/>dormiens habet culpam transseunte actu. 
+          <lb ed="#C" n="72"/>Dicit ergo doctor quod postactum 
+          transeun<lb ed="#C" n="73" break="no"/>tem tantum remanet anima obligata ad 
+          pe<lb ed="#C" n="74" break="no"/>nam debitam peccato commisso que 
+          obli<lb ed="#C" n="75" break="no"/>gatio ad penam pro peccato perpetrato non 
+          <lb ed="#C" n="76"/>est aliquid reale in anima post actum 
+          pre<lb ed="#C" n="77" break="no"/>teritum: sed est solummodo respectus siue 
+          <lb ed="#C" n="78"/>relatio rationis. &amp; talis obligatio dicitur 
+          re<lb ed="#C" n="79" break="no"/>atus ille qui manet in anima transeunte 
+          ac<lb ed="#C" n="80" break="no"/>tu peccati. &amp; sic culpa nichil aliud est quam 
+          respe<lb ed="#C" n="81" break="no"/>ctus rationis existens in anima que est 
+          ob<lb ed="#C" n="82" break="no"/>iectum diuine voluntatis deacceptantis 
+          ta<lb ed="#C" n="83" break="no"/>lem &amp; ordinantis ad penam eternam / ergo 
+          <lb ed="#C" n="84"/>remissio culpe est solum illius entis rationis 
+          <lb ed="#C" n="85"/>priuatio. &amp; per consequens non est 
+          muta<lb ed="#C" n="86" break="no"/>tio realis / &amp; suppositis principiis doct. 
+          ni<lb ed="#C" n="87" break="no"/>chil facilius puta quod remissio culpe non est 
+          mu<lb ed="#C" n="88" break="no"/>tatio realis: sed remissionem culpe 
+          concommi<lb ed="#C" n="89" break="no"/>tatur mutatio realis puta infusio gratie 
+          si<lb ed="#C" n="90" break="no"/>ue acquisitio: tamen illa non est remissio cul 
+          <lb ed="#C" n="91"/>pe / ergo remissio culpe non est nisi 
+          expul<lb ed="#C" n="92" break="no"/>sio entis rationis seu obligationis ad penan 
+          <pb ed="#P" n="531"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>eternam. Contra instat doct. non potest esse 
+          <lb ed="#C" n="2"/>transitus de contradictorio in 
+          contradicto<lb ed="#C" n="3" break="no"/>rium absque mutatione rei &amp; non sufficit 
+          mu<lb ed="#C" n="4" break="no"/>tatio rationis: quia omnis mutatio rationis 
+          <lb ed="#C" n="5"/>ad realem reducitur / quia nunquam est mutatio 
+          <lb ed="#C" n="6"/>rationis nisi per mutationem obiecti ad 
+          di<lb ed="#C" n="7" break="no"/>uersos actus voluntatis vel intellectus. quia 
+          <lb ed="#C" n="8"/>si semper esset idem obiectum: esset idem 
+          re<lb ed="#C" n="9" break="no"/>spectus rationis. ergo cum omnis mutatio 
+          <lb ed="#C" n="10"/>rationis ad realem est reducenda non 
+          po<lb ed="#C" n="11" break="no"/>test quis transire de obligato ad penam eter 
+          <lb ed="#C" n="12"/>nam ad non esse obligatum ad illam sine 
+          <lb ed="#C" n="13"/>aliqua mutatione reali / &amp; talis mutatio 
+          rea<lb ed="#C" n="14" break="no"/>lis non potest esse in deo / ergo oportet quod 
+          <lb ed="#C" n="15"/>sit necessario mutatio realis in alio scilicet 
+          <lb ed="#C" n="16"/>in illo qui mutatur de contradictorio in 
+          con<lb ed="#C" n="17" break="no"/>tradictorium / quod non possit esse 
+          transi<lb ed="#C" n="18" break="no"/>tus de contradictorio in contradictorium 
+          <lb ed="#C" n="19"/>&amp;c. patet: quia ab eo quod res est vel non est ora 
+          <lb ed="#C" n="20"/>tio dicitur vera vel salsa / ergo si res semper 
+          <lb ed="#C" n="21"/>eodem modo se habeat non est ratio quare 
+          <lb ed="#C" n="22"/>magis nunc vna pars contradictionis est 
+          ve<lb ed="#C" n="23" break="no"/>ra quam alia &amp; prius alia vera magis quam nunc 
+          <lb ed="#C" n="24"/>Pro isto argumento doctor ostendit primo 
+          <lb ed="#C" n="25"/>de mutatione que fit quando aliquod 
+          ob<lb ed="#C" n="26" break="no"/>iectum mutatur mutatione rationis puta 
+          <lb ed="#C" n="27"/>per diuersos actus nostri intellectus. vt si 
+          sor<lb ed="#C" n="28" break="no"/>tes super quem non fertur adhuc actus 
+          in<lb ed="#C" n="29" break="no"/>tellectus postea statim ferretur ipse sortes 
+          <lb ed="#C" n="30"/>nunc non est a me intellectus postea erit in 
+          <lb ed="#C" n="31"/>tellectus a me / &amp; sic mutabitur sortes de non 
+          <lb ed="#C" n="32"/>esse intellecto a me ad esse intellectum a 
+          me<lb ed="#C" n="33" break="no"/>&amp; in sorte nichil acquiritur sed in me 
+          intel<lb ed="#C" n="34" break="no"/>ligente.
+        </p>
+        <p xml:id="jacs34-w73651-d1e499">
+          ¶ Item quamuis non sit possibile quod 
+          vo<lb ed="#C" n="35" break="no"/>luntas creata velit simul inesse alicui contra 
+          <lb ed="#C" n="36"/>ria pro simul: potest tamen velle successiue 
+          <lb ed="#C" n="37"/>alicui inesse contraria pro simul. vt non 
+          pos<lb ed="#C" n="38" break="no"/>sum velle simul quod sortes currat &amp; non 
+          cur<lb ed="#C" n="39" break="no"/>rat pro eodem tempore / quia hoc repugnat / 
+          <lb ed="#C" n="40"/>sed possum velle in prima dimidietate 
+          ho<lb ed="#C" n="41" break="no"/>re quod sortes currat cras &amp; in secunda dimidi 
+          <lb ed="#C" n="42"/>etate hore quod non currat cras &amp; sic possum 
+          <lb ed="#C" n="43"/>velle successiue quod pro eodem tempore in: 
+          <lb ed="#C" n="44"/>sint contraria sorti. Potest etiam voluntas 
+          <lb ed="#C" n="45"/>creata velle simul alicui inesse contraria 
+          pro<lb ed="#C" n="46" break="no"/>diuersis temporibus / vt volo quod sortes cur¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>rat cras ante meridiem &amp; quod non currat cras 
+          <lb ed="#C" n="48"/>post meridiem. vltra ad volitionem qua 
+          vo<lb ed="#C" n="49" break="no"/>lo contraria inesse sorti vel pro eodem 
+          tem<lb ed="#C" n="50" break="no"/>pore vel pro diuersis simul non sequitur quod 
+          <lb ed="#C" n="51"/>insint sorti vel quia non possunt vel quamuis 
+          <lb ed="#C" n="52"/>possunt inesse talis volitio est conditiona 
+          <lb ed="#C" n="53"/>ta que non ponit effectum / &amp; sic in volito 
+          <lb ed="#C" n="54"/>nulla fit mutatio. Similiter de deo eodem 
+          <lb ed="#C" n="55"/>modo dicendum est: nam deus non potest 
+          <lb ed="#C" n="56"/>simul &amp; pro simul velle inesse contraria 
+          a<lb ed="#C" n="57" break="no"/>licui: sed potest velle simul quod insint 
+          contra<lb ed="#C" n="58" break="no"/>ria successiue alicui. &amp; si deus velit quod insint 
+          <lb ed="#C" n="59"/>contraria successiue alicui poterunt inesse. 
+          de<lb ed="#C" n="60" break="no"/>us enim est causatiuus quoruncunque 
+          contra<lb ed="#C" n="61" break="no"/>riorum quia est prima causa si velit non 
+          im<lb ed="#C" n="62" break="no"/>pediet ergo si sit impedimentum secunda 
+          <lb ed="#C" n="63"/>causa solum impediet quod insint. quia deus 
+          <lb ed="#C" n="64"/>non vult absolute: sed solum 
+          conditionali<lb ed="#C" n="65" break="no"/>ter. hoc supposito deducit quomodo 
+          po<lb ed="#C" n="66" break="no"/>test esse transitus de contradictorio in 
+          con<lb ed="#C" n="67" break="no"/>tradictorium absque mutationem rei: vult 
+          <lb ed="#C" n="68"/>dicere quod potest esse absque vtraque 
+          mutatio<lb ed="#C" n="69" break="no"/>ne quamuis non possit esse mutatio de contra 
+          <lb ed="#C" n="70"/>dictorio in contradictorium in ordine ad 
+          vo<lb ed="#C" n="71" break="no"/>luntatem creatam absque mutatione reali 
+          vo<lb ed="#C" n="72" break="no"/>luntatis create &amp; mutatione obiecti 
+          ratio<lb ed="#C" n="73" break="no"/>nis / verumtamen ex voluntate diuina 
+          po<lb ed="#C" n="74" break="no"/>test esse transitus de contradict orio in 
+          con<lb ed="#C" n="75" break="no"/>tradictorium sine quacumque mutatione / hoc 
+          <lb ed="#C" n="76"/>est nec per mutationem rationis obiecti 
+          vo<lb ed="#C" n="77" break="no"/>liti vel intellecti / nec per mutationem realem 
+          <lb ed="#C" n="78"/>involente vel intelligente. vnde phantasia 
+          do<lb ed="#C" n="79" break="no"/>ctoris est talis: sit sortes per totam istam 
+          ho<lb ed="#C" n="80" break="no"/>ram in peccato in fine hore remittatur 
+          pec<lb ed="#C" n="81" break="no"/>catum &amp; per totam horam sequentem erit 
+          <lb ed="#C" n="82"/>remissum tunc sortes in ista hora transit 
+          de<lb ed="#C" n="83" break="no"/>obligato ad penam ad non obligatum / &amp; 
+          <lb ed="#C" n="84"/>de digno pene eterne ad non dignum per 
+          <lb ed="#C" n="85"/>hoc quod deus vult eum pro hora prima esse dignum 
+          <lb ed="#C" n="86"/>pena eterna &amp; pro secunda non vult eum 
+          <lb ed="#C" n="87"/>esse dignum illa pena / ille transitus non 
+          <lb ed="#C" n="88"/>est quod in deo prima volitio precedat &amp; 
+          secun<lb ed="#C" n="89" break="no"/>da sequatur. Immo vtraque volitionum est 
+          <lb ed="#C" n="90"/>perpetua &amp; eterna a parte ante / quia ab eter 
+          <lb ed="#C" n="91"/>no voluit deus quod sortes in prima hora esset 
+          <lb ed="#C" n="92"/>dignus pena eterna. &amp; pro secunda non es¬ 
+          <pb ed="#P" n="532"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>set dignus. Ideo deus potest simul velle 
+          con<lb ed="#C" n="2" break="no"/>tradictoria eidem subiecto per diuersis 
+          tem<lb ed="#C" n="3" break="no"/>poribus: ergo ex parte dei non est mutatio 
+          <lb ed="#C" n="4"/>&amp; vltra ex parte et iam sortis non est mutatio 
+          <lb ed="#C" n="5"/>quamuis transeat obiectum de non esse tale in 
+          <lb ed="#C" n="6"/>esse tale sine quacunque mutatione reali in 
+          al<lb ed="#C" n="7" break="no"/>tero obiecto. lllud obiectum non debet 
+          dici<lb ed="#C" n="8" break="no"/>mutari mutatione rationis quia est maxina 
+          <lb ed="#C" n="9"/>doc. numquam obiectum in quo est respectus 
+          ra<lb ed="#C" n="10" break="no"/>tionis debet dici mutari mutatione 
+          ratio<lb ed="#C" n="11" break="no"/>nis nisi aliud obiectum mutetur mutatione 
+          <lb ed="#C" n="12"/>reali puta nisi intellectus vel voluntas per 
+          <lb ed="#C" n="13"/>cuius cognitionem aut volitionem istud 
+          <lb ed="#C" n="14"/>obinectum mutatur mutatione ratonis 
+          mu<lb ed="#C" n="15" break="no"/>tetur realiter / cum omnis mutatio rationis 
+          <lb ed="#C" n="16"/>ad realem sit reducenda vt dictum est. 
+          exempli<lb ed="#C" n="17" break="no"/>gratia si sortes iam velit platonem currere 
+          <lb ed="#C" n="18"/>&amp; postea non habeat volitionem circa pla 
+          <lb ed="#C" n="19"/>tonem transit de esse volito in non esse 
+          vo<lb ed="#C" n="20" break="no"/>litum per mutationem ipsius sortis qui 
+          ha<lb ed="#C" n="21" break="no"/>bet volitionem circa platonem / &amp; hoc per 
+          <lb ed="#C" n="22"/>mutationem realem: quia deperditur in 
+          sor<lb ed="#C" n="23" break="no"/>te volitio / sed si transeat de esse digno 
+          pe<lb ed="#C" n="24" break="no"/>ne eterne ad non esse dignum hoc non est 
+          <lb ed="#C" n="25"/>quod deus perdat volitionem quam prius 
+          ha<lb ed="#C" n="26" break="no"/>buit. Immo ab eterno habuit vtramque 
+          il<lb ed="#C" n="27" break="no"/>larum volitionum vt dictum est / ergo 
+          sor<lb ed="#C" n="28" break="no"/>tes tunc non debet dici mutari mutatione 
+          <lb ed="#C" n="29"/>rationis. Ideo concedit doct. quod aliquis 
+          po<lb ed="#C" n="30" break="no"/>test transire de contradictorio in 
+          contradi<lb ed="#C" n="31" break="no"/>ctoriuin sine acquisitione cuiuscunque rei / 
+          <lb ed="#C" n="32"/>nec in se / nec in alio &amp; sine quacunque muta 
+          <lb ed="#C" n="33"/>tione rei que transit &amp; sine mutatione 
+          cuius<lb ed="#C" n="34" break="no"/>cumque alterius rei / &amp; est opinio propria 
+          do<lb ed="#C" n="35" break="no"/>ctoris vt hic patet quamuis ab Occam illi 
+          im<lb ed="#C" n="36" break="no"/>putetur oppositum.
+        </p>
+        <p xml:id="jacs34-w73651-d1e712">
+          ¶ Ad argumentum. 
+          <lb ed="#C" n="37"/>se cundum communem doctrinam non potest 
+          <lb ed="#C" n="38"/>fieri mutatio de contradictorio in 
+          contra<lb ed="#C" n="39" break="no"/>dictorium nisi per mutatonem alicuius 
+          rei<lb ed="#C" n="40" break="no"/>Dico primo quod in proposito non est muta 
+          <lb ed="#C" n="41"/>tio nisi large capta. dico preterea quod potest 
+          <lb ed="#C" n="42"/>esse transitus sine mutatione rei. Contra si res 
+          <lb ed="#C" n="43"/>eodem modo se habet &amp; ab eo quod res est vel non 
+          <lb ed="#C" n="44"/>est oratio dicitur vera vel falsa non est 
+          tran<lb ed="#C" n="45" break="no"/>situs. Dico quod res potest denominari 
+          mul<lb ed="#C" n="46" break="no"/>tis modis absque quacunque mutatione. vt di¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>cit De alyaco. vt qualitas lapidis potesteene 
+          <lb ed="#C" n="48"/>in me priusquam cognoscam lapidem &amp; tunc 
+          <lb ed="#C" n="49"/>non erit cognitio lapidis / &amp; potest prius 
+          es<lb ed="#C" n="50" break="no"/>se cognitio / &amp; postea non erit cognitio. In 
+          <lb ed="#C" n="51"/>primo casu transeo de non cognoscente in 
+          <lb ed="#C" n="52"/>cognoscentem &amp; non mutor. quia 
+          quic<lb ed="#C" n="53" break="no"/>quid erat prius in me adhuc remanet: &amp; 
+          la<lb ed="#C" n="54" break="no"/>pis efficitur de non cognito cognitus 
+          absque<lb ed="#C" n="55" break="no"/>mutatione lapidis. &amp; in secundo casu 
+          efici<lb ed="#C" n="56" break="no"/>or de cognoscente non cognoscens absque 
+          <lb ed="#C" n="57"/>de perditione aliqua &amp; ista opinio 
+          Dealy<lb ed="#C" n="58" break="no"/>aco videtur verior inter omnes. Ideo non 
+          <lb ed="#C" n="59"/>est verum vniuersaliter quod non possit fieri 
+          <lb ed="#C" n="60"/>transitus de contradictorio in 
+          cotradicto<lb ed="#C" n="61" break="no"/>rium absque mutatione. Rresolutorie habetur 
+          <lb ed="#C" n="62"/>ex tota questione quod infusio gratie &amp; 
+          remis<lb ed="#C" n="63" break="no"/>sio culpe non sunt vna mutatio: ratio quia 
+          <lb ed="#C" n="64"/>aliquando sunt plures remissiones 
+          culpe<lb ed="#C" n="65" break="no"/>vbi aliquando est vna infusio gratie. Secumn 
+          <lb ed="#C" n="66"/>do. non sunt due mutationes reales. Tertio 
+          <lb ed="#C" n="67"/>habetur quod non est mutatio. Ideo non sunt 
+          <lb ed="#C" n="68"/>due mutationes nec vna. quia remissio 
+          cul<lb ed="#C" n="69" break="no"/>pe non est mutatio. Item arguitur expulsio 
+          <lb ed="#C" n="70"/>alicuius priuatiui &amp; introductio habitus 
+          <lb ed="#C" n="71"/>illius priuatiui non est nisi vna mutatio: 
+          si<lb ed="#C" n="72" break="no"/>cut expulsio tenebrarum &amp; infusio lumins. 
+          <lb ed="#C" n="73"/>ergo remissio culpe non est aliud quam in 
+          <lb ed="#C" n="74"/>troductio gratie cuius est priuatio. ergo non 
+          <lb ed="#C" n="75"/>est nisi vna mutatio. concedo quod infusio 
+          gren<lb ed="#C" n="76" break="no"/>est introductio habitus: sed nego quod 
+          remis<lb ed="#C" n="77" break="no"/>sio culpe sit priuatio habitus. Immo 
+          termi<lb ed="#C" n="78" break="no"/>nus a quo infusionis gratie non est 
+          culpa<lb ed="#C" n="79" break="no"/>sed priuatio gratie. Vnde nunquam priuatio 
+          <lb ed="#C" n="80"/>gratie in aliquo est peccatum quia peccatum 
+          <lb ed="#C" n="81"/>non est aliud quam actus deordinatus vel 
+          pri<lb ed="#C" n="82" break="no"/>uatio actus ordinati ad quem quis obligatur 
+          <lb ed="#C" n="83"/>sed priuatio gratie non est actus nec priua 
+          <lb ed="#C" n="84"/>tio actus: sed est priuatio habitus / verum est 
+          <lb ed="#C" n="85"/>tamen quod negligentia disponendise ad 
+          gra<lb ed="#C" n="86" break="no"/>tiam est peccatum: sed ipsa priuatio gratie 
+          <lb ed="#C" n="87"/>nunquam est peccatum / negatur ergo quod 
+          termi<lb ed="#C" n="88" break="no"/>nus a quo infusionis gratie sit cuspa / sed 
+          pri<lb ed="#C" n="89" break="no"/>uatio gratie que est pena concomitans 
+          pec<lb ed="#C" n="90" break="no"/>catum.
+        </p>
+        <p xml:id="jacs34-w73651-d1e834">
+          ¶ Item terminus a quo remissionis 
+          <lb ed="#C" n="91"/>culpe est obligatio ad penam &amp; terminus 
+          <lb ed="#C" n="92"/>ad quem est priuatio illius obligetionis &amp; 
+          <pb ed="#P" n="533"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>non est priuatio gratie. Immo sunt ab 
+          inui<lb ed="#C" n="2" break="no"/>cem separabilia. ideo nego quod remissio 
+          cul<lb ed="#C" n="3" break="no"/>pe se habeat vt priuatio gratie. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

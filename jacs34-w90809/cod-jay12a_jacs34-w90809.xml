@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="609"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w90809"><!-- sent-l4d27et28q1 -->
+        <head xml:id="jacs34-w90809-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w90809-Hd1e103" type="question-title">
+          an consensus 
+          expressus verbis sit causa 
+          efficiens matrimonii
+        </head>
+        <p xml:id="jacs34-w90809-d1e106">
+          <lb ed="#C" n="15"/>Distinctio xx vii. &amp;. xxviii. 
+        </p>
+        <p xml:id="jacs34-w90809-d1e111">
+          <lb ed="#C" n="16"/>CIRCA 
+          DISTINCTIO<lb ed="#C" n="17" break="no"/>nem. xx vii. &amp;. xx viii. 
+        </p>
+        <p xml:id="jacs34-w90809-d1e118">
+          <lb ed="#C" n="18"/>Queritur an consensus 
+          ex<lb ed="#C" n="19" break="no"/>pressus verbis sit causa 
+          ef<lb ed="#C" n="20" break="no"/>ficiens matrimonii. vnde 
+          <lb ed="#C" n="21"/>consensus non est 
+          matri<lb ed="#C" n="22" break="no"/>monium sed obligato que 
+          <lb ed="#C" n="23"/>consenquifcosensum vocatur matrimonium in prima 
+          <lb ed="#C" n="24"/>acceptione. Explicatio consensus per 
+          si<lb ed="#C" n="25" break="no"/>gna de presenti vel per verba est 
+          matrimo<lb ed="#C" n="26" break="no"/>nii sacramentum. dico quod consensus est 
+          cau<lb ed="#C" n="27" break="no"/>sa matrimonii primo modo / vnde de 
+          neces<lb ed="#C" n="28" break="no"/>sitate requiritur mutuus consensus. quia est 
+          <lb ed="#C" n="29"/>translatio corporum / ergo requiritur 
+          con<lb ed="#C" n="30" break="no"/>sensus dominorum. Secundo quod talis 
+          consen<lb ed="#C" n="31" break="no"/>sus explicetur per aliqua signa. Tertio quod non 
+          <lb ed="#C" n="32"/>sit prohibitum facere talem translationem 
+          <lb ed="#C" n="33"/>Ideo consensus est partialis causa illius vin 
+          <lb ed="#C" n="34"/>culi &amp; indissolubilitatis quod vocatur 
+          matri<lb ed="#C" n="35" break="no"/>monium primo modo sed non totalis.
+        </p>
+        <p xml:id="jacs34-w90809-d1e161">
+          ¶ 
+          Con<lb ed="#C" n="36" break="no"/>tra. ergo nullus vnquam erit certus de aliqua quod 
+          <lb ed="#C" n="37"/>sit vxor eius / patet consequentia quia non est certus quod consen 
+          <lb ed="#C" n="38"/>serit. Dico quod sufficit certitudo probabilis 
+          <lb ed="#C" n="39"/>&amp; moralis / quia quilibet de quolibet alio 
+          <lb ed="#C" n="40"/>debet estimare quod sit verax nisi habeat 
+          expe<lb ed="#C" n="41" break="no"/>rientiam de opposico / ergo debet estimare quod 
+          <lb ed="#C" n="42"/>mulier consensit. Ideo illa probabilitas 
+          <lb ed="#C" n="43"/>moralis sufficit nec requiritur certitudo 
+          de<lb ed="#C" n="44" break="no"/>monstratiua sed sufficit probabilis &amp; vt in 
+          <lb ed="#C" n="45"/>pluribus / ista facilia sunt Ideo transeo ad 
+          di<lb ed="#C" n="46" break="no"/>stin. xxix. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

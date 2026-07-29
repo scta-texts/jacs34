@@ -1,0 +1,496 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 3</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 3</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="517"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w71148"><!-- sent-l4d15q3 -->
+        <head xml:id="jacs34-w71148-Hd1e101">Quaestio 3</head>
+        <head xml:id="jacs34-w71148-Hd1e103" type="question-title">
+          De 
+          damnificante alium in bonis corporis et 
+          anime an teneatur ad restitutionem ad hoc quod 
+          possit vere poenitere
+        </head>
+        <p xml:id="jacs34-w71148-d1e106">
+          <lb ed="#C" n="73"/>Tertio Quaero.
+        </p>
+        <p xml:id="jacs34-w71148-d1e111">
+          <lb ed="#C" n="74"/>VISVM est de damnificante aliquem 
+          <lb ed="#C" n="75"/>in bonis fortune. quomodo tenetur ad 
+          re<lb ed="#C" n="76" break="no"/>stitutionem. Iam consequenter quaeritur de 
+          <lb ed="#C" n="77"/>damnificante alium in bonis corporis &amp; 
+          ani<lb ed="#C" n="78" break="no"/>me an teneatur ad restitutionem ad hoc quod 
+          <lb ed="#C" n="79"/>possit vere penitere: &amp; arguitur quod non. 
+          <lb ed="#C" n="80"/>Quia restitutio est impossibilis illi / nam quo 
+          <lb ed="#C" n="81"/>inducit aliquem ad peccandum non potest 
+          <lb ed="#C" n="82"/>restituere illi bona anime que perdidit per 
+          <lb ed="#C" n="83"/>peccatum. id est gratiam &amp; virtutes. Item 
+          <lb ed="#C" n="84"/>qui abstulit vitam: non potest illam 
+          restitu<lb ed="#C" n="85" break="no"/>ere / igitur.
+        </p>
+        <p xml:id="jacs34-w71148-d1e140">
+          ¶ In oppositum arguitur vi. qui. 
+          <lb ed="#C" n="86"/>ides. ca. ex merito. deteriores sunt qui vitam 
+          bo<lb ed="#C" n="87" break="no"/>norum prauis moribus corrumpunt 
+          quam<lb ed="#C" n="88" break="no"/>qui substantias aliorum prediaque diripiunt. 
+          <lb ed="#C" n="89"/>Item Exo. xxii. qui seducit virginem &amp; 
+          dor<lb ed="#C" n="90" break="no"/>mit cum ea dotabit eam &amp; habebit eam in 
+          <lb ed="#C" n="91"/>vxorem &amp; cetera. Ergo damnificans alium in 
+          <lb ed="#C" n="92"/>bonis corporis &amp; anime tenetur restituere 
+          <pb ed="#P" n="518"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>ad hoc quod possit veram penitentiam agere 
+          <lb ed="#C" n="2"/>&amp; non solum bona corporis. Immo plus 
+          <lb ed="#C" n="3"/>bona anime cum sint prestantiora bonis ex 
+          <lb ed="#C" n="4"/>terius.
+        </p>
+        <p xml:id="jacs34-w71148-d1e172">
+          ¶ In hac questione que facilis est. 
+          <lb ed="#C" n="5"/>Primo inquirit doct. dedam nificante alium 
+          <lb ed="#C" n="6"/>in bonis anime. Secundo in de 
+          damnifican<lb ed="#C" n="7" break="no"/>te in bonis corporis. Quantum ad primium 
+          <lb ed="#C" n="8"/>non est intentio doct. querere de 
+          damnifi<lb ed="#C" n="9" break="no"/>cante alium in bonis naturalibus anime que 
+          <lb ed="#C" n="10"/>sunt inseparabilia ad anima. sed est questio 
+          <lb ed="#C" n="11"/>de damnificante in bonis accidentalibus quam 
+          <lb ed="#C" n="12"/>sunt virtutes / &amp; in talibus damnificare 
+          du<lb ed="#C" n="13" break="no"/>pliciter potest intelligi. Vno modo 
+          auffe<lb ed="#C" n="14" break="no"/>rendo. Altero modo impediendo ne 
+          pro<lb ed="#C" n="15" break="no"/>ducantur / puta aliquis vult illa acquirere 
+          <lb ed="#C" n="16"/>&amp; alter impedit ne acquirat. &amp; vtroque isto 
+          <lb ed="#C" n="17"/>rum modorum adhuc dupliciter. vnomo 
+          <lb ed="#C" n="18"/>do directe: scilicet directe corrumpendo 
+          vir<lb ed="#C" n="19" break="no"/>tutes quas alius habet. Aliomodo 
+          indire<lb ed="#C" n="20" break="no"/>cte. idest in dulcendo adactus quibus 
+          cor<lb ed="#C" n="21" break="no"/>rumpuntur virtutes Iam habite aut 
+          impe<lb ed="#C" n="22" break="no"/>diendo virtutes generari. primomodo non 
+          <lb ed="#C" n="23"/>non est difficultas / quia nullus potest alium 
+          <lb ed="#C" n="24"/>damnificare directe etiam in bonis accidenta 
+          <lb ed="#C" n="25"/>libus anime. nam ita subiacent libero 
+          arbi<lb ed="#C" n="26" break="no"/>trio quod non possunt ab altero ipso inuito 
+          cor<lb ed="#C" n="27" break="no"/>rumpi. sed si corrumpuntur est ex libero 
+          con<lb ed="#C" n="28" break="no"/>sensu alterius / nullus potest attingendo 
+          ef<lb ed="#C" n="29" break="no"/>fectiue immediate corrumpere virtutem alte 
+          <lb ed="#C" n="30"/>rius nec etiam impedire generationem 
+          bo<lb ed="#C" n="31" break="no"/>ni actus interioris ex quo generatur virtus 
+          <lb ed="#C" n="32"/>Interiores enim actus causant virtutem &amp; 
+          <lb ed="#C" n="33"/>non acttus exteriores. Est ergo solum 
+          que<lb ed="#C" n="34" break="no"/>stio de damnificante indirecte. Vnde dicit 
+          <lb ed="#C" n="35"/>doct. quod qui damnificat alterum indirecte in 
+          <lb ed="#C" n="36"/>bonis anime tenetur ad restitutionem. 
+          <lb ed="#C" n="37"/>Et quomodo tenetur ad restitutionem. 
+          Di<lb ed="#C" n="38" break="no"/>co quod indirecte sicut damnificauit indirecte 
+          <lb ed="#C" n="39"/>sicut non possum immediate corrumpere 
+          <lb ed="#C" n="40"/>virtutem genitam in aliquo nec possum 
+          ime<lb ed="#C" n="41" break="no"/>diate impedire quin ille eliciat actum 
+          inte<lb ed="#C" n="42" break="no"/>riorem generatiuum virtutis: ita non possum 
+          <lb ed="#C" n="43"/>producere immediate virtutem nec actum 
+          <lb ed="#C" n="44"/>generatiuum virtutis in eo / sed possum alium 
+          <lb ed="#C" n="45"/>indirecte damnificare / consulendo / 
+          suaden<lb ed="#C" n="46" break="no"/>do / rogando / &amp; breuiter inducendo eum 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>ad peccatum &amp; actus vitiosos quibus 
+          vir<lb ed="#C" n="48" break="no"/>tutes corrumpuntur &amp; vitia generanr. Ideo 
+          <lb ed="#C" n="49"/>sicut indirecte damnificaui: ita indirecte 
+          sa<lb ed="#C" n="50" break="no"/>tisfactio per illam inductionem aut 
+          suasio<lb ed="#C" n="51" break="no"/>nem adactus contrarios &amp; virtuosos. Ex 
+          se<lb ed="#C" n="52" break="no"/>quitur quod scandalisans quamuis non faciat ea in 
+          <lb ed="#C" n="53"/>tensiue vt alius capiat occasionem 
+          peccati<lb ed="#C" n="54" break="no"/>tenetur ad restitutionem / tamen non 
+          tan<lb ed="#C" n="55" break="no"/>tum tenetur sicut consulens aut suadens / 
+          <lb ed="#C" n="56"/>vltra dicit doctor / si ego non possum 
+          sua<lb ed="#C" n="57" break="no"/>sionibus inducere tenenr procurare apud 
+          <lb ed="#C" n="58"/>alios quod suadeant &amp; reducant ad bonum iter 
+          <lb ed="#C" n="59"/>salutis / &amp; hoc semper si hoc fieri possit 
+          si<lb ed="#C" n="60" break="no"/>ne reuelatione peccati secreti aut sui / aut 
+          al<lb ed="#C" n="61" break="no"/>terius. Tertio non solum teneor suadere / 
+          <lb ed="#C" n="62"/>sed precibus orare deum / vt illum incitet 
+          <lb ed="#C" n="63"/>ad bonos actus mediantibus quibus 
+          recu<lb ed="#C" n="64" break="no"/>perabit ipsam virtutem. &amp; ista obligatio 
+          <lb ed="#C" n="65"/>restituendi est periculosa &amp; maior 
+          obliga<lb ed="#C" n="66" break="no"/>tio ad restitutionem bonorum anime quam 
+          for<lb ed="#C" n="67" break="no"/>tune aut corporis / cum virtutum bona sint 
+          <lb ed="#C" n="68"/>maxima secundum augustinum. plus 
+          dan<lb ed="#C" n="69" break="no"/>nisicat qui in istins damnificat quam in 
+          quibuscun<lb ed="#C" n="70" break="no"/>que aliis. ideo plus iure tenetur ad restitutio 
+          <lb ed="#C" n="71"/>nem.
+        </p>
+        <p xml:id="jacs34-w71148-d1e322">
+          ¶ Iam veniendum ad secundum scilicet 
+          <lb ed="#C" n="72"/>de damnificate in bonis corporis. nam aliquis 
+          <lb ed="#C" n="73"/>potest alterum in huiusmodi bonis 
+          damni<lb ed="#C" n="74" break="no"/>ficare. &amp; hoc dupliciter. Vno modo 
+          infe<lb ed="#C" n="75" break="no"/>rendo vltimum supplicium. id est mortem. 
+          <lb ed="#C" n="76"/>Aliomodo inferendo supplicium non 
+          supre<lb ed="#C" n="77" break="no"/>mum sed citra mortem. &amp; hoc dupliciter / 
+          <lb ed="#C" n="78"/>Vno modo citra mortem remediabiliter vt 
+          <lb ed="#C" n="79"/>vulnus quod potest sanari. Alio modo 
+          ci<lb ed="#C" n="80" break="no"/>tra mortem irremediabiliter. vt est amputatio 
+          <lb ed="#C" n="81"/>membri(&amp; hoc dupliciter) vel talis illatio 
+          <lb ed="#C" n="82"/>est enormis / &amp; dicitur enormis quando per 
+          <lb ed="#C" n="83"/>talem amputationem homo aliquem actum 
+          <lb ed="#C" n="84"/>quem prius exercebat amplius exercere non 
+          <lb ed="#C" n="85"/>potest / vt amputatio manus vel pedis. vel 
+          <lb ed="#C" n="86"/>talis illatio est non enormis puta quia quem 
+          <lb ed="#C" n="87"/>cunque actum prius exercebat adhuc 
+          exerce<lb ed="#C" n="88" break="no"/>re potest / vt est amputatio digiti vel partis 
+          <lb ed="#C" n="89"/>digiti. hiis suppositis videndum est de dan 
+          <lb ed="#C" n="90"/>nificante in bonis corporis primo modo / 
+          pu<lb ed="#C" n="91" break="no"/>ta de inferente vltimum supplicium quid fie 
+          <lb ed="#C" n="92"/>ri potest. dicit doct. quod ratonabiliter posset 
+          <pb ed="#P" n="519"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>institui lex talionis quod quilibet homicida 
+          <lb ed="#C" n="2"/>occideretur. ita quod in qualibet 
+          communita<lb ed="#C" n="3" break="no"/>te vel a legislatore &amp; principe illius 
+          com<lb ed="#C" n="4" break="no"/>munitatis vel ab ipsa communitate 
+          insti<lb ed="#C" n="5" break="no"/>tui posset talis lex talionis. Immo dicit 
+          do<lb ed="#C" n="6" break="no"/>ctor / si statueretur blasphemum / adulterum 
+          <lb ed="#C" n="7"/>ldolatram debere occidi multo iustius quam 
+          <lb ed="#C" n="8"/>quod fur suspendatut: sed plus aspiciunt 
+          prin<lb ed="#C" n="9" break="no"/>cipes &amp; reipublice gubernatores ad 
+          com<lb ed="#C" n="10" break="no"/>modum temporale quam ad honorem dei. &amp; 
+          <lb ed="#C" n="11"/>propter hoc plus puniunt et reprimere 
+          vo<lb ed="#C" n="12" break="no"/>lunt peccata in proximum quam in deum. 
+          <lb ed="#C" n="13"/>potest ergo in multis communitatibus sta 
+          <lb ed="#C" n="14"/>tui lex talionis Imma regulariter in 
+          mul<lb ed="#C" n="15" break="no"/>tis est statuta vt homicida moriatur. Dices 
+          <lb ed="#C" n="16"/>ergo in illa communitate seruarentur lega 
+          <lb ed="#C" n="17"/>lia &amp; iudicialia legis mosaice quod non 
+          li<lb ed="#C" n="18" break="no"/>cet in lege gratie / nam lex talionis in lege 
+          <lb ed="#C" n="19"/>moysi erat iudicialis &amp; non moralis / ergo 
+          <lb ed="#C" n="20"/>liceret iudaisare / vel non posset talis lex in 
+          <lb ed="#C" n="21"/>stitui cum iudicialia &amp; cerimonialia 
+          cessa<lb ed="#C" n="22" break="no"/>runt remanentibus moralibus. Ad argumen 
+          <lb ed="#C" n="23"/>tum nego illam: puta quod iudaisaret talis 
+          com<lb ed="#C" n="24" break="no"/>munitas. nam stat quod sit eadem lex apud 
+          gal<lb ed="#C" n="25" break="no"/>los &amp; romanos &amp; non seruatur in gallia: vt 
+          <lb ed="#C" n="26"/>instituta a romanis: &amp; ponitur talis 
+          propo<lb ed="#C" n="27" break="no"/>sitio / Lex non capit robur neque vigoren &amp; 
+          <lb ed="#C" n="28"/>de iudiciali loquor nisi inquantum est 
+          in<lb ed="#C" n="29" break="no"/>stituta ab aliquo habente auctoritatem 
+          a<lb ed="#C" n="30" break="no"/>communitate illa in qua obseruatur talis 
+          <lb ed="#C" n="31"/>lex. Si sit ergo in aliqua communitate lex 
+          ta<lb ed="#C" n="32" break="no"/>lionis instituta &amp; obseruetur non obseruatur 
+          <lb ed="#C" n="33"/>in illa communitate vt mosaica / nec habet 
+          <lb ed="#C" n="34"/>robur vt institutaa moise: sed vt instituta 
+          <lb ed="#C" n="35"/>ab illo qui preest in communitate. sequitur 
+          <lb ed="#C" n="36"/>ergo quod non est iudaisare. nam 
+          ecclesiastici<lb ed="#C" n="37" break="no"/>churificantes non iudaisant. quia non vtum 
+          <lb ed="#C" n="38"/>tur thurificatione: vt instituta in lege 
+          mo<lb ed="#C" n="39" break="no"/>si: sed vt instituta in lege Cristi &amp; euange 
+          <lb ed="#C" n="40"/>lica. nam multa que erant iudicialia in lege 
+          <lb ed="#C" n="41"/>mosaica obseruantura christianis: non vt 
+          in<lb ed="#C" n="42" break="no"/>stituta a lege moysi / sed vt instituta a 
+          pon<lb ed="#C" n="43" break="no"/>tificibus vel consiliis generalibus. &amp; hoc 
+          <lb ed="#C" n="44"/>non est iudaisare: sed magis christianisare. 
+          <lb ed="#C" n="45"/>Patur simile / si apud anglos institueretur 
+          <lb ed="#C" n="46"/>lex iam diu obseruata apud gallos: angli¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>essent obligati tali lege non quia instituta 
+          <lb ed="#C" n="48"/>a gallis: sed quia a rege anglie vel a 
+          com<lb ed="#C" n="49" break="no"/>munitate anglorum. Vnde Christus antiquam 
+          <lb ed="#C" n="50"/>legem quantum ad iudicialia reuocauit: &amp; 
+          <lb ed="#C" n="51"/>talis reuocatio non fuit prohibitio quod lex 
+          <lb ed="#C" n="52"/>talionis non seruaretur: sed fuit prohibitum 
+          <lb ed="#C" n="53"/>quod non seruaretur vt a moyse condita / nam 
+          <lb ed="#C" n="54"/>si deus prohibuisset illam obseruari nullus 
+          <lb ed="#C" n="55"/>potuisset illam instituere / quia nullus 
+          homi<lb ed="#C" n="56" break="no"/>num potest abrogare legem christi. quid 
+          er<lb ed="#C" n="57" break="no"/>go prohibuit christus talem legem non am 
+          <lb ed="#C" n="58"/>plius obseruari vt mosaicam: Dico / quia 
+          <lb ed="#C" n="59"/>omnia que obseruabantur inlege mosaica 
+          ob<lb ed="#C" n="60" break="no"/>seruabantur tanquam figure alicuius futuri quod 
+          <lb ed="#C" n="61"/>est adimpletum / &amp; sic cessat ratio talis 
+          ob<lb ed="#C" n="62" break="no"/>seruationis: sed de iudicialibus &amp; 
+          cerimo<lb ed="#C" n="63" break="no"/>nialibus quin possent de nouo institui / 
+          <lb ed="#C" n="64"/>&amp; pro significatione presenti aut futura que 
+          <lb ed="#C" n="65"/>non est adhuc impleta non est difficultas quod 
+          <lb ed="#C" n="66"/>illud non esset iudaisare. Ecce ergo quid 
+          <lb ed="#C" n="67"/>potest fieri. vtrum posset rationabiliter 
+          in<lb ed="#C" n="68" break="no"/>stitui lex talionis in omnibus casibus 
+          ob<lb ed="#C" n="69" break="no"/>seruanda necessario? vt sortes princeps &amp; mul 
+          <lb ed="#C" n="70"/>tum vtilis reipublice occidat alium iniuste 
+          <lb ed="#C" n="71"/>qui parum est vtilis reipublice. an 
+          necessa<lb ed="#C" n="72" break="no"/>rio ille esset occidendus: videtur quod non: quia 
+          <lb ed="#C" n="73"/>nunquam lex humanitus posita obligat ad 
+          om<lb ed="#C" n="74" break="no"/>nes casus particulares. Igitur lex talionis cunsit 
+          <lb ed="#C" n="75"/>humanitus posita vt videtur non obligat vt iste 
+          <lb ed="#C" n="76"/>mitum vtilis reipublice occidatur / quia quod est pr 
+          ca<lb ed="#C" n="77" break="no"/>ritate institutum nunquam debet contra charita 
+          <lb ed="#C" n="78"/>tem militare / sed quelibet lex est instituta 
+          pro<lb ed="#C" n="79" break="no"/>communi vtilitate / ergo si accidat casus 
+          par<lb ed="#C" n="80" break="no"/>ticularis in quo seruare legem militat 
+          con<lb ed="#C" n="81" break="no"/>tra vtilitatem communem non obligat in 
+          <lb ed="#C" n="82"/>tali casu. Dicit scilicet Thomas quod quando accidit. 
+          <lb ed="#C" n="83"/>casus qui militat contra finem legis / illa lex 
+          <lb ed="#C" n="84"/>non obligat in illo. Arguitur quod lex 
+          talio<lb ed="#C" n="85" break="no"/>nis sit iniusta / sit aliquis monoculusqui eruit 
+          <lb ed="#C" n="86"/>oculum alicui habenti duos oculos: tunc 
+          <lb ed="#C" n="87"/>secundum illam legem debet ei erui oculus 
+          <lb ed="#C" n="88"/>&amp; sic efficietur omnino cecus / &amp; sic patitur 
+          ma<lb ed="#C" n="89" break="no"/>ius damnum quam intuletit. ergo videtur 
+          <lb ed="#C" n="90"/>quod in tali casu esset irrationabilis lex talioninis 
+          <lb ed="#C" n="91"/>Item stat quod sortes amputauerit manum 
+          pla<lb ed="#C" n="92" break="no"/>tonis &amp; sit ita debilis quod si amputaretur ei ma¬ 
+          <pb ed="#P" n="520"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>nus moreretur / in tali casuvidetur quod 
+          obser<lb ed="#C" n="2" break="no"/>uare legem talionis sit irrationabile cum 
+          in<lb ed="#C" n="3" break="no"/>iustum sit istum maiori damno afficere quam 
+          <lb ed="#C" n="4"/>intulerit: &amp; aufferre vitam pro ablatione 
+          <lb ed="#C" n="5"/>membri. Ad primum casum dico quod licet 
+          al<lb ed="#C" n="6" break="no"/>ter monoculus efficiatur cecus hoc tamen 
+          <lb ed="#C" n="7"/>est de peraccidens &amp; non de per se. ad 
+          ali<lb ed="#C" n="8" break="no"/>ud dico si esset probabiliter notum 
+          iudici<lb ed="#C" n="9" break="no"/>quod alter ex amputatione manus moreretur 
+          <lb ed="#C" n="10"/>non deberet ei amputari manus / quia 
+          infer<lb ed="#C" n="11" break="no"/>retur ei vltimum supplicium pro 
+          amputa<lb ed="#C" n="12" break="no"/>tione siue mutilatione / sed in tali casu debe 
+          <lb ed="#C" n="13"/>ret ei aufferri aliquod aliud equipolens 
+          <lb ed="#C" n="14"/>ablationi manus. patet ergo quid potest 
+          <lb ed="#C" n="15"/>statui scilicet lex talionis que si in multis sta 
+          <lb ed="#C" n="16"/>tueretur iusta esset. Sed queritur iam quid 
+          <lb ed="#C" n="17"/>de facto statutum est: Respondetur quod 
+          quam<lb ed="#C" n="18" break="no"/>tum ad inferentes vltimum supplicium 
+          statu<lb ed="#C" n="19" break="no"/>ta est lex talionis. preceptum est enim quod 
+          ho<lb ed="#C" n="20" break="no"/>micide occidantur in multis 
+          communitati<lb ed="#C" n="21" break="no"/>bus &amp; ferme in omnibus statuta est lex 
+          tali<lb ed="#C" n="22" break="no"/>onis pro inferentibus vltimum supplicium: 
+          <lb ed="#C" n="23"/>&amp; hoc est secundum dictamen legis 
+          natu<lb ed="#C" n="24" break="no"/>ralis &amp; renouatum per euangelium. quo 
+          gla<lb ed="#C" n="25" break="no"/>dio percutit gladio peribit quamuis hoc non 
+          <lb ed="#C" n="26"/>sit datum &amp; dictum preceptiue / quia si 
+          es<lb ed="#C" n="27" break="no"/>set preceptum nonposset esse dispensatio cum 
+          <lb ed="#C" n="28"/>homicida / sed Christus dicit solum prenum 
+          <lb ed="#C" n="29"/>ciatiue. vel hoc dicit tanquam rationabile 
+          li<lb ed="#C" n="30" break="no"/>cet non precipiat quod occidens occidatur / &amp; 
+          <lb ed="#C" n="31"/>patiatur tantum damnum quantum ipse 
+          intu<lb ed="#C" n="32" break="no"/>lit. Sed vltra querit doctor. si in aliqua 
+          <lb ed="#C" n="33"/>communitate non sit statuta lex talionis. 
+          <lb ed="#C" n="34"/>Quid debet facere homicida? Dicit quod ad 
+          <lb ed="#C" n="35"/>multa tenetur / nam si ille occisus habeat 
+          fi<lb ed="#C" n="36" break="no"/>lios quos sua industria enutriebat vel 
+          paren<lb ed="#C" n="37" break="no"/>tes non solum occisor damnificauit occisum 
+          <lb ed="#C" n="38"/>sed illos quos enutriebat. ergo tenetur ad 
+          <lb ed="#C" n="39"/>restitutionem in ordine ad omnes 
+          damni<lb ed="#C" n="40" break="no"/>ficatos. patet: quia causam damni dedit illis 
+          <lb ed="#C" n="41"/>ergo tenetur illis ad satisfactionem. Sed in 
+          <lb ed="#C" n="42"/>ordine ad occisum valde conueniens est quod 
+          <lb ed="#C" n="43"/>in re pia &amp; honesta se exponat vt pote 
+          su<lb ed="#C" n="44" break="no"/>beat bellum contra infideles &amp; inimicos ecclesie 
+          <lb ed="#C" n="45"/>pro restitutione facienda illi: cuius vitam 
+          <lb ed="#C" n="46"/>abstulit / &amp; si non possit aut nolit quod volun 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>tarias passiones sufferat in corpore suo nec 
+          <lb ed="#C" n="48"/>potest esse onino inmunis a restitutione. Hinc 
+          <lb ed="#C" n="49"/>est quod male faciunt sacerdotes absoluentes 
+          <lb ed="#C" n="50"/>homicidam ab homicidio absque satisfatio 
+          <lb ed="#C" n="51"/>ne &amp; non absoluunt bouicidas absque 
+          satis<lb ed="#C" n="52" break="no"/>fatione. Ideo in ordine ad occisum tenetur 
+          <lb ed="#C" n="53"/>ad satisfactionem vel ad liberam mortem 
+          vel<lb ed="#C" n="54" break="no"/>ad exponendum se periculo mortis vel ad 
+          <lb ed="#C" n="55"/>sufferendas voluntarias passiones in 
+          cor<lb ed="#C" n="56" break="no"/>pore quas sufferet pro mortuo. Sed quis est 
+          <lb ed="#C" n="57"/>qui iniuste occidit. quia iuste occidentes non 
+          <lb ed="#C" n="58"/>tenentur ad restitutionem. Dico quod iuste 
+          oc<lb ed="#C" n="59" break="no"/>cidit qui secundum legem iustam. Ideo 
+          conc<lb ed="#C" n="60" break="no"/>cisus a gerente potestatem publicam non 
+          sen<lb ed="#C" n="61" break="no"/>per est iniuste occisus nisi occidatur 
+          contra<lb ed="#C" n="62" break="no"/>legem. Sed que est lex iusta: dicitur quod illa quam 
+          <lb ed="#C" n="63"/>deriuatur a lege diuina sicut condlusio a 
+          pri<lb ed="#C" n="64" break="no"/>cipiis / aut que est ei conformis aut que non 
+          <lb ed="#C" n="65"/>est ei dissona. &amp; loquimur de humana / quia 
+          <lb ed="#C" n="66"/>nulla lex diuina obligat ad occidendum / 
+          be<lb ed="#C" n="67" break="no"/>ne est lex vniuersalis naturalis quod afferantur 
+          <lb ed="#C" n="68"/>nociui &amp; de dictamine legis nature. sed quod 
+          <lb ed="#C" n="69"/>aufferantur per tale supplicium vel tale / 
+          il<lb ed="#C" n="70" break="no"/>lud est de iure &amp; lege positiua que 
+          deriua<lb ed="#C" n="71" break="no"/>tur a diuina tanquam conclusio a principiis. 
+          <lb ed="#C" n="72"/>Vltra dicit / lex diuina non occides est vnum 
+          <lb ed="#C" n="73"/>preceptum legis nature. ergo nulla lex de 
+          oc<lb ed="#C" n="74" break="no"/>cidendo hominem que est difformis isti 
+          le<lb ed="#C" n="75" break="no"/>gi non occides est iusta &amp; rationalis / quia 
+          <lb ed="#C" n="76"/>ista lex non occides non est lex ab homine 
+          <lb ed="#C" n="77"/>sed a deo posita. ergo nullus inferior 
+          ha<lb ed="#C" n="78" break="no"/>bet auctoritatem excipiendi casus 
+          particu<lb ed="#C" n="79" break="no"/>lares nisi deus illos exceperit / cum nullus in 
+          <lb ed="#C" n="80"/>ferior potest excipere a lege superioris / ergo 
+          <lb ed="#C" n="81"/>omns lex deoccidendo in casibus non 
+          excep<lb ed="#C" n="82" break="no"/>tis a deo est iniusta in quibuscumque casibus 
+          <lb ed="#C" n="83"/>nisi illi sint excepti a deo. Deus enim 
+          exce<lb ed="#C" n="84" break="no"/>pit multos casus ab illo precepto / nonoc 
+          <lb ed="#C" n="85"/>cides vt patet in Exodo. scilicet 
+          blasphe<lb ed="#C" n="86" break="no"/>mum / homicidam / adulterum / &amp; multos 
+          <lb ed="#C" n="87"/>alios. Vnde Deutero. xxii. dicitur / 
+          malefi<lb ed="#C" n="88" break="no"/>cis non patieris viuere / &amp; aliqui allegant 
+          <lb ed="#C" n="89"/>quod omnes peccatores sunt a iudice 
+          occiden<lb ed="#C" n="90" break="no"/>di per illam auctoritatem. Sed dico quod ibi 
+          <lb ed="#C" n="91"/>capitur maleficus pro sortilego. Immo 
+          ha<lb ed="#C" n="92" break="no"/>betur in hebreo sortilegam nem patiaris vi¬ 
+          <pb ed="#P" n="521"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>uere. Infertur ex dictis quod lex de incerficiendo 
+          <lb ed="#C" n="2"/>simplicem furem est iniusta. Patet / deus non 
+          exce<lb ed="#C" n="3" break="no"/>pit illum casum a lege non occides. immo 
+          osten<lb ed="#C" n="4" break="no"/>dit quod fur simplex debet puniri alia pena quam 
+          <lb ed="#C" n="5"/>morte &amp; prohibuit ne occideretu. ergo est 
+          iniu<lb ed="#C" n="6" break="no"/>stum illum occidere pro simplici furto. concedit 
+          <lb ed="#C" n="7"/>doc. quod in quacunque comnunitate esset instituta 
+          lex<lb ed="#C" n="8" break="no"/>de occidendo simplicem furem est iniusta 
+          <lb ed="#C" n="9"/>nam deus in lege moysi vel euangelica 
+          ex<lb ed="#C" n="10" break="no"/>plicite non excepit peccatum furti ab illo praecepto 
+          <lb ed="#C" n="11"/>non occides. quare videtur quod pro solo furto non 
+          <lb ed="#C" n="12"/>est aliquis occidendus nec videtur quod aliquam lex 
+          iu<lb ed="#C" n="13" break="no"/>sta possit statuerr hoiem occidi pro solofurto 
+          <lb ed="#C" n="14"/>secus est de illa lege quae vult furem occidi cum est 
+          <lb ed="#C" n="15"/>iuasor. quia praesumitur homicida vt sunt grassato 
+          <lb ed="#C" n="16"/>res viarum &amp; fures nocturni. Exodi. xxii. 
+          <lb ed="#C" n="17"/>vbi dicitur quod effringens fur demum siue 
+          suf<lb ed="#C" n="18" break="no"/>fodiens fuerit inuentus &amp; accepto vulnere 
+          <lb ed="#C" n="19"/>mortuus fuerit percussor non erit reus 
+          san<lb ed="#C" n="20" break="no"/>guinis. quod si orto sole hoc fecerit homicidi 
+          <lb ed="#C" n="21"/>um perpetrauit &amp; ipse morietur. vnde furno 
+          <lb ed="#C" n="22"/>cturus non est simplex fur: quia si ponatur 
+          ob<lb ed="#C" n="23" break="no"/>staculum praesumitur quod occideret. Sed fur diur 
+          <lb ed="#C" n="24"/>nus capiens rem non in loco sacro vocatur 
+          sim<lb ed="#C" n="25" break="no"/>plex fur vt sunt abscisoresbursarum. Dicit 
+          er<lb ed="#C" n="26" break="no"/>go doct. breuiter quod in quancumque communitate institui 
+          <lb ed="#C" n="27"/>tur lex de interficiendo simplicem furem quod talis 
+          <lb ed="#C" n="28"/>est iniusta / quia deus non excepit illum casum. 
+          Di<lb ed="#C" n="29" break="no"/>cit consequenter doc. quod in antiqua lege erat 
+          excep<lb ed="#C" n="30" break="no"/>tus casus de adulterio quod est grauius 
+          fur<lb ed="#C" n="31" break="no"/>to / &amp; tamen iam nullus interimitur pro 
+          a<lb ed="#C" n="32" break="no"/>dulterio / quia illa lex &amp; pena eius de 
+          inter<lb ed="#C" n="33" break="no"/>ficiendo adultero &amp; adultera videtur 
+          reuo<lb ed="#C" n="34" break="no"/>cata per Christum quando fuit ei oblata a 
+          <lb ed="#C" n="35"/>dultera loham. viii. nemo te condemnauit 
+          <lb ed="#C" n="36"/>mulier nec ego te condemnabo / vade iam 
+          <lb ed="#C" n="37"/>amplius noli peccare. si ergo licuisset iude 
+          <lb ed="#C" n="38"/>is aliquo modo pro furto occidere magis 
+          <lb ed="#C" n="39"/>videtur per legem euangelicam iste rigor 
+          re<lb ed="#C" n="40" break="no"/>uocatus contra furtum quam contra adulterium / cum 
+          <lb ed="#C" n="41"/>peccatum furti multo minus sit quam adulterium / 
+          <lb ed="#C" n="42"/>prouerbiorum. vi. non grandis est culpa cum 
+          <lb ed="#C" n="43"/>quis furatus fuerit. furatur enim vt esurientem 
+          <lb ed="#C" n="44"/>impleat animam deprehensus quoque reddet 
+          <lb ed="#C" n="45"/>septuplum / qui autem adulter est propter inopiam 
+          <lb ed="#C" n="46"/>cordis perdet animam suam. Cum ergo pena de¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>adultero sit reuocata / a fortiori de 
+          simpli<lb ed="#C" n="48" break="no"/>ci furto quod est minus peccatum in noua 
+          le<lb ed="#C" n="49" break="no"/>ge que est lex amoris &amp; dulcedinis videtur 
+          <lb ed="#C" n="50"/>reuocata. Totum argumentum doc. tenentis 
+          re<lb ed="#C" n="51" break="no"/>solutorie quod illa lex de interficiendo simplicemn 
+          <lb ed="#C" n="52"/>furem esset iniusta non videtur magne efficacie 
+          <lb ed="#C" n="53"/>cum sic deducit: nullus licite potest occidere nisi 
+          <lb ed="#C" n="54"/>in casibus exceptis per supiorem. tunc ex sua 
+          ma<lb ed="#C" n="55" break="no"/>xima sic arguam contra eum / in noua lege nullum 
+          <lb ed="#C" n="56"/>casum excepit nisi pro homicidio. ergo in 
+          <lb ed="#C" n="57"/>noua lege non licet aliquem nisi pro 
+          homici<lb ed="#C" n="58" break="no"/>dio interficere / quod est falsum vt experientia 
+          <lb ed="#C" n="59"/>quotidie videtur. &amp; ad argumentum. Deus non 
+          <lb ed="#C" n="60"/>excepit furtum ab illo praecepto non occides 
+          ne<lb ed="#C" n="61" break="no"/>que precipitur aliqua lege quod fur occidatur. 
+          Di<lb ed="#C" n="62" break="no"/>ceretur ad hoc quod licet non sit cautum aliqua 
+          le<lb ed="#C" n="63" break="no"/>ge quod fur simplexoccidatur: tamen est bene cautum per 
+          <lb ed="#C" n="64"/>leges municipales aut consuetudines quam sunt 
+          <lb ed="#C" n="65"/>legi diuine conformes. propterea argumentum 
+          do<lb ed="#C" n="66" break="no"/>ctoris non videtur efficax. potest ergo aliquis 
+          li<lb ed="#C" n="67" break="no"/>cite occidi auctoritate publica quamuis non sit 
+          <lb ed="#C" n="68"/>homicida / sicut beane dicit. s. Tho. quemadmo 
+          <lb ed="#C" n="69"/>dum quis licite potest a se auferre mebrum. &amp; qualibet 
+          <lb ed="#C" n="70"/>persona communitatis se habet ad totam communitatem sicut 
+          <lb ed="#C" n="71"/>menbrum particulare ad totum corpus: sed si ali 
+          <lb ed="#C" n="72"/>quod membrorum meorum sit in detrimentum 
+          to<lb ed="#C" n="73" break="no"/>tius corporis: possum licite abscindere illud. 
+          <lb ed="#C" n="74"/>ergo eodem moo princeps vel gerens vices 
+          comni<lb ed="#C" n="75" break="no"/>tatis potest vnumqudque mebrum nocens &amp; nociuum 
+          <lb ed="#C" n="76"/>auctoritate publica auferre. cum ergo fur 
+          sim<lb ed="#C" n="77" break="no"/>plex est nociuus reipu. &amp; perniciosus praecipue 
+          <lb ed="#C" n="78"/>si sit incorrigibilis cum res reipublice non sint 
+          <lb ed="#C" n="79"/>in tuto / potest tanquam menbrum putridum a comnitate 
+          <lb ed="#C" n="80"/>auferri cum expediat reipu. ne crimina maneant 
+          <lb ed="#C" n="81"/>impunita dicente Qui. lmmedicabile eteni 
+          <lb ed="#C" n="82"/>vulnus ense rescindendum est ne pars 
+          sincera<lb ed="#C" n="83" break="no"/>trahatu / ergo rationabile videtur malos &amp; 
+          incorri<lb ed="#C" n="84" break="no"/>gibiles rempu. parturbantes a comnitate auferre. 
+          <lb ed="#C" n="85"/>Difficultas est de illo qu non occidit auctori 
+          <lb ed="#C" n="86"/>tate publica: sed se deffendendo. de hoc dictum 
+          <lb ed="#C" n="87"/>est alias. ideo nihil ad preenes. De mutilatione 
+          rea<lb ed="#C" n="88" break="no"/>liter non est instituta lex talionis in nullis 
+          comni<lb ed="#C" n="89" break="no"/>tatib sed pena pecuniaria. &amp; ad quid 
+          teneaturta<lb ed="#C" n="90" break="no"/>lis videndum est a quo lucro per mutilationem 
+          il<lb ed="#C" n="91" break="no"/>lius menbri cessat ille quam mutilac / est quia quitalem in 
+          <lb ed="#C" n="92"/>tulittenetur ad illdrestituendum secundum iudicium vi¬ 
+          <pb ed="#P" n="522"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>ri prudentis quamuis non ad totum. Item ad 
+          expen<lb ed="#C" n="2" break="no"/>sas factas in curatione. extra de iniu. &amp; 
+          dan<lb ed="#C" n="3" break="no"/>no dato. ca. predicto. Item tenetur etiam 
+          recon<lb ed="#C" n="4" break="no"/>pensare displicentiam quam habebit ex tali 
+          le<lb ed="#C" n="5" break="no"/>sione. Ad tria ergo tenetur mutilans: scilicet 
+          <lb ed="#C" n="6"/>ad lucrum cessans ratione mutilationis. Secundo 
+          <lb ed="#C" n="7"/>ad expensas indefactas &amp; ad recompensam 
+          <lb ed="#C" n="8"/>consolationis &amp; placationem ipsius lesi / 
+          con<lb ed="#C" n="9" break="no"/>solendus est ipse afflictus cum talis mutilatio 
+          <lb ed="#C" n="10"/>sit ei in prpetuam desolationem plus praeterea est 
+          <lb ed="#C" n="11"/>ponderanda mutilatio pauperis quam diuitis 
+          si<lb ed="#C" n="12" break="no"/>magis egebat parte abscissa ad victum 
+          necessa<lb ed="#C" n="13" break="no"/>rium licet ex alia parte sit dignitas persone 
+          prae<lb ed="#C" n="14" break="no"/>ponderanda. E dictis patet quid sit dicendum 
+          <lb ed="#C" n="15"/>ad argumenta / &amp; sicpatet de. iii. questione. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

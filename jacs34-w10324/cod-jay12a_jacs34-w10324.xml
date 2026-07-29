@@ -1,0 +1,649 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="240"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w10324"><!-- sent-l3d9q1 -->
+        <head xml:id="jacs34-w10324-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w10324-Hd1e103" type="question-title">Utrum humanitas Christi sit 
+          adoranda adoratione latriae</head>
+        <p xml:id="jacs34-w10324-d1e106">
+          <lb ed="#C" n="32"/>¶ Distinctio nona.
+        </p>
+        <p xml:id="jacs34-w10324-d1e111">
+          <lb ed="#C" n="33"/>IN precedentibus 
+          distin<lb ed="#C" n="34" break="no"/>ctionibus visum est de 
+          vni<lb ed="#C" n="35" break="no"/>one nature humane ad 
+          <lb ed="#C" n="36"/>verbum &amp; de 
+          conditio<lb ed="#C" n="37" break="no"/>nibus illius / tam 
+          consti<lb ed="#C" n="38" break="no"/>tuentibus quam 
+          consequenti<lb ed="#C" n="39" break="no"/>bus / preterea de 
+          commu<lb ed="#C" n="40" break="no"/>nicatione ydiomatum &amp; de his que 
+          perso<lb ed="#C" n="41" break="no"/>nam ratione humane nature respiciunt: &amp; 
+          <lb ed="#C" n="42"/>de his que nature humane conueniunt 
+          rati<lb ed="#C" n="43" break="no"/>one assumentis persone. Iam consequenter 
+          <lb ed="#C" n="44"/>queritur vtrum humanitas Christi sit 
+          ado<lb ed="#C" n="45" break="no"/>randa adoratione latrie.
+        </p>
+        <p xml:id="jacs34-w10324-d1e142">
+          ¶ Pro solutione 
+          <lb ed="#C" n="46"/>noto quod adoratio capitur aliquando large: 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>&amp; sic nihil aliud est quam veneratio seu honor 
+          <lb ed="#C" n="48"/>alicui exhibitus &amp; diuiditur in tres species 
+          <lb ed="#C" n="49"/>scilicet in latriam que grece cheosebia dicitur 
+          <lb ed="#C" n="50"/>duliam: &amp; hyperduliam. Alio modo 
+          speci<lb ed="#C" n="51" break="no"/>aliter vt conuertitur cum illo termino latria. 
+        </p>
+        <p xml:id="jacs34-w10324-d1e161">
+          <lb ed="#C" n="52"/>¶ Vnde latria prima species est honor soi: 
+          <lb ed="#C" n="53"/>deo debitus. &amp; quia contingit deum 
+          hora<lb ed="#C" n="54" break="no"/>ri actu interiori similiter &amp; actu exteriori: 
+          <lb ed="#C" n="55"/>Ideo latria sumitur pro interiori &amp; exterio 
+          <lb ed="#C" n="56"/>ri actu. ideo duplex est latria interior &amp; 
+          ex<lb ed="#C" n="57" break="no"/>terior. Actus latrie interior est actus fidei 
+          <lb ed="#C" n="58"/>spei ac charitatis: secundum beatum 
+          Augu<lb ed="#C" n="59" break="no"/>stinum in eucheri id est actus intellectus vel 
+          af<lb ed="#C" n="60" break="no"/>fectus quo aliquis fertur in deum vt in 
+          sum<lb ed="#C" n="61" break="no"/>mum bonum omnium rerum principium 
+          <lb ed="#C" n="62"/>atque finem. &amp; omnis talis est actus fidei 
+          spei<lb ed="#C" n="63" break="no"/>&amp; charitatis: quia istis actibus honoratur 
+          de<lb ed="#C" n="64" break="no"/>us. Sed latria exterior est signum aliquod 
+          sen<lb ed="#C" n="65" break="no"/>sibile in protestationem latrie interioris vt 
+          <lb ed="#C" n="66"/>sunt oblatio sacrificium laudum: 
+          genuflexi<lb ed="#C" n="67" break="no"/>ones / iunctio manuum / tonsio pectorum / in 
+          <lb ed="#C" n="68"/>terram prostratio / luminarium accensio &amp;c. 
+          <lb ed="#C" n="69"/>Est enim tota difficultas est Inquirere quis 
+          ac<lb ed="#C" n="70" break="no"/>tus sit latrie. vnde sicut actus exteriores non 
+          <lb ed="#C" n="71"/>sunt boni vel mali nisi inquantum imperantur 
+          <lb ed="#C" n="72"/>ab interioribus: ita non sunt huius vel 
+          illi<lb ed="#C" n="73" break="no"/>us virtutis / nisi per interiores a quibus 
+          im<lb ed="#C" n="74" break="no"/>perantur. Ideo si genuflectio dicatur actus 
+          <lb ed="#C" n="75"/>latrie hoc habet ab actu interiori aliquo: est 
+          <lb ed="#C" n="76"/>ergo solum difficultas inquirere quis actus 
+          <lb ed="#C" n="77"/>interior dicatur latria.
+        </p>
+        <p xml:id="jacs34-w10324-d1e220">
+          ¶ Respondent aliquid 
+          <lb ed="#C" n="78"/>quod actus fidei spei &amp; caritatis sunt actus latrie 
+          <lb ed="#C" n="79"/>interioris / fidei qua creditur deus summune 
+          <lb ed="#C" n="80"/>bonum. spei qua speratur quod propter 
+          meri<lb ed="#C" n="81" break="no"/>ta dabit gloriam. &amp; charitatis qua diligitur 
+          <lb ed="#C" n="82"/>deus tamquam summum bonum. Sed videtur quod 
+          <lb ed="#C" n="83"/>hoc non possit stare: quia tales actus sunt 
+          vir<lb ed="#C" n="84" break="no"/>tutum theologicarum inter quas non 
+          po<lb ed="#C" n="85" break="no"/>nitur latria: sed est virtus moralis species 
+          iu<lb ed="#C" n="86" break="no"/>sticie pertinens ad religionem quia reddit 
+          <lb ed="#C" n="87"/>deo quod suum estt
+        </p>
+        <p xml:id="jacs34-w10324-d1e244">
+          ¶ Si sit ergo questio 
+          de<lb ed="#C" n="88" break="no"/>actu interiori capitur latria vt est virtus 
+          spe<lb ed="#C" n="89" break="no"/>cialis &amp; moralis sub iusticia contenta. Que 
+          <lb ed="#C" n="90"/>ritur ergo cum latria sit respectu dei &amp; 
+          nul<lb ed="#C" n="91" break="no"/>lus actus potest esse latria nisi sit latria dei: 
+          <lb ed="#C" n="92"/>quia latria exhibita creature vocatur idola 
+          <pb ed="#P" n="241"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>bria: &amp; omnis actus qui habet deum pro 
+          imme<lb ed="#C" n="2" break="no"/>diato obiecto videtur quod sit actus fidei spei vel 
+          <lb ed="#C" n="3"/>charitatis virtutum theologicarum. &amp; propter 
+          <lb ed="#C" n="4"/>hoc videbatur antiquis difficultas quomo 
+          <lb ed="#C" n="5"/>do latria sit virtus moralis. Quantum ad hoc 
+          <lb ed="#C" n="6"/>Dico primo quod nullus actus dicitur latria / 
+          <lb ed="#C" n="7"/>nisi latria dei. Immo omnis actus similis 
+          la<lb ed="#C" n="8" break="no"/>trie respectu creature dicendus esset 
+          idola<lb ed="#C" n="9" break="no"/>tria.
+        </p>
+        <p xml:id="jacs34-w10324-d1e281">
+          ¶ Sed questio est vtrum ille actus qui est 
+          <lb ed="#C" n="10"/>latria &amp; solum latria dei habeat precise deum 
+          <lb ed="#C" n="11"/>pro obiecto. Dico quod latria non est actus 
+          vir<lb ed="#C" n="12" break="no"/>tutistheologice: quia non habet deum pro 
+          ob<lb ed="#C" n="13" break="no"/>iecto immediato / sed habet quid creatum 
+          pro<lb ed="#C" n="14" break="no"/>immediato obiecto scilicet actum exteriorem 
+          <lb ed="#C" n="15"/>per quam profitemur &amp; manifestamus esse in 
+          <lb ed="#C" n="16"/>deo summam bonitatem. &amp; sic latria est 
+          vir<lb ed="#C" n="17" break="no"/>tus moralis. &amp; sicut dictum est omnis actus 
+          <lb ed="#C" n="18"/>exterior dominatur talis vel talis virtutis 
+          <lb ed="#C" n="19"/>ab interiori a quo imperatur. sed multi actus 
+          <lb ed="#C" n="20"/>exteriores pertinenr ad latriam.
+        </p>
+        <p xml:id="jacs34-w10324-d1e307">
+          ¶ Omnis 
+          <lb ed="#C" n="21"/>enim interior latria habet actum exteriorem quem 
+          <lb ed="#C" n="22"/>imperat pro immediato obiecto. Ratio est: 
+          <lb ed="#C" n="23"/>actus exteriores dicuntur latria: ergo 
+          impe<lb ed="#C" n="24" break="no"/>rantur ab interioribus latrie que sunt per 
+          se<lb ed="#C" n="25" break="no"/>&amp; immediate latria &amp; vnum imperans actum 
+          <lb ed="#C" n="26"/>exteriorem habet illum pro obiecto: vnde 
+          <lb ed="#C" n="27"/>imperare cursum per interiorem actum est 
+          <lb ed="#C" n="28"/>velle efficaciter currere. imperare homicidium 
+          <lb ed="#C" n="29"/>per interiorem est velle efficaciter occidere 
+          <lb ed="#C" n="30"/>Sequitur igitur manifeste quod actus 
+          interior<lb ed="#C" n="31" break="no"/>latrie habet actum exteriorem quem 
+          impe<lb ed="#C" n="32" break="no"/>rat pro obiecto. Pro cuius declaratione. 
+          pri<lb ed="#C" n="33" break="no"/>mo antequam habeam actum latrie habeo 
+          iudi<lb ed="#C" n="34" break="no"/>cium intellectus specificum verum quo 
+          iu<lb ed="#C" n="35" break="no"/>di co quod deus est omnium iustissimus summe 
+          <lb ed="#C" n="36"/>bonus.
+        </p>
+        <p xml:id="jacs34-w10324-d1e344">
+          ¶ Et habeo aliud iudicium 
+          practi<lb ed="#C" n="37" break="no"/>cum verum: puta recognoscendum est deum 
+          <lb ed="#C" n="38"/>esse maximum &amp; supremum dominum &amp; 
+          sum<lb ed="#C" n="39" break="no"/>me iustum protestandum &amp; honorandum 
+          <lb ed="#C" n="40"/>per aliquod signum exterius.
+        </p>
+        <p xml:id="jacs34-w10324-d1e356">
+          ¶ Tunc 
+          con<lb ed="#C" n="41" break="no"/>formiter ad illud iudicium practicum elicio 
+          <lb ed="#C" n="42"/>volitionem qua ego volo hoc exhibere deo 
+          <lb ed="#C" n="43"/>scilicet exteriorem reuerentiam in 
+          recogni<lb ed="#C" n="44" break="no"/>tionem supremi domini &amp; summe 
+          bonita<lb ed="#C" n="45" break="no"/>tis &amp; iusticie.
+        </p>
+        <p xml:id="jacs34-w10324-d1e369">
+          ¶ Et sic proprie capiendo 
+          la<lb ed="#C" n="46" break="no"/>triam iste actus vltimus est actus latrie. &amp;cer¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>tum est quod talis actus vltimus non habet 
+          so<lb ed="#C" n="48" break="no"/>lum deum pro obiecto: sed habet immedia 
+          <lb ed="#C" n="49"/>te pro obiecto illam exhibitionem 
+          exterio<lb ed="#C" n="50" break="no"/>rem seu protestationem exteriorem: &amp; sic 
+          la<lb ed="#C" n="51" break="no"/>tria est virtus moralis scilicet est actus 
+          inte<lb ed="#C" n="52" break="no"/>rior quo volo exhibere aliquo signo 
+          exte<lb ed="#C" n="53" break="no"/>riori aliquam reuerentiam exteriorem in 
+          re<lb ed="#C" n="54" break="no"/>cognitionem supremi domini vel 
+          summe<lb ed="#C" n="55" break="no"/>bonitatis aut summe iusticie: &amp; sic talis 
+          vir<lb ed="#C" n="56" break="no"/>tus est pure moralis: &amp; ille actus latrie / nec 
+          <lb ed="#C" n="57"/>est fidei / spei / nec charitatis. &amp; sic patet 
+          de<lb ed="#C" n="58" break="no"/>latria.
+        </p>
+        <p xml:id="jacs34-w10324-d1e402">
+          ¶ Sed hyperdulia est hon or 
+          exhibi<lb ed="#C" n="59" break="no"/>tus creature ratione excellentie eminentis / 
+          <lb ed="#C" n="60"/>&amp; singularissime: qualis est reuerentia 
+          exh<lb ed="#C" n="61" break="no"/>bita virgini gloriose / vt est mater dei. Sed 
+          <lb ed="#C" n="62"/>dulia est veneratio seu honor exhibitus 
+          crea<lb ed="#C" n="63" break="no"/>ture ratione alicuius excellentie: &amp; 
+          commu<lb ed="#C" n="64" break="no"/>nis perfectionis / que reperitur in illa 
+          creatu<lb ed="#C" n="65" break="no"/>ra / &amp; in aliis communiter.
+        </p>
+        <p xml:id="jacs34-w10324-d1e420">
+          ¶ Notandum est 
+          <lb ed="#C" n="66"/>preterea / quod nos exhibemus reuerentiam 
+          crea<lb ed="#C" n="67" break="no"/>turis rationalibus / &amp; irrationalibus: vt 
+          cru<lb ed="#C" n="68" break="no"/>ci: Christi imaginibus: sed diuersimode: quia 
+          <lb ed="#C" n="69"/>exhibemus rationalibus propter aliquid 
+          exi<lb ed="#C" n="70" break="no"/>stens in illis: vel saltem quod existimamus 
+          <lb ed="#C" n="71"/>inesse / vel debere inesse: vt est honor 
+          exhi<lb ed="#C" n="72" break="no"/>bitus malo prelato / propter perfectionem 
+          <lb ed="#C" n="73"/>que deberet ei inesse: sed creaturis irrationa 
+          <lb ed="#C" n="74"/>bilibus exhibemus reuerentiam / puta 
+          ima<lb ed="#C" n="75" break="no"/>ginibus sanctorum: non propter perfectionem 
+          <lb ed="#C" n="76"/>eis inherentem: sed propter singularem 
+          habi<lb ed="#C" n="77" break="no"/>tudinem / quam habent ad res representatas: 
+          <lb ed="#C" n="78"/>quia representant specialiter speciali 
+          represen<lb ed="#C" n="79" break="no"/>tatione illas creaturas: aut fuerunt partes earum 
+          <lb ed="#C" n="80"/>quibus exhibetur / vel inherebat id propter 
+          <lb ed="#C" n="81"/>quod exhibendus est honor: vel propter aliam 
+          <lb ed="#C" n="82"/>singularem habitudinem: puta propter 
+          vir<lb ed="#C" n="83" break="no"/>tutem / que est per se honorabilis: vnde 
+          cer<lb ed="#C" n="84" break="no"/>tum est quasdam creaturas non rationales 
+          ha<lb ed="#C" n="85" break="no"/>bere specialem habitudinem ad rationales 
+          <lb ed="#C" n="86"/>in representatione vel infuisse partes: &amp; 
+          ra<lb ed="#C" n="87" break="no"/>tione illius specialis habitudinis exhibetur 
+          <lb ed="#C" n="88"/>eis reuerentia que exhibetur creaturis in 
+          or<lb ed="#C" n="89" break="no"/>dine ad quas habent specialem reuerentiam: 
+          <lb ed="#C" n="90"/>si essent presentes. 
+        </p>
+        <p xml:id="jacs34-w10324-d1e477">
+          <lb ed="#C" n="91"/>¶ Ex hoc oritur difficultas / an Christi huma 
+          <lb ed="#C" n="92"/>nitas sit latria adoranda quia habet specia¬ 
+          <pb ed="#P" n="242"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>lem habitudinem ad verbum.
+        </p>
+        <p xml:id="jacs34-w10324-d1e490">
+          ¶ Circa hoc tres 
+          <lb ed="#C" n="2"/>sunt opiniones. Aliqui dicunt quod non 
+          sim<lb ed="#C" n="3" break="no"/>pliciter &amp; absolute: quia secundum omnem 
+          habi<lb ed="#C" n="4" break="no"/>tudinem / quam habere potest ad deum / &amp; 
+          diui<lb ed="#C" n="5" break="no"/>nitatem est pura creatura. Nam non conceditur 
+          <lb ed="#C" n="6"/>ista per communicationem ydiomatum humani 
+          <lb ed="#C" n="7"/>tas christi est deus: quia deus nunquam supponit 
+          pro<lb ed="#C" n="8" break="no"/>creatura: nam dicendo homo est deus: lyhomo 
+          <lb ed="#C" n="9"/>non supponit pro creatura sed pro deo: cum 
+          <lb ed="#C" n="10"/>ergo latria sit honos soli deo exhibitus: 
+          er<lb ed="#C" n="11" break="no"/>go non est honor creature: nam bene 
+          sequi<lb ed="#C" n="12" break="no"/>tur: est honor soli deo debitus: ergo 
+          nulli<lb ed="#C" n="13" break="no"/>alteri debetur: ergo non debetur 
+          humani<lb ed="#C" n="14" break="no"/>tati christi: ergohonor debitus humanitati 
+          <lb ed="#C" n="15"/>christi non est latria: &amp; si exhibeatur ei honor non 
+          <lb ed="#C" n="16"/>debitus: est actus vitiosus: &amp; illa est ratio 
+          pri<lb ed="#C" n="17" break="no"/>me opinionis:
+        </p>
+        <p xml:id="jacs34-w10324-d1e528">
+          ¶ Secunda opinio tenet quod 
+          hu<lb ed="#C" n="18" break="no"/>manitas vt a verbo assumpta adoratur 
+          la<lb ed="#C" n="19" break="no"/>tria: probat per Damascenum dicentem quod 
+          <lb ed="#C" n="20"/>adoratur latria non vt nuda caro: sed in vna 
+          <lb ed="#C" n="21"/>verbi hypostasi. dat similitudinem. Nam 
+          ti<lb ed="#C" n="22" break="no"/>meo tangere carbonem propter ignem. &amp;c. 
+          <lb ed="#C" n="23"/>Eodem modo adoratur humanitas adoratione 
+          <lb ed="#C" n="24"/>latrie: non propter ipsam carnem / seu 
+          humani<lb ed="#C" n="25" break="no"/>tatem / sed propter diuinitatem / cui est coniuncta: sed 
+          <lb ed="#C" n="26"/>videtur mihi difficultas solum modo ad 
+          no<lb ed="#C" n="27" break="no"/>men: nam actus exterior( vt dictumest / non est 
+          la<lb ed="#C" n="28" break="no"/>tria: nisi propter interiorem imparationem: ideo idem 
+          <lb ed="#C" n="29"/>actus exterior / vel similis in specie aliquando est 
+          <lb ed="#C" n="30"/>latria: aliquando dulia: aliquando hypodulia. Si sit 
+          er<lb ed="#C" n="31" break="no"/>go aliquis actus exterior qui dicatur latria 
+          respe<lb ed="#C" n="32" break="no"/>ctu humanitatis christi: erit latria per interiorem 
+          <lb ed="#C" n="33"/>actum: sed non possum licite habere interiorem: 
+          <lb ed="#C" n="34"/>quo vellem illum honorem exteriorem exhibere 
+          <lb ed="#C" n="35"/>humanitati christi in recompenesationem supsemi dnenii: 
+          <lb ed="#C" n="36"/>quia ista humanitas non habet supsemum dnenium: 
+          <lb ed="#C" n="37"/>neque supmam bonitatem / &amp; iusticiam. igitur. Sed 
+          <lb ed="#C" n="38"/>possum habere interiorem / quo recognosco 
+          <lb ed="#C" n="39"/>humanitatem christi esse vnitam verbo secundum 
+          hbintu<lb ed="#C" n="40" break="no"/>dinem / qua est vnita verbo haenti summum 
+          do<lb ed="#C" n="41" break="no"/>minium &amp; summam bonitatem / &amp; in recognito 
+          <lb ed="#C" n="42"/>nem illius summi dneni im: quod habet verbum / 
+          cui<lb ed="#C" n="43" break="no"/>vnitur humanitas exhibeo reuerentiam: &amp; 
+          <lb ed="#C" n="44"/>genufexionem: &amp; sic genufexio illa est actus 
+          <lb ed="#C" n="45"/>latrie: &amp; exhibetur humanitati: sed non fina 
+          <lb ed="#C" n="46"/>liter. Propterea aliquis actus latrie potest exhi¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>beri humanitati sed non finaliter: sed 
+          finali<lb ed="#C" n="48" break="no"/>ter exhibetur deo: propterea est magna 
+          appa<lb ed="#C" n="49" break="no"/>rentia: quod non potestesse actus latrie respectu 
+          hu<lb ed="#C" n="50" break="no"/>manitatis christi. Nam dicimus quod actus quo 
+          <lb ed="#C" n="51"/>amo sortem propter deum est vsus / &amp; fruitio/ 
+          <lb ed="#C" n="52"/>ille actus non est fruitio creature: sed est solum 
+          <lb ed="#C" n="53"/>fruitio dei. Ideo verissimicir dicendum quod talis 
+          <lb ed="#C" n="54"/>actus non potest dici latria humanitatis christi: 
+          <lb ed="#C" n="55"/>qmuis sit honor exhibitus humanitati: &amp; quia 
+          <lb ed="#C" n="56"/>non exhibetur vltimate humanitati / sed deo 
+          <lb ed="#C" n="57"/>apparet quod talis actus debet dici hyperdulia 
+          <lb ed="#C" n="58"/>humanitatis: &amp; latria respectu dei.
+        </p>
+        <p xml:id="jacs34-w10324-d1e622">
+          ¶ Notam 
+          <lb ed="#C" n="59"/>dum quod quamuis actus interior latrie terminetur 
+          <lb ed="#C" n="60"/>immediate ad actum exteriorem. tamen non dicitur 
+          <lb ed="#C" n="61"/>latria actus exterioris: sed terminatur semper 
+          <lb ed="#C" n="62"/>vltimate ad id / ad quod refertur / &amp; terminatr 
+          <lb ed="#C" n="63"/>actus exterior: sed non refero actum exteriores 
+          <lb ed="#C" n="64"/>ad humanitatem christi: sed ad diuinitatem: ideo 
+          <lb ed="#C" n="65"/>ille actus debet dici latria christi &amp; non 
+          humani<lb ed="#C" n="66" break="no"/>tatis. Patet igitur quid latria / quid dulia &amp; 
+          <lb ed="#C" n="67"/>quid hyperdulia. Et proprie capiendo 
+          termi<lb ed="#C" n="68" break="no"/>nos Latria est velle interius quo impearatur 
+          ho<lb ed="#C" n="69" break="no"/>nor exterius in prtestationem / &amp; 
+          recognitio<lb ed="#C" n="70" break="no"/>nem supemi dnenimi: bonitatis: sapientie: 
+          pruden<lb ed="#C" n="71" break="no"/>tie: &amp; iusticie supreme.
+        </p>
+        <p xml:id="jacs34-w10324-d1e653">
+          ¶ Aliquado tamen 
+          <lb ed="#C" n="72"/>capitur latria large ex auctoritate Augusti 
+          <lb ed="#C" n="73"/>ni / pro actibus fidei / spei / &amp; charitatis: qui 
+          <lb ed="#C" n="74"/>bus interius honoratur deus: sed non 
+          pro<lb ed="#C" n="75" break="no"/>prie pro actu exteriori imperato ab interio 
+          <lb ed="#C" n="76"/>ri exhibito in protestationem &amp;c.
+        </p>
+        <p xml:id="jacs34-w10324-d1e666">
+          ¶ Iam in 
+          <lb ed="#C" n="77"/>questione querebatur an caro Christi sit ado 
+          <lb ed="#C" n="78"/>randa latria: pro quo ponuntur conclusio 
+          <lb ed="#C" n="79"/>nes.
+        </p>
+        <p xml:id="jacs34-w10324-d1e675">
+          ¶ Prima. Homo Christus est adoran 
+          <lb ed="#C" n="80"/>dus precise adoratione latrie. Patet: homo 
+          <lb ed="#C" n="81"/>christus est precise deus: quia Christus homo 
+          <lb ed="#C" n="82"/>nihil aliud est quam secunda persona in diuinis: 
+          <lb ed="#C" n="83"/>ergo homo Christus est precise adorandus 
+          <lb ed="#C" n="84"/>adoratione latrie. Consequentia tenet: quia 
+          <lb ed="#C" n="85"/>quicquid est deus est precise adorandus 
+          a<lb ed="#C" n="86" break="no"/>doratione itrie.
+        </p>
+        <p xml:id="jacs34-w10324-d1e693">
+          ¶ Secundo. Homo 
+          chri<lb ed="#C" n="87" break="no"/>stus est summum bonum: quia deus / ergo 
+          <lb ed="#C" n="88"/>summus omnium dominus: ergo est ei 
+          ex<lb ed="#C" n="89" break="no"/>hibendum aliquid exterius in 
+          recognitio<lb ed="#C" n="90" break="no"/>nem summi dominii / summe bonitatis / 
+          <lb ed="#C" n="91"/>summe iusticie: &amp; prudentie &amp; cetera. &amp; 
+          <lb ed="#C" n="92"/>istud est adoratio latrie. igitur. &amp;c. 
+          <pb ed="#P" n="243"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>que gecumda conclusio. Natura humana in 
+          <lb ed="#C" n="2"/>Christo per se considerata est adoranda 
+          ma<lb ed="#C" n="3" break="no"/>iori adoratione quam dulia: scilicet adoratione 
+          <lb ed="#C" n="4"/>hyperdulie. Patet sic: natura humana in 
+          chri<lb ed="#C" n="5" break="no"/>sto est pura creatura: &amp; per se consyderata / 
+          <lb ed="#C" n="6"/>nihil importat nisi aliquid pure ereatum: &amp; 
+          <lb ed="#C" n="7"/>illi pure creature conuenit singularis virtus 
+          <lb ed="#C" n="8"/>&amp; eminens: ergo in recognitionem illius sin 
+          <lb ed="#C" n="9"/>gularis virtutis est illi creature summus 
+          exhi<lb ed="#C" n="10" break="no"/>bendus honor qui creature exhiberi potest 
+          <lb ed="#C" n="11"/>&amp; calis exhibitio vocatur hyperdulia. 
+          Di<lb ed="#C" n="12" break="no"/>ces angelus multo perfectior est quam 
+          humani<lb ed="#C" n="13" break="no"/>tas Christiin entitate sua / ergo magis 
+          con<lb ed="#C" n="14" break="no"/>uenit angelo yperdulia quam humanitati 
+          Chri<lb ed="#C" n="15" break="no"/>sti. Respondetur quod yperdulia non 
+          atribui<lb ed="#C" n="16" break="no"/>tur creature ratione perfectionis entitatiue 
+          <lb ed="#C" n="17"/>sed ratione alicuius perfectionis quasi 
+          acci<lb ed="#C" n="18" break="no"/>dentalis in illa natura. vnde angelo non 
+          debe<lb ed="#C" n="19" break="no"/>tur vperdulia ratione entitatis: quia dyabo 
+          <lb ed="#C" n="20"/>lo deberetur: sed ratione excellentie vt dictum 
+          <lb ed="#C" n="21"/>est.
+        </p>
+        <p xml:id="jacs34-w10324-d1e759">
+          ¶ Tertia conclusio responsiua ad totam 
+          <lb ed="#C" n="22"/>difficultatem. humanitas Christi vt 
+          coniun<lb ed="#C" n="23" break="no"/>cta diuinitati non est adoranda adoratione 
+          <lb ed="#C" n="24"/>latrie proprie dicta: patet sic. Humanitas 
+          <lb ed="#C" n="25"/>Christi vt etiam coniuncta diuintati est pura 
+          <lb ed="#C" n="26"/>creatura. &amp; illa communicatio humanitatis 
+          <lb ed="#C" n="27"/>cum diuinitate non facit illam esse deum: vel 
+          <lb ed="#C" n="28"/>creatorem. Nam illa est impossibilis: 
+          huma<lb ed="#C" n="29" break="no"/>nitas est deus: tunc arguitur sic. 
+          Humani<lb ed="#C" n="30" break="no"/>tas christi etiam considerata vt est iuncta 
+          diui<lb ed="#C" n="31" break="no"/>nitati est pura creatura: ergo non est summum 
+          <lb ed="#C" n="32"/>bonum: ergo non est omnium supremus dnes: 
+          <lb ed="#C" n="33"/>vltra non est omnium supremus dominus: 
+          <lb ed="#C" n="34"/>ergo non est ei exhibendum aliquid in 
+          reco<lb ed="#C" n="35" break="no"/>gnitionem supemi dominii: immo si exstimaretur 
+          <lb ed="#C" n="36"/>quod ei esset sic exhibendum: esset estimatio / &amp; 
+          re<lb ed="#C" n="37" break="no"/>putatio erronea: &amp; vltra non est ei 
+          exhiben<lb ed="#C" n="38" break="no"/>dum aliquid in recognitionem supremi 
+          do<lb ed="#C" n="39" break="no"/>minii in ea existentis: ergo non est adoranda 
+          la<lb ed="#C" n="40" break="no"/>tria. Consequentia tenet: quia adoratio latrie 
+          <lb ed="#C" n="41"/>nihil aliud est quam exhibitio honoris in 
+          reco<lb ed="#C" n="42" break="no"/>gnitionem summi dominii. Bonauentura 
+          po<lb ed="#C" n="43" break="no"/>nit oppositum. &amp; hec conclusio capitur ex Ale 
+          <lb ed="#C" n="44"/>xandro. Vnde sicut dictum est actus latrie 
+          ha<lb ed="#C" n="45" break="no"/>bet actum exteriorem pro immediato obiecto: 
+          <lb ed="#C" n="46"/>sed pro fine habet illud in quodrefertur actus 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>ille exterior: &amp; ille actus dicitur latria illius 
+          <lb ed="#C" n="48"/>in quem refertur actus exterior / vel dulia 
+          vel<lb ed="#C" n="49" break="no"/>hyperdulia secundum diuersas recognitio 
+          <lb ed="#C" n="50"/>nes: iam quando exhibetur actus exterior 
+          nono<lb ed="#C" n="51" break="no"/>ris humanitati christi / etiam consyderate vt 
+          con<lb ed="#C" n="52" break="no"/>iuncte diuinitati si talis actus exterior 
+          refera<lb ed="#C" n="53" break="no"/>tur in humanitatem protestando summum 
+          do<lb ed="#C" n="54" break="no"/>minium in eo existens diceretur latria 
+          huma<lb ed="#C" n="55" break="no"/>nitatis: sed ille actus non est bonus: immo 
+          ma<lb ed="#C" n="56" break="no"/>lus: quia certum est quod in ea humanitate non 
+          <lb ed="#C" n="57"/>est summum dominium. Sed si referatur actus 
+          <lb ed="#C" n="58"/>exterior in diuinitatem / cui est coniuncta 
+          hu<lb ed="#C" n="59" break="no"/>manitas: actus ille est latria diuinitatis: &amp; 
+          <lb ed="#C" n="60"/>non humanitatis: ergo non debet dici quod 
+          la<lb ed="#C" n="61" break="no"/>tria possit esse humanitatis qualitercumque 
+          con<lb ed="#C" n="62" break="no"/>syderatur humanitas. cum semper sit pura 
+          crea<lb ed="#C" n="63" break="no"/>tura. Difficultas est nam in christo duo sunt: 
+          pri<lb ed="#C" n="64" break="no"/>mo Christus est adorandus latria: quia deus 
+          <lb ed="#C" n="65"/>sicut dictum est in priua conclusione. Secundo est 
+          <lb ed="#C" n="66"/>humanitas / quam non adoratur secundum hanc 
+          conclusio<lb ed="#C" n="67" break="no"/>nem nisi hyperdulia: sed est difficultas de 
+          aggre<lb ed="#C" n="68" break="no"/>gato ex humanitate / &amp; secunda persona in diuins 
+          <lb ed="#C" n="69"/>&amp; propterea doc. forte dixerunt quod humanitas 
+          <lb ed="#C" n="70"/>vt iuncta diuinitati id est totum illud aggregatum 
+          <lb ed="#C" n="71"/>ex diuinitate &amp; humanitate est adoradum ado 
+          <lb ed="#C" n="72"/>ratione latrie.
+        </p>
+        <p xml:id="jacs34-w10324-d1e874">
+          ¶ Queritur ergo de illo toto 
+          ag<lb ed="#C" n="73" break="no"/>gregato sicet de humanitate / &amp; secunda perso¬¬ 
+          <lb ed="#C" n="74"/>na ipsam assumente vtrum totum illud aggrega 
+          <lb ed="#C" n="75"/>tum sit latria adorandum. Vnde notum est / quod 
+          <lb ed="#C" n="76"/>totum illud aggregatum non est deus: quia bene 
+          sequi<lb ed="#C" n="77" break="no"/>tur: illud totum aggregatum incepit esse: quia iam 
+          <lb ed="#C" n="78"/>est &amp; ante non fuit. &amp; illud totum aggregatum 
+          <lb ed="#C" n="79"/>est deus: ergo deus incepit esse: quod est 
+          impossi<lb ed="#C" n="80" break="no"/>bile: ergo illud totum aggregarum non est deus 
+          <lb ed="#C" n="81"/>Similiter illud totum aggregatum non est 
+          crea<lb ed="#C" n="82" break="no"/>tura. Queritur ergo an illud totum sit latria. c 
+          <lb ed="#C" n="83"/>adorandum. Scotus dicit: quod illud totum aggre ¬ 
+          <lb ed="#C" n="84"/>gatum est latria adorandum. &amp; est apparentia 
+          <lb ed="#C" n="85"/>Nam totum illud aggregatum est 
+          supprsemabo<lb ed="#C" n="86" break="no"/>nitas / suprema sapientia / supremum 
+          domi<lb ed="#C" n="87" break="no"/>nium: ergo potest exhiberi cultus 
+          exterior<lb ed="#C" n="88" break="no"/>illi toti aggregato in recognitionem supre 
+          <lb ed="#C" n="89"/>mi dominii / sapientie / bonitatis / &amp; iusticie 
+          <lb ed="#C" n="90"/>&amp;c. existentis in eo: sed sie est quod talis 
+          exhibi<lb ed="#C" n="91" break="no"/>tio est actus latrie: ergo illud totum 
+          aggre<lb ed="#C" n="92" break="no"/>gatum licite adoratur latria: &amp; hoc fateor cum 
+          <pb ed="#P" n="244"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>Scoto: quod totum illud aggregatum venit 
+          ado<lb ed="#C" n="2" break="no"/>randum latria si vnicus actus exhibeatur 
+          to<lb ed="#C" n="3" break="no"/>ti aggregato quod ille cultus exterior est latria 
+          <lb ed="#C" n="4"/>&amp; si doctores quidixerunt humanitatem 
+          vni<lb ed="#C" n="5" break="no"/>tam diuinitati esse adorandam latria 
+          intelle<lb ed="#C" n="6" break="no"/>xerint / quod illud aggregatum est adorandum 
+          la<lb ed="#C" n="7" break="no"/>tria: illud est verum: sed si intellexerint quod 
+          il<lb ed="#C" n="8" break="no"/>le actus latrie precise terminetur ad 
+          humani<lb ed="#C" n="9" break="no"/>tatem consyderatam tamen vt est iuncta 
+          diui<lb ed="#C" n="10" break="no"/>nitati: quod sit latria adoranda falsum est: ideo 
+          vi<lb ed="#C" n="11" break="no"/>detur mihi quod illud totum est latria adorandum. 
+        </p>
+        <p xml:id="jacs34-w10324-d1e948">
+          <lb ed="#C" n="12"/>¶ Alia est difficultas qua mouet Sco. Vtrum 
+          <lb ed="#C" n="13"/>toto aggregato sit fruendum: certum est quod non 
+          <lb ed="#C" n="14"/>est deus / &amp; solo deo est fruendum. Dico quod non 
+          <lb ed="#C" n="15"/>est fruendum illo aggregato: immo illud 
+          aggre<lb ed="#C" n="16" break="no"/>gatum licite non potest amari: nisi ille 
+          amor<lb ed="#C" n="17" break="no"/>qui terminatur ad illud aggregatum referatur 
+          <lb ed="#C" n="18"/>in deum solum: nam si terminetur amor ille 
+          col<lb ed="#C" n="19" break="no"/>lectiue ad totum aggregatum: illud amatur 
+          pro<lb ed="#C" n="20" break="no"/>pter aliud a deo: quia deus distinguitur ab 
+          <lb ed="#C" n="21"/>illo aggregato: &amp; sic vsus erit: tamen ista 
+          con<lb ed="#C" n="22" break="no"/>sequentia non valet / illo aggregato non est 
+          <lb ed="#C" n="23"/>frueudum: ergo non est adorandum latria: nega 
+          <lb ed="#C" n="24"/>tur consquenia. vnde actus latrie est vsus / &amp; non 
+          frui<lb ed="#C" n="25" break="no"/>tio: quia latria proprie habet actum 
+          exterio<lb ed="#C" n="26" break="no"/>rem pro obiecto / &amp; illo actu exteriore vten 
+          <lb ed="#C" n="27"/>dum est. ideo non sequitur / hoc adoratur 
+          la<lb ed="#C" n="28" break="no"/>tria. ergo hoc est fruendum.
+        </p>
+        <p xml:id="jacs34-w10324-d1e987">
+          ¶ Quarta 
+          con<lb ed="#C" n="29" break="no"/>clusio. Capiendo latriam large / posset 
+          conce<lb ed="#C" n="30" break="no"/>di quod humanitas iuncta diuinitati est 
+          adoran<lb ed="#C" n="31" break="no"/>da latria: &amp; hoc stat in termino. nam latria 
+          pro<lb ed="#C" n="32" break="no"/>prie est recognoscere signo exteriori summum 
+          <lb ed="#C" n="33"/>esse dominium in eo qui adoratur: sed large est 
+          <lb ed="#C" n="34"/>recognoscere humanitatem iunctam cum illo / 
+          <lb ed="#C" n="35"/>quod habet summum dominium / summam 
+          bo<lb ed="#C" n="36" break="no"/>nitatem / prudentiam / iusticiam &amp;c. &amp; illa 
+          la<lb ed="#C" n="37" break="no"/>tria sic exhibita: nihilaliud est quam hyperdulia 
+          <lb ed="#C" n="38"/>in summo gradu eius.
+        </p>
+        <p xml:id="jacs34-w10324-d1e1011">
+          ¶ Quinta conclusio 
+          <lb ed="#C" n="39"/>lmagines rerum adorandarum eadem specie 
+          <lb ed="#C" n="40"/>adorationis adorande sunt: qua res 
+          represen<lb ed="#C" n="41" break="no"/>tate. Vnde quando video aliquam imaginem: 
+          <lb ed="#C" n="42"/>possum formare duas apprehensiones: 
+          seu<lb ed="#C" n="43" break="no"/>duos conceptus / siue estimationes. &amp; 
+          con<lb ed="#C" n="44" break="no"/>sequenter habere duos affectus. Primus 
+          conce<lb ed="#C" n="45" break="no"/>ptus est. hec imago repquentat hoc / vel illud: 
+          <lb ed="#C" n="46"/>hec crux repisquentat christum crucifixum. Et consequenter¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>possum habere vnam affectionem / qua 
+          afficioi<lb ed="#C" n="48" break="no"/>cruci: in quo complaceo secundum quod reprssentat 
+          <lb ed="#C" n="49"/>christum.
+        </p>
+        <p xml:id="jacs34-w10324-d1e1040">
+          ¶ Secundus conceptus est / quo concipio 
+          <lb ed="#C" n="50"/>christum fuisse taliter crucifixum pro nobis: 
+          qua<lb ed="#C" n="51" break="no"/>liter presentatur per ipsam crucem: &amp; 
+          consequan<lb ed="#C" n="52" break="no"/>ter ex illa affectione in recognitionem 
+          exhi<lb ed="#C" n="53" break="no"/>beo aliquem cultum exteriorem.
+        </p>
+        <p xml:id="jacs34-w10324-d1e1052">
+          ¶ His 
+          suppo<lb ed="#C" n="54" break="no"/>sitis patet conclusio scilicet quelibet imago est 
+          <lb ed="#C" n="55"/>precise adoranda eo genere adorationis / 
+          <lb ed="#C" n="56"/>quo adoratur res reprsesentata per ipsam. 
+          Pa<lb ed="#C" n="57" break="no"/>tet sic. lmago non est adoranda propter 
+          ali<lb ed="#C" n="58" break="no"/>quam sanctitatem / &amp; virtutem / siue numen 
+          di<lb ed="#C" n="59" break="no"/>uinum existens in illa imagine: sed est 
+          preci<lb ed="#C" n="60" break="no"/>se adoranda propter virtutem vel diuinita 
+          <lb ed="#C" n="61"/>tem / vel numen existens in re representata 
+          <lb ed="#C" n="62"/>per lllam imaginem: ergo cultus exhibitus 
+          <lb ed="#C" n="63"/>imagini non exhibetur in recognitionem 
+          ali<lb ed="#C" n="64" break="no"/>cuius numinis existentis in imagine: sed in 
+          <lb ed="#C" n="65"/>re representata: immo aliter faciens esset idola 
+          <lb ed="#C" n="66"/>tra: adoratur ergo crux non propter ipsam 
+          <lb ed="#C" n="67"/>sed propter crucifixum in recordationem 
+          nu<lb ed="#C" n="68" break="no"/>minis existentis in crucifixo / immo adoratio 
+          <lb ed="#C" n="69"/>crucis non est adoratio christi crucifixi / immo non 
+          <lb ed="#C" n="70"/>adoro crucem proprie sed exhibeo ante 
+          cru<lb ed="#C" n="71" break="no"/>cem cultum crucifixi debitum inquantum 
+          re<lb ed="#C" n="72" break="no"/>presentat / &amp; reducit ad memoriam christum 
+          <lb ed="#C" n="73"/>deum crucifixum: &amp; talis actus est latria &amp; 
+          <lb ed="#C" n="74"/>fruitio inquantum terminatur ad christum deum 
+        </p>
+        <p xml:id="jacs34-w10324-d1e1100">
+          <lb ed="#C" n="75"/>¶ Sexta conclusio. Omnia coniuncta ado 
+          <lb ed="#C" n="76"/>randis / siue vt partes presentes / vel 
+          preteri<lb ed="#C" n="77" break="no"/>te / siue vt alias / specialem ordinem ad 
+          ipsa<lb ed="#C" n="78" break="no"/>hahentia propter se non adorabilia: adoram 
+          <lb ed="#C" n="79"/>da sunt eadem specie adorationis: quali ea / 
+          <lb ed="#C" n="80"/>quibus coniuncta sunt adorantur proprie / vt 
+          <lb ed="#C" n="81"/>non adoro caput sancti Ioannis / propter 
+          nu<lb ed="#C" n="82" break="no"/>men existens in illo / vel propter bonitatem: 
+          <lb ed="#C" n="83"/>aut sapientiam: sed propester bonitatem / &amp; virtutem 
+          <lb ed="#C" n="84"/>quam existimo inesse anime: &amp; fuisse toti 
+          con<lb ed="#C" n="85" break="no"/>posito / cuius erat pars in terris quantum ad materiam: 
+          <lb ed="#C" n="86"/>ergo est prtestatio bonitatis quam existimatur in 
+          <lb ed="#C" n="87"/>esse anime / est ergo idem cultus. Dicitur propter se non 
+          <lb ed="#C" n="88"/>adorabilia propter animas sanctorum quibus debetur 
+          <lb ed="#C" n="89"/>adoratio proprie dicta / sicut sanctis / nam propter 
+          <lb ed="#C" n="90"/>animas sanctas totum compositum est sanctum. 
+        </p>
+        <p xml:id="jacs34-w10324-d1e1137">
+          <lb ed="#C" n="91"/>¶ Septima conclusio. Actus exterior idem 
+          <lb ed="#C" n="92"/>secundum diuersos actus interiores est du¬ 
+          <pb ed="#P" n="245"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>lia / yperdulia / &amp; latria: quia eadem 
+          genu<lb ed="#C" n="2" break="no"/>flectio que exibetur sancto in recognitionem 
+          <lb ed="#C" n="3"/>virtutis eius est dulia: &amp; que exhibetur 
+          vir<lb ed="#C" n="4" break="no"/>gini / quia est mater Christi est yperdulia. &amp; 
+          <lb ed="#C" n="5"/>que exhibetur deo: inquantum est 
+          summum<lb ed="#C" n="6" break="no"/>bonum: supremus dominus &amp;c. est latria: 
+          <lb ed="#C" n="7"/>nam idem actus in specie sortitur tres diuer 
+          <lb ed="#C" n="8"/>sas adorationes penes diuersos actus 
+          inte<lb ed="#C" n="9" break="no"/>riores / a quibus imperatur.
+        </p>
+        <p xml:id="jacs34-w10324-d1e1168">
+          ¶ Sed 
+          dubita<lb ed="#C" n="10" break="no"/>tur ad quam virtutem spectat latria. Dico 
+          <lb ed="#C" n="11"/>primo quod habeo iudicium speculatiuum 
+          de<lb ed="#C" n="12" break="no"/>deo: quod est summe bonus: &amp; summus 
+          do<lb ed="#C" n="13" break="no"/>minus. Secundo habeo iudicium practicum: 
+          <lb ed="#C" n="14"/>quod in recognitionem summe bonitatis / &amp; 
+          do<lb ed="#C" n="15" break="no"/>minii est ei honor exhibendus. 
+          Consequen<lb ed="#C" n="16" break="no"/>ter habeo velle: quo impero honorem in 
+          <lb ed="#C" n="17"/>recognitionem summi dominii. Et 
+          quar<lb ed="#C" n="18" break="no"/>to ad illud velle sequitur actus imperatus: 
+          <lb ed="#C" n="19"/>scilicet honor.
+        </p>
+        <p xml:id="jacs34-w10324-d1e1192">
+          ¶ Postea habeo aliquos 
+          a<lb ed="#C" n="20" break="no"/>ctus circa deum: puta credendi / sperandi / 
+          <lb ed="#C" n="21"/>amandi. Primi duo actus sunt actus prudem 
+          <lb ed="#C" n="22"/>tie. Tertius scilicet volo ei illum honorem 
+          <lb ed="#C" n="23"/>exhibere in recognitionem &amp;c. est proprie 
+          <lb ed="#C" n="24"/>latria: &amp; actus imperatus est latria 
+          denomi<lb ed="#C" n="25" break="no"/>natione extrinseca.
+        </p>
+        <p xml:id="jacs34-w10324-d1e1208">
+          ¶ Sequitur ergo quod latria 
+          <lb ed="#C" n="26"/>est virtus moralis: quia habet obiectum 
+          crea<lb ed="#C" n="27" break="no"/>tum pro immediato obiecto scilicet actum 
+          <lb ed="#C" n="28"/>&amp;c. Alii autem actus scilicet fidei / spei / &amp; 
+          <lb ed="#C" n="29"/>charitatis: non sunt actus latrie: quia actus 
+          <lb ed="#C" n="30"/>latrie proprie est illud velle quo imperatur 
+          <lb ed="#C" n="31"/>honor in recognitionem supremi 
+          dominii<lb ed="#C" n="32" break="no"/>&amp;c. ideo si bene consideretur: non est 
+          diffi<lb ed="#C" n="33" break="no"/>cultas / ad quam virtutem reducatur actus 
+          <lb ed="#C" n="34"/>latrie: quiq certum est / quod ad moralem / 
+          <lb ed="#C" n="35"/>puta ad iusticiam.
+        </p>
+        <p xml:id="jacs34-w10324-d1e1233">
+          ¶ Patet igitur quid latria / 
+          <lb ed="#C" n="36"/>yperdulia / &amp; dulia / &amp; quomodo duplex est 
+          <lb ed="#C" n="37"/>latria scilicet interior &amp; exterior. Solet hic 
+          <lb ed="#C" n="38"/>moueri difficultas de adoratione demonis 
+          <lb ed="#C" n="39"/>apparentis in figura Christi / an illa 
+          adora<lb ed="#C" n="40" break="no"/>tio illi exhibita sit latria / &amp; an peccet qui 
+          il<lb ed="#C" n="41" break="no"/>lum vt summum deum adorat. videtur quod 
+          <lb ed="#C" n="42"/>non. &amp; quod ignorantia inuincibilis eum 
+          ex<lb ed="#C" n="43" break="no"/>cuset: &amp; quod meretur / sicut dans elemosinam 
+          <lb ed="#C" n="44"/>diuiti quem probabiliter existimat 
+          paupe<lb ed="#C" n="45" break="no"/>rem meretur. igitur a simili videtur quod adorans 
+          <lb ed="#C" n="46"/>qyabolum quem putat esse verum deum me¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>reatur. Hec difficultas alibi terminabitur. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

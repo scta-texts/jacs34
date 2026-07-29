@@ -1,0 +1,399 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="609"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w90899"><!-- sent-l4d29q1 -->
+        <head xml:id="jacs34-w90899-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w90899-Hd1e103" type="question-title">
+          Vtrum consensus coactus 
+          sit causa sufficiens ad 
+          matrimonium
+        </head>
+        <p xml:id="jacs34-w90899-d1e106">
+          Distinctio. xxix. 
+        </p>
+        <p xml:id="jacs34-w90899-d1e108">
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>CIRCA distinctionem 
+          vi<lb ed="#C" n="48" break="no"/>gesimam nonam queritur 
+          <lb ed="#C" n="49"/>Vtrum consensus coactus 
+          <lb ed="#C" n="50"/>sit causa sufficiens ad 
+          ma<lb ed="#C" n="51" break="no"/>trimonium. 
+        </p>
+        <p xml:id="jacs34-w90899-d1e124">
+          Arguitur quod sic / 
+          i<lb ed="#C" n="52" break="no"/>quia consensus etiam per 
+          <lb ed="#C" n="53"/>metum inductus sufficit ad suscipiendum 
+          ba<lb ed="#C" n="54" break="no"/>ptismum. &amp; ille qui inducitur per metum 
+          re<lb ed="#C" n="55" break="no"/>aliter suscipit. vt. xl. distinctione in 
+          capitu<lb ed="#C" n="56" break="no"/>lo de iudeis: &amp; talis cogitur ad obseruandum 
+          ri<lb ed="#C" n="57" break="no"/>tus Christianorum / ergo eodem modo 
+          con<lb ed="#C" n="58" break="no"/>sensus per metum inductus sufficit ad 
+          cau<lb ed="#C" n="59" break="no"/>sandum matrimonium.
+        </p>
+        <p xml:id="jacs34-w90899-d1e145">
+          ¶ In oppositum est 
+          ma<lb ed="#C" n="60" break="no"/>gister &amp; multa capitula in ca. veniens despoeo. 
+          <lb ed="#C" n="61"/>&amp; matri. vbi dicitur quod talis consensus per metum 
+          <lb ed="#C" n="62"/>inductus cadentem in constantem virum non 
+          <lb ed="#C" n="63"/>sufficit ad matrimonium. Vnde 
+          supponen<lb ed="#C" n="64" break="no"/>dum est imprimis / quod licet voluntas possit 
+          <lb ed="#C" n="65"/>cogi simpliciter ad actum exteriorem puta ad 
+          <lb ed="#C" n="66"/>motum ipsa renitente. &amp; talis motus extrinse 
+          <lb ed="#C" n="67"/>cus erit simpliciter &amp; absolute violentus &amp; 
+          <lb ed="#C" n="68"/>coactus non potest tamen simpliciter cogi ad 
+          <lb ed="#C" n="69"/>interiorem puta velle aut nolle. Vnde 
+          ali<lb ed="#C" n="70" break="no"/>quis dicitur simpliciter cogi quam do non 
+          con<lb ed="#C" n="71" break="no"/>fert vim sed suscipit ab extrinseco ipso 
+          reni<lb ed="#C" n="72" break="no"/>tente / sed voluntas non potest habere actum 
+          <lb ed="#C" n="73"/>interiorem quin conferat vimid est partialiter 
+          con<lb ed="#C" n="74" break="no"/>currat / ergo non potest cogi. Vnde 
+          regu<lb ed="#C" n="75" break="no"/>lariter requiritur concursus intellectus ad 
+          intel<lb ed="#C" n="76" break="no"/>lectiones &amp; voluntatis ad volitiones. 
+          vo<lb ed="#C" n="77" break="no"/>luntas ergo non potest cogi ad actum 
+          inte<lb ed="#C" n="78" break="no"/>riorem / nam dicitur illud cogi quod habet 
+          <lb ed="#C" n="79"/>natur alem inclinationem ad oppositum &amp; 
+          <lb ed="#C" n="80"/>ab extrinseco. Vtrum autem voluntas 
+          pos<lb ed="#C" n="81" break="no"/>sit necessitari alias dicetur / tamen non sequitur 
+          <lb ed="#C" n="82"/>potest voluutas necessitari / ergo &amp; cogi. 
+          Pre<lb ed="#C" n="83" break="no"/>terea voluntas dicitur cogi ad interiorem actum 
+          <lb ed="#C" n="84"/>secundum quid / &amp; voluntatem cogi ad in 
+          <lb ed="#C" n="85"/>teriorem secundum quid nichil aliud est quam 
+          <lb ed="#C" n="86"/>voluntatem acceptare aliquid quod de 
+          se<lb ed="#C" n="87" break="no"/>fugeret &amp; refugeret metu maioris mali vel 
+          <lb ed="#C" n="88"/>metu alterius quod magis refugit. EFxemplum 
+          <lb ed="#C" n="89"/>ponit Aristo. in principio. tertii ethycorum. 
+          <lb ed="#C" n="90"/>de illo qui picit merces in mare metu 
+          mor<lb ed="#C" n="91" break="no"/>tis propter tempestatem / talis proiciens 
+          se<lb ed="#C" n="92" break="no"/>cluso metu mortis refugeret proicere sed ac 
+          <pb ed="#P" n="610"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>ceptat illam proiectionem &amp; vult proicere 
+          <lb ed="#C" n="2"/>propter metum alicuius. idest mortis quod 
+          <lb ed="#C" n="3"/>magis refugit quam perditionem mertium / &amp; 
+          <lb ed="#C" n="4"/>sic voluntas ad actum interiorem potest 
+          co<lb ed="#C" n="5" break="no"/>gi isto secundo modo. Queritur ergo si 
+          vo<lb ed="#C" n="6" break="no"/>luntas alicuius consent iat in aliquem 
+          con<lb ed="#C" n="7" break="no"/>sensu coacto secundo modo id est causato 
+          ex<lb ed="#C" n="8" break="no"/>metu. an talis consensus per verba de 
+          presen<lb ed="#C" n="9" break="no"/>ti vel signum exterius equiualens 
+          explici<lb ed="#C" n="10" break="no"/>tus sufficiat ad matrimonium. Pro solutio 
+          <lb ed="#C" n="11"/>ne pro nunc supponuntur due distinctiones 
+          <lb ed="#C" n="12"/>Prima / duplex est metus / quidam est cadens in 
+          <lb ed="#C" n="13"/>constantem virum / quidam vero leuis non 
+          ca<lb ed="#C" n="14" break="no"/>dens in constantem virum.
+        </p>
+        <p xml:id="jacs34-w90899-d1e254">
+          ¶ Iterum ad 
+          me<lb ed="#C" n="15" break="no"/>tum cadentem in constantem virum duo 
+          re<lb ed="#C" n="16" break="no"/>quiruntur. Primum est / certitudo moralis 
+          <lb ed="#C" n="17"/>&amp; probabilitas euentus futuri mali quod 
+          <lb ed="#C" n="18"/>timetur: propter cuius timorem consentio 
+          <lb ed="#C" n="19"/>in hoc in quod secluso metu non consentirem 
+          <lb ed="#C" n="20"/>&amp; sic requiritur certitudo moralis multum 
+          ef<lb ed="#C" n="21" break="no"/>ficax de euentu futuri mali quod timetur. Se 
+          <lb ed="#C" n="22"/>cundo requiritur / quod illud malum sit graue 
+          <lb ed="#C" n="23"/>&amp; enorme vt mors / mutilatio membri / per 
+          <lb ed="#C" n="24"/>petuum exilium / deperditio omnium 
+          bono<lb ed="#C" n="25" break="no"/>rum temporalium. que ista omnia sunt 
+          gra<lb ed="#C" n="26" break="no"/>uissima mala. Per oppositum capitur 
+          me<lb ed="#C" n="27" break="no"/>tus leuis. non cadens in constantem virum. 
+        </p>
+        <p xml:id="jacs34-w90899-d1e285">
+          <lb ed="#C" n="28"/>¶ SEC VNDADistinctio / duplex est 
+          me<lb ed="#C" n="29" break="no"/>tus cadens in constantem virum. quidam in 
+          <lb ed="#C" n="30"/>quem incidit quis ex culpa: alius in quem non 
+          <lb ed="#C" n="31"/>incidit quis ex culpa sua sed alterius qu mina 
+          <lb ed="#C" n="32"/>tur se infficturum aliquod malum. Vel sic / 
+          du<lb ed="#C" n="33" break="no"/>pliciter metus incutitur. vno modo potest 
+          <lb ed="#C" n="34"/>alicui iuste incuti metus ab incutiente iuste 
+          <lb ed="#C" n="35"/>puta pro culpa illius cui incutitur. aliomo 
+          <lb ed="#C" n="36"/>do alicui incutitur iniuste &amp; ibi iacet tota 
+          <lb ed="#C" n="37"/>solutio questionis. Exemplum / sit sortes 
+          <lb ed="#C" n="38"/>ex vna parte qui contraxit per verba de 
+          fu<lb ed="#C" n="39" break="no"/>turo cum Berta / iam obligatur capere 
+          Ber<lb ed="#C" n="40" break="no"/>tam in vxorem sub pena peccati. propteream 
+          <lb ed="#C" n="41"/>si renuat capere illam cum peccet &amp; ad illud 
+          <lb ed="#C" n="42"/>obligetur potest iuste a iudice ecclesiastico 
+          <lb ed="#C" n="43"/>minari pena quam debet metuere metu cadem 
+          <lb ed="#C" n="44"/>te in constantem virum scilicet 
+          excommu<lb ed="#C" n="45" break="no"/>nicatione vt adimpleat quod promisit / talis 
+          <lb ed="#C" n="46"/>metus incutitur iuste propter culpam illius 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>cui incutienda est talis pena. Ex altera parte sit 
+          <lb ed="#C" n="48"/>plato qui nullo modo promisit per verba 
+          <lb ed="#C" n="49"/>de futuro aliquis minatur ei mortem / aut 
+          <lb ed="#C" n="50"/>exilium / aut aliquodgraue malum nisi 
+          consentin<lb ed="#C" n="51" break="no"/>at / iniuste incutitur platoni talis metus quia 
+          <lb ed="#C" n="52"/>non habet causam propter quam debeat 
+          in<lb ed="#C" n="53" break="no"/>euti. his suppositis cum queritur / vtrum 
+          con<lb ed="#C" n="54" break="no"/>sensus ex metu sufficiat ad matrimonium 
+          <lb ed="#C" n="55"/>causandum.
+        </p>
+        <p xml:id="jacs34-w90899-d1e350">
+          ¶ Conueniunt omnes quod 
+          me<lb ed="#C" n="56" break="no"/>tus ex consensu leui non cadente in constan 
+          <lb ed="#C" n="57"/>tem virum sufficit ad causandum 
+          matrimoni<lb ed="#C" n="58" break="no"/>um. Item consensus ex metu iusto qui scilicet 
+          <lb ed="#C" n="59"/>iuste incutitur &amp; propter culpam sufficit ad 
+          <lb ed="#C" n="60"/>matrimonium quamuis cadat in constantem virum 
+          <lb ed="#C" n="61"/>vt est metus ex comunicationis quo cadit in constanm 
+          <lb ed="#C" n="62"/>tem virum. in ca. ex litteris de spoeo. &amp; matri. 
+          <lb ed="#C" n="63"/>Sed difficultas est de consensu ex torto 
+          per<lb ed="#C" n="64" break="no"/>metum iniustum qui alteri iniuste infligitur 
+          <lb ed="#C" n="65"/>&amp; qui cadit in constantem virum / an talis 
+          per<lb ed="#C" n="66" break="no"/>verba expressus sufficiat ad matrimonium 
+        </p>
+        <p xml:id="jacs34-w90899-d1e376">
+          <lb ed="#C" n="67"/>¶ Dixerunt aliqui / vt De fontibus in. xiii. 
+          <lb ed="#C" n="68"/>quolibeto quod talis sic consentiens vere 
+          con<lb ed="#C" n="69" break="no"/>trahit matrimonium quantum ad forum 
+          dei<lb ed="#C" n="70" break="no"/>secus est quantum ad forum ecclesie. Videtur 
+          <lb ed="#C" n="71"/>ergo dicere quod si talis realiter consentiat 
+          ex<lb ed="#C" n="72" break="no"/>illo metu &amp; explicet consensum per verba 
+          <lb ed="#C" n="73"/>quod est verum matrimonium quantum ad 
+          <lb ed="#C" n="74"/>deum. Ratio est / quia talis potest omnem 
+          pe<lb ed="#C" n="75" break="no"/>nam euadere proferendo verba &amp; non 
+          con<lb ed="#C" n="76" break="no"/>sentiendo. ergo si consentiat mere libere 
+          con<lb ed="#C" n="77" break="no"/>sentit &amp; explicat consensum suum per 
+          ver<lb ed="#C" n="78" break="no"/>ba. lgitur. in capi. inter cetera. xxii. qu. iiii. 
+          <lb ed="#C" n="79"/>Doctor quantum ad duo dicta / impugnat 
+          de<lb ed="#C" n="80" break="no"/>Eontihus. quantum ad primum. Arguitur sic 
+          <lb ed="#C" n="81"/>nullus potest cogi per metum ad aliquid quod 
+          <lb ed="#C" n="82"/>non potest esse sine altero absque peccato quin 
+          <lb ed="#C" n="83"/>cogatur ad alterum / sed non potest aliquis 
+          assen<lb ed="#C" n="84" break="no"/>tire istis verbis (capio te in meam )/sine 
+          consen<lb ed="#C" n="85" break="no"/>su: quia alias mentiretur / quia si vult 
+          habe<lb ed="#C" n="86" break="no"/>re illam &amp; profert talia verba mentitur / &amp; 
+          men<lb ed="#C" n="87" break="no"/>datium est peccatum / sed non potest esse 
+          me<lb ed="#C" n="88" break="no"/>tus cadens in constantem virum ad peccandum / 
+          <lb ed="#C" n="89"/>quia est supremum malum quod potest in 
+          <lb ed="#C" n="90"/>figi. Igitur male dicit de Fontibus quod potest 
+          <lb ed="#C" n="91"/>induci per metum ad verba &amp; non ad 
+          consen<lb ed="#C" n="92" break="no"/>sum. &amp;uantum ad secundum quod dicit 
+          <pb ed="#P" n="611"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>quod non est matrimonium quantum ad ecclesiam 
+          <lb ed="#C" n="2"/>Ecclesia semper presumit de aliquo quod est 
+          <lb ed="#C" n="3"/>melius nisi sit maxima coniectura in 
+          oppo<lb ed="#C" n="4" break="no"/>situm / ergo ecclesia non debet presumere 
+          <lb ed="#C" n="5"/>quod talis illa verba proferat sine consensu/ 
+          <lb ed="#C" n="6"/>ergo ecclesia nisi habeat vehementem 
+          comnie<lb ed="#C" n="7" break="no"/>cturam de alio quod velit peccare non deber 
+          pre<lb ed="#C" n="8" break="no"/>sumere quod proferat sine consensu / ergo 
+          ma<lb ed="#C" n="9" break="no"/>le dicit de Fontibus quod non est 
+          matrimoni<lb ed="#C" n="10" break="no"/>um quantum ad forum ecclesie. Communis 
+          opi<lb ed="#C" n="11" break="no"/>nio &amp; regulariter omnium theologorum est quod 
+          <lb ed="#C" n="12"/>consensus explicatus per verba de 
+          presenti<lb ed="#C" n="13" break="no"/>&amp; ex tortus per metum cadentem in constam 
+          <lb ed="#C" n="14"/>tem virum de facto nullo modo est sufficiens 
+          <lb ed="#C" n="15"/>ad matrimonium in ca. veniens. &amp; in ca. 
+          de<lb ed="#C" n="16" break="no"/>sponsalibus &amp; glo. in capi. albas de his quam 
+          <lb ed="#C" n="17"/>vrmetu causa fiunt. Sed difficultas est 
+          pro<lb ed="#C" n="18" break="no"/>pter quam causam talis consensus non est 
+          suf<lb ed="#C" n="19" break="no"/>ficiens vel hoc est solum quia ecclesia 
+          illegi<lb ed="#C" n="20" break="no"/>timat vel hoc est quia talis consensus non 
+          <lb ed="#C" n="21"/>est sufficiens ex natura sua ad contrahendum 
+          <lb ed="#C" n="22"/>&amp; non ex illegitimatione ecclesie. Aliqui 
+          di<lb ed="#C" n="23" break="no"/>cunt quod talis consensus non est sufficiens quia 
+          ec<lb ed="#C" n="24" break="no"/>clesia illegitimat tales personas habentes 
+          <lb ed="#C" n="25"/>talem consensum per metum ita quod sicut 
+          po<lb ed="#C" n="26" break="no"/>test illegitimare ecclesia aliquas personas 
+          pro<lb ed="#C" n="27" break="no"/>semper ita pro aliquo tempore. Sed iste 
+          mo<lb ed="#C" n="28" break="no"/>dus non videtur apparens patet non 
+          repe<lb ed="#C" n="29" break="no"/>ritur vbi talis contractus sit illegitimatus ab 
+          <lb ed="#C" n="30"/>ecclesia. Alii dicunt quod talis consensus ex 
+          na<lb ed="#C" n="31" break="no"/>tura rei non est sufficiens. &amp; ideo resolutio 
+          <lb ed="#C" n="32"/>theologorum est quod nullus consensus per 
+          <lb ed="#C" n="33"/>metum cadentem in constantem virum ex 
+          tor<lb ed="#C" n="34" break="no"/>tus &amp; iniustus est sufficiens ad transsationem 
+          <lb ed="#C" n="35"/>dominii &amp; hoc ex natura rei. vt sortes 
+          con<lb ed="#C" n="36" break="no"/>sentiens iin dationem sue pecunie 
+          platoni<lb ed="#C" n="37" break="no"/>per metum cadentem in constantem virum 
+          ta<lb ed="#C" n="38" break="no"/>lis non est sufficiens vt transferatur 
+          domi<lb ed="#C" n="39" break="no"/>nium. ergo a fortiori vbi est translatio 
+          cor<lb ed="#C" n="40" break="no"/>poris que habet indissolubilitatem annexam 
+          <lb ed="#C" n="41"/>talis consensus est insufficiens.
+        </p>
+        <p xml:id="jacs34-w90899-d1e528">
+          ¶ Dicunt 
+          <lb ed="#C" n="42"/>iuriste quod consensus est sufficiens ad 
+          tranfe<lb ed="#C" n="43" break="no"/>rendum dominium in rebus in quibus 
+          con<lb ed="#C" n="44" break="no"/>petit actio quod metus causa sed in aliis 
+          re<lb ed="#C" n="45" break="no"/>bus in quibus non competit actio quod 
+          me<lb ed="#C" n="46" break="no"/>tus causa ad transferendum dominium non est 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>sufficiens vt plato extorsit rem meam a me 
+          sin<lb ed="#C" n="48" break="no"/>possum illum conuenire &amp; habere actionem 
+          <lb ed="#C" n="49"/>quod metus causa illa res efficitur platonis 
+          <lb ed="#C" n="50"/>&amp; iudex debet illam auferre &amp; restituere 
+          <lb ed="#C" n="51"/>proprio domino / sed in translatione 
+          corpo<lb ed="#C" n="52" break="no"/>rum in matrimonio hoc non potest fieri quia 
+          <lb ed="#C" n="53"/>non est in potestate iudicis efficere quod 
+          cor<lb ed="#C" n="54" break="no"/>pus sortis quod est berte non efficiatur 
+          am<lb ed="#C" n="55" break="no"/>plius berte / quia quod deus coniunxit 
+          ho<lb ed="#C" n="56" break="no"/>mo non separet. Et hocdicunt regulariter 
+          <lb ed="#C" n="57"/>iuriste / habemus ergo tam apud iuristas quam 
+          <lb ed="#C" n="58"/>apud theologos quod talis contractus &amp; 
+          con<lb ed="#C" n="59" break="no"/>sensus ex natura rei est nullus propter 
+          insuf<lb ed="#C" n="60" break="no"/>ficientiam consensus.
+        </p>
+        <p xml:id="jacs34-w90899-d1e575">
+          ¶ Contra hoc arguitur 
+          <lb ed="#C" n="61"/>dicis quod sortes consentiens in bertam per 
+          me<lb ed="#C" n="62" break="no"/>tum cadentem in constantem virum non 
+          fa<lb ed="#C" n="63" break="no"/>cit de facto quod berta sit eius vxor / ergo 
+          con<lb ed="#C" n="64" break="no"/>sentiens per metum &amp; sciens quod ille 
+          consen<lb ed="#C" n="65" break="no"/>sus non est sufficiens dicendo / accipio te in 
+          <lb ed="#C" n="66"/>meam de facto mentitur &amp; vltra mentitur sic 
+          <lb ed="#C" n="67"/>dicendo. ergo ille metus non cadit in 
+          con<lb ed="#C" n="68" break="no"/>stantem virum quia nullus metus cadit in 
+          <lb ed="#C" n="69"/>constantem virum qui est de peccato: &amp; 
+          si<lb ed="#C" n="70" break="no"/>non cadit in constantem virum / ergo de 
+          fa<lb ed="#C" n="71" break="no"/>cto est matrimonium &amp; contrahit. Ad 
+          argu<lb ed="#C" n="72" break="no"/>mentum nego consequeniam. &amp; nego quod mentiatur 
+          <lb ed="#C" n="73"/>quia intelligit accipio te in meam id est 
+          consen<lb ed="#C" n="74" break="no"/>tio quod tusis mea. vnde talia verba vt dicuntur 
+          <lb ed="#C" n="75"/>ab vxore &amp; viro tantum valent consentio quod 
+          <lb ed="#C" n="76"/>sis mea &amp; consentio quod sis meus / &amp; non 
+          va<lb ed="#C" n="77" break="no"/>lent tantum sicut facio quod sis mea quia tunc 
+          <lb ed="#C" n="78"/>mentiretur sicut argumentum bene probat. 
+          <lb ed="#C" n="79"/>sed ista propositio consentio quod sis mea est 
+          <lb ed="#C" n="80"/>vera ideo non peccat. Similiter metus quo 
+          <lb ed="#C" n="81"/>induceretur ad dicendum capio te in mean 
+          <lb ed="#C" n="82"/>non ex metu. quia nunquam metus cadit in 
+          con<lb ed="#C" n="83" break="no"/>stantem virum in quo inducitur aliquis ad 
+          <lb ed="#C" n="84"/>peccandum &amp; eodem modo iurando per 
+          de<lb ed="#C" n="85" break="no"/>um / accipio te in meam talis non est piurus 
+          <lb ed="#C" n="86"/>quia sensus est per deum consentio quod sis 
+          mea<lb ed="#C" n="87" break="no"/>&amp; iurat verum quia consentit. Et ad 
+          capitu<lb ed="#C" n="88" break="no"/>lum inter cetera prius allegatum. xxii. qu. 
+          iiii<lb ed="#C" n="89" break="no"/>glo. dat tripliees solutiones. Prima est quod 
+          <lb ed="#C" n="90"/>post consensum cognouit eam carnaliter 
+          <lb ed="#C" n="91"/>&amp; in cognoscendo presumitur eum 
+          consen<lb ed="#C" n="92" break="no"/>sisse &amp; perseuerasse in consensu quia presu¬ 
+          <pb ed="#P" n="612"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>mitur nole peccare &amp; quod libere consensit. 
+          <lb ed="#C" n="2"/>Secunda solutio glo. est quod talis consensit 
+          <lb ed="#C" n="3"/>per metum leuem non sufficientem 
+          impe<lb ed="#C" n="4" break="no"/>dire matrimonium. Tertia solutio quia 
+          di<lb ed="#C" n="5" break="no"/>citur in capitulo sit illud matrimonium in 
+          <lb ed="#C" n="6"/>domino ratum / ibi ly sit capitur consultiue&amp; 
+          <lb ed="#C" n="7"/>non preceptiue &amp; sic istud capitulum 
+          dupli<lb ed="#C" n="8" break="no"/>citer exponitur.
+        </p>
+        <p xml:id="jacs34-w90899-d1e669">
+          ¶ Circa hoc est difficultas 
+          <lb ed="#C" n="9"/>de sponsalibus que fiunt per verba de 
+          futu<lb ed="#C" n="10" break="no"/>ro. Si aliquis per illa verba de futuro per 
+          me<lb ed="#C" n="11" break="no"/>tum cadentem in constantem virum promise 
+          <lb ed="#C" n="12"/>rit aliquam capere in vxorem. &amp; etiam 
+          il<lb ed="#C" n="13" break="no"/>lud iuramento affirmauerit. vtrum 
+          contra<lb ed="#C" n="14" break="no"/>xerit de facto spotesalia / vt titius inductus 
+          me<lb ed="#C" n="15" break="no"/>tu cadente in constautem virum / dixit 
+          ber<lb ed="#C" n="16" break="no"/>te / per deum capiam te in vxorem / an vi 
+          iu<lb ed="#C" n="17" break="no"/>ramenti obligetur postea titius 
+          contrahe<lb ed="#C" n="18" break="no"/>re cum illa per verba de presentis videtur quod 
+          <lb ed="#C" n="19"/>sic quia alias esset periurus quia pollicitus 
+          <lb ed="#C" n="20"/>est &amp; iuramento firmauit &amp; licitum est 
+          con<lb ed="#C" n="21" break="no"/>trahere cum ea per verba de presenti. Ideo 
+          vi<lb ed="#C" n="22" break="no"/>detur quod nisi illam capiat quod efficiatur periurus 
+          <lb ed="#C" n="23"/>videtur igitur quod obligetur illam capere. 
+          <lb ed="#C" n="24"/>Quantum ad hoc est controuersia inter 
+          the<lb ed="#C" n="25" break="no"/>ologos. vnde regulariter non est 
+          contro<lb ed="#C" n="26" break="no"/>uersia de consensu de presenti sed est 
+          contro<lb ed="#C" n="27" break="no"/>uersia. vtrum oriatur obligatio ad postea 
+          <lb ed="#C" n="28"/>contrahendum per verba de 
+          presenti<lb ed="#C" n="29" break="no"/>C Opinio probabilior quod non / quia non 
+          <lb ed="#C" n="30"/>oritur obligatio per verba de presentia 
+          for<lb ed="#C" n="31" break="no"/>tiori nec per verba de futuro. contra ergo 
+          <lb ed="#C" n="32"/>sortes peierauit affirmando cum 
+          iuramen<lb ed="#C" n="33" break="no"/>to se illam ducturum &amp; capturum in vxorem 
+          <lb ed="#C" n="34"/>&amp; licitum est &amp; illud iuramentum non 
+          ver<lb ed="#C" n="35" break="no"/>git in peiorem exitum / ergo obligatur 
+          adin<lb ed="#C" n="36" break="no"/>plere / patet per multa capitula de iure iuran 
+          <lb ed="#C" n="37"/>do. dico quod non oritur obligatio. Et apparem 
+          <lb ed="#C" n="38"/>tia mea est / nam in voto quod est de meliori bono 
+          <lb ed="#C" n="39"/>quando ex torquetur per metum vt vouens se perpetuo 
+          <lb ed="#C" n="40"/>seruare caltitatem si per metum voueat non 
+          <lb ed="#C" n="41"/>obligatur / ergo a fortiori in voto minus 
+          bo<lb ed="#C" n="42" break="no"/>no etiam iuramento firmato / dico vltra quod 
+          <lb ed="#C" n="43"/>non adimplere iuramentum promissorium 
+          <lb ed="#C" n="44"/>non est peieratio. nisi ex illo iuramento 
+          <lb ed="#C" n="45"/>promissorio oriatur obligatio. Sed in 
+          sor<lb ed="#C" n="46" break="no"/>te non oritur obligatio ex tali iuramento 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>ad capiendam bertam. Ideo illam non 
+          cape<lb ed="#C" n="48" break="no"/>re non est ipsum peierare. Sed est maior 
+          dif<lb ed="#C" n="49" break="no"/>ficultas quia videtur quod licitum sit iurare 
+          per<lb ed="#C" n="50" break="no"/>deum capiam te in meam &amp; scire vel 
+          inten<lb ed="#C" n="51" break="no"/>dere se non accepturum / vt sit sortes qui 
+          be<lb ed="#C" n="52" break="no"/>ne scit quod ex tali promissione de futuro 
+          con<lb ed="#C" n="53" break="no"/>sensu non oritur obligatio quando per metum ex 
+          tor<lb ed="#C" n="54" break="no"/>quetur ad adimplendum promissum. ergo lice 
+          <lb ed="#C" n="55"/>bit sortiiurare / capiam te / &amp; scire quod non 
+          ca<lb ed="#C" n="56" break="no"/>piet / nam si asserat capiam te &amp; iudicet 
+          iudi<lb ed="#C" n="57" break="no"/>cio intellectus oppositum illius quod asserit 
+          <lb ed="#C" n="58"/>committit mendacium: ergo peccatum / nam 
+          <lb ed="#C" n="59"/>dicendo capiam te &amp; non dicendo 
+          consen<lb ed="#C" n="60" break="no"/>tio quod capiam te &amp; iudicaret quod non caperet 
+          <lb ed="#C" n="61"/>illam mentiretur. ergo asserendo per 
+          iura<lb ed="#C" n="62" break="no"/>mentum ratione talis assertionis videtur peiera 
+          <lb ed="#C" n="63"/>re. Sed quicquid sit nunquam ex tali assertione 
+          <lb ed="#C" n="64"/>oritur obligatio.
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

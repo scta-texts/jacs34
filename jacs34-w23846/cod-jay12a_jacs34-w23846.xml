@@ -1,0 +1,130 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="301"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w23846"><!-- sent-l3d21q1 -->
+        <head xml:id="jacs34-w23846-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w23846-Hd1e103" type="question-title">
+          UTrum propter solius anime 
+          separationem a carne 
+          christus fuerit vere mortuus 
+          manente vnione 
+          diuinitatis cum vtraque
+        </head>
+        <p xml:id="jacs34-w23846-d1e106">
+          <lb ed="#C" n="34"/>¶ Distinctio. mxi.
+        </p>
+        <p xml:id="jacs34-w23846-d1e111">
+          <lb ed="#C" n="35"/>VTrum propter solius anime 
+          <lb ed="#C" n="36"/>separationem a carne 
+          chri<lb ed="#C" n="37" break="no"/>stus fuerit vere mortuus 
+          <lb ed="#C" n="38"/>manente vnione 
+          diuini<lb ed="#C" n="39" break="no"/>tatis cum vtraque. Sunt 
+          quat<lb ed="#C" n="40" break="no"/>tuor vniones: Queritur 
+          <lb ed="#C" n="41"/>modo propter cuius 
+          se<lb ed="#C" n="42" break="no"/>parationem Christus est mortuus. Dico quod 
+          <lb ed="#C" n="43"/>Christus non est mortuus propter 
+          separa<lb ed="#C" n="44" break="no"/>tionem diuinitatis: semper enim diuinitas 
+          <lb ed="#C" n="45"/>fuit vnita corpori. Patet: quia alias ista cset 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="46"/>falsa: christus sepultus est: ideo non est 
+          moti<lb ed="#C" n="47" break="no"/>tuus propter separationem diuinitatis: sed 
+          <lb ed="#C" n="48"/>propter separationem anime a corpore sicut 
+          <lb ed="#C" n="49"/>homo moritur: quia separatur anima a 
+          cor<lb ed="#C" n="50" break="no"/>pore. anima enim est vita corporis que nunquam 
+          <lb ed="#C" n="51"/>moritur.
+        </p>
+        <p xml:id="jacs34-w23846-d1e153">
+          ¶ Dubitatur vtrum caro 
+          Christi<lb ed="#C" n="52" break="no"/>fuisset resoluta in vermes: certum est quod nunquam 
+          <lb ed="#C" n="53"/>fuit resoluta per illud Psalmis. Non dabis 
+          <lb ed="#C" n="54"/>sanctum tuum videre corruptionem. est 
+          er<lb ed="#C" n="55" break="no"/>go de fide quod non fuit resolutum corpus. sed 
+          <lb ed="#C" n="56"/>est questio si fuisset per magnum tempus non 
+          <lb ed="#C" n="57"/>obstante diuinitate: videtur mihi non 
+          posi<lb ed="#C" n="58" break="no"/>to miraculo preter vnionem diuinitatis cum 
+          <lb ed="#C" n="59"/>illo corpore quod illud corpus tandem fuisset 
+          <lb ed="#C" n="60"/>resolutum. quemadmodum cetera corpora. 
+          <lb ed="#C" n="61"/>Rario est / quamuis diuinitas fuisset vnita 
+          nihi<lb ed="#C" n="62" break="no"/>lominus multe partes corporis ante passio 
+          <lb ed="#C" n="63"/>nem resoluebantur in sudores &amp; in 
+          super<lb ed="#C" n="64" break="no"/>flua: ergo cum fuerunt agentia naturalia 
+          si<lb ed="#C" n="65" break="no"/>fuisset relictum in sua naturali passibilitate 
+          <lb ed="#C" n="66"/>&amp; actiuitate: &amp; nullum aliud fuisset 
+          miracu<lb ed="#C" n="67" break="no"/>lum nisi diuinitatis ad corpus: illa agentia 
+          <lb ed="#C" n="68"/>egissent incorpus: &amp; illud resoluissent in 
+          ver<lb ed="#C" n="69" break="no"/>mes: &amp; illud miraculum puta vnio 
+          diuini<lb ed="#C" n="70" break="no"/>tatis ad humanitatem non erat sufficiens ad 
+          <lb ed="#C" n="71"/>impediendum: sed fuit aliud miraculum: 
+          pu<lb ed="#C" n="72" break="no"/>ta suspensio actiuorum. &amp; illud corpus in 
+          <lb ed="#C" n="73"/>triduo fuit informe quantum ad formam 
+          sub<lb ed="#C" n="74" break="no"/>stantialem. Nam forma id est anima non 
+          infor<lb ed="#C" n="75" break="no"/>mabat amplius: quia descenderat ad inferos 
+          <lb ed="#C" n="76"/>nec informabatur alia noua forma 
+          substan<lb ed="#C" n="77" break="no"/>tiali: quia deus non assumpsit nouam 
+          for<lb ed="#C" n="78" break="no"/>mam substantialem: ergo illud corpus erat 
+          <lb ed="#C" n="79"/>informe quantum ad formam substantialem. 
+          <lb ed="#C" n="80"/>Sed queritur tunc an illud corpus 
+          denomi<lb ed="#C" n="81" break="no"/>nabatur deus animatum vel inanimatum. 
+          <lb ed="#C" n="82"/>Si animatum. ergo anima rationali: ergo 
+          ho<lb ed="#C" n="83" break="no"/>mo. Dico quod non poterat denominari 
+          ani<lb ed="#C" n="84" break="no"/>matum: sed aliis denominationibus non 
+          <lb ed="#C" n="85"/>impositis a nobis. non fuit enim animatum 
+          <lb ed="#C" n="86"/>anima rationali in triduo. Magister sententiarum 
+          <lb ed="#C" n="87"/>tamen dicit oppositum: sed regulariter 
+          do<lb ed="#C" n="88" break="no"/>ctores dicunt megistrum errasse. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

@@ -1,0 +1,580 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 4</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 4</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="440"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w54101"><!-- sent-l4d14q4 -->
+        <head xml:id="jacs34-w54101-Hd1e101">Quaestio 4</head>
+        <head xml:id="jacs34-w54101-Hd1e103" type="question-title">
+          Utrum per sacramentum 
+          poenitentiae deleatur 
+          culpa sicut per poenitentiam 
+          virtualem
+        </head>
+        <p xml:id="jacs34-w54101-d1e106">
+          <lb ed="#C" n="51"/>¶ Questio Quarta.
+        </p>
+        <p xml:id="jacs34-w54101-d1e111">
+          <lb ed="#C" n="52"/>QVARTA QVERO 
+          <lb ed="#C" n="53"/>vtrum per sacramentum 
+          <lb ed="#C" n="54"/>penitentie deleatur 
+          cul<lb ed="#C" n="55" break="no"/>pa sicut per penitentiam 
+          <lb ed="#C" n="56"/>virtualem.
+        </p>
+        <p xml:id="jacs34-w54101-d1e124">
+          ¶ Videtur quod 
+          <lb ed="#C" n="57"/>sic per illud quorum 
+          re<lb ed="#C" n="58" break="no"/>miseritis peccata: ergo in 
+          <lb ed="#C" n="59"/>absolutione remittuntur peccata &amp; non nisi 
+          <lb ed="#C" n="60"/>per sacramentum penitentie ergo.
+        </p>
+        <p xml:id="jacs34-w54101-d1e136">
+          ¶ In ista que 
+          <lb ed="#C" n="61"/>stione tria ponuntur quorum duo prima 
+          faci<lb ed="#C" n="62" break="no"/>lia sunt. Tertium vero habet difficultatem. 
+          Pri<lb ed="#C" n="63" break="no"/>mum est de quid nominis sacramenti penitem 
+          <lb ed="#C" n="64"/>tie. Secundum est vtrum tali diffinitioni aliquid 
+          <lb ed="#C" n="65"/>subsit id est vtrum sit aliqua res realis de qua 
+          ve<lb ed="#C" n="66" break="no"/>runsit dicere hoc est sacramentum penitentie. 
+          Vn<lb ed="#C" n="67" break="no"/>de aliquai termini habent diffinitionem quid no 
+          <lb ed="#C" n="68"/>minis sed illi nihil subest vt chimera. vacuum 
+        </p>
+        <p xml:id="jacs34-w54101-d1e156">
+          <lb ed="#C" n="69"/>¶ Quantum ad primum supponitur primo quod 
+          <lb ed="#C" n="70"/>non loquimur amplius de penitentia virtute 
+          <lb ed="#C" n="71"/>puta de contritione sed de penitentia 
+          sacra<lb ed="#C" n="72" break="no"/>mento: nam de penitentia virtute dictum est 
+          <lb ed="#C" n="73"/>prius secundum illas quatuor acceptiones 
+          <lb ed="#C" n="74"/>prius positas. Sed penitentia sacramentum est 
+          <lb ed="#C" n="75"/>absolutio hominis penitentis sub certa 
+          ver<lb ed="#C" n="76" break="no"/>borum forma cum debita intentione a sacerdo 
+          <lb ed="#C" n="77"/>te habente iurisditionem significante 
+          absolu<lb ed="#C" n="78" break="no"/>tionem anime a peccato. Dicitur primo quod 
+          pe<lb ed="#C" n="79" break="no"/>nitentia sacramentum est absolutio id est quedam 
+          <lb ed="#C" n="80"/>sententia absolutionem significans: ita quod ibidem 
+          <lb ed="#C" n="81"/>capitur absolutio pro sententia pro ata a 
+          iu<lb ed="#C" n="82" break="no"/>dice absolutionem significante vt est ista 
+          ora<lb ed="#C" n="83" break="no"/>tio ego absoluo te in nomine paatris &amp; fili 
+          i<lb ed="#C" n="84" break="no"/>&amp; spitussancti. Et illa sententia non est aliud 
+          <lb ed="#C" n="85"/>nisi illa propositio vocalis: ideo breuiter 
+          pe<lb ed="#C" n="86" break="no"/>nitentia sacramentum est propositio vocalis 
+          <lb ed="#C" n="87"/>absolutionem anime a peccato significans. 
+          per<lb ed="#C" n="88" break="no"/>hoc quod dicitur homis penitentis tagitur 
+          mate<lb ed="#C" n="89" break="no"/>ria sacramenti &amp; est ipse penitens in 
+          confes<lb ed="#C" n="90" break="no"/>sus. Dicitur etiam sub certa verborum forma. 
+          <lb ed="#C" n="91"/>nam postquam est sacramentum fuit institutum 
+          <lb ed="#C" n="92"/>a Christo: ergo non potest fieri nisi sub illis 
+          <pb ed="#P" n="441"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>verbis in quibus Christus instituit. Christus 
+          <lb ed="#C" n="2"/>enem solus instituit sacramenta. Nam pura 
+          crea<lb ed="#C" n="3" break="no"/>tura: nec tota comunitas omnium creaturarum 
+          <lb ed="#C" n="4"/>potest instituere aliquod sacramentum. quia 
+          to<lb ed="#C" n="5" break="no"/>ta communitas omnium creaturarum non habet 
+          effe<lb ed="#C" n="6" break="no"/>ctum sacramenti in sua potestate: scilicet grtiam 
+          <lb ed="#C" n="7"/>sed solus deus. ideo non potest dare efficaciam 
+          il<lb ed="#C" n="8" break="no"/>lis signis. igitur. Vltra dicitur / cum debita 
+          inten<lb ed="#C" n="9" break="no"/>tione. nam requiritur intentio ministri. licet ene 
+          <lb ed="#C" n="10"/>sacramentum penitentie non includat intentionem 
+          <lb ed="#C" n="11"/>tamquam partem /quia intentio non est sensibilis tamen 
+          con<lb ed="#C" n="12" break="no"/>notat intentionem. Vnde si sacerdos a casu 
+          pr<lb ed="#C" n="13" break="no"/>ferat illa verba sine quacumque intentione: non 
+          <lb ed="#C" n="14"/>sunt sacramentum / magis quam si vna pica proferret. 
+          <lb ed="#C" n="15"/>Dicitur etiam a sacerdote iurisdictionem habente 
+          <lb ed="#C" n="16"/>per hoc denotatur minister. Ex quo sequitur 
+          <lb ed="#C" n="17"/>quod talia verba prolata a laico non sunt 
+          sacra<lb ed="#C" n="18" break="no"/>mentum. Secundo sequitur / quod si talis sacerdos non 
+          <lb ed="#C" n="19"/>habeat iurisdictionem non sunt sacramentum. &amp; 
+          <lb ed="#C" n="20"/>si proferantur a sacerdote iurisdictionem habem 
+          <lb ed="#C" n="21"/>te / &amp; non intendente non sunt sacramentum. Fina 
+          <lb ed="#C" n="22"/>liter dicitur / significante absolutionem anime a 
+          pec<lb ed="#C" n="23" break="no"/>cato. cum ene penitentia sit sacramentum. ergo 
+          <lb ed="#C" n="24"/>erit signum. ergo ex institutione christi ei 
+          respoeo<lb ed="#C" n="25" break="no"/>debit aliquod significatum: &amp; illud non est 
+          ni<lb ed="#C" n="26" break="no"/>si absolutio anime a peccato. igitu. Habetur ergo 
+          re<lb ed="#C" n="27" break="no"/>solutorie / primo quid sit sacramentum penitem 
+          <lb ed="#C" n="28"/>tie. &amp; quod realiter nihil aliud est quam absolutio 
+          <lb ed="#C" n="29"/>&amp;c. Secundo tangitur materia &amp; dispositio 
+          ma<lb ed="#C" n="30" break="no"/>terie: scilicet penitens confessus. Tertio tangitur 
+          <lb ed="#C" n="31"/>minister: scilicet sacerdos &amp; eius dispositio 
+          <lb ed="#C" n="32"/>scilicet hanenes intentionem &amp; iurisdictionem. 
+          Quar<lb ed="#C" n="33" break="no"/>to effectus: scilicet absolutionem anime a peccato. 
+        </p>
+        <p xml:id="jacs34-w54101-d1e286">
+          <lb ed="#C" n="34"/>¶ SEC VNDo videndumest: an aliquid subest 
+          <lb ed="#C" n="35"/>illi diffinitioni: hoc est an aliquid realiter sit 
+          <lb ed="#C" n="36"/>sacramentum penitentie? Vnde dicit doc. primo 
+          <lb ed="#C" n="37"/>quod deus potest remittere peccatum: &amp; hoc est 
+          de<lb ed="#C" n="38" break="no"/>fide remissionem peccatorum: &amp; si potest remitte 
+          <lb ed="#C" n="39"/>re / potest ordinare signum mediante quo 
+          remit<lb ed="#C" n="40" break="no"/>tet ad cui signi positionem semper parat erit 
+          <lb ed="#C" n="41"/>conferre gratiam. &amp; remittere peccatum. cum ene sit 
+          <lb ed="#C" n="42"/>omnipotens. ergo poterit instituere signum &amp; 
+          <lb ed="#C" n="43"/>causare greiam ad positionem illius signi quo 
+          <lb ed="#C" n="44"/>tiens illud applicabitur alicui &amp; dare efficacian 
+          <lb ed="#C" n="45"/>tali signo / quod ipso posito ponetur gratia &amp; 
+          il<lb ed="#C" n="46" break="no"/>lud signum realiter suberit diffinitioi quam da¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>mus de pnia sacramento. habemc ergo duo. 
+          <lb ed="#C" n="48"/>Primum quod deus potest remittere pecatum &amp; 
+          conferre<lb ed="#C" n="49" break="no"/>gratiam. Secundum quod potest instituere signum / ad 
+          cu<lb ed="#C" n="50" break="no"/>ius positionem sequitur remissio peccati: &amp; 
+          colla<lb ed="#C" n="51" break="no"/>tio grte.
+        </p>
+        <p xml:id="jacs34-w54101-d1e330">
+          ¶ Consequenter ostendit: quod non sit 
+          ali<lb ed="#C" n="52" break="no"/>quod aliud signum conuenientius quam istud: quod decla 
+          <lb ed="#C" n="53"/>ratum est pr diffinitionem sacramenti penitentie. 
+          <lb ed="#C" n="54"/>scilicet absoluo te in nonine pa. &amp; fi. &amp; spi. Nam 
+          <lb ed="#C" n="55"/>talis sententia: postquam est signum / magis congruum 
+          <lb ed="#C" n="56"/>est quod significet suum effectum quam aliud. Eius ene 
+          <lb ed="#C" n="57"/>effectus: est animam liberari a peceato. ideo non 
+          <lb ed="#C" n="58"/>potest haberi signum conuenientius quam signum 
+          signi<lb ed="#C" n="59" break="no"/>ficans absolutionem anime a peccato. Similiter 
+          <lb ed="#C" n="60"/>congruum est: quod sacerdos sit minister. Est ene 
+          <lb ed="#C" n="61"/>peccator vnum extremum: &amp; deus aliud. &amp; 
+          re<lb ed="#C" n="62" break="no"/>ducitur in deum ctanquam in aliud extremum) per 
+          <lb ed="#C" n="63"/>medium id est per sacerdotem: qui est medius 
+          <lb ed="#C" n="64"/>inter deum &amp; peccatorem constitutus 
+          ab<lb ed="#C" n="65" break="no"/>ipso deo / habens ipse sacerdos iurisdictionem 
+          <lb ed="#C" n="66"/>quia sententia a non suo iudice lata nulla est. 
+        </p>
+        <p xml:id="jacs34-w54101-d1e365">
+          <lb ed="#C" n="67"/>¶ Q VANT VM ad tertium. Circa hunc arti 
+          <lb ed="#C" n="68"/>culum sunt alique difficultates terminande ande 
+          <lb ed="#C" n="69"/>resolutionem quaestionis.
+        </p>
+        <p xml:id="jacs34-w54101-d1e374">
+          ¶ Prima est / si 
+          sacer<lb ed="#C" n="70" break="no"/>dos cum intentione proferat illa verba sacramenta 
+          <lb ed="#C" n="71"/>lia super peccatorem: &amp; ille non sit confessus sacerdo 
+          <lb ed="#C" n="72"/>ti an sit sacramentum:
+        </p>
+        <p xml:id="jacs34-w54101-d1e384">
+          ¶ Secunda / supposito quod 
+          tal<lb ed="#C" n="73" break="no"/>super quem profert illa verbasit ei confessus verum 
+          <lb ed="#C" n="74"/>tam ficte / quia ponit obicem: an sint sacramentu? 
+        </p>
+        <p xml:id="jacs34-w54101-d1e391">
+          <lb ed="#C" n="75"/>¶ qQ VAN T VM AP PRNVM. 
+          Rer<lb ed="#C" n="76" break="no"/>potedetur quod non. nam ponitur in diffinitione 
+          <lb ed="#C" n="77"/>hominis penitentis. Ideo si non est ei 
+          con<lb ed="#C" n="78" break="no"/>fessus: non est sacramentum. Propterea 
+          di<lb ed="#C" n="79" break="no"/>cunt doctores quod sunt aliqua sacramenta que 
+          <lb ed="#C" n="80"/>nullum actum recipientis requirunt. &amp; in 
+          <lb ed="#C" n="81"/>talibus est quedam forma: &amp; quedam 
+          ma<lb ed="#C" n="82" break="no"/>teria: que realiter distinguntur ad inuicem. 
+          <lb ed="#C" n="83"/>vt est in sacramento baptismi &amp; ordinis etiam 
+          <lb ed="#C" n="84"/>apud doctorem istum. Nam ordo non 
+          re<lb ed="#C" n="85" break="no"/>quirit actum suscipientis. ideo potest 
+          con<lb ed="#C" n="86" break="no"/>ferri paruulo sine actu suo. Similiter 
+          sacra<lb ed="#C" n="87" break="no"/>mentum extreme vnctionis / &amp; 
+          confirma<lb ed="#C" n="88" break="no"/>tionis de necessitate non requirunt actum 
+          <lb ed="#C" n="89"/>suscipientis. Sed in sacramentis que requirunt 
+          <lb ed="#C" n="90"/>actum suscipientis: vt est sacramentum penitentie 
+          <lb ed="#C" n="91"/>&amp; matrimonii / nichil applicatur suscipienti 
+          <lb ed="#C" n="92"/>preter verba: ita quod de necessitate requiritur 
+          <pb ed="#P" n="442"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>applicatio verborum in ministro / &amp; nullius 
+          <lb ed="#C" n="2"/>alterius materie. Ideo respondetur breuiter 
+          <lb ed="#C" n="3"/>quantum ad primum quod non esset sacramentum 
+          pe<lb ed="#C" n="4" break="no"/>nitentie.
+        </p>
+        <p xml:id="jacs34-w54101-d1e446">
+          ¶ Quantum ad secundum. videlicet 
+          <lb ed="#C" n="5"/>an illa verba ego absoluo te &amp;c. Prolata 
+          su<lb ed="#C" n="6" break="no"/>per fictum id est qua ponit obicem: sint sacramentum? 
+          <lb ed="#C" n="7"/>Videtur quod sic. Nam sortes adultus qui 
+          ba<lb ed="#C" n="8" break="no"/>ptisatur / &amp; est fictus fictione qua ponit 
+          obi<lb ed="#C" n="9" break="no"/>cem gratie solum / est vere baptisatus: nec vnquam 
+          <lb ed="#C" n="10"/>postea debet rebaptisari. Igitur non obstam 
+          <lb ed="#C" n="11"/>te illa fictione / fuit verum sacramentum 
+          ba<lb ed="#C" n="12" break="no"/>ptismi. ergo pariforma si sortes ficte 
+          confi<lb ed="#C" n="13" break="no"/>teatur: quia intenditur in futurum peccare: 
+          ni<lb ed="#C" n="14" break="no"/>chilominus illa verba ei applicata erunt 
+          sa<lb ed="#C" n="15" break="no"/>cramentum penitentie. Dices non est 
+          simi<lb ed="#C" n="16" break="no"/>le: quia in sorte ficto illa verba 
+          sacramenta<lb ed="#C" n="17" break="no"/>lia nichil causant: sed in ficte baptisato 
+          cau<lb ed="#C" n="18" break="no"/>sant caracterem. Omne enim sacramentum 
+          <lb ed="#C" n="19"/>aliquid causat in suscipiente: sed illa verba ego 
+          <lb ed="#C" n="20"/>absoluo te &amp;c. nihil causant in ficto. Patet 
+          <lb ed="#C" n="21"/>neque gratiam vt nontum est. neque caracterem. quia 
+          <lb ed="#C" n="22"/>penitentia non causat caracterem cum non sit 
+          sacra<lb ed="#C" n="23" break="no"/>mentum irreiterabile. ergo non sunt 
+          sacramen<lb ed="#C" n="24" break="no"/>tum.
+        </p>
+        <p xml:id="jacs34-w54101-d1e492">
+          ¶ Preterea quamuis sacramentum penitentie 
+          <lb ed="#C" n="25"/>sit iterabile nichilominus non est iterabile 
+          <lb ed="#C" n="26"/>quantum ad eandem materiam id est eadem 
+          pecca<lb ed="#C" n="27" break="no"/>ta. sicut matrimonium est iterabile: sed non 
+          <lb ed="#C" n="28"/>in ordine ad eandem personam: sed talis 
+          te<lb ed="#C" n="29" break="no"/>netur eadem secundo confiteri. ergo oportet 
+          <lb ed="#C" n="30"/>quod talia verba super peccatis prius confessis 
+          <lb ed="#C" n="31"/>prolata ficte tamen non sunt sacramentum. 
+        </p>
+        <p xml:id="jacs34-w54101-d1e510">
+          <lb ed="#C" n="32"/>¶ Ista difficultas dependet ex difficultate 
+          ter<lb ed="#C" n="33" break="no"/>minanda deo fauente. xvii. distin. vtrum 
+          fi<lb ed="#C" n="34" break="no"/>cte confessus teneatur iterum confiteri:
+        </p>
+        <p xml:id="jacs34-w54101-d1e519">
+          ¶ 
+          Di<lb ed="#C" n="35" break="no"/>cit sanctus Thomas quod non: sed recedente 
+          fi<lb ed="#C" n="36" break="no"/>ctione penitentia &amp; absolutio illa habet suunm 
+          <lb ed="#C" n="37"/>effectum: &amp; in loco predicto tractabitur 
+          ta<lb ed="#C" n="38" break="no"/>lis difficultas. ideo &amp;c. Ideo ad difficultatem 
+          <lb ed="#C" n="39"/>motam redeuntes: videlicet vtrum verba 
+          pro<lb ed="#C" n="40" break="no"/>lata a sacerdote super fictum sint sacramentum 
+          <lb ed="#C" n="41"/>penitentie: Dico quod sic. Contra. dicitur in 
+          dif<lb ed="#C" n="42" break="no"/>finitione penitentie hois penitentis: sed talis 
+          <lb ed="#C" n="43"/>non est penitens. igitur. Dico quod capitur 
+          homi<lb ed="#C" n="44" break="no"/>nis penitentis id est confitentis. &amp; non 
+          intelli<lb ed="#C" n="45" break="no"/>gitur hominis penitentis id est contritionem 
+          <lb ed="#C" n="46"/>habentis: sed confitentis: vt dicit Gabriel. 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>Ad aliud argumentum illa verba nihil 
+          de<lb ed="#C" n="48" break="no"/>relinquunt. Sanctus Thomas diceret quod quen 
+          <lb ed="#C" n="49"/>dam ornatum relinquunt. Ponit ente quedam 
+          sacra<lb ed="#C" n="50" break="no"/>menta immediate reliquere caracterem. Alia 
+          im<lb ed="#C" n="51" break="no"/>mediate relinquere ornatum. sed 
+          communi<lb ed="#C" n="52" break="no"/>ter doctores non ponunt talem ornatum. 
+          <lb ed="#C" n="53"/>Ideo nego consequentiam / qua infertur. 
+          er<lb ed="#C" n="54" break="no"/>go talia verba non sunt sacramentum. quia 
+          <lb ed="#C" n="55"/>quod nihil relinquant hoc non est nisi propter 
+          <lb ed="#C" n="56"/>impedimentum suscipientis / ita quod si non esset 
+          <lb ed="#C" n="57"/>tale impedimentum aliquid relinquerent: &amp; 
+          <lb ed="#C" n="58"/>sufficit ad hoc quod dicantur sacramentum / quod 
+          <lb ed="#C" n="59"/>quantum est de se aliquid relinquant.
+        </p>
+        <p xml:id="jacs34-w54101-d1e579">
+          ¶ 
+          Diffi<lb ed="#C" n="60" break="no"/>cultas totius huius questionis est in isto 
+          ar<lb ed="#C" n="61" break="no"/>ticulo. Vtrum videlicet per istud 
+          sacramen<lb ed="#C" n="62" break="no"/>tum ego absoluo te / remittatur peccatum 
+          <lb ed="#C" n="63"/>&amp; infundatur gratia tanquam per dispositionem 
+          <lb ed="#C" n="64"/>preuiam: ita quod illa seclusa non remitteretur? 
+          <lb ed="#C" n="65"/>Perique Doc. &amp; Magister. cviii. distinctio 
+          <lb ed="#C" n="66"/>ne dicunt / quod nunquam per sacramentum 
+          peniten<lb ed="#C" n="67" break="no"/>tie remittitur peccatum: sed antequam digne 
+          su<lb ed="#C" n="68" break="no"/>scipiatur hoc sacramentum / necesse est iam 
+          <lb ed="#C" n="69"/>in suscipiente preexistere charitatem.
+        </p>
+        <p xml:id="jacs34-w54101-d1e603">
+          ¶ Que tum 
+          <lb ed="#C" n="70"/>ad istam questionem notandum primo: quod 
+          <lb ed="#C" n="71"/>ome sacramentum noue legis ex vi operis 
+          <lb ed="#C" n="72"/>operati(si non ponatur obex confert 
+          gra<lb ed="#C" n="73" break="no"/>tiam. quia omne sacramentum est signum 
+          <lb ed="#C" n="74"/>sensibile / efficaciter significans id est conferens 
+          <lb ed="#C" n="75"/>gratiam. Vnde quedam sunt sacramenta que 
+          con<lb ed="#C" n="76" break="no"/>ferunt primam gratiam: sicut est baptismus. Alia 
+          <lb ed="#C" n="77"/>verosunt: quam preexigunt gratiam in suscipiente/ 
+          <lb ed="#C" n="78"/>&amp; illam inuentam augmentant. sicut est 
+          sacramen<lb ed="#C" n="79" break="no"/>tum eucharistie. Nam qui in peccato accedit: non 
+          <lb ed="#C" n="80"/>solum non acquirit gratiam: immo peccat de 
+          no<lb ed="#C" n="81" break="no"/>uo accedendo. Sice dicendum est in sacramento 
+          <lb ed="#C" n="82"/>ordinis &amp; matrimonii. Dicit ergo 
+          Magi<lb ed="#C" n="83" break="no"/>ster sententiarum / sifr &amp; Occam / &amp; Marcilis 
+          de<lb ed="#C" n="84" break="no"/>padua quod sacramentum penitentie numquam 
+          introdu<lb ed="#C" n="85" break="no"/>cit tanquam dispositio primam gratiam: sed ad 
+          di<lb ed="#C" n="86" break="no"/>gne suscipiendum illud / preexigitur grtia: &amp; illam 
+          <lb ed="#C" n="87"/>augmentat. ita quod confertu aliquis grad: de nouo 
+          <lb ed="#C" n="88"/>ratione talis dispositionis. &amp; hec est opinio 
+          <lb ed="#C" n="89"/>illorum: videlicet quod per sacramentum penitentie 
+          <lb ed="#C" n="90"/>numquam confertur prima gria: sed solum augmentatur. Et 
+          <lb ed="#C" n="91"/>sunt multe auctoritates pro ista opinione: 
+          <lb ed="#C" n="92"/>scilicet hieronymi / Augustini Cassiodori. 
+          <pb ed="#P" n="443"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>Dicunt enim quod sacerdos euangelicus se 
+          ha<lb ed="#C" n="2" break="no"/>bet in ordine ad remissionem peccati: sicut 
+          sa<lb ed="#C" n="3" break="no"/>cerdos legalis se habebat in ordine ad 
+          mun<lb ed="#C" n="4" break="no"/>dandum leprosos in antiqua lege: sed talis 
+          sa<lb ed="#C" n="5" break="no"/>cerdos legalis non mundabat illos a 
+          lepra<lb ed="#C" n="6" break="no"/>corporali: sed mundatos ostendebat. ergo 
+          <lb ed="#C" n="7"/>sacerdos euangelicus non mundat a lepra 
+          <lb ed="#C" n="8"/>spirituali id est peccato: sed mundatos id est abso 
+          <lb ed="#C" n="9"/>lutos ostendit. Ad hoc diceretur primum 
+          con<lb ed="#C" n="10" break="no"/>cedendo quod sacerdos euangelicus se habet: 
+          <lb ed="#C" n="11"/>vt dispositio / non ad primam grariam. 
+          Secun<lb ed="#C" n="12" break="no"/>do non se habet dispositiue ad commutandum 
+          <lb ed="#C" n="13"/>penam eternam in temporalem: sed ad commutan 
+          <lb ed="#C" n="14"/>dum aliquid de temporali que restat 
+          soluen<lb ed="#C" n="15" break="no"/>da. sed ista opinio magistri &amp; aliorum non 
+          vi<lb ed="#C" n="16" break="no"/>detur multum probabilis. quia oporteret 
+          con<lb ed="#C" n="17" break="no"/>cedere quod sacramentum penitentie non esset 
+          secun<lb ed="#C" n="18" break="no"/>da tabula post naufragium quod esset 
+          con<lb ed="#C" n="19" break="no"/>tra Hieronymum. Hominem enim esse 
+          nau<lb ed="#C" n="20" break="no"/>fragum / est hominem esse in peccato: &amp; ipisem 
+          <lb ed="#C" n="21"/>liberari a naufragio / est ipsum liberari a 
+          pec<lb ed="#C" n="22" break="no"/>cato: sed secundum istam opinionem nunquam 
+          <lb ed="#C" n="23"/>est sacramentum penitentie: nisi preexistat 
+          ali<lb ed="#C" n="24" break="no"/>quis in gratia. si ergo est in gratia: iam est 
+          li<lb ed="#C" n="25" break="no"/>beratus a naufragio. Doctores tenentes cum 
+          <lb ed="#C" n="26"/>magistro dicunt quod quando Hieronvmus 
+          <lb ed="#C" n="27"/>dicit quod penitentia est secunda tabula: quod capit 
+          <lb ed="#C" n="28"/>penitentiam / non solum pro sacramento 
+          peniten<lb ed="#C" n="29" break="no"/>tie: sed pro contritione.
+        </p>
+        <p xml:id="jacs34-w54101-d1e723">
+          ¶ His visis 
+          venien<lb ed="#C" n="30" break="no"/>dum est ad solutionem questionis. Vnde doc. 
+          <lb ed="#C" n="31"/>primo ponit duo dicta. Primum deus absque 
+          <lb ed="#C" n="32"/>quocumque sacramento aliquid acceptat ad 
+          re<lb ed="#C" n="33" break="no"/>mittendum peccatum / &amp; hoc ne alliget suam 
+          po<lb ed="#C" n="34" break="no"/>tentiam sacramentis. &amp; illud est dispositio 
+          suf<lb ed="#C" n="35" break="no"/>ficiens ad delendum peccatum &amp; infundendum 
+          <lb ed="#C" n="36"/>gratiam. Secundum dictum / illa dispoone non habita 
+          <lb ed="#C" n="37"/>sacramentum est dispositio sufficiens ad 
+          remis<lb ed="#C" n="38" break="no"/>sionem peccati. Ideo patet ex isto secundo 
+          di<lb ed="#C" n="39" break="no"/>cto / quod deus aliquando confert gratiam absque 
+          dispo<lb ed="#C" n="40" break="no"/>sitione praeuia: &amp; hoc est maioris mine. Dedit 
+          <lb ed="#C" n="41"/>en deus duas vias ad remittendum peccatum 
+          <lb ed="#C" n="42"/>&amp; ad habendam gratiam. Vnam per 
+          dispositio<lb ed="#C" n="43" break="no"/>nem. Altera vero per sacramentum penitentie. Vnde 
+          <lb ed="#C" n="44"/>dicit doc. quod per secundam viam id est per sacramentum non 
+          <lb ed="#C" n="45"/>requiritur nisi libera susceptio sacramenti ad 
+          <lb ed="#C" n="46"/>intensionem ecclesie: &amp; non requiritur operatio 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>interior / sed sufficit exterior: &amp; in hoc 
+          ver<lb ed="#C" n="48" break="no"/>bo est difficultas. Vnde Gabriel niritur ostem 
+          <lb ed="#C" n="49"/>dere quod Scotus contradicat sibiipsi. Dicit ene 
+          <lb ed="#C" n="50"/>Scotus / vt aliquis per secundam viam acquirat 
+          <lb ed="#C" n="51"/>gratiam: sufficit libera susceptio sacramenti 
+          <lb ed="#C" n="52"/>penitentie ad intensionem ecclesie / &amp; non 
+          requi<lb ed="#C" n="53" break="no"/>ritur actus interior: sed sufficit exterior. quia 
+          <lb ed="#C" n="54"/>talis susceptio est quid exterius. &amp; statim 
+          <lb ed="#C" n="55"/>postea subdit: licet in honine requiratur 
+          displi<lb ed="#C" n="56" break="no"/>centia de peccato stat quod sit ita remissa: &amp; 
+          tam<lb ed="#C" n="57" break="no"/>parum continuata quod non sufficiet ad remissionem 
+          <lb ed="#C" n="58"/>peccati. sed si superueniat sacramentum 
+          peni<lb ed="#C" n="59" break="no"/>tentie ante quam sit satis continuata per hoc remit 
+          <lb ed="#C" n="60"/>titur peccatum &amp; efficitur contritio. Accidit 
+          er<lb ed="#C" n="61" break="no"/>go propter duas causas quod non sit sufficiens. 
+          <lb ed="#C" n="62"/>Prima / quod non sit satis intensa. Secunda / quod non sit 
+          <lb ed="#C" n="63"/>satis continuata: sed adueniente sacramento 
+          il<lb ed="#C" n="64" break="no"/>le cause efficiuntur sufficientes: quia illa 
+          detesta<lb ed="#C" n="65" break="no"/>tio (que est de se insufficiens ) efficitur contritio: &amp; 
+          <lb ed="#C" n="66"/>sufficiens per aduentum sacramenti. Ad 
+          propo<lb ed="#C" n="67" break="no"/>situm redeuntes dicit doc. quod requiritur libera 
+          su<lb ed="#C" n="68" break="no"/>sceptio ad finem ecclesie: &amp; non requiritur actus 
+          <lb ed="#C" n="69"/>interior: sed sufficit exterior. sed hoc videtur 
+          <lb ed="#C" n="70"/>implicare quod sit libera susceptio / &amp; non sit 
+          <lb ed="#C" n="71"/>actus interior: quia nullus actus exterior 
+          di<lb ed="#C" n="72" break="no"/>citur liber nisi libertate alterius actus puta 
+          <lb ed="#C" n="73"/>interioris &amp; libertate extrinseca. ideo vide 
+          <lb ed="#C" n="74"/>tur implicare quod requiratur libera susceprtio 
+          <lb ed="#C" n="75"/>exterior: &amp; non requiratur actus interior. 
+        </p>
+        <p xml:id="jacs34-w54101-d1e827">
+          <lb ed="#C" n="76"/>¶ Preterea doctor videtur dicere: quod ad 
+          mi<lb ed="#C" n="77" break="no"/>nus requiritur attritio antequam susceptio illa 
+          <lb ed="#C" n="78"/>sacramenti penitentie / siue sacramentum illud 
+          <lb ed="#C" n="79"/>conferat gratiam. sed illa attritio / que est in 
+          <lb ed="#C" n="80"/>sufficiens: vel propter intentionem nimis 
+          re<lb ed="#C" n="81" break="no"/>missam vel propter nimis paruam 
+          continua<lb ed="#C" n="82" break="no"/>tionem / talis inquam attritio est actus interior. 
+          er<lb ed="#C" n="83" break="no"/>go de necessitate requiritur actus interior 
+          <lb ed="#C" n="84"/>antequam sacramentum illud penitentie 
+          confe<lb ed="#C" n="85" break="no"/>rat gratiam.
+        </p>
+        <p xml:id="jacs34-w54101-d1e851">
+          ¶ Circa hoc: difficultas est apud 
+          <lb ed="#C" n="86"/>doctorem. an requiratur aliqualis 
+          detesta<lb ed="#C" n="87" break="no"/>tio peccati cum sacramento / ad hoc quod 
+          sacra<lb ed="#C" n="88" break="no"/>mentum aliquid conferat/ vel vtrum sufficiat 
+          ta<lb ed="#C" n="89" break="no"/>tummodo volitio suscipiendi hoc sacramentum 
+          <lb ed="#C" n="90"/>ad finem eccuine: sicut in baptismo sufficit hec 
+          <lb ed="#C" n="91"/>volitio. volo suscipere hanc ablutionem 
+          <lb ed="#C" n="92"/>secundum quod ecclesia intendit: Vtrum simi¬ 
+          <pb ed="#P" n="444"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>liter sufficiat volitio suscipiendi 
+          sacramen<lb ed="#C" n="2" break="no"/>tum penitentie / vel an requiratur aliqualis 
+          <lb ed="#C" n="3"/>detestatio preter illam volitionem ad hoc 
+          <lb ed="#C" n="4"/>quod rite suscipiatur tale sacramentum penitem 
+          <lb ed="#C" n="5"/>tie?
+        </p>
+        <p xml:id="jacs34-w54101-d1e884">
+          ¶ Dicit Gabriel improbando doctorem 
+          <lb ed="#C" n="6"/>quod requiritur detestatio vite preterite. quod 
+          <lb ed="#C" n="7"/>probat auctoritate Augustini dicentis: quod 
+          ne<lb ed="#C" n="8" break="no"/>mo sue voluntatis arbiter potest nouam 
+          in<lb ed="#C" n="9" break="no"/>choare vitam: nisi eum vite preterite 
+          peni<lb ed="#C" n="10" break="no"/>teat. ergo videtur quod non sufficit ad hoc quod 
+          <lb ed="#C" n="11"/>infundatur gratia &amp; remittatur peccatum: quod 
+          <lb ed="#C" n="12"/>peccator solum velit suscipere hoc 
+          sacramen<lb ed="#C" n="13" break="no"/>tum ad finem ecclesie: nisi detestetur 
+          pecca<lb ed="#C" n="14" break="no"/>ta preferita: immo dicunt doc. 
+          consequen<lb ed="#C" n="15" break="no"/>ter quod in adulto non sufficit volitio suscipien 
+          <lb ed="#C" n="16"/>di baptismum ad intentionem ecclesie: sed 
+          <lb ed="#C" n="17"/>si fuerit peccator preter talem intentionem 
+          <lb ed="#C" n="18"/>&amp; volitionem necessario exigitur 
+          detesta<lb ed="#C" n="19" break="no"/>tio vite antique. Propterea ponit 
+          Augusti<lb ed="#C" n="20" break="no"/>nus differentiam inter adultum &amp; paruulum. 
+          <lb ed="#C" n="21"/>&amp; videtur multum probabile / quod non 
+          suffi<lb ed="#C" n="22" break="no"/>cit sola volitio suscipiendi sacramentum: 
+          <lb ed="#C" n="23"/>sed requiritur praeter hoc displicentia. Et ad hoc 
+          <lb ed="#C" n="24"/>probandum adducit Gabriel multas ratio 
+          <lb ed="#C" n="25"/>nes: quarum vna talis est / tres sunt partes 
+          pe<lb ed="#C" n="26" break="no"/>nitentie secundum omnes / contritio / 
+          confes<lb ed="#C" n="27" break="no"/>sio / &amp; satisfactio. sicut ergo contritio &amp; 
+          sa<lb ed="#C" n="28" break="no"/>tisfactio non sufficiunt sine confessione in 
+          vo<lb ed="#C" n="29" break="no"/>to: sic nec alie due: scilicet confessio &amp; 
+          satis<lb ed="#C" n="30" break="no"/>factio sine contritione in voto. sed vbi est 
+          <lb ed="#C" n="31"/>votum conterendi / ibi est contritio. quia 
+          <lb ed="#C" n="32"/>non potest haberi propositum efficax 
+          con<lb ed="#C" n="33" break="no"/>tritionis: nisi simul &amp; semel habeamus 
+          con<lb ed="#C" n="34" break="no"/>tritionem. quia contritio semper est in 
+          po<lb ed="#C" n="35" break="no"/>testate nostra: quia est actus interior / &amp; ideo 
+          <lb ed="#C" n="36"/>quencunque actum voluntatis volo habere 
+          <lb ed="#C" n="37"/>statim eum habeo. &amp; ista est resolutio illius 
+          <lb ed="#C" n="38"/>doctoris post Durandum.
+        </p>
+        <p xml:id="jacs34-w54101-d1e959">
+          ¶ Sed doctot 
+          <lb ed="#C" n="39"/>videtur aliter dicere / quod sufficit voluntaria 
+          <lb ed="#C" n="40"/>sacramenti susceptio. Et ponst tres 
+          mo<lb ed="#C" n="41" break="no"/>dos per quos remittitur peccatum sine 
+          con<lb ed="#C" n="42" break="no"/>tritione. Primus quando aliquis volunta 
+          <lb ed="#C" n="43"/>rie suscipit sacramentum sine detestatione 
+          <lb ed="#C" n="44"/>peccati / dum modo non habeat propositum 
+          <lb ed="#C" n="45"/>peccandi. Secundus quando cum 
+          disperlicen<lb ed="#C" n="46" break="no"/>tia peccati suscipit sacramentum: sed illa dis¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>plicentia non est sufficiens propter remissionem 
+          <lb ed="#C" n="48"/>Tertius quando illa non est sufficiens / non 
+          pro<lb ed="#C" n="49" break="no"/>pter remissionem: sed propter nimis breuem 
+          <lb ed="#C" n="50"/>continuationem. In istis tribus casibus 
+          virtu<lb ed="#C" n="51" break="no"/>te sacramenti penitentie remittitur peccatum / 
+          <lb ed="#C" n="52"/>&amp; infunditur gratia. Et ad saluandum 
+          docto<lb ed="#C" n="53" break="no"/>rem a contradictione cum dicit quod sufficit susce 
+          <lb ed="#C" n="54"/>ptio sacramenti voluntaria: &amp; non requiritur 
+          <lb ed="#C" n="55"/>actus interior. Intelligitur quod non requiritur 
+          <lb ed="#C" n="56"/>actus intericrqui feratur super aliquid aliud 
+          <lb ed="#C" n="57"/>obiectum quam super illam voluntariam 
+          susceptio<lb ed="#C" n="58" break="no"/>nem. ita quod non requiritur actus interior qui 
+          <lb ed="#C" n="59"/>feratur super peccatum commissum. &amp; non 
+          <lb ed="#C" n="60"/>vult dicere quod nullus actus interior requira 
+          <lb ed="#C" n="61"/>tur: quia notum est quod illa voluntas 
+          suscipien<lb ed="#C" n="62" break="no"/>di sacramentum requiritur. Ad aliud cum 
+          di<lb ed="#C" n="63" break="no"/>citur. Scotus videtur dicere / quod in attrito (qui 
+          <lb ed="#C" n="64"/>non est sufficienter attritus) superueniente 
+          sa<lb ed="#C" n="65" break="no"/>cramento &amp;c. Non vult dicere quod requiratur 
+          <lb ed="#C" n="66"/>illa attritio: sed ponit duos modos remittem 
+          <lb ed="#C" n="67"/>di peccatum per sacramentum penitentie. 
+          Pri<lb ed="#C" n="68" break="no"/>mus / scilicet per voluntariam susceptionem 
+          <lb ed="#C" n="69"/>talis sacramenti sine attritione. Secundus 
+          per<lb ed="#C" n="70" break="no"/>voluntariam attritionem cum sacramento. sed 
+          <lb ed="#C" n="71"/>alia opinio videtur probabilior. puta quod 
+          re<lb ed="#C" n="72" break="no"/>quiritur detestatio cum sacramento. &amp; illam tenent 
+          <lb ed="#C" n="73"/>omnes doc. praeter Scotum. ita quod quamuis aliquis intem 
+          <lb ed="#C" n="74"/>dat suscipare sacramentum penitentie ad intentionem 
+          <lb ed="#C" n="75"/>ecclesie sine attritione non videtur sufficiens. 
+        </p>
+        <p xml:id="jacs34-w54101-d1e1044">
+          <lb ed="#C" n="76"/>¶ AD ARG VNENT A. Pro secundo 
+          argu<lb ed="#C" n="77" break="no"/>mento doct. cum arguitur auctoritate 
+          Augusti<lb ed="#C" n="78" break="no"/>ni de resuscitatione lasari. nullus potest confite 
+          <lb ed="#C" n="79"/>ri: nisi suscitatus. ergo non potest bene confite 
+          <lb ed="#C" n="80"/>ri / nisi prius fuerit suscitatus per gratiam. 
+        </p>
+        <p xml:id="jacs34-w54101-d1e1057">
+          <lb ed="#C" n="81"/>¶ Pro solutione duplex est consessio / &amp; etiam 
+          <lb ed="#C" n="82"/>duplex suscitatio. quedam confessio laudum: per 
+          <lb ed="#C" n="83"/>quam laudatur deus. Alia est confessio fraudum / 
+          per<lb ed="#C" n="84" break="no"/>quam homo confitetur suam fraudem id est suum 
+          pecca<lb ed="#C" n="85" break="no"/>tum: &amp; se accusat. Similiter duplex est suscita 
+          <lb ed="#C" n="86"/>tio: quedam perfecta: qua fit per gratiam. quedam 
+          imper<lb ed="#C" n="87" break="no"/>fecta: quam non est proprie suscitatio: sed magis 
+          <lb ed="#C" n="88"/>ad suscitationem dispositio &amp; vocatur suscita 
+          <lb ed="#C" n="89"/>tio imperfecta &amp; impropria. Vltra 
+          notan<lb ed="#C" n="90" break="no"/>dum: quod confessio laudum nunquam est deo 
+          acce<lb ed="#C" n="91" break="no"/>pta nisi fiat ab illo qui non habet peccatum. 
+          <lb ed="#C" n="92"/>Sed confessio fraudis quamuis non sit facta in cha¬ 
+          <pb ed="#P" n="445"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>ritate. est tam en a deo accepta tanqua 
+          disposi<lb ed="#C" n="2" break="no"/>tio quam deus necessario requirit: vt tali 
+          mo<lb ed="#C" n="3" break="no"/>do remittat peccatum. Ideo ad argumentum 
+          <lb ed="#C" n="4"/>nullus potest confiteri nisi sit suscitatus / 
+          di<lb ed="#C" n="5" break="no"/>stingo. aut suscitatione perfecta / &amp; sic 
+          ne<lb ed="#C" n="6" break="no"/>go. aut imperfecta / &amp; sic concedo.
+        </p>
+        <p xml:id="jacs34-w54101-d1e1103">
+          ¶ Item 
+          <lb ed="#C" n="7"/>cum arguitur super illo verbo. Tibi dabo 
+          <lb ed="#C" n="8"/>claues / dicit Hieronymus quod sacerdotes non 
+          <lb ed="#C" n="9"/>absoluunt. Dico quod non absoluunt 
+          aucto<lb ed="#C" n="10" break="no"/>ritatiue: sed solus deus. sed bene ministeria 
+          <lb ed="#C" n="11"/>liter / vel non absoluunt id est potest esse abso 
+          <lb ed="#C" n="12"/>lutio absque ministerio sacerdotis / puta per 
+          <lb ed="#C" n="13"/>contritionem. ita quod non necessario 
+          requiri<lb ed="#C" n="14" break="no"/>tur absolutio sacerdotis / &amp; cum infertur. 
+          er<lb ed="#C" n="15" break="no"/>go sacerdotes nunquam absoluunt / negatur 
+          con<lb ed="#C" n="16" break="no"/>sequentia.
+        </p>
+        <p xml:id="jacs34-w54101-d1e1127">
+          ¶ Resolutio ergo est / quod per 
+          sacra<lb ed="#C" n="17" break="no"/>mentum penitentie remittitur peccatum 
+          tan<lb ed="#C" n="18" break="no"/>quam per dispositionem preuiam / ita quod illa 
+          dis<lb ed="#C" n="19" break="no"/>positione posita &amp; ea seclusa quocunque 
+          al<lb ed="#C" n="20" break="no"/>tero quod iam est positum remanente non 
+          <lb ed="#C" n="21"/>remitteretur. &amp; sic illud sacramentum est 
+          dis<lb ed="#C" n="22" break="no"/>positio per quam remittitur &amp; infunditur gratia. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

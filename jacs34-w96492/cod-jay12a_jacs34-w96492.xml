@@ -1,0 +1,235 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="635"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w96492"><!-- sent-l4d35q1 -->
+        <head xml:id="jacs34-w96492-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w96492-Hd1e103" type="question-title">
+          vtrum 
+          adulterium cum aliquam viuente viro 
+          impediat matrimonium cum 
+          eadem post mortem illius 
+          viri
+        </head>
+        <p xml:id="jacs34-w96492-d1e106">
+          <lb ed="#C" n="29"/>Circa distinctionem 
+          trige<lb ed="#C" n="30" break="no"/>simam quintam.
+        </p>
+        <p xml:id="jacs34-w96492-d1e113">
+          <lb ed="#C" n="31"/>QVERITVR vtrum 
+          adulte<lb ed="#C" n="32" break="no"/>rium cum aliquam viuente viro 
+          im<lb ed="#C" n="33" break="no"/>pediat matrimonium cum 
+          <lb ed="#C" n="34"/>eadem post mortem illius 
+          <lb ed="#C" n="35"/>viri. 
+        </p>
+        <p xml:id="jacs34-w96492-d1e126">
+          Arguitur quod non per 
+          il<lb ed="#C" n="36" break="no"/>lud quod habetur Regum 
+          <lb ed="#C" n="37"/>secundo capi. Dauid 
+          adul<lb ed="#C" n="38" break="no"/>teratus est cum Bersabee &amp; post interfecto 
+          <lb ed="#C" n="39"/>vria contraxit cum ea matimonium. Pro solutione 
+          <lb ed="#C" n="40"/>secundo doctor premittit vnum notabile postea 
+          <lb ed="#C" n="41"/>respondet ad questionem. pro cuius decla¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="42"/>ratione notandum quod sunt tria crimina que 
+          <lb ed="#C" n="43"/>videntur impedire contractum matrimo 
+          <lb ed="#C" n="44"/>nialem: primum est adulterium cum 
+          ali<lb ed="#C" n="45" break="no"/>qua parte viuente altera. &amp; sub adulterio 
+          <lb ed="#C" n="46"/>coprehenditur contractus cum aliqua per 
+          ver<lb ed="#C" n="47" break="no"/>ba de presenti viuente prima. Secundum 
+          <lb ed="#C" n="48"/>crimen est homicidium seu machinatio 
+          <lb ed="#C" n="49"/>mortis: vt Sortes machinatur mortem vxo 
+          <lb ed="#C" n="50"/>ri sue vt possit contrahere cum berta / 
+          vel<lb ed="#C" n="51" break="no"/>econtra berta machinatur mortem 
+          vxo<lb ed="#C" n="52" break="no"/>ris sortis vt possit contrahere cum illo. 
+          <lb ed="#C" n="53"/>Tertium est sponsalia facta adhuc 
+          viuen<lb ed="#C" n="54" break="no"/>te altera partium seu promissio 
+          iuramen<lb ed="#C" n="55" break="no"/>tis firmata. &amp; difficultas est de istis tribus 
+          <lb ed="#C" n="56"/>viciis / vtrum <sic>quodllibet</sic> per se impediat 
+          <lb ed="#C" n="57"/>vel aliqua simul iuncta impediant. 
+        </p>
+        <p xml:id="jacs34-w96492-d1e182">
+          <lb ed="#C" n="58"/>¶ Quantum ad tertium dicit doctor quod 
+          pro<lb ed="#C" n="59" break="no"/>missio de contrahendo in futuro cum 
+          ali<lb ed="#C" n="60" break="no"/>qua seu iuramento firmata secluso primo 
+          <lb ed="#C" n="61"/>aut secundo: id est secluso adulterio &amp; 
+          <lb ed="#C" n="62"/>machinatione mortis cum effectu ipsius 
+          <lb ed="#C" n="63"/>partis non impedit quin possit cum illa 
+          <lb ed="#C" n="64"/>cui spopondit contrahere matrimonium. 
+          <lb ed="#C" n="65"/>patet extra de eo qui duxit in matrimonium 
+          <lb ed="#C" n="66"/>quam polluit per adulterium. capi. vlti. 
+          <lb ed="#C" n="67"/>&amp; sic resolutio est quod vltimum vitium per 
+          <lb ed="#C" n="68"/>se sumptum non impedit. 
+        </p>
+        <p xml:id="jacs34-w96492-d1e208">
+          <lb ed="#C" n="69"/>¶ Secunda conclusio. Tertium cum primo 
+          <lb ed="#C" n="70"/>simplliciter impedit  &amp; dirimit / primum 
+          <lb ed="#C" n="71"/>per se sumptum non impedit: vt adulte 
+          <lb ed="#C" n="72"/>rium cum aliqua non impedit dum 
+          mo<lb ed="#C" n="73" break="no"/>do non promiserit viuente prima eam 
+          ca<lb ed="#C" n="74" break="no"/>pere post mortem sue vxoris: vel 
+          econ<lb ed="#C" n="75" break="no"/>tra. vel non fuit machinatus in mortem 
+          <lb ed="#C" n="76"/>illius. llla simul iuncta impediunt: patet 
+          <lb ed="#C" n="77"/>in primo capitulo illius tituli textus est 
+          <lb ed="#C" n="78"/>de eo qui cognouit aliquam habens ad 
+          <lb ed="#C" n="79"/>huc vxorem viuentem nihilominus illa quam 
+          co<lb ed="#C" n="80" break="no"/>gnouit erat inscia illum hate vxorem: &amp; sic 
+          commi<lb ed="#C" n="81" break="no"/>sit adulterium inscia / &amp; post mortem vxoris 
+          vir<lb ed="#C" n="82" break="no"/>petebat diuortium fieri inter se &amp; secundam / 
+          respo<lb ed="#C" n="83" break="no"/>det textus si vxor petat diuortium est 
+          celebran<lb ed="#C" n="84" break="no"/>dum: sed si vir petat non / difficultas tunc 
+          <lb ed="#C" n="85"/>est satis bona: quia vel inter illos est 
+          ve<lb ed="#C" n="86" break="no"/>rum matrimonium vel non. si est verum 
+          <pb ed="#P" n="636"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>matrimonium cum non possit claudicare cum 
+          <lb ed="#C" n="2"/>vir &amp; vxor sint correlatiua: ad petitionem 
+          <lb ed="#C" n="3"/>mulieris non debet fieri diuortium. Si 
+          ve<lb ed="#C" n="4" break="no"/>ro non est verum matrimonium: tunc videtur 
+          <lb ed="#C" n="5"/>quod ad petitionem viri debeat celebrari 
+          di<lb ed="#C" n="6" break="no"/>uortium / ergo videtur quod si vir petat est 
+          ce<lb ed="#C" n="7" break="no"/>lebrandum: &amp; si mulier petat non est 
+          cele<lb ed="#C" n="8" break="no"/>brandum. Dicit doc. quod si mulier petat 
+          di<lb ed="#C" n="9" break="no"/>uortium tunc est celebrandum. Ratio 
+          <lb ed="#C" n="10"/>mulier commutauit corpus suum cum 
+          cor<lb ed="#C" n="11" break="no"/>pore viri credens quod vir possit dare &amp; non 
+          <lb ed="#C" n="12"/>potest / quia est illegitimatus per ecclesiam 
+          <lb ed="#C" n="13"/>postquam spopondit &amp; commisit adulterium 
+          <lb ed="#C" n="14"/>&amp; propterea deceptio est in 
+          contractu<lb ed="#C" n="15" break="no"/>ex parte viri / &amp; error ex parte mulieris: ideo 
+          <lb ed="#C" n="16"/>si mulier petat tunc est declarandusnullus / 
+          <lb ed="#C" n="17"/>vt si est deceptio in vendente: &amp; error in 
+          <lb ed="#C" n="18"/>emente &amp; emens: postea cognoscens erroren 
+          <lb ed="#C" n="19"/>petat contractum irritari tunc irritatur. ideo 
+          <lb ed="#C" n="20"/>cum queritur an sit inter illos matrimonsum 
+          <lb ed="#C" n="21"/>dico quod non. Et ad argumentum / ergo 
+          si<lb ed="#C" n="22" break="no"/>vir petat diuortium tunc est celebrandum. 
+          <lb ed="#C" n="23"/>nego consequeiam &amp; mulier excusatur per ignoran 
+          <lb ed="#C" n="24"/>tiam inuincibilem reddendo &amp; petendo 
+          <lb ed="#C" n="25"/>debitum: sed vir nec petendo: nec reddendo 
+          <lb ed="#C" n="26"/>excusatur: dicit ergo doc. si mulier no petat non 
+          <lb ed="#C" n="27"/>est celebrandum: sed cogendus est vir vt 
+          <lb ed="#C" n="28"/>de nouo consentiat: quia consensus 
+          prete<lb ed="#C" n="29" break="no"/>ritus in istam non fuit sufficiens ad 
+          matri<lb ed="#C" n="30" break="no"/>monium quia ille non sunt legitime persone 
+          <lb ed="#C" n="31"/>quia illa duo vitia simul iuncta illegitimant 
+          <lb ed="#C" n="32"/>ergo talis consensus non fuit sufficiens: quia 
+          <lb ed="#C" n="33"/>non fuit personarum legitimarum: sed 
+          quan<lb ed="#C" n="34" break="no"/>do mulier perseuerat cogendus est vir: vt 
+          <lb ed="#C" n="35"/>de nouo consentiat. Contra / semper erunt 
+          pero<lb ed="#C" n="36" break="no"/>sone illegitime / ergo consensus non erit 
+          <lb ed="#C" n="37"/>sufficiens vt sit verum matrimonium. Dico 
+          <lb ed="#C" n="38"/>&amp; apperet mihi dicendum quod ecclesia cogit 
+          vi<lb ed="#C" n="39" break="no"/>rum de nouo consentire ne peccatum eius 
+          <lb ed="#C" n="40"/>sit ei in patrocinium / &amp; cogendo illum 
+          con<lb ed="#C" n="41" break="no"/>sentire ecclesia legitimat &amp; auffert illam ille 
+          <lb ed="#C" n="42"/>gitimationem ex illis duobus vitiis 
+          con<lb ed="#C" n="43" break="no"/>tractam. Vnde ecclesia aliquando sententiat de 
+          aliqui<lb ed="#C" n="44" break="no"/>bus que non sunt coniuges quod habitent 
+          si<lb ed="#C" n="45" break="no"/>muletiam sub censuris puta quando in foro 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="46"/>exteriori probantur coniuges: sed quando 
+          <lb ed="#C" n="47"/>cunque ecclesia est iuridice certionata quod non 
+          <lb ed="#C" n="48"/>sunt coniuges nunquam ecclesia sententiaret quod 
+          <lb ed="#C" n="49"/>habitent simul. si ergo iste talis probauerit 
+          <lb ed="#C" n="50"/>iuridice quod cognouit eam viuente prima &amp; 
+          <lb ed="#C" n="51"/>promisit viuente prima quod capiet eam in 
+          <lb ed="#C" n="52"/>vxorem ecclesia iuridice cognouit quod non 
+          <lb ed="#C" n="53"/>est matrimonium / ergo ecclesia nunquam 
+          sen<lb ed="#C" n="54" break="no"/>tentiet quod cohabitent nisi compellendo 
+          <lb ed="#C" n="55"/>eos de nouo consentire. Resolutio / illa duo 
+          <lb ed="#C" n="56"/>vitia: scilicet vltimum cum primo 
+          impedi<lb ed="#C" n="57" break="no"/>unt contrahendum &amp; dirimunt contractum 
+          <lb ed="#C" n="58"/>&amp; si vtraque partium sit conscia: puta mulier 
+          <lb ed="#C" n="59"/>scit sortem habere vxorem viuentem cum 
+          <lb ed="#C" n="60"/>illam cognoscit &amp; promittit ei quod eam 
+          ca<lb ed="#C" n="61" break="no"/>piet vesl econtra / tunc nunquam legitimatur per 
+          <lb ed="#C" n="62"/>ecclesiam nec debet legitimari: sed si 
+          contra<lb ed="#C" n="63" break="no"/>hant sunt compellendi per ecclesiam ad 
+          di<lb ed="#C" n="64" break="no"/>uortium: &amp; si altera partium sit solum 
+          con<lb ed="#C" n="65" break="no"/>scia &amp; altera inscia si contrahant in primo 
+          <lb ed="#C" n="66"/>contractu non est matrimonium: sed 
+          pro<lb ed="#C" n="67" break="no"/>bato tali impedimento vel cognito ad 
+          pe<lb ed="#C" n="68" break="no"/>titionem vxoris sunt omnino separandi: 
+          <lb ed="#C" n="69"/>sed si vxor non petat ymo petat oppositum 
+          <lb ed="#C" n="70"/>per ecclesiasticam sententiam &amp; 
+          consequen<lb ed="#C" n="71" break="no"/>ter per censuram virest cogendus si nolit 
+          <lb ed="#C" n="72"/>obtemperare sententie est inquam cogendus 
+          <lb ed="#C" n="73"/>vir qui fuit causa doli vt de nouo 
+          consen<lb ed="#C" n="74" break="no"/>tiat &amp; tunc ecclesia aufert illam 
+          illegitima<lb ed="#C" n="75" break="no"/>tionem: &amp; sic erit verus contractus 
+          matrimo<lb ed="#C" n="76" break="no"/>nialis. Tertio dicit doc. quod siue primum 
+          concur<lb ed="#C" n="77" break="no"/>rat cum secundo siue tertio impedit &amp; dirimit 
+          <lb ed="#C" n="78"/>extra de conuer sione infidelium laudabilem 
+          <lb ed="#C" n="79"/>dicit glo. si fuerunt machinate cum effectu 
+          <lb ed="#C" n="80"/>id est quod sequuta fuerit mors matrimonium 
+          <lb ed="#C" n="81"/>nullum est / dico ergo secundum cum primo 
+          <lb ed="#C" n="82"/>impedit / secundum cum tertio impedit. vnde 
+          <lb ed="#C" n="83"/>solum homicidium per se sumptum non impedit: dum 
+          <lb ed="#C" n="84"/>modo non spopondit ei nec eam cognouerit 
+          <lb ed="#C" n="85"/>vt si occidat sortes vxorem &amp; non 
+          promi<lb ed="#C" n="86" break="no"/>sit alteri nec eam cognouit: potest 
+          contra<lb ed="#C" n="87" break="no"/>here cum ea habentur. ergo tria quorum nullum 
+          <lb ed="#C" n="88"/>per se impedit / &amp; quod ista impediant non est 
+          <lb ed="#C" n="89"/>ex natura rei: sed ex illegitimatione ecdlesie. 
+          <lb ed="#C" n="90"/>And argumentum primus factum / dico quod talis 
+          <pb ed="#P" n="637"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>illegitimatio est solum ex statuto pure 
+          po<lb ed="#C" n="2" break="no"/>sitiuo ecclesie: &amp; sic non erat tempore 
+          Da<lb ed="#C" n="3" break="no"/>uid talis illegitimatio: ideo &amp;c. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

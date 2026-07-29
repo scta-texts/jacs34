@@ -1,0 +1,722 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="251"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w12786"><!-- sent-l3d13q1 -->
+        <head xml:id="jacs34-w12786-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w12786-Hd1e103" type="question-title">
+          an summa gratia creabilis sit anime 
+          christicollata et an sit dabilis summa gratia 
+          possibilis
+        </head>
+        <p xml:id="jacs34-w12786-d1e106">
+          <lb ed="#C" n="35"/>¶ Distinctio decimatertia
+        </p>
+        <p xml:id="jacs34-w12786-d1e111">
+          <lb ed="#C" n="36"/>Postea quam magister egit in 
+          <lb ed="#C" n="37"/>precedentibus 
+          distinctio<lb ed="#C" n="38" break="no"/>nibus de misterio 
+          incar<lb ed="#C" n="39" break="no"/>nationis &amp; de 
+          conditio<lb ed="#C" n="40" break="no"/>nibus sequentibus ad 
+          il<lb ed="#C" n="41" break="no"/>lam. Iam tractare incipit 
+          <lb ed="#C" n="42"/>de donis nature 
+          assump<lb ed="#C" n="43" break="no"/>te collatis. Ideo queritur in hac distinctione 
+          <lb ed="#C" n="44"/>an summa gratia creabilis sit anime 
+          christi<lb ed="#C" n="45" break="no"/>collata. &amp; an sit dabilis summa gratia 
+          pos<lb ed="#C" n="46" break="no"/>sibilis.
+        </p>
+        <p xml:id="jacs34-w12786-d1e137">
+          ¶ Quantum ad primum articulum no¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>to quod in proposito capitur gratia pro 
+          habi<lb ed="#C" n="48" break="no"/>tu gratum faciente: &amp; non pro gratia gratis 
+          <lb ed="#C" n="49"/>data. Vnde regulariter ten ent doctores quod 
+          <lb ed="#C" n="50"/>gratia gratum faciens &amp; charitas sunt idem 
+          <lb ed="#C" n="51"/>habitus liceti s. Tho. dicat oppositum. de intem 
+          <lb ed="#C" n="52"/>tione huiusmodi habitus tractant doct. 
+          xvii<lb ed="#C" n="53" break="no"/>distinctione primi. &amp; communior opinio 
+          <lb ed="#C" n="54"/>est quod intentio fit per additionem noui 
+          gra<lb ed="#C" n="55" break="no"/>dus ad gradum.
+        </p>
+        <p xml:id="jacs34-w12786-d1e162">
+          ¶ Suppon itur secundo 
+          quando<lb ed="#C" n="56" break="no"/>queritur vtrum sit dabilis summa gratia 
+          quod<lb ed="#C" n="57" break="no"/>ly summa exponitur dupliciter &amp; 
+          affirma<lb ed="#C" n="58" break="no"/>tiue &amp; negatiue Affirmatiue summa id est 
+          omni<lb ed="#C" n="59" break="no"/>alio maior. Vtrum sit dabilis aliqua gratia 
+          <lb ed="#C" n="60"/>omni alia possibili maior. ita quod non sit 
+          pos<lb ed="#C" n="61" break="no"/>sibilis aliqua sibi equalis. Negatiue summa id est quam 
+          <lb ed="#C" n="62"/>nulla est maior. hoc est vtrum sit dabilis 
+          ali<lb ed="#C" n="63" break="no"/>qua gratia qua nulla possit esse maior. Non 
+          <lb ed="#C" n="64"/>querunt doct. an sit dabilis summa in primo 
+          <lb ed="#C" n="65"/>sensu. puta exponendo affirmat ine: quia 
+          nul<lb ed="#C" n="66" break="no"/>la est dabilis quin deus possit creare equalem 
+          <lb ed="#C" n="67"/>Sed solum difficultas est an sit dabilis 
+          sum<lb ed="#C" n="68" break="no"/>ma negatine id est an sit dabilis vna qua non 
+          pos<lb ed="#C" n="69" break="no"/>sit esse maior. ita quod deus non possit illam 
+          in<lb ed="#C" n="70" break="no"/>tendere per additionem noui gradus vnitt 
+          <lb ed="#C" n="71"/>uecum illa. Et prima difficultas bipartitur 
+          <lb ed="#C" n="72"/>Primo: vtrum sit dabilis summa simpliciter: 
+          <lb ed="#C" n="73"/>tam in subiecto quam extra subiectum: ita quod 
+          de<lb ed="#C" n="74" break="no"/>us non possit illam intendere nec produce 
+          <lb ed="#C" n="75"/>re intentiorem in subiecto nec etiam extra 
+          <lb ed="#C" n="76"/>subiectum. Secundo. vtrum sit dabilis sum 
+          <lb ed="#C" n="77"/>ma possibilis in determinato subiecto. 
+          pu<lb ed="#C" n="78" break="no"/>ta in sorte. ita quod deus non possit illam 
+          inten<lb ed="#C" n="79" break="no"/>dere in illo subiecto: quamuis posset forsan 
+          in<lb ed="#C" n="80" break="no"/>tendere extra illud subiectum. hoc est quod tota 
+          <lb ed="#C" n="81"/>capacitas anime sit omnino repleta¶ 
+          Quan<lb ed="#C" n="82" break="no"/>tum ad primam difficultatem. vtrum sit 
+          da<lb ed="#C" n="83" break="no"/>bilis summa simpliciter in subiecto &amp; extra 
+          <lb ed="#C" n="84"/>subiectum. dicit Sco. in presenti 
+          distinctio<lb ed="#C" n="85" break="no"/>ne quod sic: puta quod est dabilis aliqua gratia 
+          cre<lb ed="#C" n="86" break="no"/>abilis a deo summa sipliciter ita quod deus non 
+          <lb ed="#C" n="87"/>posset maiorem producere quamuis posset 
+          equa<lb ed="#C" n="88" break="no"/>lem. &amp; sic non posset vnum gradum 
+          vniti<lb ed="#C" n="89" break="no"/>ue illi addere &amp; sic conclusio Scoti talis est. 
+          <lb ed="#C" n="90"/>deus potest creare gratiam &amp; illam non 
+          po<lb ed="#C" n="91" break="no"/>terit intendere nec poterit etiam aliquam 
+          ma<lb ed="#C" n="92" break="no"/>iorem producere. Ad hoc probandum ad¬ 
+          <pb ed="#P" n="252"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>ducit Sco. multas ratioens sed duas 
+          precipu<lb ed="#C" n="2" break="no"/>as tangam que tamen nihil habent 
+          apparen<lb ed="#C" n="3" break="no"/>tie / nec credo illas esse scoti sed additas 
+          per<lb ed="#C" n="4" break="no"/>aliquem dictis suis. Prima talis est. signata 
+          <lb ed="#C" n="5"/>aliqua gratir valde parua putas / a / vnius 
+          gra<lb ed="#C" n="6" break="no"/>dus queritur ergo: vtrum contingat in 
+          infi<lb ed="#C" n="7" break="no"/>nitum ascendere sursum / vel vtrum in aliquam 
+          <lb ed="#C" n="8"/>certa in ascendendo sit status puta quod non 
+          con<lb ed="#C" n="9" break="no"/>tingit ascendere vltra. Si secundum: ergo est 
+          <lb ed="#C" n="10"/>dabilis summa possibilis vltra quam non 
+          <lb ed="#C" n="11"/>contingit ascendere. Si primum scilicet quod 
+          conti<lb ed="#C" n="12" break="no"/>gat ascendere in infinitum super / a / paruam 
+          <lb ed="#C" n="13"/>gratiam &amp; quanto aliqua gratia plus distat ab 
+          <lb ed="#C" n="14"/>illa parua est perfectior: quia quanto plus 
+          di<lb ed="#C" n="15" break="no"/>stat est intentior: &amp; quanto intentior tanto per 
+          <lb ed="#C" n="16"/>fectior. ergo illa que in infinitum distat est 
+          <lb ed="#C" n="17"/>infinite perfectionis. consequentia est certa. 
+          <lb ed="#C" n="18"/>Secundo arguit sco. Deus videt omne 
+          crea<lb ed="#C" n="19" break="no"/>bile &amp; quicquid deus videt creabile potest 
+          <lb ed="#C" n="20"/>vnica creatione creare: tunc arguitur sic / in 
+          in<lb ed="#C" n="21" break="no"/>finitum maior gratia quam sit ista est creabilis 
+          <lb ed="#C" n="22"/>per opinionem oppositam quod non sit status 
+          <lb ed="#C" n="23"/>in ascendendo: ergo deus videt in infinitum 
+          <lb ed="#C" n="24"/>maiorem. &amp; vltra. deus videt in infinitum 
+          <lb ed="#C" n="25"/>maiorem. ergo illam potest creare. ponatur in 
+          <lb ed="#C" n="26"/>esse: tunc erit infinita. consequens est falsum. 
+          <lb ed="#C" n="27"/>puta quod sit dabile infinitum. ergo est status 
+          <lb ed="#C" n="28"/>in creabilibus gratiis: &amp; non est ascensus in 
+          <lb ed="#C" n="29"/>infinitum super illam signatam. Est altera pars 
+          <lb ed="#C" n="30"/>problematis probabilior quam omnes 
+          te<lb ed="#C" n="31" break="no"/>nent preter Scotum qui est singularis id est 
+          vni<lb ed="#C" n="32" break="no"/>cus in sua opinione. Et pro illa altera 
+          opi<lb ed="#C" n="33" break="no"/>nione superponitur quod non est possibile quod in 
+          <lb ed="#C" n="34"/>finitum sit nec intentione: nec 
+          magnitudi<lb ed="#C" n="35" break="no"/>ne. hoc supposito dicunt quod non est dabilis 
+          <lb ed="#C" n="36"/>summa gratia creabilis: quia illa esset 
+          summa<lb ed="#C" n="37" break="no"/>&amp; infinito nichil potest esse maius ista 
+          sup<lb ed="#C" n="38" break="no"/>positione admissa dicunt quod non est dabilis 
+          <lb ed="#C" n="39"/>summa gratia possibilis.
+        </p>
+        <p xml:id="jacs34-w12786-d1e334">
+          ¶ Ratio 
+          occham<lb ed="#C" n="40" break="no"/>est in qua fundantur regulariter doct. 
+          quan<lb ed="#C" n="41" break="no"/>docunque sunc duo indiuidua eiusdem 
+          spe<lb ed="#C" n="42" break="no"/>ciei specialissime si aliquid conuenit vni 
+          il<lb ed="#C" n="43" break="no"/>lud non repugnat alteri immo est 
+          possibi<lb ed="#C" n="44" break="no"/>le alteri hoc supposito sic arguit. Occham 
+          <lb ed="#C" n="45"/>si sit possibilis aliqua summa graim. Eodem 
+          <lb ed="#C" n="46"/>modo arguam de omni qualitate mundi. 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>puta de colore &amp; de quacumque virtute. 
+          sup<lb ed="#C" n="48" break="no"/>ponatur quod deus producat modo illam 
+          sun<lb ed="#C" n="49" break="no"/>mam gratiam quine est possibilis &amp; sit / a / tunc 
+          <lb ed="#C" n="50"/>capio duas alias gratias non summas scilicet b. 
+          <lb ed="#C" n="51"/>&amp; / c / tunc sic arguitur / be / &amp; / a / sunt eiusdem 
+          <lb ed="#C" n="52"/>speciei specialissime: quia sunt gratie. &amp; 
+          si<lb ed="#C" n="53" break="no"/>cut albedo intensa &amp; albedo remissa sunt 
+          eius<lb ed="#C" n="54" break="no"/>dem speciei specialissime. ita gratia intensa 
+          <lb ed="#C" n="55"/>&amp; gratia remissa. tunc arguitur sic / b / gratie 
+          <lb ed="#C" n="56"/>non repugnat vniri / c/ quia non est 
+          summa<lb ed="#C" n="57" break="no"/>ergo / be / non repugnat quod vniatur / c/ &amp; / a/ 
+          <lb ed="#C" n="58"/>est eiusdem speciei specialissime cum / be / 
+          er<lb ed="#C" n="59" break="no"/>go / a / non repugnat quod vniatur / c / consequann 
+          <lb ed="#C" n="60"/>tia est nota ex suppositione que satis 
+          commu<lb ed="#C" n="61" break="no"/>nis est. tunc arguitur sic. non repugnat / a / 
+          <lb ed="#C" n="62"/>gratie quod vniatur / c/ ergo non repugnat / a/ 
+          <lb ed="#C" n="63"/>gratie quod intendatur. consequentia tenet quia 
+          <lb ed="#C" n="64"/>ex tali vnione resultabit intentior qualitas 
+          <lb ed="#C" n="65"/>&amp; vltra non repugnat / a / gratie quod intenda 
+          <lb ed="#C" n="66"/>tur. ergo / a / gratia non est summa possibilis 
+          <lb ed="#C" n="67"/>&amp; loquimur de summa intentione. &amp; ista 
+          <lb ed="#C" n="68"/>est ratio in qua regulariter fundant se doct. 
+          <lb ed="#C" n="69"/>ad probandum quod non sit dabilis 
+          summa<lb ed="#C" n="70" break="no"/>gratia possibilis: quamuis argumentum non sit 
+          <lb ed="#C" n="71"/>euidens &amp; cogens: habet tamen satis bonam 
+          <lb ed="#C" n="72"/>apparentiam.
+        </p>
+        <p xml:id="jacs34-w12786-d1e410">
+          ¶ Sed ostenditur nunc quod 
+          ra<lb ed="#C" n="73" break="no"/>tiones scoti non concludunt nec habent 
+          ap<lb ed="#C" n="74" break="no"/>parentiam. Nam Scotus bene concedit: quod 
+          <lb ed="#C" n="75"/>non est dabilis summus numerus 
+          possibi<lb ed="#C" n="76" break="no"/>lis. nam quacunque multitudine hominum 
+          <lb ed="#C" n="77"/>data: deus potest iterum vnum creare: immo si mum 
+          <lb ed="#C" n="78"/>dus prcederet in infinitum prcederetur in infinitum in 
+          <lb ed="#C" n="79"/>numero hominum: ergo quocunque 
+          nume<lb ed="#C" n="80" break="no"/>ro creato deus potest maiorem creare: vnde 
+          <lb ed="#C" n="81"/>non sequitur signato / a / puta numero 
+          beia<lb ed="#C" n="82" break="no"/>rio in infinitum est ascendere super ly/ a / &amp; 
+          <lb ed="#C" n="83"/>quanto aliquis numerus magis distat ab 
+          il<lb ed="#C" n="84" break="no"/>lo numero: tanto est mnaior numerus: ergo 
+          <lb ed="#C" n="85"/>ille numerus qui in infinitum distat: est 
+          infi<lb ed="#C" n="86" break="no"/>nitus numerus. Hoc argumentum non 
+          ha<lb ed="#C" n="87" break="no"/>bet apparentiam: ergo pariformiter hoc 
+          ar<lb ed="#C" n="88" break="no"/>gumentum non habebit apparentiam. est in in 
+          <lb ed="#C" n="89"/>finitum ascendere in grutiis creabilibus 
+          super<lb ed="#C" n="90" break="no"/>istam gratiam creatam: ergo quanto aliqua plus 
+          <lb ed="#C" n="91"/>distat ab ista est perfectior: ergo que in 
+          infi<lb ed="#C" n="92" break="no"/>nitum distat: est infinite perfecta / non valet 
+          <pb ed="#P" n="253"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>consequentia. Ecce antum ad primum 
+          pun<lb ed="#C" n="2" break="no"/>ctum difficultatis / siue primum membrum 
+          <lb ed="#C" n="3"/>videlicct quod non est dabilis summa gratit 
+          pos<lb ed="#C" n="4" break="no"/>sibilis: quin deus possit semper creare maio 
+          <lb ed="#C" n="5"/>rem supposito quod non sic dabile infinitum. 
+          <lb ed="#C" n="6"/>¶e Sed est difficultas maior / an sit dabilis 
+          sun<lb ed="#C" n="7" break="no"/>ma in hoc subiecto: ita quod non posset esse 
+          ma<lb ed="#C" n="8" break="no"/>ior in hoc subiecto propter incapacitatem 
+          <lb ed="#C" n="9"/>illius subiecti: quamuis deus posset maiorem 
+          ex<lb ed="#C" n="10" break="no"/>tra illud subiectum producere.
+        </p>
+        <p xml:id="jacs34-w12786-d1e482">
+          ¶ Quantum 
+          <lb ed="#C" n="11"/>ad hanc difficultatem supponendum est quod in 
+          <lb ed="#C" n="12"/>anima sunt tres capacitates id est anima est 
+          tri<lb ed="#C" n="13" break="no"/>pliciter capax alicuius. primo anima est 
+          ca<lb ed="#C" n="14" break="no"/>pax actiue id est anima est potens aliquid 
+          pro<lb ed="#C" n="15" break="no"/>ducere. Secundo anima est capax passiue id est 
+          <lb ed="#C" n="16"/>potens illud recipere in se: Tertio anima est 
+          <lb ed="#C" n="17"/>capax vitaliter seu perceptiue: hoc est: anima est 
+          <lb ed="#C" n="18"/>potens per illud percipere: per illud 
+          vitali<lb ed="#C" n="19" break="no"/>ter immutari: nam non est difficultas quin 
+          <lb ed="#C" n="20"/>cuiuscumque anima estcapax actine illius sit 
+          ca<lb ed="#C" n="21" break="no"/>pax passiue: sed anima est capax alicuius 
+          pas<lb ed="#C" n="22" break="no"/>siue cuius non est capax actiue. Nam recipit 
+          <lb ed="#C" n="23"/>gratiam &amp; non produeit illam.
+        </p>
+        <p xml:id="jacs34-w12786-d1e513">
+          ¶ Sed est 
+          dif<lb ed="#C" n="24" break="no"/>ficultas inter doct. Vtrum anima sit alicuius 
+          <lb ed="#C" n="25"/>capax vitaliter: cuius non sit capax actiue id est 
+          <lb ed="#C" n="26"/>potens illud vel cognoscere: vel velle: &amp; 
+          ta<lb ed="#C" n="27" break="no"/>men non possit illud producere. Doct. 
+          mul<lb ed="#C" n="28" break="no"/>ti dicunt quod sic: &amp; anima percipit per 
+          visio<lb ed="#C" n="29" break="no"/>nem beatam: &amp; tamen non potest 
+          produ<lb ed="#C" n="30" break="no"/>cere eam. ideo non sequitur: anima 
+          immu<lb ed="#C" n="31" break="no"/>tatur per hoc cognoscendo vel volendo: 
+          <lb ed="#C" n="32"/>ergo anima agit illud secundum eossciliet 
+          ochan<lb ed="#C" n="33" break="no"/>De aliaco tamen dicit oppositum: quod 
+          cogni<lb ed="#C" n="34" break="no"/>tio producitur actiue a potentia: &amp; sic bene 
+          <lb ed="#C" n="35"/>sequitur secundum De aliaco: est capax illi 
+          <lb ed="#C" n="36"/>ius perceptiue: ergo &amp; actiue. Que istarum 
+          <lb ed="#C" n="37"/>opinionum sit probabilior: videtur 
+          michi<lb ed="#C" n="38" break="no"/>quod prima sit probabilior: &amp; est opinio adam: 
+          <lb ed="#C" n="39"/>&amp; de castro quod deus non potest ponere qua 
+          <lb ed="#C" n="40"/>litatem / que est naturaliter notitia in subie 
+          <lb ed="#C" n="41"/>cto perceptiuo / quin sit notitia eius: &amp; sicut 
+          <lb ed="#C" n="42"/>non potest ponere calorem quin reddat 
+          su<lb ed="#C" n="43" break="no"/>biectum calidum: ita non potest ponere in 
+          <lb ed="#C" n="44"/>subiecto cognitionem qui aliquid 
+          cogno<lb ed="#C" n="45" break="no"/>scat. lstis suppositis pono talem conclusio 
+          <lb ed="#C" n="46"/>nem.
+        </p>
+        <p xml:id="jacs34-w12786-d1e565">
+          ¶ Anima est finite capax actiue id est anima 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>solum finite potest agere: patet. Posse 
+          age<lb ed="#C" n="48" break="no"/>re importat perfectionem simpliciter: ergo 
+          <lb ed="#C" n="49"/>cuicumque competit infinite: illud est infinite 
+          <lb ed="#C" n="50"/>perfectum simpliciter: sed quelibet 
+          creatu<lb ed="#C" n="51" break="no"/>ra rationalis est finite perfecta: ergo posse a 
+          <lb ed="#C" n="52"/>gere solum conuenit ei finite. Certum est / 
+          <lb ed="#C" n="53"/>quod posse aliquid producere est perfectionis 
+          <lb ed="#C" n="54"/>immo inter omnes perfectones est perfecit 
+          <lb ed="#C" n="55"/>sima: ideo si alicui competat infinite: illud 
+          <lb ed="#C" n="56"/>est infinite perfectum: &amp; solum competit deo 
+          <lb ed="#C" n="57"/>&amp; per consequens anime / &amp; cuilibet rei 
+          cre<lb ed="#C" n="58" break="no"/>ate solum finite competit: Vtrum autem 
+          ani<lb ed="#C" n="59" break="no"/>ma sit infinite capacitatis passiue. dico quod sic: 
+          <lb ed="#C" n="60"/>quauis sit difficultas inter doctores / tamen 
+          pero<lb ed="#C" n="61" break="no"/>babilior opinio videtur michi quod est 
+          infini<lb ed="#C" n="62" break="no"/>te capacitatis passiue id est non potest tantam 
+          <lb ed="#C" n="63"/>formam recipere: quin maiorem: &amp; sic in in 
+          <lb ed="#C" n="64"/>finitum ascendendo: &amp; anima quantum ad hanc 
+          <lb ed="#C" n="65"/>capacitatem se habet per modum materie: 
+          <lb ed="#C" n="66"/>Vnde dicit Aristoteles quod materia prima est 
+          <lb ed="#C" n="67"/>infinite capacitatis: ideo dico quantum ad hoc 
+          <lb ed="#C" n="68"/>quod est posse recipere: anima est infinite 
+          capa<lb ed="#C" n="69" break="no"/>citatis: vnde si esset infinitus calor intensiue 
+          <lb ed="#C" n="70"/>deus posset illum ponere inhesiue in 
+          mate<lb ed="#C" n="71" break="no"/>ria prima: similiter si esset infinita qualitas 
+          <lb ed="#C" n="72"/>spiritalis: deus potest illam ponere inhesiue 
+          <lb ed="#C" n="73"/>in anima: nam inherere / siue recipere non in 
+          <lb ed="#C" n="74"/>portat perfectionem: sed est imperfectonis. 
+          <lb ed="#C" n="75"/>ergo non repugnat creature: &amp; illud est 
+          pro<lb ed="#C" n="76" break="no"/>babilius.
+        </p>
+        <p xml:id="jacs34-w12786-d1e636">
+          ¶ Ex isto sequitur quod non est 
+          dabi<lb ed="#C" n="77" break="no"/>lis summa gratia possibilis in hoc subiecto sal. 
+          <lb ed="#C" n="78"/>tem inesse qualitatis. quia quacumque data 
+          ma<lb ed="#C" n="79" break="no"/>ior potest dari / sic non est dabilis summa 
+          ex<lb ed="#C" n="80" break="no"/>tra subiectum.
+        </p>
+        <p xml:id="jacs34-w12786-d1e647">
+          ¶ Vtrum sit dabilis 
+          summa<lb ed="#C" n="81" break="no"/>inesse vitalis immutationis id est inesse gratie 
+          <lb ed="#C" n="82"/>Difficultas est vtrum hoc subiectum possit 
+          <lb ed="#C" n="83"/>solum finite amare / vel infinite: quamuis possit 
+          <lb ed="#C" n="84"/>habere infinitam qualitatem: que sit amor: 
+          <lb ed="#C" n="85"/>tamen non pot est infinite amare per eam: 
+          <lb ed="#C" n="86"/>vnde non valet ista consequentia. Ista qua 
+          <lb ed="#C" n="87"/>litas est tam intensa in genere qualitatis: 
+          er<lb ed="#C" n="88" break="no"/>go est tam intensa in genere notitie / vel 
+          vo<lb ed="#C" n="89" break="no"/>litionis. certum est / esse cognitiuum 
+          impor<lb ed="#C" n="90" break="no"/>tat perfectionem simpliciter: similiter esse 
+          vo<lb ed="#C" n="91" break="no"/>litiuum. hinc est quod conpetit deo per essentiam 
+          <lb ed="#C" n="92"/>ergo si potentia esset infinite cognoscibili¬ 
+          <pb ed="#P" n="254"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>patis / vel voluntatis eset infinite perfectio 
+          <lb ed="#C" n="2"/>nis simpliciter: consequens est falsum: 
+          er<lb ed="#C" n="3" break="no"/>go est solum finite cognoscitiua: vel volitiua 
+          <lb ed="#C" n="4"/>ergo aliquantum potest cognosccre &amp; non 
+          <lb ed="#C" n="5"/>potest magis: sit ita quod possit cognoscere: vt 
+          <lb ed="#C" n="6"/>rentum: &amp; non magis / illa cognitio est 
+          in<lb ed="#C" n="7" break="no"/>tensibilis: quia ex nouo gradu addito 
+          re<lb ed="#C" n="8" break="no"/>sultabit vna qualitas intensior. sed non 
+          re<lb ed="#C" n="9" break="no"/>sultabit cognitio intensior inesse qualitatis 
+          <lb ed="#C" n="10"/>Dicerent ergo isti: puta de Aliaco: quod est 
+          da<lb ed="#C" n="11" break="no"/>bilis summa gratia inesse gratie in hoc sub 
+          <lb ed="#C" n="12"/>iecto: ratio est: hoc subiectum est 
+          gratifica<lb ed="#C" n="13" break="no"/>bile deo non infinite / quia non est infinite 
+          <lb ed="#C" n="14"/>beatificabile: quia non est infinite 
+          cognosciti<lb ed="#C" n="15" break="no"/>uum: nec infinite amare potest. Cum ergo hoc 
+          <lb ed="#C" n="16"/>subiectum solum sit finite cognoscitiuum &amp; 
+          <lb ed="#C" n="17"/>amaciuum / est finite acceptabile ad amorem.: 
+          <lb ed="#C" n="18"/>&amp; visionem: ergo solum finite 
+          gratificabi<lb ed="#C" n="19" break="no"/>le: ergo est possibile quod sit aliquantulum 
+          gra<lb ed="#C" n="20" break="no"/>tificatiuum. &amp; non magis posse 
+          gratificari<lb ed="#C" n="21" break="no"/>ergo poterit gratia inesse gratie intendi: sic 
+          <lb ed="#C" n="22"/>quod non poterit amplius intendi in hoc sub 
+          <lb ed="#C" n="23"/>iecto inesse gratie. Dicitur notanter in hoc 
+          <lb ed="#C" n="24"/>subiecto: quia potest aliud subiectum 
+          pro<lb ed="#C" n="25" break="no"/>duci a deo perfectius: &amp; tunc poterit 
+          inten<lb ed="#C" n="26" break="no"/>di in illo inesse gratie sicut ineeme qualitatis. 
+          <lb ed="#C" n="27"/>Aliquando gratia potest intendi inesse 
+          gra<lb ed="#C" n="28" break="no"/>tie: &amp; non inesse qualitatis: Aliquando 
+          in<lb ed="#C" n="29" break="no"/>esse qualitatis: &amp; non inesse gratie. Aliquam 
+          <lb ed="#C" n="30"/>do remitti inesse qualitatis: &amp; intendi 
+          ines<lb ed="#C" n="31" break="no"/>se gratie: &amp; econtra. Dicitur intendi inesse 
+          <lb ed="#C" n="32"/>gratie: quia deus per eam magis habet 
+          gra<lb ed="#C" n="33" break="no"/>tum subiectum: sed inesse qualitatis: 
+          quan<lb ed="#C" n="34" break="no"/>do non habet illud subiectum magis 
+          gra<lb ed="#C" n="35" break="no"/>tum: quia potest ponere illam qualitatem in 
+          <lb ed="#C" n="36"/>hoc subiecto: &amp; non habere illud subiectum 
+          <lb ed="#C" n="37"/>gratum. Similiter potest intendi inesse 
+          gra<lb ed="#C" n="38" break="no"/>tie: &amp; non inesse qualitatis. Patet. deus 
+          po<lb ed="#C" n="39" break="no"/>cest per istam eandem qualitatem 
+          inuaria<lb ed="#C" n="40" break="no"/>cam plus acceptare hoc subiectum quam prius: 
+          <lb ed="#C" n="41"/>vnde quidam diaunt quod non per quanlibet 
+          <lb ed="#C" n="42"/>operationem meritoriam augeturcharitas 
+          <lb ed="#C" n="43"/>sed bene per quamlibet operationem merito 
+          <lb ed="#C" n="44"/>riam magis est gratus deo. Tertio potest 
+          re<lb ed="#C" n="45" break="no"/>mitti inesse qualitatis: &amp; intendi inesse 
+          gren<lb ed="#C" n="46" break="no"/>Patet sic. Statquod deus acceptet subiectum per 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>minimum gradum gratie: &amp; potest accepta 
+          <lb ed="#C" n="48"/>re ad omnem gloriam possibilem huic 
+          cre<lb ed="#C" n="49" break="no"/>ature: quo facto intenditur inesse charitatis 
+          <lb ed="#C" n="50"/>&amp; non qualitatis.
+        </p>
+        <p xml:id="jacs34-w12786-d1e790">
+          ¶ Hoc supposito puta: 
+          <lb ed="#C" n="51"/>quod anima solum potest finite cognoscere 
+          ha<lb ed="#C" n="52" break="no"/>bentur tria: Primum / non datur summa 
+          gra<lb ed="#C" n="53" break="no"/>tia possibilis simpliciter. Secundum / non 
+          da<lb ed="#C" n="54" break="no"/>tur summa possibilis in hoc subiecto inesse 
+          <lb ed="#C" n="55"/>qualitatis: nec est dabilis summa extra sub 
+          <lb ed="#C" n="56"/>iectum. Tertium: est dabilis summa inesse 
+          <lb ed="#C" n="57"/>gretm in hoc subiecto.
+        </p>
+        <p xml:id="jacs34-w12786-d1e808">
+          ¶ Ad argumenta 
+          Sco<lb ed="#C" n="58" break="no"/>ti: dico quod consequentia non valet: est 
+          ascen<lb ed="#C" n="59" break="no"/>dere in infinitum vltra hanc paruam 
+          grati<lb ed="#C" n="60" break="no"/>am signatam: ergo aliqua est infinita: puta 
+          <lb ed="#C" n="61"/>que infinite distat. Dico quod ista est falsa. 
+          Ali<lb ed="#C" n="62" break="no"/>qua gratia in infinitum magis distat. Ad 
+          a<lb ed="#C" n="63" break="no"/>liud: dico quod non est dabilis illa que est 
+          ininfi<lb ed="#C" n="64" break="no"/>nitum maior creabilis. Concedo tamen quod 
+          <lb ed="#C" n="65"/>in infinitum naiorem creabilem deus videt 
+          <lb ed="#C" n="66"/>sed ista est falsa. Aliquam in infinitum 
+          crea<lb ed="#C" n="67" break="no"/>bilem maiorem deus videt. His suppositis 
+          ve<lb ed="#C" n="68" break="no"/>niendum ad solutionem questionis cum quam 
+          <lb ed="#C" n="69"/>ritur. Vtrum anime christi summa grai 
+          pos<lb ed="#C" n="70" break="no"/>sibilis fuerit collata: &amp; difficultas huius 
+          quan<lb ed="#C" n="71" break="no"/>stionis consistit in duobus predictis in arti 
+          <lb ed="#C" n="72"/>culo precedenti. Primum est: vtrum detur 
+          <lb ed="#C" n="73"/>simpliciter summa charitas: cuius 
+          suscepti<lb ed="#C" n="74" break="no"/>uum sit hoc subiectum: vel illud. non 
+          faci<lb ed="#C" n="75" break="no"/>nius magnam difficultatem quod non datur 
+          sun<lb ed="#C" n="76" break="no"/>ma gratia: capiendo absolute / quin deus 
+          pos<lb ed="#C" n="77" break="no"/>sit maiorem: saltem extra subiectu m / vel in 
+          <lb ed="#C" n="78"/>subiecto capaciore: sicut non datur 
+          summa<lb ed="#C" n="79" break="no"/>magnitudo possibilis: quin deus aliquam 
+          <lb ed="#C" n="80"/>de nouo possit producere: &amp; illi vnire 
+          secun<lb ed="#C" n="81" break="no"/>dum extentionem: ita etiam de qualitate 
+          se<lb ed="#C" n="82" break="no"/>cundum intentionem dicendum est: sed 
+          dif<lb ed="#C" n="83" break="no"/>ficultas erat maior: vtrum detur summa 
+          possi<lb ed="#C" n="84" break="no"/>bilis in hoc subiecto: non propter repugnam 
+          <lb ed="#C" n="85"/>tiam: quin possit esse aliqua maior: sed quia 
+          <lb ed="#C" n="86"/>hoc subiectum non esset illius maioris capax. 
+          <lb ed="#C" n="87"/>&amp; dictum est quod videtur probabilius: quod 
+          <lb ed="#C" n="88"/>nec datur summa: quia subiectum 
+          quodli<lb ed="#C" n="89" break="no"/>bet est infinite capacitatis passiue: &amp; ratio est 
+          <lb ed="#C" n="90"/>esse capacem passiue nullam importat 
+          per<lb ed="#C" n="91" break="no"/>fectionem: sed imperfectionem. hinc est quod 
+          <lb ed="#C" n="92"/>deus non est capax passiue: &amp; ideo quod crca¬ 
+          <pb ed="#P" n="255"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>tura sit infinite capacitatis: isto modo non 
+          <lb ed="#C" n="2"/>potest inferri infinita perfectio in creatura: 
+          <lb ed="#C" n="3"/>immo oppositum: quia infinita perfectio 
+          re<lb ed="#C" n="4" break="no"/>pugnat capacitati passiue: videtur tamen 
+          no<lb ed="#C" n="5" break="no"/>bis: &amp; ceteris modernioribus probabilius: quod 
+          <lb ed="#C" n="6"/>non datur summa charitas possibilis: etiam 
+          <lb ed="#C" n="7"/>in hoc subiecto determinato: quin hoc sub 
+          <lb ed="#C" n="8"/>iectum sit capax passiue maioris charitatis 
+          <lb ed="#C" n="9"/>saltem in esse qualitatis. Sed est difficultas: 
+          <lb ed="#C" n="10"/>vtrum sicut se habent adinuicem 
+          perfectibi<lb ed="#C" n="11" break="no"/>lia: ita se habeant perfectones: quibus illa 
+          per<lb ed="#C" n="12" break="no"/>fici possunt: hoc est dicere: sicut angelus est 
+          <lb ed="#C" n="13"/>perfectior essentialiter / quam anima rationalis. vtrum 
+          <lb ed="#C" n="14"/>etiam angelus sit capax maioris noticie / 
+          vo<lb ed="#C" n="15" break="no"/>litionis / gratie / quam anima. Quantum ad istud eo 
+          <lb ed="#C" n="16"/>quod vtrumque est capax infinite noticse &amp; 
+          gren<lb ed="#C" n="17" break="no"/>in esse qualitatis nullum est magis capax 
+          al<lb ed="#C" n="18" break="no"/>tero. Sed difficultas est cum sit multum 
+          pro<lb ed="#C" n="19" break="no"/>babile. &amp; hoc tenet de Aliaco: &amp; 
+          regulari<lb ed="#C" n="20" break="no"/>ter doct. quod anima rationalis sit solum 
+          fini<lb ed="#C" n="21" break="no"/>te capax apprehensiue / seu cognitiue: hoc 
+          <lb ed="#C" n="22"/>est dicere: quamuis sit capax noticie que sit 
+          infi<lb ed="#C" n="23" break="no"/>nita in esse qualitatis: est tamen solum capax 
+          <lb ed="#C" n="24"/>finite noticie in esse noticie: hoc est: anima 
+          po<lb ed="#C" n="25" break="no"/>test aliquantulum cognoscere finite: hoc est 
+          <lb ed="#C" n="26"/>vnum obiectum magis cognoscere vno 
+          tem<lb ed="#C" n="27" break="no"/>pore quam alio: vel magis cognoscere / quam aliud 
+          <lb ed="#C" n="28"/>obiectum: quia cognitio in esse cognitionis 
+          <lb ed="#C" n="29"/>habet gradus: ita quod volunt dicere illi doct. 
+          <lb ed="#C" n="30"/>Anima potest aliquantulum puta vt centum 
+          <lb ed="#C" n="31"/>cognoscere: &amp; non vltra: ita quod quamuis possit 
+          <lb ed="#C" n="32"/>intendi illa noticia in esse qualitatis: non 
+          ta<lb ed="#C" n="33" break="no"/>men potest effici maior in esse noticie. 
+          Vn<lb ed="#C" n="34" break="no"/>de non est difficultas / quin aliquando 
+          vna<lb ed="#C" n="35" break="no"/>qualitas intenditur in esse qualitatis: que 
+          ta<lb ed="#C" n="36" break="no"/>men non intenditur in alio esse: quod esse 
+          con<lb ed="#C" n="37" break="no"/>uenit illi qualitati: sicut albedo aliquando 
+          <lb ed="#C" n="38"/>intenditur in esse albedinis: &amp; tamen non in 
+          <lb ed="#C" n="39"/>tenditur in esse similitudinis. Dicunt ergo 
+          <lb ed="#C" n="40"/>peariformiter supposito quod tota 
+          cognoscibi<lb ed="#C" n="41" break="no"/>litas istius esse cognitum importat 
+          perfecti<lb ed="#C" n="42" break="no"/>onem simpliciter: competit solum finite huic 
+          <lb ed="#C" n="43"/>subiecto: quia illud solum est finite 
+          cogno<lb ed="#C" n="44" break="no"/>scibilitatis. Omnia enim que competunt 
+          <lb ed="#C" n="45"/>deo essentialiter / important perfectionem 
+          <lb ed="#C" n="46"/>simpliciter: vt esse cognitiuum volitiuum: 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>ergo illud anime solum finite potest 
+          com<lb ed="#C" n="48" break="no"/>petere: &amp; anima aliquo certo gradu 
+          cogno<lb ed="#C" n="49" break="no"/>scere potest: puta vt centum / &amp; non vltra 
+          per<lb ed="#C" n="50" break="no"/>aliquam cognitionem. Hec notitia 
+          inten<lb ed="#C" n="51" break="no"/>ditur bene in esse qualitatis: &amp; per hoc quod in 
+          <lb ed="#C" n="52"/>tenditur in esse qualitatis / non plus 
+          cogno<lb ed="#C" n="53" break="no"/>scit: sed non plus intenditur in esse noticie. 
+        </p>
+        <p xml:id="jacs34-w12786-d1e1008">
+          <lb ed="#C" n="54"/>¶ Queritur ergo hoc supposito quod 
+          tenea<lb ed="#C" n="55" break="no"/>mus opinionem de Aliaco: quam 
+          regular<lb ed="#C" n="56" break="no"/>ter tenent doctores. Vtrum sicut se habent 
+          <lb ed="#C" n="57"/>perfectibilia: ita se habeant ea / per que 
+          per<lb ed="#C" n="58" break="no"/>fici possunt: hoc est sicut angelus est 
+          perfec<lb ed="#C" n="59" break="no"/>tior anima: eodem modo sit capax maioris 
+          <lb ed="#C" n="60"/>noticie non in esse qualitatis quam anima: quia 
+          <lb ed="#C" n="61"/>vtrumque est capacitatis infinite passiue: sed 
+          <lb ed="#C" n="62"/>in esse notitie. Pro nunc dicitur quod non: &amp; 
+          ra<lb ed="#C" n="63" break="no"/>tio istius precipua est: quia in beatitudine 
+          <lb ed="#C" n="64"/>aliqua anima rationalis est plus beata / quam sit 
+          <lb ed="#C" n="65"/>beata quecumque natura angelica: vt anima 
+          chri<lb ed="#C" n="66" break="no"/>sti / &amp; virginis gloriose: nam in omni 
+          gra<lb ed="#C" n="67" break="no"/>du angelico sunt anime humane: ita quod in 
+          ea<lb ed="#C" n="68" break="no"/>dem intentione cum aliquibus angelis sunt 
+          <lb ed="#C" n="69"/>aliqui homines: ergo oportet quod tantum 
+          po<lb ed="#C" n="70" break="no"/>test cognoscere anima / quantum angelus: 
+          <lb ed="#C" n="71"/>quamuis sit perfectior essentialiter / quam anima. 
+          <lb ed="#C" n="72"/>quoestis suppositis respondendum est ad 
+          que<lb ed="#C" n="73" break="no"/>stionem. vtrum anime Christi sit collata sum 
+          <lb ed="#C" n="74"/>ma gratia possibilis. Prima conclusio. Anime 
+          <lb ed="#C" n="75"/>Christi non est collata summa gratia 
+          possi<lb ed="#C" n="76" break="no"/>bilis secundum legem absolutam. Patet: non 
+          <lb ed="#C" n="77"/>est possibile quod illa gratia sit: quia sicut 
+          dic<lb ed="#C" n="78" break="no"/>tum est: quacumque gratia possibili data / de 
+          <lb ed="#C" n="79"/>us potest maiorem creare: supposito quod non 
+          <lb ed="#C" n="80"/>sit possibile infinitum: ergo non est collata 
+          <lb ed="#C" n="81"/>anime Christi: quia sisit collata anime 
+          chri<lb ed="#C" n="82" break="no"/>sti / iam illa esset summa.
+        </p>
+        <p xml:id="jacs34-w12786-d1e1073">
+          ¶ Circa istud 
+          pun<lb ed="#C" n="83" break="no"/>ctum est difficultas schole. tenendo quod anime 
+          <lb ed="#C" n="84"/>christi collata fuit infinita gratia intensiue 
+          <lb ed="#C" n="85"/>tunc est ei collata summa possibilis: sic quod nul 
+          <lb ed="#C" n="86"/>la posset esse maior ea capiendo maius 
+          pro<lb ed="#C" n="87" break="no"/>prie: quia infinito nichil potest esse maius: 
+          <lb ed="#C" n="88"/>ca piendo proprie maius. Hoc supposito 
+          <lb ed="#C" n="89"/>quod anime christi fuit collata infinita gratia / 
+          <lb ed="#C" n="90"/>sunt concedenda duo: primum.
+        </p>
+        <p xml:id="jacs34-w12786-d1e1094">
+          ¶ Non est 
+          <lb ed="#C" n="91"/>ei collata summa: quod non possit ese maior ea. 
+          <lb ed="#C" n="92"/>Secundo. Non est ei collata summa / quin 
+          <pb ed="#P" n="256"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>possit esse maior: capiendo improprie 
+          ma<lb ed="#C" n="2" break="no"/>ius: quia illi infinite potest addi vnus 
+          gra<lb ed="#C" n="3" break="no"/>dus penetratiue / &amp; vnitiue in eodem subie 
+          <lb ed="#C" n="4"/>cto: quia anima est capax omnis gratie 
+          pos<lb ed="#C" n="5" break="no"/>sibilis passiue apud communem opinionem 
+          <lb ed="#C" n="6"/>tunc illa gratia resultans erit maior 
+          capien<lb ed="#C" n="7" break="no"/>do maius improprie: quia continet 
+          prece<lb ed="#C" n="8" break="no"/>dens: &amp; cum hoc aliquid aliud: &amp; sic quamuis 
+          es<lb ed="#C" n="9" break="no"/>set infinita: adhuc non esset summa in illo 
+          <lb ed="#C" n="10"/>sensu.
+        </p>
+        <p xml:id="jacs34-w12786-d1e1127">
+          ¶ Sed de facto quid tenendum: dico 
+          <lb ed="#C" n="11"/>quod vtrumque potest defensari: quia omnes an 
+          <lb ed="#C" n="12"/>tiqui / &amp; recentes dicunt quod infinita. Sed 
+          con<lb ed="#C" n="13" break="no"/>tra / si habuerit infinitam: ergo videtur quod 
+          ha<lb ed="#C" n="14" break="no"/>buerit infinitos actus: quia si habuerit 
+          infi<lb ed="#C" n="15" break="no"/>nitam ex concursu charitatis / &amp; voluntatis 
+          <lb ed="#C" n="16"/>potest produci actus infinitus: quia illud ag 
+          <lb ed="#C" n="17"/>gregatum est infinite actiuitatis: quia vna pars 
+          <lb ed="#C" n="18"/>illius est infinita per suppositum: ergo &amp; totum. 
+        </p>
+        <p xml:id="jacs34-w12786-d1e1147">
+          <lb ed="#C" n="19"/>¶ Secunda conclusio. Si capacitas creature 
+          <lb ed="#C" n="20"/>intellectualis terminetur ad certum gradum 
+          <lb ed="#C" n="21"/>ita quod non possit capere maiorem: tunc est 
+          da<lb ed="#C" n="22" break="no"/>ta anime Christi summa possibilis creature 
+          <lb ed="#C" n="23"/>intellectuali. patet: quia verisimile est quod si 
+          ter<lb ed="#C" n="24" break="no"/>minetur ad certum gradum: quod illum 
+          de<lb ed="#C" n="25" break="no"/>dit deus anime christi.
+        </p>
+        <p xml:id="jacs34-w12786-d1e1165">
+          ¶ Tertia conclusio 
+          <lb ed="#C" n="26"/>summa gratia possibilis de potentia 
+          ordina<lb ed="#C" n="27" break="no"/>ta data est anime christi: quia plenus gratie 
+          <lb ed="#C" n="28"/>&amp; veritatis: nam si deus ordinaret esse 
+          ma<lb ed="#C" n="29" break="no"/>iorem gratiam: iam non esset plenus gratia 
+        </p>
+        <p xml:id="jacs34-w12786-d1e1176">
+          <lb ed="#C" n="30"/>¶ Primum dubium: dictum est quod erat 
+          ple<lb ed="#C" n="31" break="no"/>nus gratia: ita etiam hoc dicitur de beata 
+          vir<lb ed="#C" n="32" break="no"/>gine / &amp; de sancto Stephano: ergo videtur quod 
+          <lb ed="#C" n="33"/>habuerunt equalem gratiam cum christo: 
+          <lb ed="#C" n="34"/>certum est quod anima sancti stephani / &amp; 
+          glo<lb ed="#C" n="35" break="no"/>riose virginis per articulum parhisiensem 
+          <lb ed="#C" n="36"/>sunt eiusdem perfectionis cum anima 
+          chri<lb ed="#C" n="37" break="no"/>sti &amp; iude: ergo sunt capaces tante 
+          charita<lb ed="#C" n="38" break="no"/>tis sicut anima christi: ergo cum vtraque 
+          ista<lb ed="#C" n="39" break="no"/>rum animarum in sacris litteris dicatur 
+          ple<lb ed="#C" n="40" break="no"/>na gratia: &amp; sunt capaces tante sicut anima 
+          <lb ed="#C" n="41"/>christi: ergo habuerunt tantam sicut illa: 
+          er<lb ed="#C" n="42" break="no"/>go non habuit maiorem omnibus aliis: 
+        </p>
+        <p xml:id="jacs34-w12786-d1e1207">
+          <lb ed="#C" n="43"/>¶ Dico quod solutio stat in equiuocatione 
+          hu<lb ed="#C" n="44" break="no"/>ius termin plenus gratia: vnde quadruplex 
+          <lb ed="#C" n="45"/>potest dici pleintudo. Nam est quedam 
+          ple<lb ed="#C" n="46" break="no"/>nitudo sufficientie: vt ille dicitur plenus: quo 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>habet sufficientem: &amp; illo modo quilibet 
+          ha<lb ed="#C" n="48" break="no"/>bens gratiam / potest dici plenus gratia: quo 
+          <lb ed="#C" n="49"/>quilibet habens gratiam / illa est sufficiens 
+          <lb ed="#C" n="50"/>ad beatitudinem: cum quelibet excludat 
+          mor<lb ed="#C" n="51" break="no"/>tale / &amp; originale. Alia est plenitudo copie: 
+          <lb ed="#C" n="52"/>quodille dicitur plenus gratia qui habet 
+          copi<lb ed="#C" n="53" break="no"/>osam id est magnam gratiam. Tertia est 
+          pleni<lb ed="#C" n="54" break="no"/>tudo singularis prerogatiue: &amp; ille dicitur 
+          <lb ed="#C" n="55"/>plenus: qui per ceteris creaturis habet 
+          singu<lb ed="#C" n="56" break="no"/>larem. Quarta est plenitudo supereminentie 
+          <lb ed="#C" n="57"/>be beato Stephano erat plenus graim 
+          pleni<lb ed="#C" n="58" break="no"/>tudine copie. Virgo maria plenitudine 
+          sin<lb ed="#C" n="59" break="no"/>gularis prerogatiue: quia per singulis aliis 
+          <lb ed="#C" n="60"/>puris creaturis habuit copiosam: sed 
+          quan<lb ed="#C" n="61" break="no"/>do dicitur de Christo plenus gratia habuit 
+          <lb ed="#C" n="62"/>illam plenitudinem non solum quantum ad 
+          ha<lb ed="#C" n="63" break="no"/>bundantiam / copiam / &amp; singularem prero 
+          <lb ed="#C" n="64"/>gatiuam: sed superhabundanter pro se &amp; 
+          a<lb ed="#C" n="65" break="no"/>liis: stephanus autem non habuit nisi 
+          pro<lb ed="#C" n="66" break="no"/>se neque virgo maria: quia non meruerunt aliis. 
+          <lb ed="#C" n="67"/>solus Christus meruit pro aliis merito de 
+          con<lb ed="#C" n="68" break="no"/>digno.
+        </p>
+        <p xml:id="jacs34-w12786-d1e1269">
+          ¶ Dubitatur secundo: vtrum sit eadem 
+          <lb ed="#C" n="69"/>gratia in christo singularis persone / &amp; 
+          gren<lb ed="#C" n="70" break="no"/>capitis. Christus enim vt singularis 
+          persoa<lb ed="#C" n="71" break="no"/>habuit gratiam: quia est beatus: ergo 
+          habu<lb ed="#C" n="72" break="no"/>it gratiam vt singularis persona: &amp; cum hoc 
+          <lb ed="#C" n="73"/>Christus fuit / &amp; est caput totius ecclesie. 
+          <lb ed="#C" n="74"/>Queritur ergo. vtrum secundum eandem 
+          <lb ed="#C" n="75"/>gratiam fuit caput ecclesie: secundum quam est 
+          <lb ed="#C" n="76"/>acceptus ad vitam eternam: vel secundum 
+          <lb ed="#C" n="77"/>quam anima est accepta ad beatitudinem. 
+          <lb ed="#C" n="78"/>Pro hoc suppontur ex apostolo quod tota 
+          col<lb ed="#C" n="79" break="no"/>lectio fidelium est vnum corpus: quod vocatur 
+          <lb ed="#C" n="80"/>corpus misticum christi / &amp; caput istius 
+          cor<lb ed="#C" n="81" break="no"/>poris est christus / &amp; congregatio fidelium 
+          <lb ed="#C" n="82"/>in sacris litteris vocatur domus: &amp; secundum 
+          <lb ed="#C" n="83"/>quod vocatur domus / christus dicitur fundaneetum: alid 
+          fun<lb ed="#C" n="84" break="no"/>danentum nemo ponere potest preter id / quod 
+          <lb ed="#C" n="85"/>est cpius: vnde esse caput est grem. Questio 
+          er<lb ed="#C" n="86" break="no"/>go est: vtrum ab eadem gratia dicatur caput: 
+          <lb ed="#C" n="87"/>&amp; acceptus deo.
+        </p>
+        <p xml:id="jacs34-w12786-d1e1313">
+          ¶ Quantum ad hoc ad esse 
+          <lb ed="#C" n="88"/>caput requiritur aliqua conformitas in 
+          ma<lb ed="#C" n="89" break="no"/>teria / &amp; natura: puta quod caput sit menbris 
+          con<lb ed="#C" n="90" break="no"/>forme quantum ad naturam: eodem modo vt 
+          di<lb ed="#C" n="91" break="no"/>catur caput congregationis debet esse 
+          eiuf<lb ed="#C" n="92" break="no"/>dem nature cum menbris: hbinc est quod angelus 
+          <pb ed="#P" n="257"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>nunquam dicitur caput congregationis 
+          homi<lb ed="#C" n="2" break="no"/>num quia non est eiusdem nature in specie 
+          <lb ed="#C" n="3"/>sed Christus est eiusdem nature cum 
+          homi<lb ed="#C" n="4" break="no"/>nibus: ideo illa conditio: competit Christo. 
+          <lb ed="#C" n="5"/>Requiritur secundo ad esse caput / quod cetera 
+          <lb ed="#C" n="6"/>membra recipiant influxum ab illo: puta quod 
+          <lb ed="#C" n="7"/>sint &amp; dependeant ab illo non enim est 
+          pos<lb ed="#C" n="8" break="no"/>sibile vitam stare in ceteris membris sine 
+          ca<lb ed="#C" n="9" break="no"/>pite: ideo cetera membra dependent a 
+          capi<lb ed="#C" n="10" break="no"/>te in conseruari. Tertio ad esse caput 
+          requi<lb ed="#C" n="11" break="no"/>ritur quod cetera membra recipiant motum &amp; 
+          <lb ed="#C" n="12"/>influxum a capite. Omnis enim motus 
+          pro<lb ed="#C" n="13" break="no"/>gressiuus est a sensu / vel a ratione. &amp; sensus 
+          <lb ed="#C" n="14"/>&amp; ratio maxime vigent in capite.
+        </p>
+        <p xml:id="jacs34-w12786-d1e1361">
+          ¶ His 
+          sup<lb ed="#C" n="15" break="no"/>positis quantum ad primum: Christus habet 
+          <lb ed="#C" n="16"/>conformitatem cum ceteris membris in 
+          na<lb ed="#C" n="17" break="no"/>tura. Similiter cetera membra sunt a 
+          Chri<lb ed="#C" n="18" break="no"/>sto: saltem secundum naturam diuinam quia 
+          <lb ed="#C" n="19"/>est causa omnium. &amp; in cetera membra influit 
+          <lb ed="#C" n="20"/>causando gratiam effectiue secundum 
+          diui<lb ed="#C" n="21" break="no"/>nitatem &amp; merito secundum humanitatem. 
+          <lb ed="#C" n="22"/>ln passione enim meruit omnem gratiam: 
+          <lb ed="#C" n="23"/>quam habet quicumque hominum: nec datur 
+          <lb ed="#C" n="24"/>gratia nisi ex merito Christi. Meruit enim 
+          <lb ed="#C" n="25"/>quod nostri actus essent meritorii: &amp; 
+          acceptati<lb ed="#C" n="26" break="no"/>ad vitam eternam. Christo ergo competunt 
+          <lb ed="#C" n="27"/>omnes conditiones capitis: ergo est caput. 
+          <lb ed="#C" n="28"/>Papa enim non est ita caput ecclesie sicut 
+          chri<lb ed="#C" n="29" break="no"/>stus. Nam papa non meretur nobis: 
+          quan<lb ed="#C" n="30" break="no"/>uis nos fideles recipiamus directorie 
+          influ<lb ed="#C" n="31" break="no"/>xum a papa: id est debet nos dirigere in 
+          mo<lb ed="#C" n="32" break="no"/>tusupernaturali ad beatitudinem. &amp; sic 
+          recipi<lb ed="#C" n="33" break="no"/>mus / vel recipere debemus talem motum a 
+          <lb ed="#C" n="34"/>papa: sed non meritorie. nec in euangelio / 
+          <lb ed="#C" n="35"/>nec in actibus apostolorum legitur quod sit 
+          ca<lb ed="#C" n="36" break="no"/>put: bene verum est quod habetur in Ioanne 
+          <lb ed="#C" n="37"/>Vocabitur cephas: sed cephas idem est quod 
+          <lb ed="#C" n="38"/>Petrus: ideo quod vocetur cephas non potest 
+          <lb ed="#C" n="39"/>concludi ex hoc quod sit caput magis: quam quod 
+          vo<lb ed="#C" n="40" break="no"/>cetur Petrus. sed dicitur caput: id est vicariam 
+          <lb ed="#C" n="41"/>habens potestatem / quam habebat Christus 
+          <lb ed="#C" n="42"/>immediate a deo. ideo quantum ad questio 
+          <lb ed="#C" n="43"/>nem dico quod est eadem gratia / qua erat 
+          gra<lb ed="#C" n="44" break="no"/>tus deo: &amp; merebatur nobis. Vnde non 
+          so<lb ed="#C" n="45" break="no"/>lum ad merendum sibi: sed alteri requiritur 
+          <lb ed="#C" n="46"/>gratia: Christus enim meruit nobis illam 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>gratiam: &amp; omnem influxum spiritualem 
+          <lb ed="#C" n="48"/>quem habemus: ergo ab aliqua gratia 
+          me<lb ed="#C" n="49" break="no"/>ruit / que ad merendum requiritur: &amp; illa 
+          e<lb ed="#C" n="50" break="no"/>rat / qua erat deo gratus &amp; acceptus: ergo est 
+          <lb ed="#C" n="51"/>eadem gratia: qua meretur nobis infliixum 
+          <lb ed="#C" n="52"/>spiritualem: &amp; qua ipsemet singularis 
+          per<lb ed="#C" n="53" break="no"/>sona erat deo gratus &amp; acceptus: igitur est 
+          <lb ed="#C" n="54"/>eadem gratia &amp; cetera. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

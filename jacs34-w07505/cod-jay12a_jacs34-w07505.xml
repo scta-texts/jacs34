@@ -1,0 +1,297 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="227"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w07505"><!-- sent-l3d6q1 -->
+        <head xml:id="jacs34-w07505-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w07505-Hd1e103" type="question-title">
+          an aliqua opinionum de incarnationem 
+          possit catholice sustineri et defensari</head>
+        <p xml:id="jacs34-w07505-d1e106">
+          <lb ed="#C" n="63"/>¶ Distinctio sexta.
+        </p>
+        <p xml:id="jacs34-w07505-d1e111">
+          <lb ed="#C" n="64"/>IN HAC Distinctione 
+          <lb ed="#C" n="65"/>tres recitabantur opinio 
+          <lb ed="#C" n="66"/>nes de incarnatione / 
+          quo<lb ed="#C" n="67" break="no"/>modo verbum fuit factum 
+          <lb ed="#C" n="68"/>homo. prima stat in tribus 
+          <lb ed="#C" n="69"/>videlicet quod ex carne siue 
+          <lb ed="#C" n="70"/>corpore &amp; anima 
+          consti<lb ed="#C" n="71" break="no"/>tuitur homo qui est assumptus a verbo: 
+          ni<lb ed="#C" n="72" break="no"/>hilominus ille homo assumptus est verbum. 
+          <lb ed="#C" n="73"/>&amp; sic idem est assumens &amp; assumptum: &amp; 
+          il<lb ed="#C" n="74" break="no"/>le homo assumptus est verbum ex tempore
+          <lb ed="#C" n="75"/>&amp; verbum incepit esse ille homo: &amp; ille 
+          ho<lb ed="#C" n="76" break="no"/>mo assumptus est Christus: &amp; est verbum: 
+          <lb ed="#C" n="77"/>quod incepit esse ille homo.
+        </p>
+        <p xml:id="jacs34-w07505-d1e144">
+          ¶ Secunda 
+          <lb ed="#C" n="78"/>opinio. quod verbum non componitur 
+          preci<lb ed="#C" n="79" break="no"/>se ex corpore &amp; anima: sed componitur 
+          ex<lb ed="#C" n="80" break="no"/>tribus: scilicet corpore &amp; anima &amp; 
+          diuini<lb ed="#C" n="81" break="no"/>tate.
+        </p>
+        <p xml:id="jacs34-w07505-d1e156">
+          ¶ Tertia / Christus assumpsit corpus / 
+          <lb ed="#C" n="82"/>non est tamen corpus: assumpsit animam: 
+          <lb ed="#C" n="83"/>non est tamen anima: &amp; corpus &amp; anima sunt 
+          <lb ed="#C" n="84"/>a Christo assumpta: non sunt tamen 
+          adin<lb ed="#C" n="85" break="no"/>uicem vnita: ita quod anima non informat 
+          cor<lb ed="#C" n="86" break="no"/>pus. nec corpus informatur ab ipsa anima. 
+        </p>
+        <p xml:id="jacs34-w07505-d1e169">
+          <lb ed="#C" n="87"/>¶ Queritur nunc an aliqua istarum trium 
+          <lb ed="#C" n="88"/>possit catholice sustineri &amp; deffensari: In 
+          <lb ed="#C" n="89"/>hac questione ostenditur in quibus conueniunt 
+          <lb ed="#C" n="90"/>iste opiniones &amp; in quibus differunt &amp; quam illarum 
+          <lb ed="#C" n="91"/>magis appropinquat veritati. vnde ille tres 
+          o<lb ed="#C" n="92" break="no"/>piniones conueniunt in aliquibus. Primo in hoc quod 
+          <pb ed="#P" n="228"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>omnes ponunt in Christo vnicam personam: 
+          <lb ed="#C" n="2"/>&amp; sic omnes aduersantur heresi 
+          Euthicii<lb ed="#C" n="3" break="no"/>dicentis / quod sicut sunt due nature in christo 
+          <lb ed="#C" n="4"/>ita &amp; due persone. &amp; iste tres opiniones 
+          con<lb ed="#C" n="5" break="no"/>cordant in hoc quod non est nisi vnica 
+          perso<lb ed="#C" n="6" break="no"/>na que est homo / &amp; deus. Secundo 
+          conue<lb ed="#C" n="7" break="no"/>niunt quia ponunt in christo duas naturas 
+          <lb ed="#C" n="8"/>&amp; tres substantias: scilicet verbum / corpus / 
+          <lb ed="#C" n="9"/>&amp; animam / que sunt tres substantie. &amp; in hoc 
+          <lb ed="#C" n="10"/>aduersantur heresi Manichei dicentis 
+          chri<lb ed="#C" n="11" break="no"/>stum non habere verum corpus. Tertio 
+          con<lb ed="#C" n="12" break="no"/>ueniunt / quia concedunt quod corpus &amp; 
+          ani<lb ed="#C" n="13" break="no"/>ma que sunt in Christo non prius fuerunt / 
+          <lb ed="#C" n="14"/>quam fuerunt assumpte a Christo. &amp; in hoc ad 
+          <lb ed="#C" n="15"/>uersantur opinioni Origenis ponentis 
+          <lb ed="#C" n="16"/>omnes animas simul fuisse creatas: &amp; 
+          crea<lb ed="#C" n="17" break="no"/>tas antequam iungerentur corpori / &amp; sic 
+          ani<lb ed="#C" n="18" break="no"/>ma Christi fuit creata secundum 
+          Orige<lb ed="#C" n="19" break="no"/>nem antequam assumpta / immo ante Adam / 
+          <lb ed="#C" n="20"/>&amp; sic patet in quibus conueniunt / &amp; in 
+          qui<lb ed="#C" n="21" break="no"/>bus differunt. differunt tamen. Nam 
+          pri<lb ed="#C" n="22" break="no"/>ma opinio dicit quod Christus constituitur 
+          so<lb ed="#C" n="23" break="no"/>lum ex corpore &amp; anima. Secunda quod ex carne 
+          <lb ed="#C" n="24"/>
+          <lb ed="#C" n="25"/>tuitur ex aliquibus / sed est simplex 
+          perso<lb ed="#C" n="26" break="no"/>na in diuinis. &amp; sic patet quod ille tres opinio 
+          <lb ed="#C" n="27"/>nes differunt. Nam quelibet aliquid dicit 
+          <lb ed="#C" n="28"/>quod negat altera / &amp; econtra. Iam 
+          responden<lb ed="#C" n="29" break="no"/>dum est ad questionem de probabilitate &amp; 
+          <lb ed="#C" n="30"/>veritate.
+        </p>
+        <p xml:id="jacs34-w07505-d1e254">
+          ¶ Prima conclusio. Christus non 
+          <lb ed="#C" n="31"/>potest esse illud compositum ex anima &amp; 
+          <lb ed="#C" n="32"/>corpore / &amp; hoc est contra primam opinio 
+          <lb ed="#C" n="33"/>nem. patet prima conclusio.
+        </p>
+        <p xml:id="jacs34-w07505-d1e263">
+          ¶ Implicat quod 
+          <lb ed="#C" n="34"/>aliquid eternum inceperit esse / &amp; quod 
+          identi<lb ed="#C" n="35" break="no"/>ficetur realiter cum illo quod incepit esse / 
+          <lb ed="#C" n="36"/>&amp; quod non sit eternum. quia aliquid esset 
+          <lb ed="#C" n="37"/>eternum / &amp; non eternum. sed verbum siue 
+          <lb ed="#C" n="38"/>Christus est quid eternum / quia ab eterno 
+          <lb ed="#C" n="39"/>fuit / &amp; tamen demonstrando hoc 
+          constitu<lb ed="#C" n="40" break="no"/>tum ex corpore &amp; natura rationali est 
+          tem<lb ed="#C" n="41" break="no"/>porale &amp; aliquando incepit esse. Nam illud 
+          <lb ed="#C" n="42"/>aggregatum ex corpore &amp; anima incepitr 
+          <lb ed="#C" n="43"/>esse / ergo implicat quod Christus sit illud 
+          con<lb ed="#C" n="44" break="no"/>stitutum: ergo prima opinio non est 
+          deffen<lb ed="#C" n="45" break="no"/>sabilis.
+        </p>
+        <p xml:id="jacs34-w07505-d1e292">
+          ¶ Secunda conclusio: non potest 
+          def<lb ed="#C" n="46" break="no"/>fensari quod Christus sit compositum ex cor¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>pore &amp; anima &amp; diuinitate. propter multa 
+          <lb ed="#C" n="48"/>Primo diuinitas secundum omnes 
+          docto<lb ed="#C" n="49" break="no"/>res est aliquid simpliciter simplex / non 
+          so<lb ed="#C" n="50" break="no"/>lum propter compositionem: sed propter 
+          <lb ed="#C" n="51"/>incomponibilitatem: hoc est diuinitas non 
+          di<lb ed="#C" n="52" break="no"/>citur simplicier simplex quia non sit composita 
+          ex<lb ed="#C" n="53" break="no"/>diuerfis partibus: sed quia non est 
+          compo<lb ed="#C" n="54" break="no"/>nibilis cum altero. Vnde anima non est 
+          <lb ed="#C" n="55"/>quid simpliciter simplex / quia est 
+          compo<lb ed="#C" n="56" break="no"/>nibilis cum altero / scilicet cum corpore. 
+          lm<lb ed="#C" n="57" break="no"/>plicat ergo quod aliquid componatur 
+          ex<lb ed="#C" n="58" break="no"/>corpore &amp; anima &amp; diuinitate. Secundo 
+          <lb ed="#C" n="59"/>dico quod illa opinio non potest deffensari 
+          pro<lb ed="#C" n="60" break="no"/>pter aliud / quia dato per ymaginationem 
+          <lb ed="#C" n="61"/>quod illud aggregatum posset ese vnum 
+          com<lb ed="#C" n="62" break="no"/>positum ex corpore / anima / &amp; diuinitate / 
+          <lb ed="#C" n="63"/>adhuc illud non esset perpetuum. implicat 
+          <lb ed="#C" n="64"/>enim quod aliquid sit deus / &amp; non sit 
+          perpe<lb ed="#C" n="65" break="no"/>tuum. quamuis concederetur anime perpetui 
+          <lb ed="#C" n="66"/>tas vt putarunt multi philosophi / 
+          nihilo<lb ed="#C" n="67" break="no"/>minus compositum ex corpe &amp; anima non 
+          <lb ed="#C" n="68"/>fuit perpetuum / quia non fuit perpetua vnio 
+          <lb ed="#C" n="69"/>anime ad corpus. Dato etiam quod concedatur 
+          <lb ed="#C" n="70"/>perpetuitas materie / vt concessit 
+          Aristote<lb ed="#C" n="71" break="no"/>les nulli tamen philosophi concesserunt 
+          ho<lb ed="#C" n="72" break="no"/>minem perpetuum: ergo eodem modo 
+          li<lb ed="#C" n="73" break="no"/>cet diuinitas sit perpetua / nihilominus cum 
+          <lb ed="#C" n="74"/>corpus non sit perpetuum: si esset aliquid 
+          <lb ed="#C" n="75"/>compositum ex corpore &amp; anima &amp; 
+          diuini<lb ed="#C" n="76" break="no"/>tate non posset concedi quod esset perpetuum: 
+          <lb ed="#C" n="77"/>ergo non potest concedi quod Christus sit 
+          il<lb ed="#C" n="78" break="no"/>lud perpetuum. Quia Christus est 
+          perpe<lb ed="#C" n="79" break="no"/>tuus / &amp; non est deus recens: ergo secunda 
+          <lb ed="#C" n="80"/>opinio non est deffensabilis.
+        </p>
+        <p xml:id="jacs34-w07505-d1e373">
+          ¶ Tertia 
+          con<lb ed="#C" n="81" break="no"/>clusio. Non potest etiam deffensari 
+          tertia<lb ed="#C" n="82" break="no"/>opinio: scilicet quod in Christo sint tressubstan 
+          <lb ed="#C" n="83"/>tie / &amp; quod corpus &amp; anima non sint in 
+          Chri<lb ed="#C" n="84" break="no"/>sto vnite adinuicem: &amp; quamuis quidem 
+          do<lb ed="#C" n="85" break="no"/>ctor dicat quod secunda est minus heretica 
+          ta<lb ed="#C" n="86" break="no"/>men tertia videtur minus heretica. Sed quod 
+          ter<lb ed="#C" n="87" break="no"/>tia non possit deffensari. Patet: quia hoc se 
+          <lb ed="#C" n="88"/>quitur quod Christus non sit homo / quod est 
+          <lb ed="#C" n="89"/>hereticum dicere. Patet sequela: nullum 
+          sup<lb ed="#C" n="90" break="no"/>positum est homonisi subsistat in natura 
+          hu<lb ed="#C" n="91" break="no"/>mana: christus secundum hanc opinionem non subsistit 
+          <lb ed="#C" n="92"/>in humanitate: ergo: maiorest certa / minor¬ 
+          <pb ed="#P" n="229"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>probatur. aggregatum ex corpore &amp; 
+          ani<lb ed="#C" n="2" break="no"/>ma nisi ea sint adinuicem vnita non est 
+          na<lb ed="#C" n="3" break="no"/>tura humana / alias concederetur quod sorte 
+          mor<lb ed="#C" n="4" break="no"/>tuo anima &amp; corpus eius essent natura 
+          hu<lb ed="#C" n="5" break="no"/>mana / ergo cum ista opinio concedat quod in 
+          <lb ed="#C" n="6"/>Christo sit corpus &amp; anima: &amp; non sunt 
+          ad<lb ed="#C" n="7" break="no"/>inuicem vnita: sequitur quod in Christo non est 
+          <lb ed="#C" n="8"/>natura humana / ergo Christus non 
+          subsi<lb ed="#C" n="9" break="no"/>stit in natura humana quod erat probandum. 
+          <lb ed="#C" n="10"/>Vnde sicut theologi contra magistrum 
+          con<lb ed="#C" n="11" break="no"/>cedunt quod in triduo christus non erat homo quam 
+          <lb ed="#C" n="12"/>uis in triduo sustentabat corpus &amp; animam / 
+          <lb ed="#C" n="13"/>quia nunquam dimisit quod semel assumpsit. 
+          <lb ed="#C" n="14"/>quia tamen corpus &amp; anima in triduo que 
+          <lb ed="#C" n="15"/>sustentabantur non erant comniuncta adinuicemn 
+          <lb ed="#C" n="16"/>sed separata / &amp; sic non sustentabat 
+          humani<lb ed="#C" n="17" break="no"/>tatem in triduo / quare non erat homo. 
+          eo<lb ed="#C" n="18" break="no"/>dem modo cum ista opinio concedat quod illa 
+          <lb ed="#C" n="19"/>duo scilicet corpus &amp; animam habebat 
+          as<lb ed="#C" n="20" break="no"/>sumpta / &amp; non erant comniuncta / sequitur 
+          ma<lb ed="#C" n="21" break="no"/>nifeste sicut christus non conceditur homo in 
+          <lb ed="#C" n="22"/>triduo / ita nunquam conceditur quod christus sit homo 
+          <lb ed="#C" n="23"/>&amp; sic patet quod iste tres opiniones sunt false. 
+          <lb ed="#C" n="24"/>nam christus primo non est compositum ex 
+          cor<lb ed="#C" n="25" break="no"/>pore &amp; anima / quia tunc Christus esset quod 
+          <lb ed="#C" n="26"/>temporaneum / &amp; incepisset esse. Secundo 
+          <lb ed="#C" n="27"/>christus non est compositum ex corpore&amp; 
+          <lb ed="#C" n="28"/>anima &amp; diuinitate / quia diuinitas non est 
+          <lb ed="#C" n="29"/>componibilis / &amp; esset quid temporale. 
+          Ter<lb ed="#C" n="30" break="no"/>tio in christo sunt tres substantie: scilicet 
+          cor<lb ed="#C" n="31" break="no"/>pus / anima &amp; diuinitas / seu persona diuina: 
+          <lb ed="#C" n="32"/>nihilominus non est concedendum sicut 
+          <lb ed="#C" n="33"/>concedit tertia opinio quod corpus non 
+          infor<lb ed="#C" n="34" break="no"/>met animam.
+        </p>
+        <p xml:id="jacs34-w07505-d1e481">
+          ¶ Inquirendum est ergo quid 
+          <lb ed="#C" n="35"/>est christus &amp; pro quo supponit. dico quod 
+          suppo<lb ed="#C" n="36" break="no"/>nit pro secunda persona in diuinis. solum 
+          <lb ed="#C" n="37"/>enim verbum quod est simpliciter simplex: 
+          <lb ed="#C" n="38"/>est christus. Vtrum semper fuit christus: Dico quod non 
+          <lb ed="#C" n="39"/>&amp; sic Christus est terminus connotatiuus. 
+          <lb ed="#C" n="40"/>quia si absolute supponeret pro secunda 
+          per<lb ed="#C" n="41" break="no"/>sona in diuinis semper supponeret / &amp; 
+          sem<lb ed="#C" n="42" break="no"/>per supposuisset: quia terminus absolutus 
+          <lb ed="#C" n="43"/>nunquam desinit supponere nisi propter 
+          defe<lb ed="#C" n="44" break="no"/>ctum significati. Christus enim supponit 
+          <lb ed="#C" n="45"/>pro secunda persona / conotando illam 
+          sub<lb ed="#C" n="46" break="no"/>sistere in natura humana: id est quod substen¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>tet naturam humanam. Christus enim 
+          sup<lb ed="#C" n="48" break="no"/>ponit pro eodem pro quo supponit 
+          verbun<lb ed="#C" n="49" break="no"/>sed non ab eterno / quia verbum non 
+          cono<lb ed="#C" n="50" break="no"/>tat aliquid ex tempore factum: sed christus 
+          <lb ed="#C" n="51"/>conotat aliquid quod est ex tcmpore factum 
+          <lb ed="#C" n="52"/>scilicet vnionem verbi cum humanitate. 
+          <lb ed="#C" n="53"/>Christus ergo est terminus simpliciter 
+          sim<lb ed="#C" n="54" break="no"/>plex tonotans naturam humanam 
+          assum<lb ed="#C" n="55" break="no"/>ptam.
+        </p>
+        <p xml:id="jacs34-w07505-d1e531">
+          ¶ Difficultas. Vtrum in triduo desie 
+          <lb ed="#C" n="56"/>rit secunda persona in diuinis esse christus 
+          <lb ed="#C" n="57"/>sicut desiit esse homo. Omnes doctores 
+          com<lb ed="#C" n="58" break="no"/>tra magistrum dicunt quod christus in triduo 
+          <lb ed="#C" n="59"/>non fuit homo. Sed an fuerit christus in 
+          tri<lb ed="#C" n="60" break="no"/>duo / est difficultas ad nomen. Aliqui dicunt 
+          <lb ed="#C" n="61"/>quod christus tantum valet sicut vnctus / &amp; sic 
+          <lb ed="#C" n="62"/>iste terminus christus est impositus a 
+          pro<lb ed="#C" n="63" break="no"/>prietate scilicet esse vnctum / &amp; cum in 
+          tri<lb ed="#C" n="64" break="no"/>duo sustentabat animam vnitam per 
+          gra<lb ed="#C" n="65" break="no"/>tiam spiritualiter dicebatur christus in 
+          tri<lb ed="#C" n="66" break="no"/>duo: sed videtur magis conforme 
+          doctori<lb ed="#C" n="67" break="no"/>bus quod christus non conotat talem 
+          vnctio<lb ed="#C" n="68" break="no"/>nem: sed humanitatis assumptionem: &amp; sic 
+          <lb ed="#C" n="69"/>in triduo desiit esse christus: quia quanuis 
+          <lb ed="#C" n="70"/>in triduo verum erat dicere quod verbum 
+          <lb ed="#C" n="71"/>diuinum sustentabat &amp; corpus &amp; animam 
+          <lb ed="#C" n="72"/>vnctam gratia: licet illa tunc essent saparata/ 
+          <lb ed="#C" n="73"/>non tamien humanitas erat ab illo 
+          assum<lb ed="#C" n="74" break="no"/>pta / quia non erat tunc homo / cum non 
+          <lb ed="#C" n="75"/>esset corporis &amp; anime vnio. &amp; sic patet quod 
+          <lb ed="#C" n="76"/>non erat christus in triduo. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

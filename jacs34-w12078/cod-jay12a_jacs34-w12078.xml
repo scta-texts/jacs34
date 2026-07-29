@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="248"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w12078"><!-- sent-l3d12q1 -->
+        <head xml:id="jacs34-w12078-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w12078-Hd1e103" type="question-title">
+          Vtrum 
+          humana natura assumpta 
+          a Christo vel ipse 
+          Christus qui est deus et homo 
+          potuit subiacere 
+          peccato
+        </head>
+        <p xml:id="jacs34-w12078-d1e106">
+          <lb ed="#C" n="13"/>¶ Distinctio duodecima.
+        </p>
+        <p xml:id="jacs34-w12078-d1e111">
+          <lb ed="#C" n="14"/>QVero consequenter. Vtrum 
+          <lb ed="#C" n="15"/>humana natura assumpta 
+          <lb ed="#C" n="16"/>a Christo vel ipse 
+          Chri<lb ed="#C" n="17" break="no"/>stus qui est deus &amp; homo 
+          <lb ed="#C" n="18"/>potuit subiacere 
+          pecca<lb ed="#C" n="19" break="no"/>to.
+        </p>
+        <p xml:id="jacs34-w12078-d1e127">
+          ¶ Imprimis 
+          suppo<lb ed="#C" n="20" break="no"/>nendum est quod predicata 
+          <lb ed="#C" n="21"/>nature diuine &amp; humane conueniunt 
+          Chri<lb ed="#C" n="22" break="no"/>sto. Ideo questio potest intelligi an Christus 
+          <lb ed="#C" n="23"/>potuit subiacere peccato secundum naturam 
+          <lb ed="#C" n="24"/>diuinam vel humanam. hoc est secundum quamli 
+          <lb ed="#C" n="25"/>bet naturarum in quibus subsistit Christus 
+          <lb ed="#C" n="26"/>an humana natura illa potuit subiacere 
+          pec<lb ed="#C" n="27" break="no"/>cato. &amp; hoc potest iterum intelligi. Vtrum 
+          hu<lb ed="#C" n="28" break="no"/>mana natura per se &amp; secundum se considerata 
+          <lb ed="#C" n="29"/>potuit subiacere peccato. vel vtrum potuit 
+          <lb ed="#C" n="30"/>subiacere peccato ipsa existente vnita: hoc 
+          <lb ed="#C" n="31"/>est an ista sint compossibilia hec natura subia 
+          <lb ed="#C" n="32"/>cet peccato: &amp; hec natura est diuinitati 
+          vni<lb ed="#C" n="33" break="no"/>ta. Et respondebitur ad questionem secundum 
+          <lb ed="#C" n="34"/>quemlibet istorum sensuum. Supponitur 
+          secun<lb ed="#C" n="35" break="no"/>do quod peccare nihil aliud est quam agere vel omit 
+          <lb ed="#C" n="36"/>tere contra rectam rationem. Vnde est satis 
+          <lb ed="#C" n="37"/>bona difficultas circa hoc quomodo hoc est 
+          <lb ed="#C" n="38"/>intelligendum: quamuis non multum ad 
+          pro<lb ed="#C" n="39" break="no"/>positum presentis speculationi. scertum est 
+          <lb ed="#C" n="40"/>quod non peccat quis ideo quia agit contra 
+          re<lb ed="#C" n="41" break="no"/>ctam rationem existentem in eo / quia stat 
+          sor<lb ed="#C" n="42" break="no"/>tem peccare quando nullam habet 
+          conscien<lb ed="#C" n="43" break="no"/>tiam rectam / sed precise erroneam cui se 
+          con<lb ed="#C" n="44" break="no"/>format vel difformat: quia vtroque illorum 
+          <lb ed="#C" n="45"/>modorum potest peccare si illa conscientia 
+          <lb ed="#C" n="46"/>sit vincibilis. peccare igitur non est agere con¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>tra rectam rationem actu existentem. 
+          Simili<lb ed="#C" n="48" break="no"/>ter non dicitur quis peccare ex eo quia agit 
+          <lb ed="#C" n="49"/>contra aliquam rationem que si inesset in eo 
+          <lb ed="#C" n="50"/>esset ratio recta. Patet: quando sortes habet 
+          <lb ed="#C" n="51"/>ignorantiam inuincibilem de berta quod est 
+          sua<lb ed="#C" n="52" break="no"/>vxor &amp; ab eo cognoscenda: illam 
+          cognoscen<lb ed="#C" n="53" break="no"/>do non peccat: quia ignorantia inuicibilis 
+          <lb ed="#C" n="54"/>eum excusat nihilominus agit contra ratio 
+          <lb ed="#C" n="55"/>nem aliquam puta contra hanc. hec non est 
+          <lb ed="#C" n="56"/>cognoscenda a me quesi esset in eo esset 
+          re<lb ed="#C" n="57" break="no"/>cta: ergo peccare non est hoc precise agere 
+          <lb ed="#C" n="58"/>contra rationem / que si inesset in peccante 
+          <lb ed="#C" n="59"/>esset recta.
+        </p>
+        <p xml:id="jacs34-w12078-d1e219">
+          ¶ Difficultas est. vtrum sit idem 
+          <lb ed="#C" n="60"/>conuertibilirer peccare &amp; agere contra 
+          re<lb ed="#C" n="61" break="no"/>ctam rationem vel omittere aut que inesset 
+          <lb ed="#C" n="62"/>aut que debet inesse. &amp; apparet quod non 
+          pro<lb ed="#C" n="63" break="no"/>pter duo: nam quando sortes agit contra 
+          ra<lb ed="#C" n="64" break="no"/>tionem erroneam ipse peccat &amp; tamen non 
+          <lb ed="#C" n="65"/>agit contra rectam rationem que inest aut 
+          <lb ed="#C" n="66"/>debet inesse: ergo agit conformiter ad 
+          ratio<lb ed="#C" n="67" break="no"/>nem que inesset recta si inesset puta ad 
+          op<lb ed="#C" n="68" break="no"/>positum conscientie erronee. vt habeo istud 
+          <lb ed="#C" n="69"/>dictamen quod est mentiendum: &amp; tamen 
+          no<lb ed="#C" n="70" break="no"/>lo mentiri stante tali dictamine ago 
+          confor<lb ed="#C" n="71" break="no"/>miter ad rectam rationem que inesset aut 
+          de<lb ed="#C" n="72" break="no"/>bet inesse. Nam agere conformiter ad 
+          ali<lb ed="#C" n="73" break="no"/>quam rationem est velle facere taliter 
+          quali<lb ed="#C" n="74" break="no"/>ter conscientia vel illa ratio dictat esse 
+          facien<lb ed="#C" n="75" break="no"/>dum vel nolle facere secundum quod erronea 
+          <lb ed="#C" n="76"/>dictat: ergo non est idem peccare &amp; agere 
+          <lb ed="#C" n="77"/>difformiter ad rectam rationem que inesset 
+          <lb ed="#C" n="78"/>aut debet inesse. Ex altero videtur quod non sit 
+          <lb ed="#C" n="79"/>idem: &amp; ibi est difficultas. Primo certum est 
+          <lb ed="#C" n="80"/>quod non teneor pro semper habere 
+          dictamen<lb ed="#C" n="81" break="no"/>quod non est occidendum. sit ergo tempus istud 
+          <lb ed="#C" n="82"/>pro quo non teneor dictare quod non est 
+          occi<lb ed="#C" n="83" break="no"/>dendum pro hoc tempore: ex simplici 
+          ap<lb ed="#C" n="84" break="no"/>prehensione possum elicere velle occidere 
+          <lb ed="#C" n="85"/>libere / tunc pecco. &amp; tamen falsum est dice 
+          <lb ed="#C" n="86"/>re quod difformiter ago ad rectam rationem 
+          <lb ed="#C" n="87"/>que debet inesse mihi aut inesset: quia non 
+          <lb ed="#C" n="88"/>obligor pro nunc dictare / ergo apparet quod 
+          <lb ed="#C" n="89"/>non sit idem peccare &amp; agere difformiter ad 
+          <lb ed="#C" n="90"/>rectam rationem que inesset aut debet ineem. 
+          <lb ed="#C" n="91"/>quomodo ergo intelligitur quod peccare est 
+          <lb ed="#C" n="92"/>agere vel omittere conformiter ad rectam rationem. 
+          <pb ed="#P" n="249"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>Dico pro nunc quod omne peccareem agere vel 
+          <lb ed="#C" n="2"/>omittere contra rectam ratonem diuinam. 
+          <lb ed="#C" n="3"/>paratet de omni peccato dictat deus non esse 
+          <lb ed="#C" n="4"/>faciendum illud. immo eo quod vult non esse 
+          fa<lb ed="#C" n="5" break="no"/>ciendum vult me obligari ad non faciendum. 
+          <lb ed="#C" n="6"/>nam propter alterum istorum duorum 
+          sun<lb ed="#C" n="7" break="no"/>obligatus ad non faciendum: vel quia 
+          de<lb ed="#C" n="8" break="no"/>us vult me obligari ad non faciendum: vel 
+          <lb ed="#C" n="9"/>quia dictat me obligari ad non faciendum 
+          <lb ed="#C" n="10"/>Si intelligatur quod peccare est agere vel omit 
+          <lb ed="#C" n="11"/>tere conformiter ad rectam rationem 
+          diui<lb ed="#C" n="12" break="no"/>nam: tunc non est difficultas. Sed doctores 
+          <lb ed="#C" n="13"/>non communiter sic intelligunt: sed 
+          conclu<lb ed="#C" n="14" break="no"/>dunt vltimatam rationem obligationis / 
+          ra<lb ed="#C" n="15" break="no"/>tionem humanam. &amp; sic dico quod omne 
+          pec<lb ed="#C" n="16" break="no"/>care est difforme alicui ratione humane &amp; 
+          <lb ed="#C" n="17"/>recte que inesset aut que esset recta si inesset. 
+          <lb ed="#C" n="18"/>lam soluenda sunt duo que faciunt in 
+          op<lb ed="#C" n="19" break="no"/>positum. primo de illo qui agit contra 
+          con<lb ed="#C" n="20" break="no"/>scientiam erroneam peccat / qui nult menti 
+          <lb ed="#C" n="21"/>ri dictante conscientia quod est mentiendum quo 
+          <lb ed="#C" n="22"/>modo saluatur quod ille actus sit difforrais 
+          ra<lb ed="#C" n="23" break="no"/>tioni recte. immo videtur conformis 
+          rationi<lb ed="#C" n="24" break="no"/>recte que esset recta si inesset: nam ista est 
+          con<lb ed="#C" n="25" break="no"/>formis vero scilicet nole mentiri: ergo omni 
+          ra<lb ed="#C" n="26" break="no"/>tioni recte: quia omne verum omni vero 
+          con<lb ed="#C" n="27" break="no"/>sonat. dico quod ille actus est difformis alicui 
+          <lb ed="#C" n="28"/>conscientie recte saltem vniuersali: puta isti 
+          <lb ed="#C" n="29"/>non est agendum contra conscientiam. &amp; 
+          <lb ed="#C" n="30"/>sufficit ad malitiam actus difformitas ad 
+          il<lb ed="#C" n="31" break="no"/>lam rationem rectam vniuersalem. Ideo est 
+          <lb ed="#C" n="32"/>difformis alicui rationi recte que esset recta 
+          <lb ed="#C" n="33"/>si inesset.
+        </p>
+        <p xml:id="jacs34-w12078-d1e369">
+          ¶ Ad aliud sit sortes dictans inuin 
+          <lb ed="#C" n="34"/>cibiliter de non sua quod est ab eo 
+          cognoscen<lb ed="#C" n="35" break="no"/>da volendo cognoscere non peccat: immo 
+          <lb ed="#C" n="36"/>meretur secundum probabiliorem opinio 
+          <lb ed="#C" n="37"/>nem &amp; tamen agit contra conscientiam quam 
+          <lb ed="#C" n="38"/>esset recta si inesset. Dico quod esset erronea si in 
+          <lb ed="#C" n="39"/>esset cum tali dispositione que est in sorte / 
+          <lb ed="#C" n="40"/>habet enim duo iudicia: vnum speculatiuum 
+          <lb ed="#C" n="41"/>scilicet hec est mea / &amp; aliud practicum. hec 
+          <lb ed="#C" n="42"/>est a me cognoscenda. si enim sortes 
+          habe<lb ed="#C" n="43" break="no"/>ret iudicium oppositum illi ignorantie 
+          in<lb ed="#C" n="44" break="no"/>uincibili speculatiue quam actu habet puta. 
+          <lb ed="#C" n="45"/>hec non est mea tunc ista esset recta. hec non 
+          <lb ed="#C" n="46"/>est a me cognoscenda: sed cum illis disposi¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>tionibus puta supposito illo dictamine in 
+          <lb ed="#C" n="48"/>uincibili speculatiuo cum conscientia ista. hec 
+          <lb ed="#C" n="49"/>non est a me cognoscenda esset e rronea: &amp; 
+          <lb ed="#C" n="50"/>sic dico quod omne peccare est agere vel omit 
+          <lb ed="#C" n="51"/>tere contra rectam ratonem humanam que 
+          <lb ed="#C" n="52"/>inesset aut inesse debet. lstis suppositis sit 
+          pri<lb ed="#C" n="53" break="no"/>ma conclusio.
+        </p>
+        <p xml:id="jacs34-w12078-d1e417">
+          ¶ Christum peccare secundum 
+          <lb ed="#C" n="54"/>diuinam naturam est penitus 
+          impossibile<lb ed="#C" n="55" break="no"/>quia peccare est agere vel omittere contra 
+          <lb ed="#C" n="56"/>rectam rationem: &amp; recta ratio non drrecta nisi 
+          per<lb ed="#C" n="57" break="no"/>conformitatem ad voluntatem diuinam: sed christum 
+          <lb ed="#C" n="58"/>agere difformiter secundum diuintatem ad 
+          volum<lb ed="#C" n="59" break="no"/>tatem diuinam est impossibile. quia bene sequitur 
+          <lb ed="#C" n="60"/>agit per voluntatem diuinam: ergo non 
+          a<lb ed="#C" n="61" break="no"/>git difformiter ad illam &amp; per consequens 
+          <lb ed="#C" n="62"/>cum ratio recta dicatur conformiter ad 
+          diui<lb ed="#C" n="63" break="no"/>nam non potest agere contra eam.
+        </p>
+        <p xml:id="jacs34-w12078-d1e441">
+          ¶ 
+          Secun<lb ed="#C" n="64" break="no"/>da conclusio humanitas christi in se 
+          consi<lb ed="#C" n="65" break="no"/>derata potest simpliciter &amp; absolute 
+          pecca<lb ed="#C" n="66" break="no"/>re: patet humanitas christi potest esse 
+          dereli<lb ed="#C" n="67" break="no"/>cta a diuinitate &amp; non esse amplius vnita: 
+          <lb ed="#C" n="68"/>nec esse dotata gratia &amp; adiutorio resistente 
+          <lb ed="#C" n="69"/>quo facto poterit omittere vel agere contra 
+          <lb ed="#C" n="70"/>dictamen rectum. igitur.
+        </p>
+        <p xml:id="jacs34-w12078-d1e459">
+          ¶ Tertia conclusio 
+          <lb ed="#C" n="71"/>natura humana vt vnita verbo non potest 
+          <lb ed="#C" n="72"/>de lege ordinata subiacere peccato: patet 
+          <lb ed="#C" n="73"/>natura humana vt vnita verbo est beata ab 
+          <lb ed="#C" n="74"/>instanti conceptionis: sed de potentia 
+          ordi<lb ed="#C" n="75" break="no"/>nata nullus beatus potest peccare: ergo 
+          de<lb ed="#C" n="76" break="no"/>potentia ordinata vt vnita verbo non 
+          potest<lb ed="#C" n="77" break="no"/>peccare. Difficultas est inter doc. vtrum de 
+          <lb ed="#C" n="78"/>potentia absoluta: ista duo sint 
+          compossi<lb ed="#C" n="79" break="no"/>bilia natura humana est vnita verbo &amp; 
+          pec<lb ed="#C" n="80" break="no"/>cat / nam de potentia absoluta deus potest 
+          <lb ed="#C" n="81"/>assumere naturam non dotatam maio ri 
+          grai<lb ed="#C" n="82" break="no"/>qm ego habeam: non videtur enim 
+          imptica<lb ed="#C" n="83" break="no"/>re contradictionem quin deus possit mneam 
+          <lb ed="#C" n="84"/>suppositalem existentiam terminare me 
+          in<lb ed="#C" n="85" break="no"/>scio vtrum terminet vel non: absque datione 
+          <lb ed="#C" n="86"/>noue gratie: quo scto stabit me peccare: tunc 
+          <lb ed="#C" n="87"/>vt nunc: quia habebo easdem causas 
+          suffici<lb ed="#C" n="88" break="no"/>entes ad peccandum: puta liberum 
+          arbitri<lb ed="#C" n="89" break="no"/>um / cognitionem boni &amp; mali: &amp; non 
+          ha<lb ed="#C" n="90" break="no"/>bebo maius resistens quam nunc: ergo potero 
+          <lb ed="#C" n="91"/>elicere actum peccati. Occham in tertio 
+          de<lb ed="#C" n="92" break="no"/>clinat magis quod sunt conpossibilia propter ar¬ 
+          <pb ed="#P" n="250"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>gumentum factum: quia non videtur 
+          impli<lb ed="#C" n="2" break="no"/>catio quin deus assumere possit naturam 
+          pri<lb ed="#C" n="3" break="no"/>us non assumptam nullam gratiam de nouo 
+          <lb ed="#C" n="4"/>communicando isti nature: &amp; tunc poterit 
+          <lb ed="#C" n="5"/>eque peccare sicut ante. ergo illa est 
+          possibi<lb ed="#C" n="6" break="no"/>lis de potentia absoluta: humanitas est 
+          vni<lb ed="#C" n="7" break="no"/>ta verbo: &amp; tamen ipsa peccat. Opinio 
+          ta<lb ed="#C" n="8" break="no"/>men communior doct. est quod non est 
+          possibi<lb ed="#C" n="9" break="no"/>lis. Et ad argumentum deus potest naturam 
+          <lb ed="#C" n="10"/>assumere que prius erat peccabilis ei non 
+          con<lb ed="#C" n="11" break="no"/>municata beatitudine. concedo quamuis henri 
+          <lb ed="#C" n="12"/>cus degandauo hoc neget. Insuper potest 
+          <lb ed="#C" n="13"/>assumere naturam que prius erat peccabilis 
+          <lb ed="#C" n="14"/>non commuincata ei gratia aliqua de nouo 
+          <lb ed="#C" n="15"/>ego fateor de gratia gratum faciente. ergo 
+          <lb ed="#C" n="16"/>illa natura tunc poterit peccare. nego: immo 
+          <lb ed="#C" n="17"/>dico quod non potest assumere quin illi 
+          natu<lb ed="#C" n="18" break="no"/>re communicet maiorem gratiam gratis 
+          da<lb ed="#C" n="19" break="no"/>tam quam ante: quia non potest assumere 
+          natu<lb ed="#C" n="20" break="no"/>ram talem quin eam specialiter conseruet 
+          <lb ed="#C" n="21"/>vltra modum quo conseruat ceteras 
+          creatu<lb ed="#C" n="22" break="no"/>ras: &amp; dico quod impeccabilitas alicuius 
+          natu<lb ed="#C" n="23" break="no"/>re vt erat humanitatis christi &amp; virginis 
+          ma<lb ed="#C" n="24" break="no"/>rie non prouenit a gratia gratum faciente 
+          <lb ed="#C" n="25"/>puta ab illo habitu: quia non necessitat: sed 
+          <lb ed="#C" n="26"/>precise prouenit a gratia gratis data: puta 
+          a<lb ed="#C" n="27" break="no"/>speciali adiutorio ad vitandum actus malos 
+          <lb ed="#C" n="28"/>&amp; faciendum bonos: ergo implicat etiam 
+          de<lb ed="#C" n="29" break="no"/>potentia absoluta humanam naturam 
+          vni<lb ed="#C" n="30" break="no"/>tam herbo peccare: &amp; hoc propter specialem 
+          <lb ed="#C" n="31"/>conseruationem que non est a gratia gratum 
+          <lb ed="#C" n="32"/>faciente: sed gratis data. &amp; ista opinio vide 
+          <lb ed="#C" n="33"/>tur apparentior. Contra natura humana 
+          vni<lb ed="#C" n="34" break="no"/>ta verbo est libera libertate contradictionins 
+          <lb ed="#C" n="35"/>ergo habito dictamine de aliquo quod sit 
+          faci<lb ed="#C" n="36" break="no"/>endum est in sua potestate non elicere 
+          vel<lb ed="#C" n="37" break="no"/>le conforme: quia si non: iam non esset libe 
+          <lb ed="#C" n="38"/>ra quantum ad hoc: sed naturalis: &amp; per 
+          conse<lb ed="#C" n="39" break="no"/>quens non meretur. &amp; est argumentum 
+          con<lb ed="#C" n="40" break="no"/>mune quod fit de virgine &amp; humanintate christi 
+          <lb ed="#C" n="41"/>&amp; cum arguitur est libera: verum est. ergo 
+          ha<lb ed="#C" n="42" break="no"/>bito dictamine de aliquo faciendo potest 
+          <lb ed="#C" n="43"/>non elicere etiam supposita vnione ab 
+          ver<lb ed="#C" n="44" break="no"/>bum. nego consequentiam: nam humanintas 
+          <lb ed="#C" n="45"/>christi elicuit multos actus libere libertate 
+          <lb ed="#C" n="46"/>contra dictionis: ad quos non obligabatur 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>&amp; de hoc non facio difficultatem. Sed dico 
+          <lb ed="#C" n="48"/>quod quandocumque habuit dictamen quod hoc erat 
+          <lb ed="#C" n="49"/>faciendum sub pena pecncati si habuit tale 
+          di<lb ed="#C" n="50" break="no"/>ctamen non fuit in potestate illius stante 
+          il<lb ed="#C" n="51" break="no"/>lo dictamine non facere. &amp; sic non eliciebat 
+          <lb ed="#C" n="52"/>libere libertate contradictionis: sed 
+          liberta<lb ed="#C" n="53" break="no"/>te complacentie sicut dicitur de beatis &amp; cum 
+          <lb ed="#C" n="54"/>infertur. ergo ille actus non est meritorius 
+          <lb ed="#C" n="55"/>noui meriti. dico quod de lege consequentia 
+          es<lb ed="#C" n="56" break="no"/>set bona: sed christus potest ac ceptare actus 
+          li<lb ed="#C" n="57" break="no"/>beros libertate complacentie ad nouum 
+          me<lb ed="#C" n="58" break="no"/>ritum: sicut acceptat actus liberos libertate 
+          <lb ed="#C" n="59"/>contradictionis.
+        </p>
+        <p xml:id="jacs34-w12078-d1e644">
+          ¶ Dubitatur primo. vtrum 
+          <lb ed="#C" n="60"/>deus secundum naturam diuinam posset 
+          pec<lb ed="#C" n="61" break="no"/>care. Videtur quod sic: quia potest mentiri / &amp; 
+          <lb ed="#C" n="62"/>decipere: ergo potest peccare. Item christus 
+          secun<lb ed="#C" n="63" break="no"/>dum diuinitatem potest precipere alicui vt 
+          <lb ed="#C" n="64"/>mentiatur: ergo potest mentiri: 
+          consequen<lb ed="#C" n="65" break="no"/>tia est certa: immo precipere alicui quod 
+          men<lb ed="#C" n="66" break="no"/>tiatur est forsan equale peccatum sicut men 
+          <lb ed="#C" n="67"/>tiri. Item tertio regum vl. querenti domino quid 
+          <lb ed="#C" n="68"/>decipiet achab: cum randisset spius apostata. 
+          <lb ed="#C" n="69"/>Ego decipiam / egrediar: &amp; ero spitus mendax 
+          <lb ed="#C" n="70"/>in ore omnium prophetarum eius. dicit 
+          ei<lb ed="#C" n="71" break="no"/>deus. decipies: &amp; preualebis: precepit deus 
+          <lb ed="#C" n="72"/>angelo quod deciperet prophetas achab. ergo 
+          <lb ed="#C" n="73"/>deus potest secundum diuinitatem precipe 
+          <lb ed="#C" n="74"/>re alicui quod mentiatur.
+        </p>
+        <p xml:id="jacs34-w12078-d1e680">
+          ¶ Quantum ad 
+          pri<lb ed="#C" n="75" break="no"/>mum dico quod potest dicere propositionem 
+          <lb ed="#C" n="76"/>falsam. Nam dicendo disiunctiuam 
+          com<lb ed="#C" n="77" break="no"/>positam ex contradictoriis dicit vnam 
+          pro<lb ed="#C" n="78" break="no"/>positionem falsam: sed non potest asserere 
+          <lb ed="#C" n="79"/>vnam propositionem falsam: &amp; hoc 
+          requi<lb ed="#C" n="80" break="no"/>ritur ad mentiri. Ad secundum nego quod 
+          po<lb ed="#C" n="81" break="no"/>test deus secundum diuinitatem decipere quam 
+          <lb ed="#C" n="82"/>uis aliqui concedant. Ad probationem de 
+          achab<lb ed="#C" n="83" break="no"/>dicunt quod capitur prenunciatiue &amp; non 
+          im<lb ed="#C" n="84" break="no"/>peratiue. vt facid est facies / vel capitur 
+          permis<lb ed="#C" n="85" break="no"/>siue id est permittam te facere: &amp; certum est quod 
+          <lb ed="#C" n="86"/>non precepit. nam mentiri est per se malum 
+          <lb ed="#C" n="87"/>in creatura: ideo deus non potest illud 
+          pre<lb ed="#C" n="88" break="no"/>cipere. Vnde omnes prophetie vel dicta 
+          pro<lb ed="#C" n="89" break="no"/>phetarum que videntur esse falsa non sunt 
+          <lb ed="#C" n="90"/>sed debent intelligi. vel comminatiue: vel 
+          <lb ed="#C" n="91"/>cum conditione: vel cum decentia: vel 
+          cathe<lb ed="#C" n="92" break="no"/>gorice: puta mutando preceptiuam in ca¬ 
+          <pb ed="#P" n="251"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>thegoricam: vt quando deus loquebatur 
+          <lb ed="#C" n="2"/>losue: vade crastina die niniue subuertetur 
+          <lb ed="#C" n="3"/>loquebatur comminatorie &amp; cum 
+          conditi<lb ed="#C" n="4" break="no"/>one: puta si non conuertatur subuertetur. 
+          <lb ed="#C" n="5"/>Vnde propositiones de futuro que 
+          impor<lb ed="#C" n="6" break="no"/>tant aliquam penam: vel punitionem: vel 
+          <lb ed="#C" n="7"/>remunerationem debent exponi per dignus 
+          <lb ed="#C" n="8"/>vt qui gladio percutit: gladio peribit id est 
+          di<lb ed="#C" n="9" break="no"/>gnus est perire. quarto carhegorice. vt quam 
+          <lb ed="#C" n="10"/>do Christus loquebatur iude. quod facis: 
+          <lb ed="#C" n="11"/>fac citius loquebatur non imperatiue: sed 
+          ca<lb ed="#C" n="12" break="no"/>thegorice id est quod facis: cito facies. Vnde 
+          <lb ed="#C" n="13"/>verbum dei quod videtur esse preceptiuum 
+          <lb ed="#C" n="14"/>ud malum mutatur preceptiuum in veram &amp; 
+          <lb ed="#C" n="15"/>simplicem cathegoricam: vt facid est tu facies 
+          <lb ed="#C" n="16"/>&amp;c. omnes passus difficiles prophetarum 
+          <lb ed="#C" n="17"/>soluuntur aliquo istorum quatuor modo 
+          <lb ed="#C" n="18"/>rum.
+        </p>
+        <p xml:id="jacs34-w12078-d1e765">
+          ¶ Secundo dubitatur: vtrum decuit 
+          <lb ed="#C" n="19"/>deum assumere naturam de massa perditio 
+          <lb ed="#C" n="20"/>nis. dicitur quod licet potuit aliunde assumere 
+          <lb ed="#C" n="21"/>naturam quam de humano genere: decuit 
+          tamen<lb ed="#C" n="22" break="no"/>quod de humano genere postquam erat redimendum 
+          <lb ed="#C" n="23"/>genus humanum per aliquem conformem in 
+          <lb ed="#C" n="24"/>natura humana.
+        </p>
+        <p xml:id="jacs34-w12078-d1e781">
+          ¶ Tertio dubitatur quare 
+          <lb ed="#C" n="25"/>non assumpesit naturam ade / vt in eodem 
+          nu<lb ed="#C" n="26" break="no"/>mero fieret reparatio in quo factum fuit 
+          pec<lb ed="#C" n="27" break="no"/>catum. Dicitur quod non fuit decens quod postquam 
+          <lb ed="#C" n="28"/>illa natura subiacuit peccato propter 
+          indi<lb ed="#C" n="29" break="no"/>gnitatem vt illam assumeret: sed aliam 
+          natu<lb ed="#C" n="30" break="no"/>ram humanam in qua non fuit peccatum: 
+          <lb ed="#C" n="31"/>sed iste non sunt rationes vincentes: quia 
+          <lb ed="#C" n="32"/>nulla est alia ratio quare citius hanc vel illam 
+          <lb ed="#C" n="33"/>assumpsit nisi voluntas diuina cuisic 
+          placu<lb ed="#C" n="34" break="no"/>it assumere hanc &amp; non illam. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

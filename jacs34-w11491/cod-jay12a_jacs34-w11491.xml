@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="245"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w11491"><!-- sent-l3d10q1 -->
+        <head xml:id="jacs34-w11491-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w11491-Hd1e103" type="question-title">
+          vtrum Christus 
+          secundum quod homo sit 
+          filius dei adoptiuus</head>
+        <p xml:id="jacs34-w11491-d1e106">
+          <lb ed="#C" n="48"/>¶ Distinctio decima.
+        </p>
+        <p xml:id="jacs34-w11491-d1e111">
+          <lb ed="#C" n="49"/>QVeritur vtrum Christus 
+          <lb ed="#C" n="50"/>secundum quod homo sit 
+          fi<lb ed="#C" n="51" break="no"/>lius dei adoptiuus.
+        </p>
+        <p xml:id="jacs34-w11491-d1e120">
+          ¶ 
+          In<lb ed="#C" n="52" break="no"/>ista questione difficultas 
+          <lb ed="#C" n="53"/>est solum ex terminis / &amp; 
+          <lb ed="#C" n="54"/>non in re. Vnde 
+          suppo<lb ed="#C" n="55" break="no"/> nuntur ea que dicta sunt 
+          <lb ed="#C" n="56"/>circa septimam distinctionem de 
+          proposi<lb ed="#C" n="57" break="no"/>tionibus in quibus ponuntur isti termini: 
+          <lb ed="#C" n="58"/>secundum quod / vel inquantum. Preterea notam 
+          <lb ed="#C" n="59"/>dum quod filius adoptiuus est ille qui non est 
+          <lb ed="#C" n="60"/>ab eo / cuius est filius adoptiuus naturaliter 
+          <lb ed="#C" n="61"/>genitus / id est qui non est filius naturalis: 
+          <lb ed="#C" n="62"/>nihilominus per gratiam eius est 
+          adopta<lb ed="#C" n="63" break="no"/>tus ad hereditatem ac si esset eius naturalis 
+          <lb ed="#C" n="64"/>filius. Vnde sicut dicunt doctores de 
+          ratio<lb ed="#C" n="65" break="no"/>ne filii adoptiui tria sunt. Primo quod sit extra 
+          <lb ed="#C" n="66"/>neus quantum ad naturalem genera tionem: 
+          <lb ed="#C" n="67"/>id est quod non sit naturalis filius. Secundo 
+          gra<lb ed="#C" n="68" break="no"/>tia adoptantis / que est voluntas gratuita / 
+          <lb ed="#C" n="69"/>qua afficitur ille adoptatus. &amp; tertium est 
+          bo<lb ed="#C" n="70" break="no"/>num ad quod acceptatur ab ipso 
+          adoptan<lb ed="#C" n="71" break="no"/>te: puta hereditas. Ista tria sunt de ratione 
+          <lb ed="#C" n="72"/>adoptionis scilicet extraneitas / quantum ad 
+          <lb ed="#C" n="73"/>naturalem generationem. Secundum ado 
+          <lb ed="#C" n="74"/>ptantis gratia seu gratuita voluntas. Tertium: 
+          <lb ed="#C" n="75"/>hereditas adoptantis ad quam acceptatur 
+          <lb ed="#C" n="76"/>adoptatus: quia non est naturalis filius nec 
+          <lb ed="#C" n="77"/>naturalis successor. Et quia succedit / ex 
+          so<lb ed="#C" n="78" break="no"/>la gratia succedit. Ex quo sequitur quod nullum 
+          <lb ed="#C" n="79"/>irrationale est filius adoptiuus dei: quia 
+          nul<lb ed="#C" n="80" break="no"/>lum tale potest ordinari ad specialem 
+          here<lb ed="#C" n="81" break="no"/>ditatem dei id est ad beatitudinem.
+        </p>
+        <p xml:id="jacs34-w11491-d1e189">
+          ¶ Secundo 
+          se<lb ed="#C" n="82" break="no"/>quitur quod &amp; si angeli fuerint creati in gratia vt 
+          te<lb ed="#C" n="83" break="no"/>net communis opinio: nihilominus adhuc sunt 
+          fi<lb ed="#C" n="84" break="no"/>lii adoptiui dei. patet: quamuis angeli fuerint 
+          cre<lb ed="#C" n="85" break="no"/>ati in gratia adhuc non sunt filii naturales dei: &amp; 
+          <lb ed="#C" n="86"/>eis naturaliter / &amp; naturali successione non 
+          <lb ed="#C" n="87"/>debetur beatitudo: ergo eis conuenit prima conditio: 
+          <lb ed="#C" n="88"/>scilicet extraneitas quantum ad geneationem 
+          natura<lb ed="#C" n="89" break="no"/>lem. Scundo/circa angelos habet deus gratuitam 
+          <lb ed="#C" n="90"/>voluntatem: &amp; tertio eos ordinat ad 
+          heredita<lb ed="#C" n="91" break="no"/>tem: id est beatitudinem: semper ene fuerunt 
+          gra<lb ed="#C" n="92" break="no"/>ti ad beatitudinem: sed quia non fuerunt tales ex vi¬ 
+          <pb ed="#P" n="246"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>generationis naturalis: sed solum ex vi 
+          gra<lb ed="#C" n="2" break="no"/>tuite acceptationis diuine / quia gratis 
+          acce<lb ed="#C" n="3" break="no"/>ptauit eos. Igitur quis fuerint creati in gratia 
+          <lb ed="#C" n="4"/>nihilominus sunc adhuc filii adoptiui dei. 
+        </p>
+        <p xml:id="jacs34-w11491-d1e228">
+          <lb ed="#C" n="5"/>¶ Tertio sequitur quod nullus prescitus est 
+          fi<lb ed="#C" n="6" break="no"/>lius adoptiuus: &amp; circa hoc correlarium est 
+          <lb ed="#C" n="7"/>tota difficultas: nam certum est quod stat aliquem 
+          <lb ed="#C" n="8"/>prescitum nunc esse in gratia: ergo videtur 
+          <lb ed="#C" n="9"/>quod sit filius regni. &amp; non est filius regni 
+          natu<lb ed="#C" n="10" break="no"/>ralis: ergo adoptiuus: ergo tertium correla 
+          <lb ed="#C" n="11"/>rium falsum. quod autem talis prescitus sit filius 
+          <lb ed="#C" n="12"/>adoptiuus. Patet: capio sortem quem 
+          adopta<lb ed="#C" n="13" break="no"/>uit plato: id est constituit eum suum heredem. 
+          <lb ed="#C" n="14"/>lsta est concedenda: sortes est filius 
+          adopti<lb ed="#C" n="15" break="no"/>uus platonis: quamuis sortes propter culpam 
+          fu<lb ed="#C" n="16" break="no"/>turam sit priuandus debito hereditatis: nam 
+          <lb ed="#C" n="17"/>contingit ipsum peccare: ratione cuius 
+          pri<lb ed="#C" n="18" break="no"/>uabitur adoptione id est debito hereditatis 
+          fu<lb ed="#C" n="19" break="no"/>ture: ita quod non erit heres: nihilominus 
+          dici<lb ed="#C" n="20" break="no"/>tur adoptiuus. ergo similiter si sortes sit in 
+          <lb ed="#C" n="21"/>gratia: qamuis sit peccaturus &amp; ratione 
+          pecca<lb ed="#C" n="22" break="no"/>ti veniat priuandus hereditate: adhuc est 
+          vo<lb ed="#C" n="23" break="no"/>candus filius adoptiuus: ergo falsum est quod 
+          <lb ed="#C" n="24"/>nullo prescitus sit adoptiuus.
+        </p>
+        <p xml:id="jacs34-w11491-d1e274">
+          ¶ Aliqui 
+          do<lb ed="#C" n="25" break="no"/>ctores vt Dyonisius voluerunt dicere quod non 
+          <lb ed="#C" n="26"/>est possibile de lege prescitum mereri: quamuis 
+          <lb ed="#C" n="27"/>sit bene possibile prescitum esse in gratia: quia 
+          <lb ed="#C" n="28"/>dicere oppositum esset hereticuni: quia 
+          par<lb ed="#C" n="29" break="no"/>uulus prescitus &amp; baptisatus est in gratia: 
+          <lb ed="#C" n="30"/>sed non est possibile prescitum mereri: quia 
+          <lb ed="#C" n="31"/>apud eos de ratione meriti est: quod deus 
+          acce<lb ed="#C" n="32" break="no"/>ptet illud ad beatitudinem id est quod velit volum 
+          <lb ed="#C" n="33"/>tate beneplaciti / &amp; absoluta pro actu illo 
+          <lb ed="#C" n="34"/>dare ei vitam eternam. Vnde bene sequitur 
+          <lb ed="#C" n="35"/>Vult deus volunta te beneplaciti: &amp; 
+          absolu<lb ed="#C" n="36" break="no"/>ta dare isti pro actu isto meritorio vitam eter 
+          <lb ed="#C" n="37"/>nam. ergo dabit: &amp; vltra dabit: ergo non est 
+          <lb ed="#C" n="38"/>prescitus. Vnde tales doc. dicerent 
+          conformi<lb ed="#C" n="39" break="no"/>ter quod esse filium adoptiuum / est esse 
+          accepta<lb ed="#C" n="40" break="no"/>tum ad vitam eternam: &amp; caperent esse 
+          acce<lb ed="#C" n="41" break="no"/>ptatum pro eo / quod est deum velle volunta 
+          <lb ed="#C" n="42"/>te beneplaciti &amp; absoluta illi conferre 
+          bea<lb ed="#C" n="43" break="no"/>titudinem: tunc implicat prescitum esse ado 
+          <lb ed="#C" n="44"/>ptatum: quia bene sequitur: vult dare illi 
+          bea<lb ed="#C" n="45" break="no"/>titudinem voluntate beneplaciti / &amp; abso 
+          <lb ed="#C" n="46"/>luta: ergo dabit: ergo non est prescitus. Sed 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>si dicamus illum esse filium adoptiuum / qui 
+          <lb ed="#C" n="48"/>non est naturalis filius: sed per gratiam est 
+          <lb ed="#C" n="49"/>adoptatus secundum presentem iusticiam 
+          <lb ed="#C" n="50"/>adherentem: id est deus habet velle 
+          condictio<lb ed="#C" n="51" break="no"/>natum circa istum dandi ei beatitudinem / 
+          <lb ed="#C" n="52"/>si in eo statu / in quo est decedat: tunc talis 
+          <lb ed="#C" n="53"/>prescitus est adoptiuus: sed vocando 
+          ado<lb ed="#C" n="54" break="no"/>ptiuum qui est acceptatus secundum 
+          eter<lb ed="#C" n="55" break="no"/>nam predestinationem: id est cui 
+          volunta<lb ed="#C" n="56" break="no"/>te beneplaciti / &amp; absoluta vult deus dare 
+          <lb ed="#C" n="57"/>beatitudinem: tunc nullus prescitus est 
+          fi<lb ed="#C" n="58" break="no"/>lius adoptiuus. Ex isto sequitur aliud: quod 
+          exi<lb ed="#C" n="59" break="no"/>stens in gratia non esset filius adoptiuus. 
+          pa<lb ed="#C" n="60" break="no"/>tet: aliquis prescitus est in gratia: ergo aliquis 
+          <lb ed="#C" n="61"/>existens in gratia non est filius adoptiuus. 
+          <lb ed="#C" n="62"/>Consequenter sequitur aliud: videlicet / quod 
+          <lb ed="#C" n="63"/>aliquis qui non est in gratia est filius 
+          adopti<lb ed="#C" n="64" break="no"/>uus: quia aliquis est predestinatus non 
+          exi<lb ed="#C" n="65" break="no"/>stens in gratia: &amp; ille est filius adoptiuus. 
+          <lb ed="#C" n="66"/>igitur. lstis suppositis videndum est de 
+          que<lb ed="#C" n="67" break="no"/>stione. Vrrum Christus secundum quod homo 
+          <lb ed="#C" n="68"/>sit filius adoptiuus. Dico quod illa est falsa: 
+          chri<lb ed="#C" n="69" break="no"/>stus secundum quod homo est filius adoptiuus 
+          <lb ed="#C" n="70"/>quia infert istam: omnis homo est filius ado 
+          <lb ed="#C" n="71"/>ptiuns: &amp; etiam istam si aliquid est homo: 
+          <lb ed="#C" n="72"/>vel quia aliquid est homo: est filius 
+          adopti<lb ed="#C" n="73" break="no"/>uus. llle sunt exponentes: &amp; quelibet illarum 
+          <lb ed="#C" n="74"/>est falsa: igitur illa exponibilis est falsa. Sed 
+          <lb ed="#C" n="75"/>difficultas est / vtrum ista simpliciter &amp; sine 
+          <lb ed="#C" n="76"/>addito sit concedenda: christus est filius 
+          ado<lb ed="#C" n="77" break="no"/>ptiuus. Dico quod est falsa: quia bene sequitur 
+          <lb ed="#C" n="78"/>Christus est filius dei adoptiuus: ergo non 
+          <lb ed="#C" n="79"/>est naturalis deifilius: &amp; non naturaliter 
+          de<lb ed="#C" n="80" break="no"/>betur ei hereditas: sed hoc est falsum: quia 
+          <lb ed="#C" n="81"/>Christus est secunda perfona in diuinis: quam 
+          <lb ed="#C" n="82"/>uis aliud connotet: &amp; illa secunda persona 
+          <lb ed="#C" n="83"/>est deinaturalis filius: &amp; naturaliter 
+          debe<lb ed="#C" n="84" break="no"/>tur ei hereditas: non per gratiam: ergo in 
+          ri<lb ed="#C" n="85" break="no"/>gore illa est falsa / Chrinstus est filius 
+          adopti<lb ed="#C" n="86" break="no"/>uus. Sed vtrum concedatur ista: christus 
+          se<lb ed="#C" n="87" break="no"/>cundum humanitatem est filius dei adopti 
+          <lb ed="#C" n="88"/>uus. Dico primo quod est differentia inter istas: 
+          <lb ed="#C" n="89"/>christus secundum humanitatem est filius 
+          dei<lb ed="#C" n="90" break="no"/>adoptiuus: &amp; Christus secundum quod homo 
+          <lb ed="#C" n="91"/>est filius dei adoptiuus: nam ly secundum quod est 
+          di<lb ed="#C" n="92" break="no"/>cio distrahens. vnde filius est nomen sup¬ 
+          <pb ed="#P" n="247"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>positi: &amp; cum humanitas non sit filius: quia 
+          <lb ed="#C" n="2"/>non est suppositum: ido dico quod ista in rigore est 
+          <lb ed="#C" n="3"/>falsa: Christus secundum humanitatem est 
+          fi<lb ed="#C" n="4" break="no"/>lius adoptiuus. Similiter illa est falsa: 
+          Chri<lb ed="#C" n="5" break="no"/>stus secundum quod homo est filius dei 
+          adopti<lb ed="#C" n="6" break="no"/>uus: quia exponentes sunt false. Licet ergo 
+          <lb ed="#C" n="7"/>Christus secundum humanitatem non sit 
+          <lb ed="#C" n="8"/>filius naturalis: tamen quantum ad 
+          humani<lb ed="#C" n="9" break="no"/>tatem debetur ei hereditas: quia ex gratia &amp; 
+          <lb ed="#C" n="10"/>gratuita voluntate dei est acceptatus ad 
+          he<lb ed="#C" n="11" break="no"/>reditatem.
+        </p>
+        <p xml:id="jacs34-w11491-d1e454">
+          ¶ Dubitatur primo vtrum 
+          chri<lb ed="#C" n="12" break="no"/>stus inquantum homo sit persona. Dico quod 
+          <lb ed="#C" n="13"/>si exponatur conditionaliter / seu 
+          concomi<lb ed="#C" n="14" break="no"/>tanter est vera: Christus est persona: Christus 
+          <lb ed="#C" n="15"/>est homo: omnis homo est persona. huma 
+          <lb ed="#C" n="16"/>nitas enim Christi non est persona / neque 
+          ho<lb ed="#C" n="17" break="no"/>mo: quia homo est nomen suppositi. Si 
+          ve<lb ed="#C" n="18" break="no"/>ro capiatur causaliter: illa est falsa: quia 
+          vlti<lb ed="#C" n="19" break="no"/>ma exponens est falsa videlicet quia aliquid 
+          <lb ed="#C" n="20"/>est homo: illud est persona: nam esse 
+          homi<lb ed="#C" n="21" break="no"/>nem non est causa: quare christus est persona. 
+        </p>
+        <p xml:id="jacs34-w11491-d1e478">
+          <lb ed="#C" n="22"/>¶ Secundo dubitatur vtrum Christus 
+          secun<lb ed="#C" n="23" break="no"/>dum quod homo / sit praedestinatus. Dico quod 
+          fal<lb ed="#C" n="24" break="no"/>sa est: quia exponentes saltem tertia / &amp; 
+          quar<lb ed="#C" n="25" break="no"/>ta sunt false: sed de istis inquirendum est an 
+          <lb ed="#C" n="26"/>ista sit vera Christus est predestinatus: 
+          simi<lb ed="#C" n="27" break="no"/>liter ista / Christus secundum humanitatem 
+          <lb ed="#C" n="28"/>est predestinatus. &amp; per consequens vnio 
+          <lb ed="#C" n="29"/>nature humane cum diuina in persona 
+          verbi<lb ed="#C" n="30" break="no"/>cadit sub praedestinatione.
+        </p>
+        <p xml:id="jacs34-w11491-d1e500">
+          ¶ Pro declaratione 
+          <lb ed="#C" n="31"/>notandum quod esse predestinatum est esse 
+          praeordi<lb ed="#C" n="32" break="no"/>natum ad vitam eternam. &amp; sic dicunt doc. 
+          <lb ed="#C" n="33"/>puta Bonauentura &amp; alii: quod antequam aliquis 
+          <lb ed="#C" n="34"/>habeat vitam eternam: oportet quod ille prius 
+          <lb ed="#C" n="35"/>fuerit ordinatus / quia ille dicitur 
+          predesti<lb ed="#C" n="36" break="no"/>natus qui aliquando caruit vita eterna 
+          ni<lb ed="#C" n="37" break="no"/>hilominus est praeordinatus a deo: &amp; sic christus 
+          <lb ed="#C" n="38"/>non est predestinatus isto modo: quia nunquam 
+          <lb ed="#C" n="39"/>caruit vita eterna. Sed de ista Christus est 
+          pre<lb ed="#C" n="40" break="no"/>destinatus secundum humanitatem ad vitam 
+          <lb ed="#C" n="41"/>eternam. Certum est quod christus aliquando non 
+          <lb ed="#C" n="42"/>fuit beatus secundum humanitatem / quia 
+          <lb ed="#C" n="43"/>aliquando christus non habuit humanitatem: 
+          <lb ed="#C" n="44"/>&amp; quandocunque habuit huinanitatem fuit 
+          <lb ed="#C" n="45"/>beatus secundum humanitatem. &amp; sic 
+          quan<lb ed="#C" n="46" break="no"/>do non habuit humanitatem non fuit bea¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>tus secundum illam: &amp; erat ordinatus ad bea 
+          <lb ed="#C" n="48"/>titudinem secundum illam: &amp; sic ista est 
+          ve<lb ed="#C" n="49" break="no"/>ra Christus est predestinatus secundum 
+          hu<lb ed="#C" n="50" break="no"/>manitatem. Ex dictis satis patet quod non est 
+          <lb ed="#C" n="51"/>idem esse predestinatum &amp; esse filium 
+          ado<lb ed="#C" n="52" break="no"/>ptiuum: quia predestinatum non est nomene 
+          <lb ed="#C" n="53"/>suppositi: filius autem est nomen suppositi. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

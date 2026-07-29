@@ -1,0 +1,1174 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="269"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w16780"><!-- sent-l3d15q1 -->
+        <head xml:id="jacs34-w16780-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w16780-Hd1e103" type="question-title">
+          Utrum christus 
+          secundum quamlibet partem anime 
+          eius habuerit maximam. 
+          tristitiam
+        </head>
+        <p xml:id="jacs34-w16780-d1e106">
+          <lb ed="#C" n="60"/>¶ Distinctio decima quinta
+        </p>
+        <p xml:id="jacs34-w16780-d1e111">
+          <lb ed="#C" n="61"/>QVeritur consequenter vtrum christus 
+          <lb ed="#C" n="62"/>secundum quamlibet partem anime 
+          <lb ed="#C" n="63"/>eius habuerit maximam. 
+          <lb ed="#C" n="64"/>tristiciam. 
+        </p>
+        <p xml:id="jacs34-w16780-d1e122">
+          Termini decla. 
+          <lb ed="#C" n="65"/>randi sunt isti / pars / anima / &amp; 
+          <lb ed="#C" n="66"/>tristitia. Et supponendum 
+          <lb ed="#C" n="67"/>est imprimis: quod non est 
+          <lb ed="#C" n="68"/>questio de partibus anime que sunt eius 
+          per<lb ed="#C" n="69" break="no"/>tes reales &amp; entitatiue: ita quod ex eis 
+          compo<lb ed="#C" n="70" break="no"/>natur anima: saltem quelibet an ima rationa 
+          <lb ed="#C" n="71"/>lis / cum sit vna res indiuisibilis secundum 
+          <lb ed="#C" n="72"/>eius substantiam nullas habens partes 
+          essen<lb ed="#C" n="73" break="no"/>tiales &amp; quantitatiuas penitus: sed hic 
+          su<lb ed="#C" n="74" break="no"/>muntur partes anime pro potentiis anime 
+          <lb ed="#C" n="75"/>ideo idem est querere: vtrum xpus secundum 
+          <lb ed="#C" n="76"/>quamlibet eius partem id est eius potentiam vel 
+          <lb ed="#C" n="77"/>vtrum respectu cuiussibet potentie secundum quamli 
+          <lb ed="#C" n="78"/>bet portionem habuerit maximam 
+          tristitianm<lb ed="#C" n="79" break="no"/>In qualibet potentia ponuntur due portio 
+          <lb ed="#C" n="80"/>nes. lterum quando dicitur quod anime sunt 
+          plu<lb ed="#C" n="81" break="no"/>res potentie &amp; eiusdem potentie esse plures 
+          <lb ed="#C" n="82"/>portiones non est intelligendum quod sint 
+          due<lb ed="#C" n="83" break="no"/>res distincte adinuicem quarum quelibet sit 
+          <lb ed="#C" n="84"/>potentia aut portio anime: quia apud 
+          com<lb ed="#C" n="85" break="no"/>muniorem opinionem potentie anime non 
+          <lb ed="#C" n="86"/>realiter distinguntur ab anima: sed est 
+          ani<lb ed="#C" n="87" break="no"/>ma taliter vel taliter potens. potentia 
+          cale<lb ed="#C" n="88" break="no"/>factiua ignis est forma substanrialis ignis 
+          po<lb ed="#C" n="89" break="no"/>tens producere calorem. Potentia 
+          intellecti<lb ed="#C" n="90" break="no"/>ua est anima potens intelligere &amp; 
+          cogno<lb ed="#C" n="91" break="no"/>scere. potentia motiua est homo potens 
+          mo<lb ed="#C" n="92" break="no"/>uere: cum ergo anima sit quelibet potentia 
+          <pb ed="#P" n="270"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>eius sensitiua intellectiua volitina appetitiua: 
+          <lb ed="#C" n="2"/>non est igitur intelligendum quod in anima sint 
+          <lb ed="#C" n="3"/>plures res: quarum quelibet sit potentia: sed 
+          <lb ed="#C" n="4"/>est intelligendum sunt plures potentie id est 
+          <lb ed="#C" n="5"/>vna anima potens ad diuersos actus: &amp; illa 
+          <lb ed="#C" n="6"/>diuersitas potentiarum non sumitur ex parte 
+          <lb ed="#C" n="7"/>rerum que sunt potentie: ita quod sint diuerse 
+          <lb ed="#C" n="8"/>res quarum quelibet sit potentia: sed sumitur 
+          <lb ed="#C" n="9"/>ex parte operationum in ordine ad quas 
+          a<lb ed="#C" n="10" break="no"/>nima diuersimode denominatur potens. 
+          In<lb ed="#C" n="11" break="no"/>super supponendum est quod in eadem 
+          poten<lb ed="#C" n="12" break="no"/>tia ponuntur due portiones que portiones 
+          <lb ed="#C" n="13"/>non sunt nisi anima secundum diuersas 
+          o<lb ed="#C" n="14" break="no"/>perationes in intellectu &amp; voluntate.
+        </p>
+        <p xml:id="jacs34-w16780-d1e221">
+          ¶ 
+          Re<lb ed="#C" n="15" break="no"/>gulariter ponuntur due portionesscilicet 
+          supe<lb ed="#C" n="16" break="no"/>rior &amp; inferior. Superior portio ipsius 
+          intel<lb ed="#C" n="17" break="no"/>lectus &amp; voluntatis capitur dupliciter vno 
+          <lb ed="#C" n="18"/>modo pro ipso intellectu &amp; ipsa 
+          volunta<lb ed="#C" n="19" break="no"/>te dumtaxat prout respicit obiectum supre 
+          <lb ed="#C" n="20"/>mum puta deum. nam intellectus &amp; 
+          volun<lb ed="#C" n="21" break="no"/>tas possunt per suos actus se conuertere in 
+          <lb ed="#C" n="22"/>deum &amp; ad creaturas. vnde capiendo illas 
+          <lb ed="#C" n="23"/>duas potentias inordine ad actus quibus 
+          con<lb ed="#C" n="24" break="no"/>uertuntur in deum / precise vocantur portio 
+          <lb ed="#C" n="25"/>superior: sed in ordine ad actus quibus 
+          con<lb ed="#C" n="26" break="no"/>uertuntur ad creaturas: id est cognoscunt vel 
+          <lb ed="#C" n="27"/>amant: vel odiunt creaturas vocantur 
+          por<lb ed="#C" n="28" break="no"/>tio inferior. Secundomodo capitur portio 
+          <lb ed="#C" n="29"/>superior magis large &amp; est ipsa voluntas 
+          vel<lb ed="#C" n="30" break="no"/>intellectus prout conuertitur in deum vel in 
+          <lb ed="#C" n="31"/>creaturam in ordine ad deum. &amp; inferior 
+          ca<lb ed="#C" n="32" break="no"/>pitur pro intellectu vel voluntate prout 
+          con<lb ed="#C" n="33" break="no"/>uertitur in creaturam non referendo in deum 
+          <lb ed="#C" n="34"/>vnde portio hominis inferior non est ipsa 
+          <lb ed="#C" n="35"/>sensualitas: sed est ipse intellectus vel volum 
+          <lb ed="#C" n="36"/>tas. Antiqui dicunt quod vocatur portio 
+          supe<lb ed="#C" n="37" break="no"/>rior inquantum regulis diuinis regulatur. 
+          infe<lb ed="#C" n="38" break="no"/>rior in quantum humanis. vnde non habito 
+          re<lb ed="#C" n="39" break="no"/>spectu ad deum / natura dictat non esse 
+          furan<lb ed="#C" n="40" break="no"/>dum / si nolo furari non habendo respectum 
+          <lb ed="#C" n="41"/>ad deumsvocatur actus portionis 
+          inferio<lb ed="#C" n="42" break="no"/>ris: sed nolo furari quia deus prohibet talis 
+          <lb ed="#C" n="43"/>actus dicitur portionis superioris.
+        </p>
+        <p xml:id="jacs34-w16780-d1e286">
+          ¶ His 
+          <lb ed="#C" n="44"/>suppositis: vtrum anima christi secundum 
+          <lb ed="#C" n="45"/>quamlibet portionem habuerit maximam 
+          <lb ed="#C" n="46"/>tristiciam secundum quamlibet partem anime 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>&amp; est hic questio de potentiis cognitiuis: 
+          <lb ed="#C" n="48"/>&amp; non intuitiuis: nec executiuis. Clam inqod 
+          <lb ed="#C" n="49"/>rendum est quomodo causatur dolor &amp; 
+          tri<lb ed="#C" n="50" break="no"/>stitia vt videatur: an in christo fuerit 
+          dolor<lb ed="#C" n="51" break="no"/>seu tristicia: &amp; capio istos terminos 
+          dolor<lb ed="#C" n="52" break="no"/>seu tristicia vt distinguntur: ita quod tristicia est 
+          <lb ed="#C" n="53"/>voluntatis: &amp; dolor carnis. ita regularite 
+          <lb ed="#C" n="54"/>capiuntur: &amp; illi qui dicunt sensitiuam 
+          po<lb ed="#C" n="55" break="no"/>tentiam compositam ponunt dolorem 
+          ex<lb ed="#C" n="56" break="no"/>tensum: sed tristicia est anime solum. 
+          delec<lb ed="#C" n="57" break="no"/>tatio est sensus: &amp; gaudium voluntatis. 
+        </p>
+        <p xml:id="jacs34-w16780-d1e321">
+          <lb ed="#C" n="58"/>¶ De causatione tristitie discordant Ocham 
+          <lb ed="#C" n="59"/>&amp; Sco. in presenti distinctione: &amp; Ocham 
+          <lb ed="#C" n="60"/>in fine tertii regula ponit talem regulam 
+          <lb ed="#C" n="61"/>generalem: numquam causatur tristitia de aliquo 
+          <lb ed="#C" n="62"/>nisi ex cognitione talis obiecti actuali &amp; 
+          ac<lb ed="#C" n="63" break="no"/>tuali nolitione eiusdem obiecti. Due sunt 
+          <lb ed="#C" n="64"/>cause naturales &amp; sufficientes productine 
+          tri<lb ed="#C" n="65" break="no"/>sticie: quibus positis necessario ponitur 
+          tri<lb ed="#C" n="66" break="no"/>stitia / &amp; ipsis non positis aut altera illarum 
+          <lb ed="#C" n="67"/>non causatur tristicia de illo obiecto: primo 
+          <lb ed="#C" n="68"/>requiritur nolitio qua nolo hocfieri vel sic 
+          <lb ed="#C" n="69"/>esse que est vna earum: ideo requiritur 
+          co<lb ed="#C" n="70" break="no"/>gnitio qua cognosco hoc euenire: aliter quam 
+          <lb ed="#C" n="71"/>ego nolo: vt sortes nult hoc fieri: &amp; credit 
+          <lb ed="#C" n="72"/>quod non fiet: non causatur tristicia in eo: immo 
+          <lb ed="#C" n="73"/>gaudium: ergo illa nolitio non est causa 
+          suf<lb ed="#C" n="74" break="no"/>ficiens ad causandum tristiciam: sed quando 
+          <lb ed="#C" n="75"/>nult hoc fieri: &amp; cognoscit quod fiet de 
+          necessi<lb ed="#C" n="76" break="no"/>tate causatur in eo tristicia: &amp; illis positis 
+          na<lb ed="#C" n="77" break="no"/>turaliter causaturista tristicia: sicut ignis 
+          na<lb ed="#C" n="78" break="no"/>turaliter producit calorem. causatur ergo 
+          <lb ed="#C" n="79"/>tristicia ex nolitione cum cognitione quod 
+          ob<lb ed="#C" n="80" break="no"/>iectum aliter se habet quam sit nolitum se habere. 
+        </p>
+        <p xml:id="jacs34-w16780-d1e373">
+          <lb ed="#C" n="81"/>¶ Arguit Ocham contra se. beati qui 
+          pec<lb ed="#C" n="82" break="no"/>caueruntnolunt se peccasse &amp; cognoscunt 
+          se<lb ed="#C" n="83" break="no"/>peccasse: &amp; tamen falsum est quod tristentur: quia 
+          <lb ed="#C" n="84"/>in beatis nulla est tristicia: ergo iste due 
+          cau<lb ed="#C" n="85" break="no"/>se non sunt naturaliter &amp; sufficientes 
+          pone<lb ed="#C" n="86" break="no"/>re tristiciam.
+        </p>
+        <p xml:id="jacs34-w16780-d1e389">
+          ¶ Secundo arguitur: non 
+          requ<lb ed="#C" n="87" break="no"/>ritur nolitio ad causandum tristitiam. immo 
+          <lb ed="#C" n="88"/>sufficit volitio. nam dicit Ocham si velim 
+          <lb ed="#C" n="89"/>aliquid fieri: vt volo sortem esse episcopum: 
+          <lb ed="#C" n="90"/>&amp; cognosco quod ille non erit epsus / tristor &amp; 
+          ta<lb ed="#C" n="91" break="no"/>men non habeo nolle respectu sortis: sed vel 
+          <lb ed="#C" n="92"/>le cum cognitione oppositi illius quod volo¬ 
+          <pb ed="#P" n="271"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>ergo non requiritur vt causetur tristicia quod 
+          <lb ed="#C" n="2"/>sit actualis nolitio respectu talis obiecti: 
+          im<lb ed="#C" n="3" break="no"/>lmuo videtur quod sit sufficiens volitio 
+          respectu<lb ed="#C" n="4" break="no"/>obiecti oppositi. Cuntum ad primum 
+          conce<lb ed="#C" n="5" break="no"/>do quod beatus cognouit se peccasse: &amp; nult 
+          <lb ed="#C" n="6"/>peccasse &amp; non causatur in eo tristicia. &amp; cum 
+          <lb ed="#C" n="7"/>infertur / ergo ille due cause non sunt 
+          suffici<lb ed="#C" n="8" break="no"/>entes: nego consequentiam. verum est quod non 
+          <lb ed="#C" n="9"/>producunt tristitiam: quia est resistentia 
+          <lb ed="#C" n="10"/>ne producant. nam non sequitur in hoc 
+          pas<lb ed="#C" n="11" break="no"/>so applicato ignis non producit calorem: 
+          er<lb ed="#C" n="12" break="no"/>go non est naturalis causa &amp; sufficiens 
+          pro<lb ed="#C" n="13" break="no"/>ducibilis caloris: immo oportet sic addere 
+          <lb ed="#C" n="14"/>&amp; non est repugnantia actiuitatis impediens 
+          <lb ed="#C" n="15"/>agens ne producat. Vnde beati non solum 
+          <lb ed="#C" n="16"/>non tristantur contrarie(dicit enim Aristo 
+          <lb ed="#C" n="17"/>teles septimo ethi. quod excellens gaudium 
+          ex<lb ed="#C" n="18" break="no"/>pellit omne tristabile contrarie sed etiam 
+          con<lb ed="#C" n="19" break="no"/>tingens de altero obiecto non est gaudium 
+          <lb ed="#C" n="20"/>oppositum contrarie / quia non gaudent 
+          de<lb ed="#C" n="21" break="no"/>hoc quod peccauerunt / sed est gaudium de deo 
+          <lb ed="#C" n="22"/>quod etiam repugnat tristicie contingenti id est 
+          <lb ed="#C" n="23"/>de altero obiecto: vel secundo dicatur quod 
+          de<lb ed="#C" n="24" break="no"/>us non concurrit ad productionem tristicie 
+          <lb ed="#C" n="25"/>in heatis.
+        </p>
+        <p xml:id="jacs34-w16780-d1e463">
+          ¶ Quantum ad secuindum: si 
+          veli<lb ed="#C" n="26" break="no"/>efficaciter hoc fieri &amp; cognosco quod non fiet 
+          <lb ed="#C" n="27"/>tristor: &amp; tamen non habeo nolitionem. 
+          di<lb ed="#C" n="28" break="no"/>cit Ocham quod a volitione huius quod est hoc 
+          <lb ed="#C" n="29"/>fieri cum cognitione quod non fiet naturaliter 
+          <lb ed="#C" n="30"/>causatur nolitio contradictorii illius quod 
+          <lb ed="#C" n="31"/>volo efficaciter. &amp; vltra ab illa nolitone cum 
+          <lb ed="#C" n="32"/>illa cognitione immediate causatur tristicia 
+          <lb ed="#C" n="33"/>&amp; non a volitione. dicit ergo Ocham &amp; 
+          be<lb ed="#C" n="34" break="no"/>ne quod a volitione qua volo hoc fieri cum 
+          ad<lb ed="#C" n="35" break="no"/>uertentia contradictorii: vel circa 
+          contradi<lb ed="#C" n="36" break="no"/>ctorium causatur nolitio contradictorii. 
+          in<lb ed="#C" n="37" break="no"/>mo aliqui dicunt quod omnis nolitio alicuius est 
+          <lb ed="#C" n="38"/>volito contradictorii. Bodem modo dico / volito 
+          <lb ed="#C" n="39"/>alicuius est nolitio contradictorii. Sed 
+          oppo<lb ed="#C" n="40" break="no"/>situm videtur mihi probabilius. Dico ergo quod 
+          vo<lb ed="#C" n="41" break="no"/>litio vnius contradictoriicum aduertentia 
+          <lb ed="#C" n="42"/>circa alterum contradictorium necessario 
+          <lb ed="#C" n="43"/>causat nolitionem alterius 
+          contradictorii<lb ed="#C" n="44" break="no"/>&amp; sic verum est quod volendo hoc fieri &amp; 
+          co<lb ed="#C" n="45" break="no"/>gnoscendo quod non fiet tristor que tristicia 
+          <lb ed="#C" n="46"/>causatur a nolitione cum iudicio: &amp; sic non 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>habetur quod aliqua tristicia causetur sine 
+          noi<lb ed="#C" n="48" break="no"/>litione. Et hic modus Ocham est conformis 
+          <lb ed="#C" n="49"/>dicto Augustini quod tristicia est dissentio 
+          ani<lb ed="#C" n="50" break="no"/>uii ab hiis que nobis nolentibus accidunt: 
+          <lb ed="#C" n="51"/>ergo de necessitate ad causandum tristitiam 
+          <lb ed="#C" n="52"/>requiritur nolitio.
+        </p>
+        <p xml:id="jacs34-w16780-d1e527">
+          ¶ Ex his omnibus 
+          sequi<lb ed="#C" n="53" break="no"/>tur manifeste secundum quosdam quod in 
+          por<lb ed="#C" n="54" break="no"/>tione superioristrrcte capiendo nunquam est 
+          tri<lb ed="#C" n="55" break="no"/>sticia: saltem licite. Patet: nullus potest 
+          lici<lb ed="#C" n="56" break="no"/>te tristari de deo: &amp; portio superior stricte 
+          <lb ed="#C" n="57"/>capta respicit solum deum: ergo nullus 
+          po<lb ed="#C" n="58" break="no"/>test licite tristari secundum portionem 
+          supe<lb ed="#C" n="59" break="no"/>riorem. minor est nota ex declaratione 
+          ter<lb ed="#C" n="60" break="no"/>minorum. sed patet maior: nullus potest 
+          li<lb ed="#C" n="61" break="no"/>cite nolle conuenire deo quod ei conuenit 
+          <lb ed="#C" n="62"/>&amp; cognoscitur ei conuenire: vt 
+          cognosco<lb ed="#C" n="63" break="no"/>quod deus est bonus / sapiens / prudens / iustus / 
+          <lb ed="#C" n="64"/>non posset licite nolle quod non sit bonus: 
+          iu<lb ed="#C" n="65" break="no"/>stus: &amp;c. tunc arguitur sic quando aliquid 
+          <lb ed="#C" n="66"/>cognoscitur conuenire deo: nullus 
+          po<lb ed="#C" n="67" break="no"/>test licite nole quod ei conueniat / sed tristicia 
+          de<lb ed="#C" n="68" break="no"/>aliquo causatur necessario ex nolitione 
+          ob<lb ed="#C" n="69" break="no"/>iecti taliter se habente &amp; cognitione: ergo 
+          <lb ed="#C" n="70"/>nullus potest licite tristari de hoc: &amp; 
+          argu<lb ed="#C" n="71" break="no"/>mentum habet apparentiam ad probandum 
+          <lb ed="#C" n="72"/>correlarium: quia oporteret quod tristicia essest 
+          <lb ed="#C" n="73"/>de aliquo nolito quod cognosceremus esse 
+          <lb ed="#C" n="74"/>in deo: ergo nullus potest licite tristari 
+          de<lb ed="#C" n="75" break="no"/>deo secundum portionem superiorem 
+          rati<lb ed="#C" n="76" break="no"/>onis: &amp; sic esset subtilis difficultas.
+        </p>
+        <p xml:id="jacs34-w16780-d1e582">
+          ¶ An 
+          a<lb ed="#C" n="77" break="no"/>nima christi habuerit tristiciam. Sed bene 
+          ali<lb ed="#C" n="78" break="no"/>quis tristatur secundum portionem superi 
+          <lb ed="#C" n="79"/>orem capiendo large portonem superiorem 
+          <lb ed="#C" n="80"/>nam tristatur de peccato in ordine ad deum: 
+          <lb ed="#C" n="81"/>sed omnis actus quo conuertitur vosuntas 
+          <lb ed="#C" n="82"/>in creaturam in ordine ad deum est actus 
+          por<lb ed="#C" n="83" break="no"/>tionis superioris ergo. Dices ego tristor 
+          li<lb ed="#C" n="84" break="no"/>cite de hoc quod est deum offendi. quia nolo 
+          <lb ed="#C" n="85"/>deum offendi: &amp; cognosco quod deus 
+          offendi<lb ed="#C" n="86" break="no"/>tur: causatur tristicia: &amp; illa est portionis 
+          su<lb ed="#C" n="87" break="no"/>perioris / patet sic / nolitio qua causatur est 
+          ac<lb ed="#C" n="88" break="no"/>tus portionis superioris: quia est actus per 
+          <lb ed="#C" n="89"/>quem voluntas conuertitur in deum: ergo 
+          <lb ed="#C" n="90"/>tristicia sequens est actus portionis superio 
+          <lb ed="#C" n="91"/>ris: ergo vosuntas potest tristari secudum 
+          <lb ed="#C" n="92"/>portionem superiorem rationis stricte sum 
+          <pb ed="#P" n="272"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>ptam. nam cum dico nolo deum offendi. 
+          <lb ed="#C" n="2"/>ista nolitio terminatur ad deum: &amp; ad 
+          offen<lb ed="#C" n="3" break="no"/>tionem simul: &amp; ad vtrumqe: ergo est actus 
+          <lb ed="#C" n="4"/>portionis superioris: &amp; per consequens 
+          tri<lb ed="#C" n="5" break="no"/>stitia quam causat terminatur in deum &amp; per 
+          <lb ed="#C" n="6"/>consequens licite tristatur de deo secundum 
+          <lb ed="#C" n="7"/>portionem superiorem rationis. Aliqui 
+          di<lb ed="#C" n="8" break="no"/>cerent quod tristitia est de offentione qua 
+          offen<lb ed="#C" n="9" break="no"/>ditur deus &amp; illa est quid creatum scilicet 
+          pecca<lb ed="#C" n="10" break="no"/>tum: sed videtur michi quod sicut illa nolitio 
+          <lb ed="#C" n="11"/>terminatur ad deum inordine ad hoc 
+          pre<lb ed="#C" n="12" break="no"/>dicatum. puta ad esse offensum: &amp; deum 
+          of<lb ed="#C" n="13" break="no"/>di est deus offensus: quod illa nolitio 
+          termina<lb ed="#C" n="14" break="no"/>tur ad deum sub ratio ne offensi: ita videtur 
+          <lb ed="#C" n="15"/>michi dicendum quod ista tristicia consequens 
+          <lb ed="#C" n="16"/>nolitionem terminatur ad deum in ordine 
+          <lb ed="#C" n="17"/>ad offensam: &amp; cum infertur ergo licite 
+          tri<lb ed="#C" n="18" break="no"/>stamur secundum portionem superiorem. 
+          fa<lb ed="#C" n="19" break="no"/>teor. Et sic in rigore videtur michi 
+          correla<lb ed="#C" n="20" break="no"/>rium Gabrielis prius illatum falsum: sed ad 
+          <lb ed="#C" n="21"/>saluandum eum dicendum est quod non licite 
+          <lb ed="#C" n="22"/>tristamur de deo secundum ea predicata quam 
+          <lb ed="#C" n="23"/>essentialiter conueniunt deo: vt esse bonum / 
+          <lb ed="#C" n="24"/>iustum / sapiens / &amp;c. nam non possum 
+          lici<lb ed="#C" n="25" break="no"/>te tristari secundum portionem superioren 
+          <lb ed="#C" n="26"/>in ordine ad predicata que essentialiter 
+          con<lb ed="#C" n="27" break="no"/>ueniunt deo cum illa non possunt esse 
+          no<lb ed="#C" n="28" break="no"/>lita: sed possum licite nole aliqua que 
+          acci<lb ed="#C" n="29" break="no"/>dentaliter conueniunt deo &amp; per consequans 
+          <lb ed="#C" n="30"/>tristari.
+        </p>
+        <p xml:id="jacs34-w16780-d1e689">
+          ¶ Sed scotus in prima distinctione 
+          <lb ed="#C" n="31"/>cie ponens quatuor modos quibus generd 
+          <lb ed="#C" n="32"/>tur vel generari potest ipsa tristitia / quorum 
+          <lb ed="#C" n="33"/>duos concedit Occham / alios vero 
+          posteri<lb ed="#C" n="34" break="no"/>ores negat. Primus: causatur tristicia de 
+          ob<lb ed="#C" n="35" break="no"/>iecto actualiter absolute nolito &amp; 
+          cogno<lb ed="#C" n="36" break="no"/>scitur aliter esse quam sit nolitum: ita quod primus 
+          <lb ed="#C" n="37"/>modus est per actualem &amp; absolutam 
+          noli<lb ed="#C" n="38" break="no"/>tionem
+        </p>
+        <p xml:id="jacs34-w16780-d1e709">
+          ¶ Secundomodo causatur tristitia 
+          <lb ed="#C" n="39"/>de obiecto non absolute nolito: sed 
+          absolu<lb ed="#C" n="40" break="no"/>te volito: sed conditionaliter nolito: vt quando 
+          <lb ed="#C" n="41"/>sortes mercator in tempestate piicit merces 
+          <lb ed="#C" n="42"/>in mare tristatur de illa proiectione vt notum 
+          <lb ed="#C" n="43"/>est. &amp; tamen vult piicere absolute &amp; 
+          effica<lb ed="#C" n="44" break="no"/>citer: nam bene sequitur proiicit libere: 
+          er<lb ed="#C" n="45" break="no"/>go. vult absolute proiicere: quia volitio con¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="46"/>ditionata non est sufficiens ad exeundumin 
+          <lb ed="#C" n="47"/>opus quamuis sciam quod illa volitio non est libe 
+          <lb ed="#C" n="48"/>ra vt libertas distinguitur a metu: sed est 
+          li<lb ed="#C" n="49" break="no"/>bera absolute. sortes ergo ita piiciens vult 
+          <lb ed="#C" n="50"/>absolute proiicere: ergo falsum est quod 
+          habe<lb ed="#C" n="51" break="no"/>at nolitionem actualem &amp; absolutam 
+          proii<lb ed="#C" n="52" break="no"/>ciendi: quia illi duo actus non stant simul G 
+          <lb ed="#C" n="53"/>tamen tristicia illa causatur a nolitione 
+          condin<lb ed="#C" n="54" break="no"/>tionata: quia habet nolitionem: qua nolet 
+          <lb ed="#C" n="55"/>proiicere si posset euadere. Dicit ergo 
+          Sco<lb ed="#C" n="56" break="no"/>tus quod illa nolitio cum cognitione quod non 
+          po<lb ed="#C" n="57" break="no"/>test euadere est sufficiens causa ad producem 
+          <lb ed="#C" n="58"/>dum tristiciam etiam de illo obiecto id est 
+          pro<lb ed="#C" n="59" break="no"/>iectione que solum est conditionaliter nolita 
+        </p>
+        <p xml:id="jacs34-w16780-d1e759">
+          <lb ed="#C" n="60"/>¶ Terto dicit scotus / causatur tristicia a 
+          no<lb ed="#C" n="61" break="no"/>litione naturali cum cognitoe seu 
+          presenta<lb ed="#C" n="62" break="no"/>tione per intellectum ipsi voluntati: dicit 
+          <lb ed="#C" n="63"/>enim quod voluntas vt natura aliqua refugit 
+          <lb ed="#C" n="64"/>quis illa non refugiat vt voluntas puta libe 
+          <lb ed="#C" n="65"/>re. refugit enim vt natura omne quod est 
+          <lb ed="#C" n="66"/>sibi nociuum puta separatonem a corpore 
+          <lb ed="#C" n="67"/>quia appetitu naturali appetit vniri corpori: 
+          <lb ed="#C" n="68"/>immo anime beate hoc appetunt: ergo 
+          ap<lb ed="#C" n="69" break="no"/>petitu naturali refugit contrarium. Dicit 
+          <lb ed="#C" n="70"/>Scotus quod ad causandum tristiciam cum 
+          ap<lb ed="#C" n="71" break="no"/>petitu naturali sufficit ostentio: nam si 
+          intel<lb ed="#C" n="72" break="no"/>lectus ostendit voluntati separationem a 
+          <lb ed="#C" n="73"/>corpore: qamuis voluntas non eliceret nole 
+          li<lb ed="#C" n="74" break="no"/>berum quo nolet separari nihilominus ab 
+          <lb ed="#C" n="75"/>illa ostentatione cum fuga naturali id est 
+          noliti<lb ed="#C" n="76" break="no"/>one naturali: que quidem nolitio non est 
+          ac<lb ed="#C" n="77" break="no"/>tus secundum Sco. sed est fuga naturalis quam 
+          <lb ed="#C" n="78"/>non est aliud quam res sic naturaliter inclinata: 
+          vef<lb ed="#C" n="79" break="no"/>estipsamet res que sic refugit: ex illa fuga 
+          na<lb ed="#C" n="80" break="no"/>turali cum tali ostentione intellectus 
+          causa<lb ed="#C" n="81" break="no"/>tur tristitia.
+        </p>
+        <p xml:id="jacs34-w16780-d1e809">
+          ¶ Quarto causatur tristicia 
+          ex<lb ed="#C" n="82" break="no"/>dolore carnis cum offensione carnis: cum ostem 
+          <lb ed="#C" n="83"/>tione qua intellectus ostendit voluntati 
+          il<lb ed="#C" n="84" break="no"/>lam offensionem carnis: nam voluntas &amp; 
+          <lb ed="#C" n="85"/>sensus pro statu vie sic sunt naturaliter 
+          col<lb ed="#C" n="86" break="no"/>ligati. Preterea dicit scotus si offendatur 
+          sen<lb ed="#C" n="87" break="no"/>sus &amp; intellectus ostendat illam 
+          offensio<lb ed="#C" n="88" break="no"/>nem voluntati quamuis voluntas non 
+          dissentin<lb ed="#C" n="89" break="no"/>at. id est non nolit illam / propter naturalem 
+          <lb ed="#C" n="90"/>colligantiam voluntatis ad sensualitatem 
+          <lb ed="#C" n="91"/>causatur tristicia. Et quantum ad istos duos vl¬ 
+          <pb ed="#P" n="273"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>timos modos dissentit Scotus ab Ocham 
+          <lb ed="#C" n="2"/>quia dicit quod in istis duobus vltimis modis 
+          <lb ed="#C" n="3"/>causatur tristicia sine actuali nolitione 
+          vo<lb ed="#C" n="4" break="no"/>luntatis. Nam in tertio modo est fuga 
+          natu<lb ed="#C" n="5" break="no"/>ralis voluntatis: que naturaliter inclinatur 
+          <lb ed="#C" n="6"/>ad contrarium: &amp; in quarto modo causatur 
+          <lb ed="#C" n="7"/>tristicia propter illam naturalem 
+          colligan<lb ed="#C" n="8" break="no"/>tiam voluntatis cum sensualitate: cum 
+          intel<lb ed="#C" n="9" break="no"/>lectus ostendit voluntati illam offensionem 
+          <lb ed="#C" n="10"/>tunc tristatur voluntas.
+        </p>
+        <p xml:id="jacs34-w16780-d1e860">
+          ¶ Sed credo quod 
+          <lb ed="#C" n="11"/>Ocham melius dicit: videlicet quod nunquam 
+          cau<lb ed="#C" n="12" break="no"/>catur tristicia: nisi sit actus positiuus: quo 
+          <lb ed="#C" n="13"/>voluntas refugit. Vnde bene dicit Ocham: 
+          <lb ed="#C" n="14"/>quod aliquando actus refugitiuus bene potest 
+          <lb ed="#C" n="15"/>esse naturalis quo nult: sed cum ponitur 
+          a<lb ed="#C" n="16" break="no"/>ctus positionis cum illo quo voluntas actua 
+          <lb ed="#C" n="17"/>liter &amp; formaliter nult / quamuis in voluntate 
+          <lb ed="#C" n="18"/>esset naturalis fuga id est appetitus naturalis ad 
+          <lb ed="#C" n="19"/>contrarium illa naturalis fuga id est naturalis 
+          in<lb ed="#C" n="20" break="no"/>clinatio ad contrarium cum ostentione ad 
+          vo<lb ed="#C" n="21" break="no"/>luntatem: nisi in voluntate esset actus 
+          posi<lb ed="#C" n="22" break="no"/>tionis / quo voluntas refugeret obiectum 
+          <lb ed="#C" n="23"/>nunquam causaretur tristicia. Et illud est satis 
+          con<lb ed="#C" n="24" break="no"/>forme Augustino quod tristicia est de his que 
+          <lb ed="#C" n="25"/>nobis nolentibus &amp; scientibus accidunt. 
+        </p>
+        <p xml:id="jacs34-w16780-d1e895">
+          <lb ed="#C" n="26"/>¶ lllud potest ratione suaderi: nam fortis 
+          <lb ed="#C" n="27"/>politicus quando suffert pro repu. non 
+          opor<lb ed="#C" n="28" break="no"/>tet quod tristetur in actu sufferendi: immo 
+          dele<lb ed="#C" n="29" break="no"/>ctatur quamuis doleat secundum sensum quia 
+          <lb ed="#C" n="30"/>offenditur. Et certum est quod eius anima refugit 
+          <lb ed="#C" n="31"/>&amp; inclinatio ad contrarium non sufficit: 
+          <lb ed="#C" n="32"/>immo illa fuga naturalis cum ostentione 
+          <lb ed="#C" n="33"/>ad causandum tristiciam: &amp; credo quod ita est 
+          <lb ed="#C" n="34"/>Et sic patet de causatione tristicie: quod sunt 
+          <lb ed="#C" n="35"/>due cause: vna in intellectu scilicet cognitio: 
+          <lb ed="#C" n="36"/>altera in voluntate scilicet nolitio. Sed ad 
+          <lb ed="#C" n="37"/>causandum dolorem / qui videlicet est in 
+          sen<lb ed="#C" n="38" break="no"/>su: sufficit apprehensio / qua apprehenditur 
+          <lb ed="#C" n="39"/>obiectum: vt presens nociuum: ita quod Ocham 
+          <lb ed="#C" n="40"/>non ponit actum appetitus sensitiui 
+          distingui<lb ed="#C" n="41" break="no"/>a tristicia / aut delectatione: &amp; tamen in 
+          intellectu<lb ed="#C" n="42" break="no"/>ponit actum distingui a passione: nam in 
+          quoli<lb ed="#C" n="43" break="no"/>betis / &amp; in tertio dicit quod passiones sensitiue 
+          <lb ed="#C" n="44"/>non distinguntur ab actibus sensus: sed passio 
+          <lb ed="#C" n="45"/>nes intellectus distiguntur ab actibus. Dicitur 
+          <lb ed="#C" n="46"/>ergo quod sicut ad caulandum fugam obiecti suffi¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>cit apprehensio qua apprehenditur vt 
+          pre<lb ed="#C" n="48" break="no"/>sens nociuum: sic ad causandum dolorem 
+          <lb ed="#C" n="49"/>sensuum: immo prius actus appetitus 
+          sensi<lb ed="#C" n="50" break="no"/>tiui potest esse dolor: &amp; causatur delectatio 
+          <lb ed="#C" n="51"/>ex apprehensione qua apprehenditur: vt 
+          bo<lb ed="#C" n="52" break="no"/>num presens. ¶m primo ergo articulo 
+          de<lb ed="#C" n="53" break="no"/>dlaratum est quid intelligitur per partes 
+          a<lb ed="#C" n="54" break="no"/>nime: quia intelligitur potentia anime / &amp; 
+          <lb ed="#C" n="55"/>per portionem etiam intelligitur potentia 
+          <lb ed="#C" n="56"/>anime: sed non in ordine ad omnes actus 
+          <lb ed="#C" n="57"/>sed in ordie ad aliquos: vt portio 
+          superior<lb ed="#C" n="58" break="no"/>dicitur intellectus in ordine ad cognitiones 
+          <lb ed="#C" n="59"/>quas habet de deo. Et dicitur inferior in 
+          or<lb ed="#C" n="60" break="no"/>dine ad actus / quos habet de creaturis. Et 
+          <lb ed="#C" n="61"/>eodem modo dicendnm de voluntate. 
+        </p>
+        <p xml:id="jacs34-w16780-d1e978">
+          <lb ed="#C" n="62"/>¶ Item dictum est quod dolor causatur in 
+          sen<lb ed="#C" n="63" break="no"/>su ex apprehensione presentis tristabilis: 
+          <lb ed="#C" n="64"/>vel alicuius presentis / quod infert nocumen 
+          <lb ed="#C" n="65"/>tum sensui. &amp; sic apud Ocham dolor in 
+          <lb ed="#C" n="66"/>sensu non distinguitur ab actu appetitus 
+          <lb ed="#C" n="67"/>sensitiui / &amp; delectatio causatur ex 
+          appre<lb ed="#C" n="68" break="no"/>hensione alicuius delectabilis presentis. 
+          <lb ed="#C" n="69"/>Vnde Scotus ponit differentiam inter per 
+          <lb ed="#C" n="70"/>ceptionem / &amp; apprehensionem. dicit 
+          cau<lb ed="#C" n="71" break="no"/>satur tristicia ex perceptione tristabilis: ita 
+          <lb ed="#C" n="72"/>quod non sufficit presentia. Et causatur 
+          dele<lb ed="#C" n="73" break="no"/>ctatio ex perceptione delectabilis. 
+        </p>
+        <p xml:id="jacs34-w16780-d1e1007">
+          <lb ed="#C" n="74"/>¶ Sed si queratur a Scoto quid sit illa 
+          per<lb ed="#C" n="75" break="no"/>ceptio difficile est dare: nisi vel 
+          apprehen<lb ed="#C" n="76" break="no"/>sio / vel actus appetitus sensitiui qui non 
+          di<lb ed="#C" n="77" break="no"/>stinguitur ab apprehensione. 
+        </p>
+        <p xml:id="jacs34-w16780-d1e1018">
+          <lb ed="#C" n="78"/>¶ Vnde dicunt medici quod passiones 
+          appe<lb ed="#C" n="79" break="no"/>titus sensitiui distinguntur ab actibus 
+          ap<lb ed="#C" n="80" break="no"/>petitus sensitiui. Nam in appetitu 
+          sensiti<lb ed="#C" n="81" break="no"/>uo ponunt actus corporales volitiuos / &amp; 
+          <lb ed="#C" n="82"/>nolitiuos / qui vocantur fuga / &amp; 
+          prosecu<lb ed="#C" n="83" break="no"/>tio preambulantes ad triciam / vel 
+          delecta<lb ed="#C" n="84" break="no"/>tionem. &amp; vtraque opinio defensatur. 
+        </p>
+        <p xml:id="jacs34-w16780-d1e1036">
+          <lb ed="#C" n="85"/>¶ Vls VM ES T PRETEREa o 
+          vo<lb ed="#C" n="86" break="no"/>modo causatur tristicia in appetitu 
+          intel<lb ed="#C" n="87" break="no"/>lectiuo secundum duplicem opinionem: 
+          <lb ed="#C" n="88"/>&amp; quod opinio probabilior est quod nunquam 
+          causa<lb ed="#C" n="89" break="no"/>tur tristicia / quin precedat saltem naturaliter 
+          <lb ed="#C" n="90"/>aliqua nolitio in voluntate. voluntas enim 
+          <lb ed="#C" n="91"/>potest habere aliquas nolitiones 
+          naturali<lb ed="#C" n="92" break="no"/>ter causatas: nam vt natura aliqua refugit 
+          <pb ed="#P" n="274"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>per actus dictinctos ab anima. 
+        </p>
+        <p xml:id="jacs34-w16780-d1e1063">
+          <lb ed="#C" n="2"/>¶ Sed existimo magis probabile quod volun 
+          <lb ed="#C" n="3"/>tas naturaliter refugit aliqua sine actu: quia 
+          <lb ed="#C" n="4"/>inclinatio naturalis non ponit actum 
+          distin<lb ed="#C" n="5" break="no"/>ctum a re que inclinatur: nam graue natura 
+          <lb ed="#C" n="6"/>liter tendit deorsum: non per qualitatem 
+          di<lb ed="#C" n="7" break="no"/>stinctam a forma substantiali ipsius grauis 
+          <lb ed="#C" n="8"/>sed ad causandum tristiciam non sufficit in 
+          <lb ed="#C" n="9"/>voluntate talis fuga naturalis / siue 
+          noli<lb ed="#C" n="10" break="no"/>tio naturalis quod idem est quam habet 
+          vo<lb ed="#C" n="11" break="no"/>suntas vt natura: non vt libera. Non facio 
+          <lb ed="#C" n="12"/>difficultatem quando talis nolitio natura / 
+          <lb ed="#C" n="13"/>lis sufficit ad causandum tristiciam. &amp; 
+          sicvl<lb ed="#C" n="14" break="no"/>tra nolitionem liberam absolutam adhuc 
+          <lb ed="#C" n="15"/>per tertium modum causaretur tristicia / 
+          pu<lb ed="#C" n="16" break="no"/>ta per nolitionem naturalem. 
+        </p>
+        <p xml:id="jacs34-w16780-d1e1098">
+          <lb ed="#C" n="17"/>¶ Isti positis respondetur ad questionem 
+          <lb ed="#C" n="18"/>per conclusiones secundum quod duo querit. 
+          <lb ed="#C" n="19"/>Primum. Vtrum secundum quanlibet partem 
+          <lb ed="#C" n="20"/>anime: &amp;c. Secundum. Vtrum habuerit 
+          ma<lb ed="#C" n="21" break="no"/>ximam tristiciam: ideo quantum ad primam 
+          <lb ed="#C" n="22"/>partem quesiti sit prima conclusio.
+        </p>
+        <p xml:id="jacs34-w16780-d1e1114">
+          ¶ 
+          Chri<lb ed="#C" n="23" break="no"/>stus habuit dolorem secundum sensum. 
+          <lb ed="#C" n="24"/>Patet / sensui Christi fuit applicatum aliquod 
+          <lb ed="#C" n="25"/>disconueniens. &amp; certum est quod Christus 
+          ha<lb ed="#C" n="26" break="no"/>buit perceptionem illius disconuenientis: 
+          <lb ed="#C" n="27"/>etiam vt presentis: quia in potentiis sensiti 
+          <lb ed="#C" n="28"/>uis maxime fuit bene dispositus / &amp; maxine 
+          <lb ed="#C" n="29"/>preceptiuus: sed naturaliter ad 
+          perceptio<lb ed="#C" n="30" break="no"/>nem nociui &amp; tristabilis ad apprehensionem 
+          <lb ed="#C" n="31"/>eius vt presentis causatur dolor sensualis: 
+          <lb ed="#C" n="32"/>ergo Christus secundum sensualitatem habuit 
+          <lb ed="#C" n="33"/>dolorem. 
+        </p>
+        <p xml:id="jacs34-w16780-d1e1140">
+          <lb ed="#C" n="34"/>¶ SECVNPA PRopositio. Christus 
+          <lb ed="#C" n="35"/>habuit dolorem secundum sensum / 
+          preci<lb ed="#C" n="36" break="no"/>se de sua passione / &amp; de suis nocumentis / 
+          <lb ed="#C" n="37"/>&amp; non de alienis. eccelad causandum dolo 
+          <lb ed="#C" n="38"/>rem in sensu non sufficit apprehensio 
+          alicu<lb ed="#C" n="39" break="no"/>ius tristabilis nociui: vt alteri presentis: sed 
+          <lb ed="#C" n="40"/>requiritur apprehensio tristabilis nociui / 
+          <lb ed="#C" n="41"/>vt sibi presentis. &amp; credo quod est quod vult 
+          <lb ed="#C" n="42"/>dicere Scotus vt causetur dolor sensualis 
+          <lb ed="#C" n="43"/>non sufficit apprehensio nociui: sed 
+          requi<lb ed="#C" n="44" break="no"/>ritur apprehensio nociui actualis: quod per 
+          <lb ed="#C" n="45"/>nociuum infertur sibimet. Patet per expe¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="46"/>tientiam: quamuis contristor videndo aliquem 
+          <lb ed="#C" n="47"/>pati violentiam: non tamen causatur in 
+          me<lb ed="#C" n="48" break="no"/>dolor sensualis: neque patior in sensu. 
+        </p>
+        <p xml:id="jacs34-w16780-d1e1177">
+          <lb ed="#C" n="49"/>¶ Tertia propositio. Voluntas anime 
+          Chri<lb ed="#C" n="50" break="no"/>sti vt natuta de eisdem tristabatur de 
+          qui<lb ed="#C" n="51" break="no"/>bus dolebat ipse sensus Christi. Dico 
+          vo<lb ed="#C" n="52" break="no"/>luntas vt naturn / nam anima que eadem 
+          <lb ed="#C" n="53"/>est sensus / voluntas / &amp; intellectus habet 
+          ali<lb ed="#C" n="54" break="no"/>quos actus vt natura / aliquos vt voluntas 
+          <lb ed="#C" n="55"/>&amp; vt voluntas aliquos actus habet vt 
+          natu<lb ed="#C" n="56" break="no"/>ra: aliquos actus vt libera / aliquos vt sensus. 
+          <lb ed="#C" n="57"/>Vnde quando separatur anima a corpore 
+          <lb ed="#C" n="58"/>nullos actus habet vt sensus. Patet hec 
+          pro<lb ed="#C" n="59" break="no"/>positio tertia. Insurgente passione puta 
+          do<lb ed="#C" n="60" break="no"/>lore / vel gaudio: si non absorbeatur 
+          intel<lb ed="#C" n="61" break="no"/>lectus tunc ipse cooperatur voluntati: vel 
+          <lb ed="#C" n="62"/>ad refugiendum dolorem: vel ad 
+          retinen<lb ed="#C" n="63" break="no"/>dum delectationem: &amp; voluntas propter 
+          <lb ed="#C" n="64"/>vnionem cum ipso sensu contristabitur: aut 
+          <lb ed="#C" n="65"/>congaudebit. Sed sic est quod in Christo vsus 
+          <lb ed="#C" n="66"/>rationis non fuit absorptus / per quencunque 
+          <lb ed="#C" n="67"/>dolorem: quia erat perfectissime beatus 
+          se<lb ed="#C" n="68" break="no"/>cundum intellectum: ergo habebat 
+          perfe<lb ed="#C" n="69" break="no"/>ctissimum vsum rationis: ergo insurgente 
+          <lb ed="#C" n="70"/>dolore per nocumentum presens / 
+          intelle<lb ed="#C" n="71" break="no"/>ctus adiuuabat ad repellendum dolorem: 
+          <lb ed="#C" n="72"/>&amp; repnesentabat voluntati dolorem: ergo 
+          vo<lb ed="#C" n="73" break="no"/>luntas vt natura / &amp; naturaliter coniuncta 
+          <lb ed="#C" n="74"/>sensui contristabatur sensui ita affecto 
+          do<lb ed="#C" n="75" break="no"/>lore. Vnde dicunt doctores communiter 
+          <lb ed="#C" n="76"/>in quarto quando est maxima tristicia in 
+          vo<lb ed="#C" n="77" break="no"/>luntate patitur sensus: &amp; redundat tristicia 
+          <lb ed="#C" n="78"/>voluntatis vsque ad sensum: ita quod in 
+          sensu<lb ed="#C" n="79" break="no"/>causatur aliquis dolor propter naturalem 
+          <lb ed="#C" n="80"/>coniunctionem. Et hoc precipue quando 
+          <lb ed="#C" n="81"/>est tristicia de obiecto sensui perceptibili: 
+          <lb ed="#C" n="82"/>ergo quando est maximus dolor in sensu: 
+          <lb ed="#C" n="83"/>&amp; intellectus praesentat illud maxime 
+          tristabi<lb ed="#C" n="84" break="no"/>le / &amp; ipsum dolorem quem habet sensus 
+          <lb ed="#C" n="85"/>voluntati: ipsa voluntas vt natura propter 
+          <lb ed="#C" n="86"/>comnexionem refugiet illud quod est ita 
+          of<lb ed="#C" n="87" break="no"/>fensiuum sensus / si refugit vt natura: ergo 
+          <lb ed="#C" n="88"/>causatur tristicia: ergo probabile est quod 
+          <lb ed="#C" n="89"/>dicit Scotus: quod in voluntate non vt libera 
+          <lb ed="#C" n="90"/>sed vt natura causatur tristicia: sed dico quod pr¬ 
+          <pb ed="#P" n="275"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>adctum qui est nolitio naturalis: &amp; non libera. 
+        </p>
+        <p xml:id="jacs34-w16780-d1e1277">
+          <lb ed="#C" n="2"/>¶ Quarta propositio. Voluntas Christi se 
+          <lb ed="#C" n="3"/>cundum portionem superionem proprie 
+          <lb ed="#C" n="4"/>acceptam: sicut non habuit tristiciam de 
+          pas<lb ed="#C" n="5" break="no"/>sione: ita nec habuit tristiciam de carentia 
+          <lb ed="#C" n="6"/>visionis / aut de peccato proprio secundum 
+          <lb ed="#C" n="7"/>portionem superiorem large acceptam. 
+          Pri<lb ed="#C" n="8" break="no"/>ma pars patet: non habuit tristiciam. patet 
+          <lb ed="#C" n="9"/>dictum est quod secundum illam portionem 
+          <lb ed="#C" n="10"/>licite non potest haberi tristicia: quin 
+          habe<lb ed="#C" n="11" break="no"/>retur de deo: sed non potest haberi de deo 
+          <lb ed="#C" n="12"/>quantum ad ea que essentialiter conueniunt 
+          <lb ed="#C" n="13"/>deo. Secunda pars patet. Nunquam caruit visio 
+          <lb ed="#C" n="14"/>ne dei: quia erat semper beata etiam in 
+          pas<lb ed="#C" n="15" break="no"/>sione: nec vnquam habuit peccatum: ergo non 
+          <lb ed="#C" n="16"/>dolebat de illis in ordine ad deum. 
+        </p>
+        <p xml:id="jacs34-w16780-d1e1313">
+          <lb ed="#C" n="17"/>¶ Quinta propositio. Christus secundum 
+          <lb ed="#C" n="18"/>portionem superiorem large acceptam non 
+          <lb ed="#C" n="19"/>habuit tristiciam de peccato / de morte sua / 
+          <lb ed="#C" n="20"/>de passione: sed quandam nolitionem libe 
+          <lb ed="#C" n="21"/>ram. Patet / bene sequitur / Christus 
+          secun<lb ed="#C" n="22" break="no"/>dum talem portionem volebat efficaciter 
+          <lb ed="#C" n="23"/>mori secundum portionem superiorem in 
+          <lb ed="#C" n="24"/>ordine ad deum. ergo falsum est quod nolebat 
+          <lb ed="#C" n="25"/>libere in ordine ad deum. Patet 
+          consequen<lb ed="#C" n="26" break="no"/>tia. Volitio qua quis vult libere aliquod 
+          <lb ed="#C" n="27"/>obiectum contrariatur nolitioni: qua nult 
+          <lb ed="#C" n="28"/>illud obiectum: ergo non se compatiuntur. 
+          <lb ed="#C" n="29"/>quod autem volebat sibere mori patet. Obla 
+          <lb ed="#C" n="30"/>tus est: quia voluit: ergo volebat mori: 
+          er<lb ed="#C" n="31" break="no"/>go falsum est quod nolebat: saltem libere: &amp; 
+          vl<lb ed="#C" n="32" break="no"/>tra. falsum est quod nolebat: ergo non 
+          habe<lb ed="#C" n="33" break="no"/>bat tristiciam consequentem talem nolitionem. 
+        </p>
+        <p xml:id="jacs34-w16780-d1e1352">
+          <lb ed="#C" n="34"/>¶ Sexta propositio. Christus secundum 
+          par<lb ed="#C" n="35" break="no"/>tem superiorem habuit tristiciam etiam 
+          ma<lb ed="#C" n="36" break="no"/>ximam consequentem nolitionem liberam 
+          <lb ed="#C" n="37"/>&amp; absolutam de peccatis: &amp; infidelitate 
+          iu<lb ed="#C" n="38" break="no"/>deorum paganorum &amp; obstinatione 
+          ho<lb ed="#C" n="39" break="no"/>minum. Patet. Christus preuidebat in 
+          ver<lb ed="#C" n="40" break="no"/>bo ingtatitudinem aliquorum de sua 
+          pas<lb ed="#C" n="41" break="no"/>sione: &amp; perseuerantiam iudeorum in sua 
+          <lb ed="#C" n="42"/>infidelitate: immo credo quod preuidebat 
+          cuius<lb ed="#C" n="43" break="no"/>cunque hominis quecunque peccata: quia 
+          con<lb ed="#C" n="44" break="no"/>stitutus est iudex / oportet ergo quod singula 
+          <lb ed="#C" n="45"/>cognouisset: sed Christus nolebat 
+          absolu<lb ed="#C" n="46" break="no"/>te secundum voluntatem creatam eos per¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>
+          <lb ed="#C" n="48"/>seuerantes in infidelitate: &amp; decedere in 
+          pec<lb ed="#C" n="49" break="no"/>catis: ergo Christus secundum portionem 
+          <lb ed="#C" n="50"/>superiorem voluntatis creature tristabatur 
+          <lb ed="#C" n="51"/>de insidelitate / &amp; ingratitudine: &amp;c. 
+          tristi<lb ed="#C" n="52" break="no"/>cia consequente nolitionem absolutam / 
+          li<lb ed="#C" n="53" break="no"/>beram: quia preuidebat / &amp; nolebat. 
+        </p>
+        <p xml:id="jacs34-w16780-d1e1400">
+          <lb ed="#C" n="54"/>¶ Septima propositio. Christus 
+          tristaba<lb ed="#C" n="55" break="no"/>tur de sua passione tristicia consequente 
+          no<lb ed="#C" n="56" break="no"/>litionem liberam / sed conditionatam 
+          secun<lb ed="#C" n="57" break="no"/>dum portionem superiorem large captam: 
+          <lb ed="#C" n="58"/>&amp; in hac vltima est tota difficultas. Vnde 
+          <lb ed="#C" n="59"/>ad causandum tristiciam sufficit nolitio 
+          co<lb ed="#C" n="60" break="no"/>ditionata: vt proiiciens merces proiicit 
+          li<lb ed="#C" n="61" break="no"/>bere: ergo vult absolute proiicere: quia 
+          vo<lb ed="#C" n="62" break="no"/>luntas condicionata non est sufficiens ad 
+          mo<lb ed="#C" n="63" break="no"/>uendum potentias exteriores. habet ergo 
+          <lb ed="#C" n="64"/>solum illam nolitionem conditionatam 
+          <lb ed="#C" n="65"/>ergo illa sufficit ad causandum tristiciam. 
+          <lb ed="#C" n="66"/>Tunc arguitur sic. Christus habuit nolitio 
+          <lb ed="#C" n="67"/>nem conditionatam sue passionis. Patet / 
+          <lb ed="#C" n="68"/>nam dicit pater Si possibile est transeat a 
+          me<lb ed="#C" n="69" break="no"/>calix iste: ergo habebat nolitionem etiam 
+          <lb ed="#C" n="70"/>liberam qua nolebat sufferre si possibile 
+          fo<lb ed="#C" n="71" break="no"/>ret aliter genus humanum liberari. Tunc 
+          ar<lb ed="#C" n="72" break="no"/>guitur sic. habuit illam nolitionem liberam 
+          <lb ed="#C" n="73"/>ergo erat bona: ergo referebatur vltimate 
+          <lb ed="#C" n="74"/>in deum: &amp; habebat illam secundum portio 
+          <lb ed="#C" n="75"/>nem superiorem: sed talis nolitio est 
+          suffi<lb ed="#C" n="76" break="no"/>ciens ad causandum tristiciam: ergo 
+          Chri<lb ed="#C" n="77" break="no"/>stus secundum portionem superiorem 
+          tri<lb ed="#C" n="78" break="no"/>stabatur de sua passione 
+          tristiciaconsequen<lb ed="#C" n="79" break="no"/>te nolitionem liberam licet conditionatam 
+          <lb ed="#C" n="80"/>non absolutam.
+        </p>
+        <p xml:id="jacs34-w16780-d1e1461">
+          ¶ Dices quod christus 
+          vole<lb ed="#C" n="81" break="no"/>bat absolute mori libere. nihilominus 
+          no<lb ed="#C" n="82" break="no"/>lebat conditionaliter: puta si aliter posset 
+          <lb ed="#C" n="83"/>genus humanum redimi. Dicis etiam quod 
+          ta<lb ed="#C" n="84" break="no"/>lis nolitio sufficit causare tristiciam. 
+          Argui<lb ed="#C" n="85" break="no"/>tur sic. volebat libere mori: ergo gaudebat 
+          <lb ed="#C" n="86"/>de sua morte: quia volitio abfoluta cum 
+          co<lb ed="#C" n="87" break="no"/>gnitione rei volite naturaliter causant 
+          gau<lb ed="#C" n="88" break="no"/>dium. &amp; vltra: gaudebat: ergo non 
+          tristaba<lb ed="#C" n="89" break="no"/>tur de sua morte: quia gaudium / &amp; tristicia 
+          <lb ed="#C" n="90"/>de eodem obiecto adequato / &amp; in eadem 
+          <lb ed="#C" n="91"/>potentia sunt realiter contraria.
+        </p>
+        <p xml:id="jacs34-w16780-d1e1487">
+          ¶ Secundo. 
+          <lb ed="#C" n="92"/>Nunquam nolitio conditionata causat 
+          tristi<lb ed="#C" n="93" break="no"/>ciam nisi conditio sit simpliciter &amp; absolute 
+          <pb ed="#P" n="276"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>nolita. Hoc regulariter dicunt doctores. 
+          <lb ed="#C" n="2"/>Nam ille qui proiicit merces: nolet proiicere: 
+          <lb ed="#C" n="3"/>siposset aliter euadere: sed quia est tempestas 
+          <lb ed="#C" n="4"/>non tristatur de illa proiectione: dato quod 
+          ha<lb ed="#C" n="5" break="no"/>beret nolitionem tempestatis simpliciter: 
+          <lb ed="#C" n="6"/>vnde si posset euadere aliter quam per proiecto 
+          <lb ed="#C" n="7"/>nem: &amp; haberet istam nolitionem: qua nult 
+          <lb ed="#C" n="8"/>proiicere si posset aliter euadere: ex illa non 
+          <lb ed="#C" n="9"/>tristaretur: ergo christus ex nolitione qua nult 
+          <lb ed="#C" n="10"/>mori / si posset aliter genus humanum 
+          redi<lb ed="#C" n="11" break="no"/>mi non triftatur si habeat volitionem qua 
+          <lb ed="#C" n="12"/>vult simpliciter pati pro genere humano: 
+          <lb ed="#C" n="13"/>talis nolitio non sufficit causare tristiciam: 
+          <lb ed="#C" n="14"/>sed sic est quod in voluntate Cbristi secundum 
+          <lb ed="#C" n="15"/>portionem superiorem rationis erat 
+          voli<lb ed="#C" n="16" break="no"/>tio / qua volebat genus humanum 
+          redimi<lb ed="#C" n="17" break="no"/>non posse nisi per suam passionem. Patet: 
+          <lb ed="#C" n="18"/>deus hoc volebat: &amp; iam ordinauerat: &amp; 
+          ve<lb ed="#C" n="19" break="no"/>risimile est quod anima christi cuilibet ordina 
+          <lb ed="#C" n="20"/>tioni dei / quam cognoscebat in 
+          particulari<lb ed="#C" n="21" break="no"/>se conformauit: ergo sequitur quod habebat 
+          vo<lb ed="#C" n="22" break="no"/>litionem absolutam de illa conditione: &amp; 
+          <lb ed="#C" n="23"/>non nolitionem. Christus enim habuit no 
+          <lb ed="#C" n="24"/>litionem sufferendi mortem si genus 
+          huma<lb ed="#C" n="25" break="no"/>num posset aliter redimi / &amp; cum hoc vidit 
+          <lb ed="#C" n="26"/>quod non poterat aliter saluari nisi per suam 
+          pas<lb ed="#C" n="27" break="no"/>sionem / ergo non tristabatur de sua passio 
+          <lb ed="#C" n="28"/>ne: sed habebat volitionem qua volebat 
+          ge<lb ed="#C" n="29" break="no"/>nus humanum non posse aliter eripi: quia 
+          <lb ed="#C" n="30"/>deus sic ordinauerat: sed sic est quod Christus 
+          <lb ed="#C" n="31"/>cognoscens illam ordinationem diuinam 
+          <lb ed="#C" n="32"/>&amp; deum ita velle absolute verisimile est quod 
+          <lb ed="#C" n="33"/>conformabat suam voluntatem etiam 
+          ab<lb ed="#C" n="34" break="no"/>solute illi ordinationi: ergo videtur quod illa 
+          <lb ed="#C" n="35"/>nolitio conditionata non sufficiebat ad 
+          cau<lb ed="#C" n="36" break="no"/>sandum tristiciam.
+        </p>
+        <p xml:id="jacs34-w16780-d1e1576">
+          ¶ Quantum ad primum 
+          <lb ed="#C" n="37"/>Christus absolute volebat mori. Concedo / 
+          <lb ed="#C" n="38"/>ergo gaudebat de sua morte. Concedo: nam 
+          <lb ed="#C" n="39"/>sic apostoli sunt gauisi: quando contumeliam 
+          <lb ed="#C" n="40"/>pro Christo patiebantur: ergo etiam 
+          Chri<lb ed="#C" n="41" break="no"/>stus propter finem mortis illius. Et cum in 
+          <lb ed="#C" n="42"/>fertur: ergo non tristabatur tristicia 
+          sequen<lb ed="#C" n="43" break="no"/>te nolitionem liberam / nego consequentiam / 
+          <lb ed="#C" n="44"/>&amp; cum probatur gaudium / &amp; tristicia de 
+          eo<lb ed="#C" n="45" break="no"/>dem obiecto repugnant form aliter: verum 
+          <lb ed="#C" n="46"/>est / si vtrumque se habeat quod vnum sequatur vo¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>litionem absolutam: &amp; aliud nolitionem 
+          <lb ed="#C" n="48"/>absolutam &amp; liberam de eodem obiecto. 
+          <lb ed="#C" n="49"/>Nolitio absoluta / &amp; libera eiusdem 
+          obie<lb ed="#C" n="50" break="no"/>cti contrariantur formaliter volitioni illius: 
+          <lb ed="#C" n="51"/>ergo tristicia &amp; gaudium consequentia similiter contra 
+          <lb ed="#C" n="52"/>riantur: quia sunt eedem cause: sed tristicia / 
+          <lb ed="#C" n="53"/>que consequitur nolitionem conditionatam 
+          <lb ed="#C" n="54"/>non contrariatur gaudio: quod 
+          consequi<lb ed="#C" n="55" break="no"/>tur volitionem absolutam. Contra / ergo 
+          <lb ed="#C" n="56"/>qui proiicit merces debet gaudere de proie 
+          <lb ed="#C" n="57"/>ctione: quod est falsum: gaudet enim bene 
+          <lb ed="#C" n="58"/>quia liberatur a morte.
+        </p>
+        <p xml:id="jacs34-w16780-d1e1629">
+          ¶ Dico quod propter no 
+          <lb ed="#C" n="59"/>litionem naturalem impeditur: sed in 
+          Chri<lb ed="#C" n="60" break="no"/>sto non impediebatur. Dico secundo. quamuis 
+          con<lb ed="#C" n="61" break="no"/>trarientur: fuit miraculum quod contraria fierent 
+          <lb ed="#C" n="62"/>simul: &amp; hoc videtur dicere Scotus: &amp; deus 
+          <lb ed="#C" n="63"/>suspendebat formalem repugnantiam 
+          pro<lb ed="#C" n="64" break="no"/>tunc.
+        </p>
+        <p xml:id="jacs34-w16780-d1e1645">
+          ¶ Quantum ad secundum. Nunquam 
+          <lb ed="#C" n="65"/>nolitio conditionata sufficit causare 
+          tristi<lb ed="#C" n="66" break="no"/>ciam: quando ipsa conditio est simpliciter 
+          <lb ed="#C" n="67"/>volita. vt nolo proiicicere / si possem 
+          eua<lb ed="#C" n="68" break="no"/>dere: &amp; non possum euadere aliter: illa 
+          no<lb ed="#C" n="69" break="no"/>litio absoluta non causat tristiciam: sed sic 
+          <lb ed="#C" n="70"/>est quod cum illa conditione quam habebat 
+          Chri<lb ed="#C" n="71" break="no"/>stus scilicet nolo patisi posset genus huma 
+          <lb ed="#C" n="72"/>num aliter redimi / habebat volitionem / qua 
+          <lb ed="#C" n="73"/>volebat genus humanum sic redimi: 
+          scili<lb ed="#C" n="74" break="no"/>cet per suam mortem. Vnde dico quod Christus 
+          <lb ed="#C" n="75"/>non habebat volitionem liberam / &amp; abso 
+          <lb ed="#C" n="76"/>lutam quod genus humanum posset aliter 
+          re<lb ed="#C" n="77" break="no"/>parari de lege ordinata.
+        </p>
+        <p xml:id="jacs34-w16780-d1e1676">
+          ¶ Secundo. Poterat 
+          <lb ed="#C" n="78"/>suspendere aliam volitionem: puta quod non 
+          <lb ed="#C" n="79"/>posset aliter &amp;c. &amp; tunc illa nolitio 
+          condi<lb ed="#C" n="80" break="no"/>tionata sufficit causare tristiciam: &amp; illa 
+          no<lb ed="#C" n="81" break="no"/>litione suspensa illa conditionata nolitio / 
+          <lb ed="#C" n="82"/>qua Christus nolebat sufficere si patri 
+          ali<lb ed="#C" n="83" break="no"/>ter placeret sufficiebat causare tristiciam: 
+          <lb ed="#C" n="84"/>nunquam autem habuit volitionem efficacem 
+          <lb ed="#C" n="85"/>de potentia absoluta / quod posset aliter 
+          repa<lb ed="#C" n="86" break="no"/>rari: quiam cognouit quod deus sic ordinauerat 
+          <lb ed="#C" n="87"/>sed non requiritur quod semper habuerit 
+          voli<lb ed="#C" n="88" break="no"/>tirionem conformem. &amp; cetera. 
+        </p>
+        <p xml:id="jacs34-w16780-d1e1702">
+          <lb ed="#C" n="89"/>¶ Alia propositio. Voluntas Christi 
+          se<lb ed="#C" n="90" break="no"/>cundum portionem inferiorem: vt simul 
+          li<lb ed="#C" n="91" break="no"/>bera non est tristata de passione eius 
+          tristi<lb ed="#C" n="92" break="no"/>cia consequente nolitionem absolutam.
+        </p>
+        <p xml:id="jacs34-w16780-d1e1713">
+          <pb ed="#P" n="277"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>¶ Aliqui doctores dicunt quod Christus 
+          secun<lb ed="#C" n="2" break="no"/>dum portionem superiorem non 
+          tristaba<lb ed="#C" n="3" break="no"/>tur tristicia / que consequeretur nolitionem 
+          <lb ed="#C" n="4"/>absolutam: quia gaudebat. Sed secundum 
+          <lb ed="#C" n="5"/>portionem inferiorem tristabatur tristicia 
+          <lb ed="#C" n="6"/>consequente nolitionem absolutam / &amp; 
+          li<lb ed="#C" n="7" break="no"/>beram: vt bene deducit Scotus in ista 
+          distin<lb ed="#C" n="8" break="no"/>ctione. Sed quidam ponunt oppositum quod 
+          <lb ed="#C" n="9"/>Christus nunquam habuit nolitionem liberam 
+          <lb ed="#C" n="10"/>quin esset bona: ergo Christus nunquam habuit 
+          <lb ed="#C" n="11"/>liberam nolitionem: quin esset conformis 
+          <lb ed="#C" n="12"/>dictamini recto. Tunc arguitur sic. No est 
+          <lb ed="#C" n="13"/>possibile duo dictamina contradictoria 
+          am<lb ed="#C" n="14" break="no"/>bo esse recta: quia necesse est alterum esse 
+          fal<lb ed="#C" n="15" break="no"/>sum: sed Christus secundum portionem 
+          su<lb ed="#C" n="16" break="no"/>periorem volebat absolute passionem: &amp; 
+          re<lb ed="#C" n="17" break="no"/>cte: ergo hoc erat dictamen rectum / &amp; verum 
+          <lb ed="#C" n="18"/>sufferenda est a me passio: ergo istud 
+          dicta<lb ed="#C" n="19" break="no"/>men / non est a me sufferenda passio secundum 
+          <lb ed="#C" n="20"/>quancunque portionem / &amp; ex quacumquoe causa 
+          <lb ed="#C" n="21"/>non erat rectum / sed falsum. Consequentia 
+          <lb ed="#C" n="22"/>tenet: quia sunt contradictoria: ergo si vnum 
+          ve<lb ed="#C" n="23" break="no"/>rum reliquum falsum. Et vltra. lllud non fuit 
+          ve<lb ed="#C" n="24" break="no"/>rum: ergo nunquam habuit nolitionem / aut 
+          vo<lb ed="#C" n="25" break="no"/>litionem absolutam illi conformen. Ratio 
+          <lb ed="#C" n="26"/>Scoti. Eene sequitur. lllud primum 
+          dictamen<lb ed="#C" n="27" break="no"/>est verum secundum regulas superiores. 
+          ipse<lb ed="#C" n="28" break="no"/>enim intellectus respiciens aliquod obiectum 
+          <lb ed="#C" n="29"/>secundum regulas superiores vocatur pars 
+          <lb ed="#C" n="30"/>superior intellectus: ergo illud dictamem 
+          ab<lb ed="#C" n="31" break="no"/>solutum / non est sufferendaa me passio 
+          pro<lb ed="#C" n="32" break="no"/>quacunque causa &amp; exquocumque medio nunquam 
+          <lb ed="#C" n="33"/>fuit verum. Et vltra / uumquam fuit verum: ergo 
+          <lb ed="#C" n="34"/>nunquam fuit in Christo: quia nunquam secundum 
+          <lb ed="#C" n="35"/>humanitatem fuit falsus: ergo numquam habuit 
+          <lb ed="#C" n="36"/>volitionem illi conformen: ergo falsum est 
+          <lb ed="#C" n="37"/>quod christus secundum portionem inferiorem 
+          ra<lb ed="#C" n="38" break="no"/>tionis habuerit tristiciam consequentem no 
+          <lb ed="#C" n="39"/>litionem absolutam &amp; liberam: ita quod 
+          habue<lb ed="#C" n="40" break="no"/>rit nole mori absolute secundum regulas in 
+          <lb ed="#C" n="41"/>feriores: &amp; voluerit mori secundum 
+          regu<lb ed="#C" n="42" break="no"/>las superiores. hoc falsum est.
+        </p>
+        <p xml:id="jacs34-w16780-d1e1811">
+          ¶ Quantum 
+          <lb ed="#C" n="43"/>ad secundam partem visum est secundum 
+          <lb ed="#C" n="44"/>quam partem anime Christus habuerit 
+          do<lb ed="#C" n="45" break="no"/>lorem de sua passione scilicet secundum 
+          par<lb ed="#C" n="46" break="no"/>tem sensualem / &amp; tristiciam secundum par¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>tem intellectiuam. Tristis est anima mea vsque 
+          <lb ed="#C" n="48"/>ad mortem: id est de morte proxime futura 
+          <lb ed="#C" n="49"/>Dictum est vltra: quod illa tristicia non 
+          causa<lb ed="#C" n="50" break="no"/>tur ex nolitione libera &amp; absoluta mortis: 
+          <lb ed="#C" n="51"/>quia Christus necsecundum portionem in 
+          <lb ed="#C" n="52"/>feriorem: nec superiorem rationis habebat 
+          <lb ed="#C" n="53"/>illud nole: quia nunquam habuit liberum nole 
+          <lb ed="#C" n="54"/>nisi conforme rationi: illud nolle non erat 
+          <lb ed="#C" n="55"/>conforme: cum suum contradictorium erat 
+          <lb ed="#C" n="56"/>conforme: sed ista tristicia sequebatur 
+          noli<lb ed="#C" n="57" break="no"/>tionem conditionatam / &amp; liberam. Vel apud 
+          <lb ed="#C" n="58"/>alium modum: non sequebatur nolitionem 
+          <lb ed="#C" n="59"/>absolutam / sed naturalem: qua refugiebat 
+          <lb ed="#C" n="60"/>suum disconueniens.
+        </p>
+        <p xml:id="jacs34-w16780-d1e1856">
+          ¶ Consequenter 
+          que<lb ed="#C" n="61" break="no"/>ritur de magnitudine tristicie pro ista 
+          secun<lb ed="#C" n="62" break="no"/>da parte / in qua non est magna difficultas. 
+          <lb ed="#C" n="63"/>Nam potest fieri comparatio passionis ad 
+          <lb ed="#C" n="64"/>tormenta / que quicumque viatores in hoc mum 
+          <lb ed="#C" n="65"/>do passi sunt: vel potest fieri comparatio 
+          pas<lb ed="#C" n="66" break="no"/>sionis ad passionem: &amp; viatorum &amp; 
+          quo<lb ed="#C" n="67" break="no"/>rumcunque extra viam siue in purgatorio / 
+          <lb ed="#C" n="68"/>siue in inferno existentium. Secundo potest esse 
+          <lb ed="#C" n="69"/>questio de magnitudine quo ad intensionem: 
+          <lb ed="#C" n="70"/>vel extensionem / non quod ista passio sit 
+          exten<lb ed="#C" n="71" break="no"/>sa cum sit qualitas pure indiuisibilis: sed 
+          er<lb ed="#C" n="72" break="no"/>tensa obiectiue: id est: quod illa passio sit de 
+          plu<lb ed="#C" n="73" break="no"/>ribus obiectis / id est quode pluribus tristatus 
+          <lb ed="#C" n="74"/>est quam quicunque alter. Hoc supposito sit 
+          pri<lb ed="#C" n="75" break="no"/>ma propositio.
+        </p>
+        <p xml:id="jacs34-w16780-d1e1891">
+          ¶ Passio Christi non est nec 
+          <lb ed="#C" n="76"/>fuit inter omnes passiones quoruncumque siue 
+          <lb ed="#C" n="77"/>extra viam: siue in via existentium 
+          acerbissi<lb ed="#C" n="78" break="no"/>ma. Patet: passio christi non est acerbior quam 
+          <lb ed="#C" n="79"/>passio gehennalis cum non habeant tristiciam 
+          <lb ed="#C" n="80"/>acerbiorem quam habeat damnatus: ergo 
+          pas<lb ed="#C" n="81" break="no"/>sio Christi isto modo non quacunque altera 
+          <lb ed="#C" n="82"/>fuit acerbior. De antecedente dicit 
+          Ga<lb ed="#C" n="83" break="no"/>briel quod damnati: similiter existentes in 
+          pur<lb ed="#C" n="84" break="no"/>gatorio patientes plus tristantur intensiue 
+          <lb ed="#C" n="85"/>quam tristabatur Christus in sua passione. 
+          Ra<lb ed="#C" n="86" break="no"/>tio illius est: damnati tristantur de 
+          priua<lb ed="#C" n="87" break="no"/>tione beatitudinis eorum: cum anime dam 
+          <lb ed="#C" n="88"/>natorum nullo modo impediuntur quan 
+          <lb ed="#C" n="89"/>tum ad actiuitatem &amp; desiderium earum. 
+          <lb ed="#C" n="90"/>&amp; illa carentia beatitudinis est supremum 
+          <lb ed="#C" n="91"/>malum ipsis: &amp; quantum possunt 
+          tristan<lb ed="#C" n="92" break="no"/>tur de amissione illius. 
+        </p>
+        <p xml:id="jacs34-w16780-d1e1930">
+          <pb ed="#P" n="278"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>Quantum ad hoc non posset fortis &amp; 
+          efficax<lb ed="#C" n="2" break="no"/>ratio adduci ad hoc probandum. sed doc. 
+          <lb ed="#C" n="3"/>regulariter dicunt quod Christus non habuit 
+          <lb ed="#C" n="4"/>passionem: neque tristiciam ita intensam sicut 
+          <lb ed="#C" n="5"/>damnati: &amp; existentes in purgatorio. Nam 
+          <lb ed="#C" n="6"/>quod aliqui predicant: si omnes passiones 
+          om<lb ed="#C" n="7" break="no"/>nium martirum essent congregate simul: 
+          ad<lb ed="#C" n="8" break="no"/>huc passio Christi excederet illas / hoc est 
+          <lb ed="#C" n="9"/>vnum voluntarium: &amp; falsissimum nec 
+          cre<lb ed="#C" n="10" break="no"/>do verum.
+        </p>
+        <p xml:id="jacs34-w16780-d1e1959">
+          ¶ Secunda propositio. Passio 
+          chri<lb ed="#C" n="11" break="no"/>sti fuit acerbior passione cuiuscumque viatoris 
+          <lb ed="#C" n="12"/>&amp; hoc deducitur consequenter ad Thoman 
+          <lb ed="#C" n="13"/>&amp; ad Bonauenturam per quattuor genera 
+          <lb ed="#C" n="14"/>causarum illius passionis ad producendum 
+          <lb ed="#C" n="15"/>acerbitatem illius. Tota difficultas ad 
+          cogno<lb ed="#C" n="16" break="no"/>scendum quomodo passio christi fuit 
+          acer<lb ed="#C" n="17" break="no"/>bior quacunque altera non sumitur ratione 
+          <lb ed="#C" n="18"/>affictiui sum mi. nam inter omnia afflictiua 
+          <lb ed="#C" n="19"/>quod magis affigit est ignis qui est inter 
+          <lb ed="#C" n="20"/>passiones acrior: sed Christus nunquam passus 
+          <lb ed="#C" n="21"/>est ignem sicut multi martires. sed virgis / 
+          cla<lb ed="#C" n="22" break="no"/>uis cesus: ergo videtur quod illa passio que est 
+          ma<lb ed="#C" n="23" break="no"/>gis affictiua sit grauior. cum passiones saltent 
+          <lb ed="#C" n="24"/>sensuales causentur mere naturaliter. vnde 
+          <lb ed="#C" n="25"/>est apparentia quod protempore quo infigitur 
+          <lb ed="#C" n="26"/>fuerit intentior in aliquibus martiribus: sed 
+          <lb ed="#C" n="27"/>deduci potest quod passio christi fuit acerbissima 
+          <lb ed="#C" n="28"/>per quattuor genera causarum. Vnde 
+          dici<lb ed="#C" n="29" break="no"/>tur primo. talis passio ex parte cause 
+          efficien<lb ed="#C" n="30" break="no"/>tis videtur fuisse acerbissima. patet: christus 
+          <lb ed="#C" n="31"/>passus est ab omni sexu: ab omni gente: nam 
+          <lb ed="#C" n="32"/>qui tradebant Christum erant iu dei. qu i 
+          ve<lb ed="#C" n="33" break="no"/>ro crucifigebant: gentiles: laici: &amp; 
+          sacerdo<lb ed="#C" n="34" break="no"/>tes. &amp; sic ex parte cause efficientis fuit 
+          acer<lb ed="#C" n="35" break="no"/>bissima: sed quantum ad sensum non fuit maior 
+          <lb ed="#C" n="36"/>acerbitas: puta quod affligeretur a diuersis 
+          con<lb ed="#C" n="37" break="no"/>ditionibus &amp; statibus hominum: vel a 
+          plu<lb ed="#C" n="38" break="no"/>ribus quam a paucis: sed bene quantum ad 
+          acer<lb ed="#C" n="39" break="no"/>bitatem: quia plus dolebat quod plures 
+          cruci<lb ed="#C" n="40" break="no"/>figerent eum quam si duo vel tres. &amp; sic illa 
+          cau<lb ed="#C" n="41" break="no"/>sa efficiens bene inferebat maiorem tristiciam: 
+          <lb ed="#C" n="42"/>sed non maiorem dolorem sensualem. 
+        </p>
+        <p xml:id="jacs34-w16780-d1e2031">
+          <lb ed="#C" n="43"/>¶ Sed ex parte cause materialis est duplex. 
+          <lb ed="#C" n="44"/>Vna circa quam: &amp; est obiectum tristicie &amp; 
+          <lb ed="#C" n="45"/>doloris. Et causa materialis in qua erat 
+          ipsa<lb ed="#C" n="46" break="no"/>pasiio. Gtum ad primum fuit maxima: quia 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>fuit de pluribus quia de omnibus peccatis 
+          <lb ed="#C" n="48"/>futuris que christus cognoscebat etiam 
+          di<lb ed="#C" n="49" break="no"/>stincte: &amp; quod finaliter decederent in illis: &amp; 
+          <lb ed="#C" n="50"/>tristabatur supreme de eorum 
+          ingratitudi<lb ed="#C" n="51" break="no"/>ne: sed certum est quod nullius alterius viatoris 
+          <lb ed="#C" n="52"/>passio &amp; tristicia fuit de singulis peccatis 
+          <lb ed="#C" n="53"/>hominum distincte cognitis: quia nullus 
+          mar<lb ed="#C" n="54" break="no"/>tirum vnquam cognouit distincte singula 
+          pec<lb ed="#C" n="55" break="no"/>cata hominum: sensus enim non potuit 
+          do<lb ed="#C" n="56" break="no"/>lere de peccatis: quia illa non cognoscit: sed 
+          <lb ed="#C" n="57"/>solum dolet de nocumentis ab extrinseco. 
+          <lb ed="#C" n="58"/>Ex parte cause materialis in qua: fuit etiam 
+          <lb ed="#C" n="59"/>maxima: quia inter omnes homines 
+          Chri<lb ed="#C" n="60" break="no"/>stus fuit optime temperatus &amp; tenerrime 
+          <lb ed="#C" n="61"/>nature: ideo erat susceptiuus maioris 
+          do<lb ed="#C" n="62" break="no"/>loris &amp; tristicie: ergo respectu omnium 
+          via<lb ed="#C" n="63" break="no"/>torum fuit acerbissima. Quantum ad hoc 
+          di<lb ed="#C" n="64" break="no"/>co: si fuisset aliquis purus viator eque tener 
+          <lb ed="#C" n="65"/>sicut Christus: &amp; passus fuisset ab igne: &amp; 
+          <lb ed="#C" n="66"/>deus non suspendisset actiuitatem ignis quod 
+          <lb ed="#C" n="67"/>passus fuisset acrius quam Christus quando 
+          pa<lb ed="#C" n="68" break="no"/>tiebatur a clauis &amp; spinis &amp;c. Sed dicunt 
+          do<lb ed="#C" n="69" break="no"/>ctores quod alii non erant ita tenerrime 
+          natu<lb ed="#C" n="70" break="no"/>re &amp; bone temperature: vnde quanto aliquis est 
+          <lb ed="#C" n="71"/>melioris complexionis plus tristatur ex 
+          ani<lb ed="#C" n="72" break="no"/>me discessua corpore quam alius: &amp; sic qui 
+          diu<lb ed="#C" n="73" break="no"/>turniorem passus est infirmitatem &amp; plus 
+          <lb ed="#C" n="74"/>languit minus tristatur quam iuuenis qui parum 
+          <lb ed="#C" n="75"/>egrotauit. Ideo vt dicunt propter tria passio 
+          <lb ed="#C" n="76"/>Christi fuit acerbissima: scilicet propter carnis 
+          <lb ed="#C" n="77"/>teneritudinem: optimam complexionem sine 
+          tempe<lb ed="#C" n="78" break="no"/>raturam. &amp; propterea quia deus nullo modo 
+          inpe<lb ed="#C" n="79" break="no"/>diuit actiuitatem tormentorum: immo perm 
+          in<lb ed="#C" n="80" break="no"/>sit agere quantum poterant: in aliis autem 
+          <lb ed="#C" n="81"/>martiribus aliquando impediebat actiuita 
+          <lb ed="#C" n="82"/>tem agentium. Patet de Laurentio. dicunt 
+          <lb ed="#C" n="83"/>doc. quod propter ista tria simul iuncta passio 
+          <lb ed="#C" n="84"/>chrisi sensualis fuit acerbior quam in quocumque alio 
+          <lb ed="#C" n="85"/>viatore: sed erit maior sensualis in damnatis 
+          <lb ed="#C" n="86"/>post resurrectionem. Ontum ad tertium dubi. 
+          <lb ed="#C" n="87"/>tatur primo. Vtrum in instanti mortis 
+          fue<lb ed="#C" n="88" break="no"/>rit maxina tristicia in anima christi. Quantum ad 
+          <lb ed="#C" n="89"/>hoc videtur mihi probabilius quod in instanti 
+          mor<lb ed="#C" n="90" break="no"/>tis nullam hembat tristiciam: &amp; sic non erat maxina 
+          <lb ed="#C" n="91"/>nec parua nec minima. &amp; per instans mortis 
+          in<lb ed="#C" n="92" break="no"/>telligitur instans in quo christus erat prso mortuus. 
+          <pb ed="#P" n="279"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>Nam quando anima informabat corpus 
+          <lb ed="#C" n="2"/>adhuc viuebat secundum humanitatem: 
+          <lb ed="#C" n="3"/>quia viuere est habere animam 
+          informan<lb ed="#C" n="4" break="no"/>tem corpus in illo instanti in quo Christus 
+          <lb ed="#C" n="5"/>fuit primo mortuus: anima erat extra 
+          cor<lb ed="#C" n="6" break="no"/>pus. &amp; sic in illo instanti nullam habuit 
+          tri<lb ed="#C" n="7" break="no"/>sticinam &amp; nullum dolorem: nam bene 
+          sequi<lb ed="#C" n="8" break="no"/>tur anima est extra corpus: ergo nullam 
+          ha<lb ed="#C" n="9" break="no"/>bet passionem sensualem nec operationem 
+          <lb ed="#C" n="10"/>sensualem. Quantum de dolore certum est quod 
+          <lb ed="#C" n="11"/>in instanti primo mortis nullum habebat 
+          <lb ed="#C" n="12"/>dolorem. Sed de tristicia que est in 
+          volun<lb ed="#C" n="13" break="no"/>tate est difficultas: &amp; dico quod in illo 
+          instan<lb ed="#C" n="14" break="no"/>ti mortis nullam habuit. Patet: Christus 
+          <lb ed="#C" n="15"/>nunquam fuit capax alicuius tristicie nisi pro 
+          il<lb ed="#C" n="16" break="no"/>lo tempore quo erat secundum aliquid 
+          sui<lb ed="#C" n="17" break="no"/>viator: &amp; in illo instanti Christus secundum 
+          <lb ed="#C" n="18"/>nihil sui erat viator amplius: quia certum 
+          <lb ed="#C" n="19"/>est quod iam erat omnino totaliter beatus: non 
+          <lb ed="#C" n="20"/>dico secundum corpus: quia non informa 
+          <lb ed="#C" n="21"/>batur anima: sed anima erat totaliter beata. 
+        </p>
+        <p xml:id="jacs34-w16780-d1e2194">
+          <lb ed="#C" n="22"/>¶ Ecce argumentum. Christus in illo instam 
+          <lb ed="#C" n="23"/>ti non erat plus susceptiuus tristicie quam sit in 
+          <lb ed="#C" n="24"/>quocumque instanti posteriori: sed nullus dice 
+          <lb ed="#C" n="25"/>ret quod in instantibus posterioribus habuerit 
+          <lb ed="#C" n="26"/>tristiciam. ergo. immo in eodem instanti in quo 
+          <lb ed="#C" n="27"/>fuit mortuus fuit verum dicere quod singule 
+          ani<lb ed="#C" n="28" break="no"/>me quorum purgatorium erat perfectum 
+          fue<lb ed="#C" n="29" break="no"/>runt beate: hinc est quod prima paradisus 
+          ho<lb ed="#C" n="30" break="no"/>minis fuit in fernus tergo non videtur quod in 
+          <lb ed="#C" n="31"/>illo istanti fuerit tristatus: sed certum est quod 
+          <lb ed="#C" n="32"/>non tristabatur amplius: nec post 
+          resurre<lb ed="#C" n="33" break="no"/>ctionem: nec in triduo: ergo nec in 
+          instanti<lb ed="#C" n="34" break="no"/>in quo erat primo mortuus: &amp; sic quando 
+          <lb ed="#C" n="35"/>queritur vtrum habuerit maximam penam: 
+          <lb ed="#C" n="36"/>si intelligatur in primo instanti mortis. 
+          di<lb ed="#C" n="37" break="no"/>co quod nullum habuit dolorem nec tristiciam. 
+          <lb ed="#C" n="38"/>Contra: certum est quod tristicia Christi 
+          perdu<lb ed="#C" n="39" break="no"/>rauit vsque ad illud instans in gradu eque in 
+          <lb ed="#C" n="40"/>tenso: capiendo tristiciam qua tristabatur 
+          <lb ed="#C" n="41"/>non de morte: quia non tristabatur de 
+          mor<lb ed="#C" n="42" break="no"/>te nisi per nolitionem naturalem aut 
+          conditio<lb ed="#C" n="43" break="no"/>nalem: sed loquor de iristicia quam 
+          habe<lb ed="#C" n="44" break="no"/>bat de peccatis hominum: &amp; illam habuit 
+          <lb ed="#C" n="45"/>continue ab instanti conceptionis vsque ad 
+          <lb ed="#C" n="46"/>instans mortis: tunc illa tristicia in gradu¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>eque intenso perdurauit vsque ad illud instans: 
+          <lb ed="#C" n="48"/>&amp; non potuit diminui propter diminutio 
+          <lb ed="#C" n="49"/>nem vsus rationis: nec diminuebatur 
+          tem<lb ed="#C" n="50" break="no"/>pore mortis / nec propter diminutionem 
+          no<lb ed="#C" n="51" break="no"/>litionis: quia equaliter displicebant 
+          pecca<lb ed="#C" n="52" break="no"/>ta futura presentia &amp; preterita: &amp; infide litas 
+          <lb ed="#C" n="53"/>iudeorum &amp; ingratitudo: ergo illa tristicia 
+          <lb ed="#C" n="54"/>perdurauit vsque ad instans mortis in 
+          gradu<lb ed="#C" n="55" break="no"/>eque intenso: sed in illo instanti non 
+          vide<lb ed="#C" n="56" break="no"/>tur a quo agente illa fuisset tontaliter ablata 
+          <lb ed="#C" n="57"/>aut diminuta. Dico quod corrumpebatur in 
+          <lb ed="#C" n="58"/>instanti mortis tota simul &amp; desinebat esse 
+          <lb ed="#C" n="59"/>per primum instans non esse completum 
+          se<lb ed="#C" n="60" break="no"/>cundum se &amp; quod libet sui. Et dico quod illa 
+          tristi<lb ed="#C" n="61" break="no"/>cia nunquam fuisset canta. &amp; hoc propter vehemens 
+          <lb ed="#C" n="62"/>gaudium beatificum nisi deus specialiter 
+          su<lb ed="#C" n="63" break="no"/>spendisset actiuitatem illius gaudii / quia ex 
+          <lb ed="#C" n="64"/>pellebat tristiciam etiam contingentium: &amp; in 
+          il<lb ed="#C" n="65" break="no"/>lo instanti in quo erat extra viam deus 
+          desi<lb ed="#C" n="66" break="no"/>nebat suspendere actiuitatem illius 
+          maximi<lb ed="#C" n="67" break="no"/>gaudii: hinc est quod necessario necessitate 
+          na<lb ed="#C" n="68" break="no"/>ture ab illo maximo gaudio 
+          corrumpeba<lb ed="#C" n="69" break="no"/>tur illa tristicia quod quidem gaudium 
+          ex<lb ed="#C" n="70" break="no"/>pellit tristiciam non solum contrariam: sed 
+          <lb ed="#C" n="71"/>etiam contingentium.
+        </p>
+        <p xml:id="jacs34-w16780-d1e2308">
+          ¶ Dubitatur secundo 
+          <lb ed="#C" n="72"/>quomodo potuit ese maximus dolor &amp; 
+          ma<lb ed="#C" n="73" break="no"/>xima tristicia in Christo cum Christus numquam 
+          <lb ed="#C" n="74"/>tristabatur secundum portionem 
+          superio<lb ed="#C" n="75" break="no"/>rem rationis stricte capiendo. &amp; non video 
+          <lb ed="#C" n="76"/>quomodo potuit esse conformiter loquen 
+          <lb ed="#C" n="77"/>do ad ea que prius dicit. Dictum est enim quod 
+          <lb ed="#C" n="78"/>nullus licite tristatur secundum portionem 
+          <lb ed="#C" n="79"/>superiorem rationis stricte capiendo. Dico 
+          <lb ed="#C" n="80"/>quod passio fuit acerbissima in sensu &amp; volun 
+          <lb ed="#C" n="81"/>tate: etiam secundum portionem 
+          superio<lb ed="#C" n="82" break="no"/>rem rationis loquendo de illa tristicia que 
+          <lb ed="#C" n="83"/>sequebatur nole conditionatum.
+        </p>
+        <p xml:id="jacs34-w16780-d1e2337">
+          ¶ 
+          Dubi<lb ed="#C" n="84" break="no"/>tatur tertio: quomodo stabant in Christo 
+          <lb ed="#C" n="85"/>illud gaudium maximum: &amp; illa tristicia cum 
+          <lb ed="#C" n="86"/>videantur contraria. dico quod non erant 
+          con<lb ed="#C" n="87" break="no"/>traria: quia non erant de eodem obiecto: &amp; 
+          <lb ed="#C" n="88"/>gaudium &amp; tristicia de diuersis obiectis non 
+          <lb ed="#C" n="89"/>contrariantur: licet Aristoteles dicat 
+          capitu<lb ed="#C" n="90" break="no"/>lo vltimo septimi ethicorum quod delectatio 
+          <lb ed="#C" n="91"/>vehemens expellit tristiciam non solum 
+          <lb ed="#C" n="92"/>cgntariam: sed contingentem: 
+        </p>
+        <p xml:id="jacs34-w16780-d1e2359">
+          <pb ed="#P" n="280"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>Dico quod deus suspendebat actiuitatem illius 
+          <lb ed="#C" n="2"/>gaudii. &amp; ideo ex hoc quod deus suspendebat 
+          <lb ed="#C" n="3"/>non est inconueniens quod cum illo maximo 
+          <lb ed="#C" n="4"/>gaudio staret maxima tristicia: sed de diuer 
+          <lb ed="#C" n="5"/>sis obiectis. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

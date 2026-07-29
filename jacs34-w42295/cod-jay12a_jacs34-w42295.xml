@@ -1,0 +1,471 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="384"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w42295"><!-- sent-l3d30q1 -->
+        <head xml:id="jacs34-w42295-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w42295-Hd1e103" type="question-title">
+          Vtrum dilectio 
+          gratuita que de 
+          necessitate impenditur inimico sit 
+          magis meritoria quam ea quam 
+          redditur amico
+        </head>
+        <p xml:id="jacs34-w42295-d1e106">
+          ¶ Distinctio. xxx. 
+          <lb ed="#C" n="67"/>QVeritur Vtrum dilectio 
+          <lb ed="#C" n="68"/>gratuita que de 
+          necessita<lb ed="#C" n="69" break="no"/>te impenditur inimico sit 
+          <lb ed="#C" n="70"/>magis meritoria quam ea quam 
+          <lb ed="#C" n="71"/>redditur amico. 
+        </p>
+        <p xml:id="jacs34-w42295-d1e119">
+          in ista 
+          que<lb ed="#C" n="72" break="no"/>stione sicut in 
+          preceden<lb ed="#C" n="73" break="no"/>tibus quedam notabo. 
+          <lb ed="#C" n="74"/>Quantum ad primum dicitur quod ly inimicus non 
+          <lb ed="#C" n="75"/>accipitur vt appellat suam propriam 
+          ratio<lb ed="#C" n="76" break="no"/>nem licet sequatur verbum importans actum 
+          <lb ed="#C" n="77"/>anime interiorem: licet sequatur verbum 
+          impen<lb ed="#C" n="78" break="no"/>ditur quod in proposito importat actum anime 
+          in<lb ed="#C" n="79" break="no"/>teriorem quia valet tantum quam impenditur inimico 
+          <lb ed="#C" n="80"/>id est qua diligitur inimicus: quia non queritur 
+          <lb ed="#C" n="81"/>vtrum dilectio inimici sub ratione qua est inin 
+          <lb ed="#C" n="82"/>micus: quia tunc non esset difficultas: quia 
+          cer<lb ed="#C" n="83" break="no"/>tumest quod nullus sub illa ratione non est 
+          ali<lb ed="#C" n="84" break="no"/>quomodo diligendus immo odiendus: quia 
+          <lb ed="#C" n="85"/>nullus potest licite appetere malum culpe: quia 
+          <lb ed="#C" n="86"/>hoc de directo est contra charitatem: charitas 
+          <lb ed="#C" n="87"/>enim inclinat ad volendum gratiam: sed licet 
+          ali<lb ed="#C" n="88" break="no"/>quando alicui appetere malum pene: puta 
+          <lb ed="#C" n="89"/>quando occasione illius pene proximus 
+          temn<lb ed="#C" n="90" break="no"/>dit ad gratiam: vel etiam ratione illius pene 
+          <lb ed="#C" n="91"/>eueniet bonum aliquod reipublice. vt sit 
+          sor<lb ed="#C" n="92" break="no"/>tes magnus peccator: video quodnon potest con¬ 
+          <pb ed="#P" n="385"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>uerti nisi per magnas tribulationes tunc licitum 
+          <lb ed="#C" n="2"/>est ei appetere penas. Similiter de tyranno quo 
+          <lb ed="#C" n="3"/>reipublice magnum detrimentum affert: possum 
+          <lb ed="#C" n="4"/>appetere ei tormenta vt cesset a turbatione 
+          rei<lb ed="#C" n="5" break="no"/>publice: vt in Psal. Deficiant peccatores a 
+          terra<lb ed="#C" n="6" break="no"/>&amp; iniqui: ita vt non sint. Pont tamen quis male 
+          <lb ed="#C" n="7"/>agere volendo malum inimico: non solum 
+          ma<lb ed="#C" n="8" break="no"/>lum culpe / sed malum pene / non affectiono 
+          iu<lb ed="#C" n="9" break="no"/>sticie / sed vindicte. Ex quo infertur quod 
+          inimi<lb ed="#C" n="10" break="no"/>cus inquantum inimicus est malus: quia certum est quod 
+          <lb ed="#C" n="11"/>nullus potest esse inimicus nisi ratione peccati: 
+          <lb ed="#C" n="12"/>ideo quando queritur. Vtrum dilectio gratuita 
+          <lb ed="#C" n="13"/>&amp;c. si intelligatur illa questio inquantum inimicus 
+          <lb ed="#C" n="14"/>non esst diffictas: quia tunc esst pecatum: quia esset 
+          ip<lb ed="#C" n="15" break="no"/>sum velle esse inimicum: &amp; sic velle ipstum esse in 
+          <lb ed="#C" n="16"/>peccto: modo non possum velle aliquem ese in pecato 
+          li<lb ed="#C" n="17" break="no"/>cite.
+        </p>
+        <p xml:id="jacs34-w42295-d1e208">
+          ¶ Sed est quiom. Vtrum illa amicitia quam 
+          impen<lb ed="#C" n="18" break="no"/>ditur inimico non inquantum inimicus: sed inquantum 
+          <lb ed="#C" n="19"/>proximus. quis autem dicaturproximus declaratum 
+          <lb ed="#C" n="20"/>est prius.
+        </p>
+        <p xml:id="jacs34-w42295-d1e218">
+          ¶ Pro euidenti declaratione est 
+          no<lb ed="#C" n="21" break="no"/>tandum quod praeceptum affirmatiuum includit negati 
+          <lb ed="#C" n="22"/>uum &amp; econuerso: &amp; propterea potest duplcirer 
+          itel<lb ed="#C" n="23" break="no"/>ligi quod quis teneatur diligere inimicum. Vnomon 
+          <lb ed="#C" n="24"/>quantum ad praeceptum negatiuum: &amp; tunc est sensus: non est 
+          <lb ed="#C" n="25"/>odiendus inimicus. Alio modo potest 
+          intelligi<lb ed="#C" n="26" break="no"/>a ffirmatime: &amp; sic potest adhuc dupicier 
+          intelligi<lb ed="#C" n="27" break="no"/>affectiuesilicet &amp; affectie: si effectine / aut intelligiitur 
+          <lb ed="#C" n="28"/>de bonis spiumalibus &amp; sic teneor vt dictum est 
+          <lb ed="#C" n="29"/>quia de illo gene sunt actus amoris amicitie dei. 
+          <lb ed="#C" n="30"/>Si effectiue puta diuitem ese / sanum esse / fortem esse: 
+          <lb ed="#C" n="31"/>&amp; sic de his / quam partinenr ad vitam corporalem 
+          <lb ed="#C" n="32"/>&amp; de istis non teneor nisi sub certa conditione. 
+          <lb ed="#C" n="33"/>Noto preterea quod actus meritorius dependet 
+          <lb ed="#C" n="34"/>a duobus scilicet a gaetia &amp; a conatu: hoc est 
+          a<lb ed="#C" n="35" break="no"/>voluntate libera secundum inclinationem gratie 
+          <lb ed="#C" n="36"/>actum eliciente: quia nullus actus est meritorius 
+          <lb ed="#C" n="37"/>quin sit liber: immo quo plus est nec bonus morafr. 
+          <lb ed="#C" n="38"/>Sed vltra requiritur quod sit a grtia. Et sic quantitas 
+          <lb ed="#C" n="39"/>meriti a duobus dependet: scilicet ex 
+          quantita<lb ed="#C" n="40" break="no"/>te gratie: &amp; quantitate conatus liberi.
+        </p>
+        <p xml:id="jacs34-w42295-d1e264">
+          ¶ Dico 
+          <lb ed="#C" n="41"/>ergo quod potest dupliciter atendi quantitas meri 
+          <lb ed="#C" n="42"/>ti: scilicet a maioritate gratie / &amp; maioritate 
+          <lb ed="#C" n="43"/>conatus: quia postquam voluntas est libera 
+          po<lb ed="#C" n="44" break="no"/>test totam suam possibilitatem applicare 
+          vl<lb ed="#C" n="45" break="no"/>solum partem. Et quod ita sit videmus hoc 
+          per<lb ed="#C" n="46" break="no"/>experientiam de actibus exterioribus vt 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>de potentia portatiua vel tractiua. Et eodem 
+          <lb ed="#C" n="48"/>modo dicendum est de potentia iudicatiua 
+          <lb ed="#C" n="49"/>&amp; appetitiua. Et si dicatur quod non est simile 
+          <lb ed="#C" n="50"/>quia non est diuisibiliter potens. Nego. quia 
+          <lb ed="#C" n="51"/>licet potentia intellectiua seu voluntas sit 
+          de<lb ed="#C" n="52" break="no"/>se indiuisibilis: nihilominus tamen est 
+          diui<lb ed="#C" n="53" break="no"/>sibiliter potens: sic potest apponere patuum 
+          <lb ed="#C" n="54"/>vel magnum conatum. lta quod secundum quod 
+          <lb ed="#C" n="55"/>voluntas apponet de conatu ad actum 
+          me<lb ed="#C" n="56" break="no"/>ritorium: actus ille erit meritorius 
+          proportio<lb ed="#C" n="57" break="no"/>naliter quantum est ex parte conatus dumm odo sit 
+          <lb ed="#C" n="58"/>gratia conformis: ita si sortes ad eliciendum 
+          <lb ed="#C" n="59"/>aliquem actum habeat gratiam vt quattuor 
+          <lb ed="#C" n="60"/>&amp; conatum vt duo: tunc alius actus cum 
+          <lb ed="#C" n="61"/>equali gratia &amp; conatu vt quattuor erit 
+          ma<lb ed="#C" n="62" break="no"/>gis meritorius. si vero in vno erit conatus 
+          <lb ed="#C" n="63"/>vt duo: &amp; gratia vt sex: &amp; in alio conatus 
+          <lb ed="#C" n="64"/>vt quattuor &amp; gratia vt quattuor. tunc illi 
+          <lb ed="#C" n="65"/>actus essent equaliter meritorii. &amp; sic 
+          secun<lb ed="#C" n="66" break="no"/>dum hoc proceditur: quia illa duo requiruntur 
+          <lb ed="#C" n="67"/>ad actum meritorium. Et secundum equalita 
+          <lb ed="#C" n="68"/>tem vel inequalitatem dicetur actus magis 
+          vl<lb ed="#C" n="69" break="no"/>minus merito rius / sed alii tenent oppositum 
+          <lb ed="#C" n="70"/>vt Dionysius &amp; climeto: dicunt enim quod 
+          magni<lb ed="#C" n="71" break="no"/>tudo meriti supposita gratia solum attendifur 
+          <lb ed="#C" n="72"/>penes conatum. Antiqui dicebant quod penes 
+          <lb ed="#C" n="73"/>gratiam. pro nunc autem teneo quod a 
+          conatu<lb ed="#C" n="74" break="no"/>&amp; a gratia: ita quod conatus potest supplere 
+          ma<lb ed="#C" n="75" break="no"/>ioritatem gratie &amp; econtra. Sed que istarum 
+          <lb ed="#C" n="76"/>opinionum sit verior: aliquando 
+          disputa<lb ed="#C" n="77" break="no"/>uimus: ideo pro nunc pertranseo. 
+        </p>
+        <p xml:id="jacs34-w42295-d1e349">
+          <lb ed="#C" n="78"/>¶ His suppositis ponuntur alique 
+          con<lb ed="#C" n="79" break="no"/>clusiones: prima: dilectio gratuita 
+          pri<lb ed="#C" n="80" break="no"/>momodo: id est de necessitate precepti est 
+          <lb ed="#C" n="81"/>non odire inimicum quantum ad bona 
+          spiri<lb ed="#C" n="82" break="no"/>tualia. Et hoc est dicere de necessitate 
+          salu<lb ed="#C" n="83" break="no"/>tis / id est: non habere nole quo nolo 
+          inimi<lb ed="#C" n="84" break="no"/>co beatitudinem. Ista conclusio est satis 
+          ma<lb ed="#C" n="85" break="no"/>nifesta: quia non possum odire inimicum 
+          <lb ed="#C" n="86"/>quantum ad hoc. Hoc est nole quod habeat 
+          spiri<lb ed="#C" n="87" break="no"/>tuale. patet. quia illud est de directo 
+          contra<lb ed="#C" n="88" break="no"/>preceptum quo precipitur diliges 
+          proxi<lb ed="#C" n="89" break="no"/>mum sicut teipsum / ergo illud nole 
+          sem<lb ed="#C" n="90" break="no"/>per est malum &amp; non odire taliter est 
+          de<lb ed="#C" n="91" break="no"/>precepto. 
+        </p>
+        <p xml:id="jacs34-w42295-d1e382">
+          <lb ed="#C" n="92"/>¶ Hic posset esse difficultas an liceat habere 
+          <pb ed="#P" n="386"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>nole de damnato quod habeat beatitudinem. 
+          <lb ed="#C" n="2"/>Egoscio demonem esse damnatum. vtrum 
+          <lb ed="#C" n="3"/>liceat nole demonem habere beatitudinem. 
+          <lb ed="#C" n="4"/>Respondetur quod sic. quia talis actus quo 
+          no<lb ed="#C" n="5" break="no"/>lo est actus iusticie: ergo est mihi licitum 
+          ta<lb ed="#C" n="6" break="no"/>lem actum elicere. Certum est quod deus 
+          iu<lb ed="#C" n="7" break="no"/>ste infigit isti penam sensus: ergolicitum est 
+          <lb ed="#C" n="8"/>mihi nole quod talis habeat beatitudniem. Sed 
+          <lb ed="#C" n="9"/>hoc nunquam licet de viatore qui est capax 
+          bea<lb ed="#C" n="10" break="no"/>titudinis.
+        </p>
+        <p xml:id="jacs34-w42295-d1e413">
+          ¶ Secunda concluso: quantum ad 
+          bo<lb ed="#C" n="11" break="no"/>na secundi generts: id est bona fortune licet 
+          <lb ed="#C" n="12"/>odire inimicum. Probatur ista conclusio: quia 
+          <lb ed="#C" n="13"/>possum licite talia odire mihi: ergo multo 
+          <lb ed="#C" n="14"/>fortius inimico qui est in infi mo gradu 
+          di<lb ed="#C" n="15" break="no"/>lectionis. Probatur antecedens: licet 
+          michi<lb ed="#C" n="16" break="no"/>abdicare omnes diuitias: ergo licet mihi 
+          nol<lb ed="#C" n="17" break="no"/>le pecunias.
+        </p>
+        <p xml:id="jacs34-w42295-d1e431">
+          ¶ Secund o ad idem / est licitum 
+          <lb ed="#C" n="18"/>illi inimico quod nollit sibi pecunias: ergo 
+          <lb ed="#C" n="19"/>&amp; ego possum ei nolle. Patet: quia non plus 
+          <lb ed="#C" n="20"/>teneor ei quam ipse sibiipsi: sicut si velim in 
+          imi<lb ed="#C" n="21" break="no"/>cum esse religiosum. &amp;c. Dico vltra quod 
+          pos<lb ed="#C" n="22" break="no"/>sum etiam inuito inimico nolle ei pecunias: 
+          <lb ed="#C" n="23"/>patet: quando video quod eius diuicie ex 
+          ma<lb ed="#C" n="24" break="no"/>lo suo vsu obsunt multis / ergo ego possum 
+          <lb ed="#C" n="25"/>optare quod non habeat diuitias. Ista 
+          conclu<lb ed="#C" n="26" break="no"/>sio est satis nota. Et tale nole non est odire: sed 
+          <lb ed="#C" n="27"/>potius amare quia illa bona forte obessent 
+          <lb ed="#C" n="28"/>saluti.
+        </p>
+        <p xml:id="jacs34-w42295-d1e458">
+          ¶ Tertia conclusio / nunquam licet 
+          ab<lb ed="#C" n="29" break="no"/>solute velle alicui mortem corporalem aut 
+          <lb ed="#C" n="30"/>nole vitam simpliciter &amp; absolute. Ista 
+          con<lb ed="#C" n="31" break="no"/>dusio probatur supponendo illud quod 
+          <lb ed="#C" n="32"/>dictum est quod inimicus semper est in peccato. 
+          <lb ed="#C" n="33"/>Tunc sic arguitur / nunquam licet optare 
+          alicui<lb ed="#C" n="34" break="no"/>statum in quo ille sit impossibilitatus vt 
+          pe<lb ed="#C" n="35" break="no"/>niteat de peccatis suis: sed sic est quod post 
+          mor<lb ed="#C" n="36" break="no"/>tem inimicus non potest penitere / ergo nun quam 
+          <lb ed="#C" n="37"/>licite possum inimico velle mortem. Non 
+          <lb ed="#C" n="38"/>est licitum alicui velle statum in quo non 
+          pos<lb ed="#C" n="39" break="no"/>sit amplius se facere capacem beatitudinis: 
+          <lb ed="#C" n="40"/>quia virtualiter est nole beatitudinem: sed 
+          <lb ed="#C" n="41"/>sic est quod inimicus quem constat esse in 
+          pecca<lb ed="#C" n="42" break="no"/>co: quia alias non esset inimicus / si moreretur 
+          <lb ed="#C" n="43"/>deueniret ad illum statum in quo non 
+          pos<lb ed="#C" n="44" break="no"/>set penitere. igitur non licet ei optare 
+          mor<lb ed="#C" n="45" break="no"/>tem.
+        </p>
+        <p xml:id="jacs34-w42295-d1e497">
+          ¶ Non est difficultas quando iudex 
+          con<lb ed="#C" n="46" break="no"/>demnat aliquem ad mortem habet volitio 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>nem absolutam condennandi / sicut patet 
+          de<lb ed="#C" n="48" break="no"/>illo qui tempore tempestatis piicit 
+          merce<lb ed="#C" n="49" break="no"/>in mare habet volitionem absolutam: sed 
+          <lb ed="#C" n="50"/>non eodemmodo capiendo absolutam 
+          si<lb ed="#C" n="51" break="no"/>cut capitur in proposito: sed prout 
+          distingui<lb ed="#C" n="52" break="no"/>tur contra conditionatam. Patet: quia 
+          pro<lb ed="#C" n="53" break="no"/>iicit simpliciter. Similiter iudex condemnans 
+          <lb ed="#C" n="54"/>criminosum ad mortem habet nole: sed non 
+          <lb ed="#C" n="55"/>sicut capitur in proposito: quia voco 
+          noli<lb ed="#C" n="56" break="no"/>tionem absolutam in proposito que non 
+          <lb ed="#C" n="57"/>causatur ex aliqua nolitione. Non sic est 
+          de<lb ed="#C" n="58" break="no"/>iudice: quia quando iudex cognoscit aliquem 
+          <lb ed="#C" n="59"/>condemnatum de necessitate oportet quod 
+          co<lb ed="#C" n="60" break="no"/>gnoscat eum esse iniustum / ergo oportet 
+          no<lb ed="#C" n="61" break="no"/>le illam iniusticiam. breuiter dicitur quod non 
+          <lb ed="#C" n="62"/>possimus alicui optare mortem nisi propter 
+          <lb ed="#C" n="63"/>aliquod nole. Sed si esset aliquis tyrannus quod 
+          <lb ed="#C" n="64"/>desfrueret totam rempu. vtrum Iiceret ei 
+          op<lb ed="#C" n="65" break="no"/>tare mortem simpliciter. Respoendetur quod non 
+          <lb ed="#C" n="66"/>sed propter nole: puta propter delictum: &amp; 
+          <lb ed="#C" n="67"/>hoc dicitur ex sententia Sco. quod illud propter 
+          <lb ed="#C" n="68"/>quod mors inimici esset aliquantulum 
+          vo<lb ed="#C" n="69" break="no"/>lita est simpliciter nolitum: quia vt dicit 
+          Augu<lb ed="#C" n="70" break="no"/>stinus duo in homine sunt diligenda: scilicet 
+          <lb ed="#C" n="71"/>natura / &amp; virtus: vicium vero &amp; peccatum 
+          <lb ed="#C" n="72"/>odienda.
+        </p>
+        <p xml:id="jacs34-w42295-d1e560">
+          ¶ Quarta conclusio / non est 
+          neces<lb ed="#C" n="73" break="no"/>sarium actu positiuo quantum ad bona 
+          pri<lb ed="#C" n="74" break="no"/>mi generis diligere inimicum. habuimus in 
+          <lb ed="#C" n="75"/>prima conclusione de actu priuatiuo: puta 
+          <lb ed="#C" n="76"/>quod est necessarium non odire: sed loquimur 
+          <lb ed="#C" n="77"/>in ista conclufione de actu positiuo. Pr 
+          oba<lb ed="#C" n="78" break="no"/>tur conclusio: quia non est necessarium 
+          cogi<lb ed="#C" n="79" break="no"/>tare de inimico: igitur non est necessarinm 
+          <lb ed="#C" n="80"/>ei optare beatitudinem. lIn ista conclusione 
+          <lb ed="#C" n="81"/>est aliqua difficultas de praecepto negatiuo. 
+          <lb ed="#C" n="82"/>non est difficultas quin obliget ad semper 
+          <lb ed="#C" n="83"/>&amp; pro semper. Sed de affirmatiuo videtur 
+          <lb ed="#C" n="84"/>quod actu positiuo aliquando sit necessarium. 
+          <lb ed="#C" n="85"/>fum primo. quia est preceptum affirmatiuum 
+          <lb ed="#C" n="86"/>ergo quis non obliget semper: obligat tamen 
+          pro<lb ed="#C" n="87" break="no"/>aliquo temprise / ergo saltemin illo temrise tenetur 
+          dilige<lb ed="#C" n="88" break="no"/>re. Preterea video inimicum in aliquo statu: est 
+          <lb ed="#C" n="89"/>mihi verisimile quod non conuertetur nisi moneam 
+          <lb ed="#C" n="90"/>eum: ergo aliquando actu positiuo teneor diligere 
+          <lb ed="#C" n="91"/>inimicum.
+        </p>
+        <p xml:id="jacs34-w42295-d1e604">
+          ¶ Quantum ad istam conclusionem dicit 
+          <lb ed="#C" n="92"/>sanctus Tho. xlv. qud secunda secunde. quod dupli¬ 
+          <pb ed="#P" n="387"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>citer potest intelligi quod teneor diligere 
+          ini<lb ed="#C" n="2" break="no"/>micum actu positiuo in vniuersali &amp; in 
+          par<lb ed="#C" n="3" break="no"/>ticulari. Ego possum huic in vniuersali 
+          op<lb ed="#C" n="4" break="no"/>tare beatitudinem optando cuilibet 
+          proxi<lb ed="#C" n="5" break="no"/>mo. Et dicit sanctus Thomas vbi supra quod 
+          <lb ed="#C" n="6"/>talis dilectio est de necessitate salutis. Alio 
+          <lb ed="#C" n="7"/>modo potest intelligi quod teneor diligere 
+          ini<lb ed="#C" n="8" break="no"/>micum particulariter: &amp; sic non est 
+          necessa<lb ed="#C" n="9" break="no"/>rium quod habeam quia non possem de 
+          quoli<lb ed="#C" n="10" break="no"/>bet proximo habere volitionem in 
+          particu<lb ed="#C" n="11" break="no"/>lari / ergo a fortiori neque de inimico: quia 
+          ini<lb ed="#C" n="12" break="no"/>micus tenet infimum gradum dilectionis / 
+          <lb ed="#C" n="13"/>ergo non teneor habere particularem 
+          voli<lb ed="#C" n="14" break="no"/>tionem: &amp;c. quia non est necessarium quod ego 
+          <lb ed="#C" n="15"/>cogitem de eo. Bene verum est quod in aliquo 
+          <lb ed="#C" n="16"/>casu teneor: &amp; non facio difficultatem quin 
+          <lb ed="#C" n="17"/>aliquando in aliquo casu teneor procurare 
+          sa<lb ed="#C" n="18" break="no"/>lutem proximi. &amp; non solum eum diligere 
+          <lb ed="#C" n="19"/>affectu sed etiam effectu: puta si cognoscam 
+          <lb ed="#C" n="20"/>particulariter inimicum / &amp; cognoscam quod 
+          <lb ed="#C" n="21"/>non conuertetur nisi moneam eum ad 
+          salu<lb ed="#C" n="22" break="no"/>tem anime: in illo casu teneor monere in 
+          <lb ed="#C" n="23"/>particulari. &amp; monere eum in particulari est 
+          <lb ed="#C" n="24"/>diligere igitur.
+        </p>
+        <p xml:id="jacs34-w42295-d1e665">
+          ¶ Quinta conclusio in 
+          casu<lb ed="#C" n="25" break="no"/>necessitatis tenebitur quilibet inimicum 
+          quan<lb ed="#C" n="26" break="no"/>tum ad bona temporalia diligere actu 
+          po<lb ed="#C" n="27" break="no"/>sitiuo. Hoc est dicere si sortes cognoscat 
+          ini<lb ed="#C" n="28" break="no"/>micum esse in extrema necessitate &amp; videtquod 
+          <lb ed="#C" n="29"/>nullus vult ei succurere: tunc sortes tenetur 
+          <lb ed="#C" n="30"/>in illo casu inimico subuenire peractum 
+          posi<lb ed="#C" n="31" break="no"/>tiuum. Probatur ex dictis Ioannis in sua 
+          ca<lb ed="#C" n="32" break="no"/>nonica / si aliquis videns fratrem suum in 
+          ne<lb ed="#C" n="33" break="no"/>cessitate &amp; dauserit viscera eius quomodo 
+          <lb ed="#C" n="34"/>erit charitas in eo. sed sic est quod beatus 
+          Ioan<lb ed="#C" n="35" break="no"/>nes intelligit quemlibet viatorem. 
+          Resolu<lb ed="#C" n="36" break="no"/>tio doctorum in ista materia est quod ego 
+          teneor<lb ed="#C" n="37" break="no"/>diligere inimicum quo ad affectum quantum 
+          <lb ed="#C" n="38"/>ad spiritualia: sed quantum ad temporalia non 
+          <lb ed="#C" n="39"/>teneor neque quantum ad affectum neque quan 
+          <lb ed="#C" n="40"/>tum ad effectum nisi in casu nececessitatis. 
+        </p>
+        <p xml:id="jacs34-w42295-d1e702">
+          <lb ed="#C" n="41"/>¶ Vltima conclusio. Aliquando dilectio 
+          ini<lb ed="#C" n="42" break="no"/>mici est magis meritoria quod dilectio amici. 
+          <lb ed="#C" n="43"/>Aliquando minus meritoria: aliquando 
+          <lb ed="#C" n="44"/>eque meritoria &amp; econtrario. non facio 
+          dif<lb ed="#C" n="45" break="no"/>ficultatem in conclusione: sed tota 
+          difficul<lb ed="#C" n="46" break="no"/>tas est in modo probandi quia non est dif¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>ficultas: potest esse dilectio amicitam 
+          par<lb ed="#C" n="48" break="no"/>ua. &amp; hoc cum paruo conatu &amp; feruore 
+          cha<lb ed="#C" n="49" break="no"/>ritatis quod erit minor quam dilectio inimici. &amp; ita 
+          <lb ed="#C" n="50"/>dicendum est de dilectione inimici vt facile 
+          <lb ed="#C" n="51"/>est exemplo ostendere. Sed dicitur quod quan 
+          <lb ed="#C" n="52"/>do est dilecto amici &amp; inimici ex equali 
+          co<lb ed="#C" n="53" break="no"/>natu &amp; gratia / ceteris paribus dilectio 
+          ini<lb ed="#C" n="54" break="no"/>mici est magis meritoria / immo dico quod si sit 
+          mi<lb ed="#C" n="55" break="no"/>nus intensa adhuc est magis meritoria si fiat 
+          <lb ed="#C" n="56"/>a maiori charitate.
+        </p>
+        <p xml:id="jacs34-w42295-d1e742">
+          ¶ Difficultas est primo. 
+          <lb ed="#C" n="57"/>Sit sortes qui diligat inimicum non cogitam 
+          <lb ed="#C" n="58"/>do de amico ex charitate &amp; conatu vt quat 
+          <lb ed="#C" n="59"/>tuor: plato equaliter diligit amicum. Est 
+          dif<lb ed="#C" n="60" break="no"/>ficultas / quis istorum actuum est magis 
+          me<lb ed="#C" n="61" break="no"/>ritorius. Dicit Durandus: &amp; post eum Dio 
+          <lb ed="#C" n="62"/>nysius quod dilectio inimici. Dicit tamen 
+          Ga<lb ed="#C" n="63" break="no"/>briel quod illi actus sunt eque meritorii.
+        </p>
+        <p xml:id="jacs34-w42295-d1e760">
+          ¶ 
+          Du<lb ed="#C" n="64" break="no"/>randus facit duas rationes. Prima / omnis 
+          <lb ed="#C" n="65"/>actus ad cuius productionem ex parte 
+          ope<lb ed="#C" n="66" break="no"/>ris requiritur maior conatus est magis 
+          meri<lb ed="#C" n="67" break="no"/>torius ceteris paribus: sed amor inimici est 
+          hu<lb ed="#C" n="68" break="no"/>iusmodi. igitur. Maior probatur quia 
+          vir<lb ed="#C" n="69" break="no"/>tus est circa difficile vt habet Aristote. secun 
+          <lb ed="#C" n="70"/>do ethicorum. Dico notanter ex parte 
+          ope<lb ed="#C" n="71" break="no"/>ris &amp; non operantis vel totius actus: quia 
+          <lb ed="#C" n="72"/>alias actus incontinentie esset meritorius qui 
+          <lb ed="#C" n="73"/>habet magnam difficultatem. Sed maior est 
+          <lb ed="#C" n="74"/>difficultas ex parte operis in dilectione 
+          ini<lb ed="#C" n="75" break="no"/>mici quam amici / quia ad eliciendum actum amo 
+          <lb ed="#C" n="76"/>ris inimici est maior difficultas ex parte 
+          ope<lb ed="#C" n="77" break="no"/>ris. igitur.
+        </p>
+        <p xml:id="jacs34-w42295-d1e793">
+          ¶ Secunda ratio Durandi. 
+          om<lb ed="#C" n="78" break="no"/>nis ille actus qui est magis carus est magis 
+          <lb ed="#C" n="79"/>meritorius. quia magis fit propter finem 
+          cha<lb ed="#C" n="80" break="no"/>ritatis quia magis fit propter deum. Sed sic 
+          <lb ed="#C" n="81"/>est quod dilectio inimici est magis charitatiua: 
+          <lb ed="#C" n="82"/>quia diligit solum propter deum / ergo 
+          di<lb ed="#C" n="83" break="no"/>lectio inimici est magis meritoria. Ex 
+          oppo<lb ed="#C" n="84" break="no"/>sito sunt rationes ad probandum quod dilectio 
+          <lb ed="#C" n="85"/>amicisit magis meritoria: quia ille actus est 
+          <lb ed="#C" n="86"/>magis meritorius cuius oppositum est 
+          ma<lb ed="#C" n="87" break="no"/>ius peccatum: sed omissio dilectionis 
+          amici<lb ed="#C" n="88" break="no"/>est maius peccatum / ergo &amp;c. Item dilectio 
+          <lb ed="#C" n="89"/>que est in primo gradu est magis meritoria 
+          <lb ed="#C" n="90"/>quam dilectio que effin secundo gradu: ergo 
+          <lb ed="#C" n="91"/>dilectio amici que est in secundo gradu est 
+          <lb ed="#C" n="92"/>magis meritotia quam dilectio inimici que est 
+          <pb ed="#P" n="388"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>ist in ifimo gradu.
+        </p>
+        <p xml:id="jacs34-w42295-d1e835">
+          ¶ AQnancum ad istas 
+          opsi<lb ed="#C" n="2" break="no"/>niones / mihi videtur quod dilectio 
+          inimicice<lb ed="#C" n="3" break="no"/>teris praribus est magis meritoria quam dilectio 
+          <lb ed="#C" n="4"/>amuici. bene verum est quod dicit sanctus Tho. 
+          <lb ed="#C" n="5"/>secunda secunde. cliiii. quaod quod dilectio amici est 
+          <lb ed="#C" n="6"/>magis meritoria: sed ex parte obiecti 
+          dile<lb ed="#C" n="7" break="no"/>ctio inimici est magis meritoria: vt sortes quio 
+          <lb ed="#C" n="8"/>diligic inimicum vt duo. &amp; Plato amicum 
+          <lb ed="#C" n="9"/>vt duo: dico quod dilectio sortis est magis 
+          me<lb ed="#C" n="10" break="no"/>ritoria.
+        </p>
+        <p xml:id="jacs34-w42295-d1e857">
+          ¶ Ad rationes in oppositum. Odi 
+          <lb ed="#C" n="11"/>re amicum est peiusquam odire snimicum: quia 
+          <lb ed="#C" n="12"/>ego magis obligor ad diligendum amicum / 
+          <lb ed="#C" n="13"/>ergo per oppositum dilectio est melior. 
+          ne<lb ed="#C" n="14" break="no"/>go consequentiam. Durandus dat vnum 
+          si<lb ed="#C" n="15" break="no"/>mile vbi consequentia nihil valet. debeo 
+          sor<lb ed="#C" n="16" break="no"/>ti. xx. &amp; do ei alia. xx. do platoni 
+          liberali<lb ed="#C" n="17" break="no"/>ter. xx. plus mereor dando platoni. Et 
+          tamen<lb ed="#C" n="18" break="no"/>oppositum primi est peius.
+        </p>
+        <p xml:id="jacs34-w42295-d1e877">
+          ¶ Oetum ad 
+          se<lb ed="#C" n="19" break="no"/>cundum argumentum dilectio in primo 
+          gra<lb ed="#C" n="20" break="no"/>du: &amp;c. Dico quod illa consequentia nihil 
+          va<lb ed="#C" n="21" break="no"/>let: quia cetera non sunt paria. Et ego sum 
+          <lb ed="#C" n="22"/>illius opinionis. Propterea dico quod omnis 
+          <lb ed="#C" n="23"/>difficultas siue proueniat ratione operis 
+          si<lb ed="#C" n="24" break="no"/>ue alio modo: ratione cuius prouenit 
+          difsi<lb ed="#C" n="25" break="no"/>cultas &amp; regulariter maior conatus auget 
+          <lb ed="#C" n="26"/>meritum. Vtrum autem teneamur 
+          dimitte<lb ed="#C" n="27" break="no"/>re signa rancoris. Dicit Bonauentura quod rem. 
+          <lb ed="#C" n="28"/>coren dimittere omnes tenentur: sed signa 
+          renco<lb ed="#C" n="29" break="no"/>ris dimittere perfectionis est. Nam affectu dilige 
+          <lb ed="#C" n="30"/>re inimicos tenemur: non tamen semper effectu hoc 
+          <lb ed="#C" n="31"/>est signa amoris eis ostendere. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

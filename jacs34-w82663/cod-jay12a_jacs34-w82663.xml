@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="572"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w82663"><!-- sent-l4d20q1 -->
+        <head xml:id="jacs34-w82663-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w82663-Hd1e103" type="question-title">
+          Utrum 
+          poenitentia in extremis 
+          valeat ad salutem
+        </head>
+        <p xml:id="jacs34-w82663-d1e106">
+          <lb ed="#C" n="9"/>¶ Distinctionis vigesime. 
+          <lb ed="#C" n="10"/>Questio prima. 
+        </p>
+        <p xml:id="jacs34-w82663-d1e113">
+          <lb ed="#C" n="11"/>IN HAC DISTINctio 
+          <lb ed="#C" n="12"/>ne vigesima querit. vtrum 
+          <lb ed="#C" n="13"/>penitentia in extremis 
+          va<lb ed="#C" n="14" break="no"/>leat ad salutem.
+        </p>
+        <p xml:id="jacs34-w82663-d1e124">
+          ¶ In ista 
+          <lb ed="#C" n="15"/>questione due sunt 
+          con<lb ed="#C" n="16" break="no"/>clusiones satis certe. 
+          Pri<lb ed="#C" n="17" break="no"/>ma / penitentia vera siue 
+          <lb ed="#C" n="18"/>interior sola / siue exterior cum susceptione 
+          <lb ed="#C" n="19"/>sacramenti penitentie sufficit ad salutem 
+          ali<lb ed="#C" n="20" break="no"/>cuius in extremis.
+        </p>
+        <p xml:id="jacs34-w82663-d1e141">
+          ¶ Secunda penitentia quam 
+          vi<lb ed="#C" n="21" break="no"/>detur haberi in extremis vix est vera penitem 
+          <lb ed="#C" n="22"/>tia sufficiens ad salutem: quia difficile est tunc 
+          <lb ed="#C" n="23"/>habere veram penitentiam. Vnde ille 
+          dici<lb ed="#C" n="24" break="no"/>citur laborare in extremis qui secundum causas 
+          <lb ed="#C" n="25"/>naturales non potest diu superuiuere / vt quao 
+          se<lb ed="#C" n="26" break="no"/>cundum iudicium medicorum statim morie 
+          <lb ed="#C" n="27"/>tur. Sed ille qui subito moritur sine 
+          infir<lb ed="#C" n="28" break="no"/>mitate preuia non dicitur esse in extremis. 
+          <lb ed="#C" n="29"/>Hoc supposito probat quatuor rationibus 
+          <lb ed="#C" n="30"/>quod penitentia in extremis vix sit vera penitem 
+          <lb ed="#C" n="31"/>tia.
+        </p>
+        <p xml:id="jacs34-w82663-d1e167">
+          ¶ Prima / antequam aliqua detestatio sit 
+          ve<lb ed="#C" n="32" break="no"/>ra requiritur quod libere eliciatur.d immo hoc ad 
+          <lb ed="#C" n="33"/>omnem actum virtutis requiritur: sed in 
+          ex<lb ed="#C" n="34" break="no"/>tremis cum difficultate est illa libertas. 
+          Ma<lb ed="#C" n="35" break="no"/>ior est nota / &amp; patet minor. Passiones que 
+          <lb ed="#C" n="36"/>sunt a tristantibus secundum Augustinum 
+          <lb ed="#C" n="37"/>plus mouent quam passiones que sunt ad 
+          dele<lb ed="#C" n="38" break="no"/>ctantibus Hinc est quod immanissime bestie 
+          re<lb ed="#C" n="39" break="no"/>trahuntur timore vel tristicia. ita quod cessant 
+          <lb ed="#C" n="40"/>a prosequutione delectabilium propter 
+          ti<lb ed="#C" n="41" break="no"/>morem tristabilium: sed passiones a 
+          delecta<lb ed="#C" n="42" break="no"/>bilium frequenter absorbent vsum rationis: 
+          <lb ed="#C" n="43"/>ergo a fortiori plus absorbent passiones 
+          <lb ed="#C" n="44"/>prouenientes a tristantibus. ergo cum 
+          dif<lb ed="#C" n="45" break="no"/>ficultate potest haberi vera detestatio in 
+          ex<lb ed="#C" n="46" break="no"/>tremis quaesit actus liber.
+        </p>
+        <p xml:id="jacs34-w82663-d1e202">
+          ¶ Secunda ratio / an 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>tequam detestatio peccatorum sit sufficiens ad 
+          ve<lb ed="#C" n="48" break="no"/>ram penitentiam / necesse est quod sit bene 
+          circun<lb ed="#C" n="49" break="no"/>stantionata / precipue circunstantia finis. quia 
+          <lb ed="#C" n="50"/>hoc requiritur ad omneme bonum actum moralem 
+          <lb ed="#C" n="51"/>sed in extrema necessitate vix habetur illa. &amp; 
+          <lb ed="#C" n="52"/>precipue circunstantia finis. ergo cum 
+          difficul<lb ed="#C" n="53" break="no"/>tate in extremis habetur vera penitentia. Nam 
+          <lb ed="#C" n="54"/>est maximus metus damnationis / precipue 
+          <lb ed="#C" n="55"/>illis qui sunt in peccato / &amp; qui male vixerunt 
+          <lb ed="#C" n="56"/>&amp; vt in pluribus tristatur peccator: sed hoc 
+          <lb ed="#C" n="57"/>est ex timore. sed illa penitentia quam est ex timo 
+          <lb ed="#C" n="58"/>re non est bene circunstantionata circunstantia 
+          <lb ed="#C" n="59"/>finis. quia circunstantia finis quam requiritur 
+          opor<lb ed="#C" n="60" break="no"/>tet quod sit ex amore dei propter deum super oia 
+          <lb ed="#C" n="61"/>dilectum. ergo vt in pluribus illa penitentia 
+          <lb ed="#C" n="62"/>non est bene circunstantionata. Item / illa est 
+          <lb ed="#C" n="63"/>propter necessitatem scilicet propter peariculum 
+          mor<lb ed="#C" n="64" break="no"/>tis estimate. sed illa necessitas velud piculum 
+          <lb ed="#C" n="65"/>non est libera. ergo eodemmodo non est penitentia 
+          <lb ed="#C" n="66"/>libera libertate sufficiente ad verum actum mora 
+          <lb ed="#C" n="67"/>lem. Et dat simile doc. piiciens merces propter 
+          <lb ed="#C" n="68"/>tempestatem: quam tempestas non est in potestate eius 
+          <lb ed="#C" n="69"/>ideo illa proiectio non est simpliciter libera 
+          <lb ed="#C" n="70"/>immo apud Aristo. est inuoluntaria. Simicicer sit 
+          <lb ed="#C" n="71"/>sortes in extremis / &amp; peniteat propter piculum 
+          <lb ed="#C" n="72"/>quod non est sibi liberum / illa detestatio est eode 
+          <lb ed="#C" n="73"/>moo voluntaria sicuppiectio. &amp; ido non est 
+          suffi<lb ed="#C" n="74" break="no"/>ciens ad remittendum peccatam. immo non est bona 
+          <lb ed="#C" n="75"/>moraicie.
+        </p>
+        <p xml:id="jacs34-w82663-d1e270">
+          ¶ Tertia ratio / ille quo continue vixit in 
+          <lb ed="#C" n="76"/>peccatis vsque ad mortem habet habitum quo in 
+          <lb ed="#C" n="77"/>clinatur ad pecatam. ergo habet habitum quo retra 
+          <lb ed="#C" n="78"/>hitur a bono. quia omnis habitus inclinans ad bonum 
+          <lb ed="#C" n="79"/>etiam retrahit ab opposito illius boni ad quod 
+          <lb ed="#C" n="80"/>inclinat &amp; resistit ne eliciatur actus oppositus 
+          <lb ed="#C" n="81"/>Tunc arguitur sic. talis qu male vixit vsque ad 
+          <lb ed="#C" n="82"/>mortem saltem prope mortem in peccatis habet 
+          habi<lb ed="#C" n="83" break="no"/>tum valde intensum ad peccandum. ergo hent 
+          habi<lb ed="#C" n="84" break="no"/>tum valde intensum retrahentem a detestatione 
+          <lb ed="#C" n="85"/>pccti. ergo sequitur quod propter tale impedinntum / &amp; 
+          <lb ed="#C" n="86"/>retractionem a detestatioe peccati bene circunstan 
+          <lb ed="#C" n="87"/>tionata est sibi multum difficile habere 
+          ta<lb ed="#C" n="88" break="no"/>lem detestationem bene circunstantionatam. 
+        </p>
+        <p xml:id="jacs34-w82663-d1e301">
+          <lb ed="#C" n="89"/>¶ &amp;uarta ratio / quando aliquis est minus 
+          <lb ed="#C" n="90"/>dominus sui actus tanto requiritur 
+          intensior<lb ed="#C" n="91" break="no"/>displicentia ad hoc quod sit sufficiens ad 
+          delen<lb ed="#C" n="92" break="no"/>dum peccatum: sed homo in extremis est mi¬ 
+          <pb ed="#P" n="573"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>nus dominus sui actus. ergo. Vult ergo 
+          di<lb ed="#C" n="2" break="no"/>cere doctor quod antequam in aliquo peccatore 
+          re<lb ed="#C" n="3" break="no"/>mittatur peccatum: qui iam non est amplius 
+          <lb ed="#C" n="4"/>dominus peccati id est qui non potest amplius 
+          <lb ed="#C" n="5"/>peccare: saltem peccato exteriori requiritur 
+          <lb ed="#C" n="6"/>maior detestatio quam in illo qui adhuc est 
+          do<lb ed="#C" n="7" break="no"/>minus sui actus. id est qui potest peccare. 
+          <lb ed="#C" n="8"/>Non tamen est intelligendum quod 
+          requira<lb ed="#C" n="9" break="no"/>tur maior displicentia: quia obligaretur ad 
+          <lb ed="#C" n="10"/>impossibile: sed intelligit quod vt remittatur 
+          <lb ed="#C" n="11"/>sibi peccatum tale / requiritur maior 
+          displi<lb ed="#C" n="12" break="no"/>centia / quam in illo qui adhuc est dominus 
+          sui<lb ed="#C" n="13" break="no"/>actus. Sed hoc videtur durum: &amp; non 
+          cre<lb ed="#C" n="14" break="no"/>do hoc. quia sequaeretur quod sortes qui non 
+          po<lb ed="#C" n="15" break="no"/>test amplius fornicari: si habeat equalem 
+          dis<lb ed="#C" n="16" break="no"/>plicentiam cum illo qui potest adhuc 
+          for<lb ed="#C" n="17" break="no"/>nicari / &amp; non maiorem non remitteretur 
+          ei<lb ed="#C" n="18" break="no"/>peccatum / quod videtur omnino falsum. sed 
+          <lb ed="#C" n="19"/>doctor loquitur secundum strictam dei 
+          iusti<lb ed="#C" n="20" break="no"/>ciam. Propter istas rationes illa conclusio 
+          <lb ed="#C" n="21"/>est verissima quod difficile in extremis haberi 
+          <lb ed="#C" n="22"/>potest vera penitentia. 
+        </p>
+        <p xml:id="jacs34-w82663-d1e364">
+          <lb ed="#C" n="23"/>¶ Ab ARq VME NTA. Dictum est quod 
+          <lb ed="#C" n="24"/>penitentia in extremis potest sufficiens 
+          ha<lb ed="#C" n="25" break="no"/>beri. Contra / dicit August inus in quodam 
+          <lb ed="#C" n="26"/>sermone. non presumimus quod hinc bene 
+          ex<lb ed="#C" n="27" break="no"/>eat. Dicit doctor: praesumptio capitur ex hiis 
+          <lb ed="#C" n="28"/>que magis apparent. Vnde non dicit 
+          Augu<lb ed="#C" n="29" break="no"/>stinus quod simus certi quod bene vel male exeant 
+          <lb ed="#C" n="30"/>sed presumimus / &amp; est apparentia magna 
+          <lb ed="#C" n="31"/>quod male exeant. &amp; frequenter hoc accidit. 
+          <lb ed="#C" n="32"/>Ex hoc tamen non sequitur quod non 
+          habe<lb ed="#C" n="33" break="no"/>ant veram penitentiam.
+        </p>
+        <p xml:id="jacs34-w82663-d1e391">
+          ¶ Item de 
+          peniten<lb ed="#C" n="34" break="no"/>tia distinctione septima. dicit Augustinus 
+          <lb ed="#C" n="35"/>periculosum est &amp; interitui vicinum vsque ad 
+          <lb ed="#C" n="36"/>mortem procrastinare penitentie remedium 
+          <lb ed="#C" n="37"/>Eateor quod est periculosum: ergo si sit vera 
+          <lb ed="#C" n="38"/>penitentia non est sufficiens. Nego illam 
+          <lb ed="#C" n="39"/>&amp; dico quod periculosum est quod non habeatur 
+          <lb ed="#C" n="40"/>vera penitentia. Frequenter accidit quod 
+          obli<lb ed="#C" n="41" break="no"/>uiscatur sui: tamennon sequitur quod si 
+          habe<lb ed="#C" n="42" break="no"/>at veram penitentiam quin illa sit sufficiens 
+          <lb ed="#C" n="43"/>Cetera argumenta facilia sunt. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

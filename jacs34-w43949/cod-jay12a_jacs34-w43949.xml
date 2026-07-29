@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaesito 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaesito 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="392"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w43949"><!-- sent-l3d32q1 -->
+        <head xml:id="jacs34-w43949-Hd1e101">Quaesito 1</head>
+        <head xml:id="jacs34-w43949-Hd1e103" type="question-title">
+          Utrum Deus ab aeterno 
+          dilexerit se et omnia creata 
+          et creanda ex charitate 
+          aequaliter
+        </head>
+        <p xml:id="jacs34-w43949-d1e106">
+          ¶ Distinctio. xxxii.
+        </p>
+        <p xml:id="jacs34-w43949-d1e108">
+          <lb ed="#C" n="7"/>VTrum Deus ab eterno 
+          di<lb ed="#C" n="8" break="no"/>lexerit se: &amp; omnia creata 
+          <lb ed="#C" n="9"/>&amp; creanda ex charitate 
+          equa<lb ed="#C" n="10" break="no"/>liter. Pro hoc notandum est 
+          <lb ed="#C" n="11"/>quod deum diligere aliquem 
+          <lb ed="#C" n="12"/>nihil aliud est quam deum velle 
+          <lb ed="#C" n="13"/>alicui bonum &amp; quod dilectio 
+          <lb ed="#C" n="14"/>est actus voluntatis quo voluntas complacet 
+          <lb ed="#C" n="15"/>in bono suo vel alterius. sequitur primo quod 
+          <lb ed="#C" n="16"/>deum diligere creaturam est ipsum illi 
+          tribue<lb ed="#C" n="17" break="no"/>re bonum eo modo quo vult siue in presenti / 
+          <lb ed="#C" n="18"/>siue in futuro. probatur: quia deum dilige 
+          <lb ed="#C" n="19"/>re creaturam est deum velle eibonum: vel ergo 
+          <lb ed="#C" n="20"/>vult ei illud bonum pro nunc: vel pro alio temriore 
+          <lb ed="#C" n="21"/>si vult pro nunc / ergo causat creature bonum 
+          <lb ed="#C" n="22"/>pro nunc: patet: quia deum diligere 
+          creatu<lb ed="#C" n="23" break="no"/>ram nichil aliud est quam velle ei bonum: ergo 
+          <lb ed="#C" n="24"/>deum diligere creaturam pro nunc est 
+          ipsi<lb ed="#C" n="25" break="no"/>velle bonum pro nunc. Si secundum / non 
+          <lb ed="#C" n="26"/>vult bonum pro nunc: sed pro alio 
+          tempo<lb ed="#C" n="27" break="no"/>re quia causabit bonum protempote 
+          futu<lb ed="#C" n="28" break="no"/>ro: ergo deus non potest causare bonum in 
+          <lb ed="#C" n="29"/>creatura: nisi pro nunc vel aliquando: ideo 
+          <lb ed="#C" n="30"/>implicat quod deus diligat creaturam: &amp; quod non 
+          <lb ed="#C" n="31"/>velit ei bonum vel pro nunc vel pro 
+          tempo<lb ed="#C" n="32" break="no"/>re futuro.
+        </p>
+        <p xml:id="jacs34-w43949-d1e167">
+          ¶ Ex isto correlario infertur alid 
+          <lb ed="#C" n="33"/>correlarium: quod deus creaturas possibiles que 
+          <lb ed="#C" n="34"/>nec sunt: nec erunt deus non potest diligere. 
+          <lb ed="#C" n="35"/>Patet: deus in eis non causabit nec vult 
+          bo<lb ed="#C" n="36" break="no"/>num: ergo nunquam diliget: quia semper nihil 
+          <lb ed="#C" n="37"/>erunt: ergo deus nunquam vult eisbonum.
+        </p>
+        <p xml:id="jacs34-w43949-d1e181">
+          ¶ No 
+          <lb ed="#C" n="38"/>tandum preterea circa vocabulum ex 
+          chari<lb ed="#C" n="39" break="no"/>tate: quia ponitut in questione diligit ex 
+          cha<lb ed="#C" n="40" break="no"/>ritate: &amp;c. quod vt habetur id est sen. distin. xvii. 
+          <lb ed="#C" n="41"/>duplex est charitas scilicet creata &amp; increata. 
+          Cha<lb ed="#C" n="42" break="no"/>rit as creata est illa que infunditur quando homo 
+          <lb ed="#C" n="43"/>baptisatur vel quando conteritur de peccato: &amp; 
+          <lb ed="#C" n="44"/>efficitur gratus deo: ideo charitas creata est 
+          <lb ed="#C" n="45"/>qua homo efficitur gratus deo. Sed de 
+          cha<lb ed="#C" n="46" break="no"/>ritate increata dicit magister sentent iarum 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>quod est deus: &amp; non ponit aliam charitatem 
+          <lb ed="#C" n="48"/>&amp; in hoc non tenetur: sed ponitur inter erro 
+          <lb ed="#C" n="49"/>res magistri: &amp; hic est solum questio de 
+          cha<lb ed="#C" n="50" break="no"/>ritate increata: &amp; adhuc potest dupliciter 
+          in<lb ed="#C" n="51" break="no"/>telligi: vel quod sit principium dilectionis vel quod 
+          <lb ed="#C" n="52"/>sit ipsamet dinlectio.
+        </p>
+        <p xml:id="jacs34-w43949-d1e218">
+          ¶ Notandum in super 
+          <lb ed="#C" n="53"/>pr isto termino equaliter. quod dupliciter 
+          po<lb ed="#C" n="54" break="no"/>test intelligi creaturam equaliter diligi. 
+          Pri<lb ed="#C" n="55" break="no"/>mo modo equalitate boni voliti: secundo 
+          <lb ed="#C" n="56"/>modo equalitate dilectionis referendo ad 
+          <lb ed="#C" n="57"/>actum diligendi. Primomodo equaliter 
+          di<lb ed="#C" n="58" break="no"/>ligere aliqua est eis velle equale bonum: 
+          se<lb ed="#C" n="59" break="no"/>cundomodo equaliter aliqua diligi &amp; equa 
+          <lb ed="#C" n="60"/>li actu seu eque intenso diligere. Quantum ad 
+          <lb ed="#C" n="61"/>primum modum certum est quod non est 
+          pos<lb ed="#C" n="62" break="no"/>sibile quod in dilectione dei loquendo de 
+          actu<lb ed="#C" n="63" break="no"/>dilectionis sit inequalitas. Est ergo questio 
+          <lb ed="#C" n="64"/>de equalitate boni voliti.
+        </p>
+        <p xml:id="jacs34-w43949-d1e247">
+          ¶ Correlarie 
+          sequi<lb ed="#C" n="65" break="no"/>tur quod quancunque creaturam perfectiorem deus 
+          <lb ed="#C" n="66"/>magis diligit: ita quod quatuncunque creatura est 
+          <lb ed="#C" n="67"/>perfectior deus eam magis diligit: patet. quia 
+          <lb ed="#C" n="68"/>deus maius bonum causat in ea: quia esse eius 
+          <lb ed="#C" n="69"/>est perfectius: ideo eius esse est maiusbonum: 
+          <lb ed="#C" n="70"/>quia bonum &amp; ens conuertuntur 
+          capien<lb ed="#C" n="71" break="no"/>do diligere ex parte obiecti. Et ex hoc 
+          sequi<lb ed="#C" n="72" break="no"/>tur correlarie quod deus magis diligit animam 
+          <lb ed="#C" n="73"/>dannatam quam lapides: patet. quia vult illis 
+          ma<lb ed="#C" n="74" break="no"/>iorem perfectionem essentialiter. Et suum velle 
+          <lb ed="#C" n="75"/>est causare: &amp; causare est diligere. Quando 
+          <lb ed="#C" n="76"/>ergo est questio de dilectione creature si sit 
+          <lb ed="#C" n="77"/>questio de equalitate boni voliti certum est 
+          <lb ed="#C" n="78"/>quod semper magis diligit creaturam 
+          perfectio<lb ed="#C" n="79" break="no"/>rem.
+        </p>
+        <p xml:id="jacs34-w43949-d1e282">
+          ¶ lstis suppositis ponitur prima 
+          conclu<lb ed="#C" n="80" break="no"/>sio. deus abeterno diligit se &amp; omnia creata 
+          <lb ed="#C" n="81"/>&amp; creanda ex charitate formaliter que est essen 
+          <lb ed="#C" n="82"/>tia diuina.
+        </p>
+        <p xml:id="jacs34-w43949-d1e291">
+          ¶ Quantum ad primam partem 
+          pro<lb ed="#C" n="83" break="no"/>batur quod deus dilexit se ab eterno quia deus 
+          <lb ed="#C" n="84"/>ab eterno fuit beatus / ergo sempr dilexit se: 
+          <lb ed="#C" n="85"/>patet. quia nisi sic tunc aliquando esset in 
+          po<lb ed="#C" n="86" break="no"/>tentia ad diligendum se &amp; non diligendum 
+          <lb ed="#C" n="87"/>quod non potest esse. Similiter ab eterno 
+          dile<lb ed="#C" n="88" break="no"/>xit creaturas creandas: patet. quia ab eterno 
+          <lb ed="#C" n="89"/>cognouit illas &amp; habuit velle communica 
+          <lb ed="#C" n="90"/>re bonum cuilibet creature. Et hoc nihil est 
+          <lb ed="#C" n="91"/>aliud quam amare: igitur propositio vera. 
+        </p>
+        <p xml:id="jacs34-w43949-d1e313">
+          <lb ed="#C" n="92"/>¶ Secunda conclusio est. Possibilia non fu¬ 
+          <pb ed="#P" n="393"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>ta deus ande diligit. istud iam probatum est 
+          <lb ed="#C" n="2"/>innotabilibus. quia implicat quod deus diligat 
+          <lb ed="#C" n="3"/>aliquid aliud a se: quin communicet illi 
+          ali<lb ed="#C" n="4" break="no"/>quodbonum. patet: quia bene sequitur. deus 
+          <lb ed="#C" n="5"/>diligi / ergo vult eibonum. Et si vult bonum 
+          <lb ed="#C" n="6"/>comuuunicat vel communicaturus est 
+          pro<lb ed="#C" n="7" break="no"/>aliquo tempore / ergo non stat quod deus 
+          dili<lb ed="#C" n="8" break="no"/>gat aliquid non futurum. Bene tamen stat 
+          <lb ed="#C" n="9"/>quod deus ab eterno dilexerit aliquam 
+          creatu<lb ed="#C" n="10" break="no"/>ram &amp; tamen nunquam diliget: patet. de re 
+          cor<lb ed="#C" n="11" break="no"/>rupta que nunquam reproducetur deus dilexit 
+          <lb ed="#C" n="12"/>Et tauen nunquam potest velle eibonum: nec 
+          <lb ed="#C" n="13"/>est impotrstate postquam corrupta est.
+        </p>
+        <p xml:id="jacs34-w43949-d1e351">
+          ¶ Tertia 
+          <lb ed="#C" n="14"/>conclusio. deus solas creaturas rationales 
+          di<lb ed="#C" n="15" break="no"/>ligit primomodo &amp; proprie. patet: diligere 
+          <lb ed="#C" n="16"/>ptoprie ex charitate est diligere ad 
+          beatitu<lb ed="#C" n="17" break="no"/>dinem vel respectu beatitudinis: sed sic est quod 
+          <lb ed="#C" n="18"/>solas creaturas rationales deus diligit hoc 
+          <lb ed="#C" n="19"/>modo. Certum est quod solis treaturis rationa 
+          <lb ed="#C" n="20"/>libus deus potest velle virtutem &amp; bonos 
+          <lb ed="#C" n="21"/>actus: quia deus non potest velle alicui quod est 
+          <lb ed="#C" n="22"/>ei impossbile: ideo deus non potest dilige 
+          <lb ed="#C" n="23"/>re nisi creaturam rationalem primomodo i¬ 
+        </p>
+        <p xml:id="jacs34-w43949-d1e375">
+          <lb ed="#C" n="24"/>¶ Guatta conclusio. attendendo 
+          equalita<lb ed="#C" n="25" break="no"/>tem amoris penes actum dilectionis quo 
+          di<lb ed="#C" n="26" break="no"/>ligit formaliter se: &amp; alia diligit equaliter. 
+          <lb ed="#C" n="27"/>ista conclusio satis declarata est in notabilibus 
+        </p>
+        <p xml:id="jacs34-w43949-d1e386">
+          <lb ed="#C" n="28"/>¶ Vltima conclusio referendo equalitatem 
+          <lb ed="#C" n="29"/>dilectionis ad bona volita aut ordinem 
+          vo<lb ed="#C" n="30" break="no"/>lendi deus inequaliter diligit se &amp; creaturas: 
+          <lb ed="#C" n="31"/>istud est satis declaratum.
+        </p>
+        <p xml:id="jacs34-w43949-d1e397">
+          ¶ Sed est 
+          difficul<lb ed="#C" n="32" break="no"/>tas de reprobis. sint sortes &amp; plato: sortes 
+          prae<lb ed="#C" n="33" break="no"/>destinatus &amp; plato reprobus: volo quod sint 
+          <lb ed="#C" n="34"/>nunc in gratia: &amp; quod equaliter diligant deum. 
+          <lb ed="#C" n="35"/>Tunc sic arguitur / dicit deus: diligentes 
+          me<lb ed="#C" n="36" break="no"/>diligo / ergo equaliter me diligentes 
+          dili<lb ed="#C" n="37" break="no"/>go: sed sic est quod isti duo equaliter diligunt / 
+          <lb ed="#C" n="38"/>ergo: &amp;c. Oppositum tamen patet ex 
+          preha<lb ed="#C" n="39" break="no"/>bitis: quia deus vult maius bonum vni. &amp;c. 
+        </p>
+        <p xml:id="jacs34-w43949-d1e417">
+          <lb ed="#C" n="40"/>¶ Dico breuiter quod deus non equaliter eos 
+          <lb ed="#C" n="41"/>diligit quia vult vni beatitudinem &amp; alteri 
+          <lb ed="#C" n="42"/>non. immo non vult alteri beatitudinem. Et 
+          <lb ed="#C" n="43"/>ad argumentum respondet Holcot &amp; 
+          di<lb ed="#C" n="44" break="no"/>cit quod capit ibi diligere id est perseueranter viuere 
+          <lb ed="#C" n="45"/>secundum mandata dei vsque in extremum 
+          vi<lb ed="#C" n="46" break="no"/>te: sed si capiatur diligere id est habere habi¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>tum tunc non sequitur / diligentes me 
+          dili<lb ed="#C" n="48" break="no"/>go / ergo equaliter diligentes me equaliter 
+          <lb ed="#C" n="49"/>diligo nisi capiatur restrictiue: puta 
+          secun<lb ed="#C" n="50" break="no"/>dum presentem iusticiam equaliter illos 
+          din<lb ed="#C" n="51" break="no"/>ligit. Et sic non est difficultas.
+        </p>
+        <p xml:id="jacs34-w43949-d1e448">
+          ¶ Sed 
+          argui<lb ed="#C" n="52" break="no"/>tur contra primam conclusionem: deus 
+          di<lb ed="#C" n="53" break="no"/>ligit omnia creata / ergo diligit contradicto 
+          <lb ed="#C" n="54"/>ria aut contraria. Distingo quod diligat 
+          contra<lb ed="#C" n="55" break="no"/>dictoria aut contraria / aut quantum ad hoc quod 
+          <lb ed="#C" n="56"/>sint simul. Et sic bene verum est: immo ab 
+          eter<lb ed="#C" n="57" break="no"/>no deus in esse entitatis dilexit contradicto 
+          <lb ed="#C" n="58"/>tia / aut inesse veritatis sic quod simul vera aut 
+          <lb ed="#C" n="59"/>falsa: &amp; sic nego. Et de ista dilectione non est 
+          <lb ed="#C" n="60"/>ad propositum.
+        </p>
+        <p xml:id="jacs34-w43949-d1e471">
+          ¶ Sed dubitatur vtrum actus 
+          <lb ed="#C" n="61"/>quo deus diligit omnia sit proprius alicui 
+          <lb ed="#C" n="62"/>persone in diuinis. Respoedetur quod deum 
+          di<lb ed="#C" n="63" break="no"/>ligere se &amp; alia est actus essentialis / &amp; sic 
+          nul<lb ed="#C" n="64" break="no"/>li persone proprius. Bene verum est quod dile 
+          <lb ed="#C" n="65"/>ctio attribuitur spiritui sancto: quia omnia 
+          <lb ed="#C" n="66"/>que ad voluntatem pertinent solent attribui 
+          <lb ed="#C" n="67"/>spiritui sancto. Et ea que pertinent ad 
+          intel<lb ed="#C" n="68" break="no"/>lectum verbo / in rei tamenveritate non 
+          ma<lb ed="#C" n="69" break="no"/>gis conueniunt vnlpersone quam alteri. 
+        </p>
+        <p xml:id="jacs34-w43949-d1e493">
+          <lb ed="#C" n="70"/>¶ Dubitatur vltimo: vtrum deus plus dile 
+          <lb ed="#C" n="71"/>xerit petrum quam Ioannem. Ista questio est 
+          rui<lb ed="#C" n="72" break="no"/>nosa &amp; antiqua. Et certum est quod si intelliga 
+          <lb ed="#C" n="73"/>tur quantum ad actum dilectionis quod equaliter. 
+          <lb ed="#C" n="74"/>quia est ipse deus: sed loquendo de bonovo 
+          <lb ed="#C" n="75"/>sito est questio facti / &amp; ego nescio: quia non 
+          <lb ed="#C" n="76"/>inuenitur ex sacris litteris hoc determinatum 
+          <lb ed="#C" n="77"/>bene verum quod exhibuit plura signa amoris 
+          <lb ed="#C" n="78"/>lohanni: sed non sequitur: ergo plus dilexit: 
+          <lb ed="#C" n="79"/>quia etiam lude reprobo exhibuit plura 
+          si<lb ed="#C" n="80" break="no"/>gna amoris vt patet ex euangelio Et hec 
+          pau<lb ed="#C" n="81" break="no"/>ca sufficiant de presenti distinctione: sed quia 
+          <lb ed="#C" n="82"/>sequens agitata est in vigefimatertia: ideo 
+          <lb ed="#C" n="83"/>transeo ad trigesimamquartam. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

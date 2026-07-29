@@ -1,0 +1,218 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="212"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w04233"><!-- sent-l3d3q1 -->
+        <head xml:id="jacs34-w04233-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w04233-Hd1e103" type="question-title">Utrum virgo 
+          Maria mater Christi fuerit aliquando maculata 
+          peccato originali</head>
+        <p xml:id="jacs34-w04233-d1e106">
+          <lb ed="#C" n="65"/>¶ Distinctio tertia.
+        </p>
+        <p xml:id="jacs34-w04233-d1e111">
+          <lb ed="#C" n="66"/>IN 
+          PRECEPENTI<lb ed="#C" n="67" break="no"/>bus distinctionibus actum 
+          <lb ed="#C" n="68"/>est de persona carnem 
+          assu<lb ed="#C" n="69" break="no"/>mente &amp; modo 
+          assumen<lb ed="#C" n="70" break="no"/>di. 
+          Hic autem consequenter 
+          agi<lb ed="#C" n="71" break="no"/>tur de qualitate nature 
+          as<lb ed="#C" n="72" break="no"/>sumpte. ideo quaeritur 
+          pri<lb ed="#C" n="73" break="no"/>mo de sanctificatione virginis / vtrum virgo 
+          <lb ed="#C" n="74"/>Maria mater Christi fuerit aliquando maculata 
+          <lb ed="#C" n="75"/>peccato originali. 
+        </p>
+        <p xml:id="jacs34-w04233-d1e135">
+          Pro cuius declaratione 
+          <lb ed="#C" n="76"/>notandum quod sanctum in proposito capitur pro eo 
+          <lb ed="#C" n="77"/>quod est a peccato purgatum: sed hoc 
+          duplici<lb ed="#C" n="78" break="no"/>ter aliquid potest dici purgatum a peccato 
+          <lb ed="#C" n="79"/>Vno moo quod aliquo tempore habuerit peccatum &amp; 
+          <lb ed="#C" n="80"/>non sit amplius in peccato: &amp; tunc dicitur purgatum a 
+          <lb ed="#C" n="81"/>peccato quod infuit. alio moo dicitur purgatum a 
+          pec<lb ed="#C" n="82" break="no"/>cato quod nec inest nec infuit / sed infuisset nisi 
+          spe<lb ed="#C" n="83" break="no"/>cialiter poneretur obstaculum ne inesset. 
+          <lb ed="#C" n="84"/>Et sic questio est vtrum fuit virgo 
+          sanctifi<lb ed="#C" n="85" break="no"/>cata id est vtrum specialiter a deo fuerit 
+          preserua<lb ed="#C" n="86" break="no"/>ta per speciale dei auxilium quod non contraheret 
+          <lb ed="#C" n="87"/>peccatum. Secundo supponitur quod duplex est 
+          con<lb ed="#C" n="88" break="no"/>ceptio / quedam corporis / quedam anime / 
+          corpo<lb ed="#C" n="89" break="no"/>ris est seminum commixtio que praecedit tempore 
+          conce<lb ed="#C" n="90" break="no"/>ptionem anime.
+        </p>
+        <p xml:id="jacs34-w04233-d1e171">
+          ¶ Circa hanc questionem 
+          <lb ed="#C" n="91"/>an virgo aliquando fuerit in peccato originali / 
+          <lb ed="#C" n="92"/>&amp; postea sanctificata vel ante fuerit per spe¬ 
+          <pb ed="#P" n="213"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>ciale auxilium preseruata ne illud contraheret 
+          <lb ed="#C" n="2"/>fuit duplex modus dicendi temporibus 
+          anti<lb ed="#C" n="3" break="no"/>quis: sed nunc vnus est &amp; alter prohibitus per 
+          <lb ed="#C" n="4"/>concilium basiliense. Multi antiquorum vt 
+          <lb ed="#C" n="5"/>Alex. Tho. &amp; Bo. credunt ipsam fuisse 
+          conce<lb ed="#C" n="6" break="no"/>ptam in originali. vnde originale est in sola 
+          <lb ed="#C" n="7"/>anima rationali / nam in eodem est originale in 
+          <lb ed="#C" n="8"/>quo est iusticia originalis. sed in sola anima 
+          exi<lb ed="#C" n="9" break="no"/>stit iusticia originalis. igitur. Cum ergo 
+          que<lb ed="#C" n="10" break="no"/>ritur an virgo contraxerit originale / non 
+          queri<lb ed="#C" n="11" break="no"/>tur an in commixtione seminum fuerit 
+          origina<lb ed="#C" n="12" break="no"/>le. quia nondum erat anima: sed questio est vtrum 
+          <lb ed="#C" n="13"/>organisatione facta in primo instanti in quo 
+          <lb ed="#C" n="14"/>creata est anima &amp; corpori organisato 
+          infu<lb ed="#C" n="15" break="no"/>sa an modo &amp; lege communi contraxerit originale. 
+          <lb ed="#C" n="16"/>Dicunt quod sic in illo instanti / quia generata fuit per 
+          <lb ed="#C" n="17"/>propagationem &amp; commixtionem seminum sicut 
+          <lb ed="#C" n="18"/>nascuntur omnes / &amp; ex fetiditate carnis fuit 
+          contra<lb ed="#C" n="19" break="no"/>cta labes peccati originalis id est caruit iusticia 
+          <lb ed="#C" n="20"/>originali quam tenebatur habere. &amp; fundant se 
+          <lb ed="#C" n="21"/>in multis auctoritatibus &amp; rationibus / nam 
+          ha<lb ed="#C" n="22" break="no"/>betur ad Ro. tertio omnes in Adam peccauerunt 
+          <lb ed="#C" n="23"/>&amp; egent gloria dei. ibi nulla fit exceptio. &amp; 
+          <lb ed="#C" n="24"/>loquitur de illis qui modo naturali 
+          descende<lb ed="#C" n="25" break="no"/>runt ex adam. ergo cum virgo ex illis fuerit 
+          con<lb ed="#C" n="26" break="no"/>traxit originale ex primo parente. &amp; nulla 
+          <lb ed="#C" n="27"/>fit exceptio / ergo. Sanctus Tho. adducit 
+          du<lb ed="#C" n="28" break="no"/>as rationes. prima: nisi virgo contraxerit 
+          origi<lb ed="#C" n="29" break="no"/>nale Christus non fuit vniversalis nature humane 
+          <lb ed="#C" n="30"/>redemptor. Patet: bene sequitur / virgo Maria 
+          <lb ed="#C" n="31"/>non fuit in originali: ergo non eguit 
+          redem<lb ed="#C" n="32" break="no"/>ptione a peccato / ergo non fuit merito passionis 
+          <lb ed="#C" n="33"/>Christi liberata. &amp; vltra: ergo Christus non 
+          <lb ed="#C" n="34"/>fuit vniuersalis redemptor. Secunda ratio est 
+          ex<lb ed="#C" n="35" break="no"/>hiis que fuerunt in virgine. nam passa est 
+          pena<lb ed="#C" n="36" break="no"/>litates &amp; mortem quam sunt pene peccati 
+          origina<lb ed="#C" n="37" break="no"/>lis: ergo / alias si fuerit preseruata ab originali 
+          <lb ed="#C" n="38"/>debuit consequenter preseruari a penis 
+          consequen<lb ed="#C" n="39" break="no"/>tibus originale aut concomitantibus. Ista est 
+          <lb ed="#C" n="40"/>ergo prima opinio quam est condemnata in concilio 
+          <lb ed="#C" n="41"/>basiliensi / sed qui illam defendebant non 
+          pecca<lb ed="#C" n="42" break="no"/>bant quia nondum erat determinatum de parte 
+          <lb ed="#C" n="43"/>vera / ideo probleumatice poterant 
+          deffensa<lb ed="#C" n="44" break="no"/>re quancunque partem. Similiter sancti multi 
+          er<lb ed="#C" n="45" break="no"/>rauerunt in multis: quia nondum erat oppositum 
+          <lb ed="#C" n="46"/>decretum per ecclesiam: sed post determinatio¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>nem ecclesie deffensare oppositum esset 
+          here<lb ed="#C" n="48" break="no"/>ticum: conclusio ergo vera quod virgo nunquam fuit 
+          <lb ed="#C" n="49"/>in originali peccato. vnde Sco. dicit quod 
+          pos<lb ed="#C" n="50" break="no"/>sibile est quod fuerit in originali per instans 
+          conce<lb ed="#C" n="51" break="no"/>ptionis. &amp; quamuis hoc fuerit possibile de 
+          po<lb ed="#C" n="52" break="no"/>tentia absoluta nunquam tam fuit / &amp; precipua 
+          ra<lb ed="#C" n="53" break="no"/>tio eius talis. Decens est quod perfectissimus 
+          redem<lb ed="#C" n="54" break="no"/>ptor habeat perfectissimum modum liberandi: 
+          <lb ed="#C" n="55"/>sed Christus fuit perfectissimus liberator: 
+          er<lb ed="#C" n="56" break="no"/>go debuit habere perfectissimum modum 
+          libe<lb ed="#C" n="57" break="no"/>randi respectu alicuius redempti / &amp; non 
+          vide<lb ed="#C" n="58" break="no"/>tur respectu cuius nisi virginis: &amp; redimere 
+          <lb ed="#C" n="59"/>isto modo est impedire ne aliquis efficiatur 
+          <lb ed="#C" n="60"/>filius ire / vel ne aliquis incidat in odium illius 
+          <lb ed="#C" n="61"/>in cuius odium alias incideret / hoc est / facere 
+          <lb ed="#C" n="62"/>ne contrahat culpam ratione cuius creatura 
+          ha<lb ed="#C" n="63" break="no"/>beatur odio / est perfectior modus liberandi 
+          <lb ed="#C" n="64"/>quam facere quod priusquam incurrerit culpam remittatur 
+          <lb ed="#C" n="65"/>illa: ergo Christus respectu virginis debuit 
+          <lb ed="#C" n="66"/>habere istum modum redimendi: sicut dictum 
+          <lb ed="#C" n="67"/>est / sanctificare aliquando tamen valet sicut impedire 
+          <lb ed="#C" n="68"/>ne contrahatur culpa quam alias contraheretur. 
+          ali<lb ed="#C" n="69" break="no"/>quando tantum valet sicut a culpa contracta liberari. &amp; 
+          <lb ed="#C" n="70"/>sanctificari primo modo perfectius est quam secundo 
+          <lb ed="#C" n="71"/>modo. nam multo perfectius non contraxisse 
+          cul<lb ed="#C" n="72" break="no"/>pam quam post contractam liberari ab illa: ergo si christus 
+          <lb ed="#C" n="73"/>habuit prfectissimum modum sanctificandi 
+          respe<lb ed="#C" n="74" break="no"/>ctu creature habuit illum respectu virginis 
+          glo<lb ed="#C" n="75" break="no"/>riose scilicet cauere ne illa caderet in culpam. 
+          <lb ed="#C" n="76"/>ergo oportet fateri quod nunquam contraxit 
+          origina<lb ed="#C" n="77" break="no"/>le. &amp; ista est ratio suasiua. Alie sunt rationes quae 
+          <lb ed="#C" n="78"/>sunt ex Aug. Omnes autem auctoritates 
+          scriptu<lb ed="#C" n="79" break="no"/>re &amp; sanctorum quae dicunt omnes cecidisse in 
+          origi<lb ed="#C" n="80" break="no"/>nale intelliguntur nisi fuerint specialiter 
+          praeserua<lb ed="#C" n="81" break="no"/>ti vel impediti / &amp; omnes sonantes quod nulla fuit 
+          ex<lb ed="#C" n="82" break="no"/>ceptio sunt intelligende quantum ex se / &amp; secluso 
+          <lb ed="#C" n="83"/>impedimento extrinseco.
+        </p>
+        <p xml:id="jacs34-w04233-d1e364">
+          ¶ Resolutio / ipsa 
+          <lb ed="#C" n="84"/>virgo fuit praeseruata a peccato originali. &amp; nisi 
+          <lb ed="#C" n="85"/>specialiter praeseruata contraxisset originale 
+          pecca<lb ed="#C" n="86" break="no"/>tum / quod nihil aliud est quam carentia iusticie 
+          ori<lb ed="#C" n="87" break="no"/>ginalis debite in esse quantum ad formale saltem. 
+          <lb ed="#C" n="88"/>Occham vero tenet oppositum / illa carentia &amp; 
+          <lb ed="#C" n="89"/>in se &amp; in equalenti vocatur originale &amp; 
+          praeser<lb ed="#C" n="90" break="no"/>uatur ab illa per infusionem iusticie 
+          origina<lb ed="#C" n="91" break="no"/>lis aut illius equiualentis scilicet caritatis / 
+          <lb ed="#C" n="92"/>ita est praeseruata virgo gloriosa. deus simul 
+          <pb ed="#P" n="214"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>cum infusione anime infundit caritatem / &amp; sic 
+          <lb ed="#C" n="2"/>habuit iusticiam originalem adminus in 
+          equi<lb ed="#C" n="3" break="no"/>ualenti / &amp; sic preseruata fuit ne contraheret 
+          <lb ed="#C" n="4"/>originale. Vnde dicit Scotus nisi 
+          preserua<lb ed="#C" n="5" break="no"/>ta fuisset prius naturaliter fuisset virgo 
+          sub<lb ed="#C" n="6" break="no"/>originali quam sub gratia / quia in se derelicta 
+          si<lb ed="#C" n="7" break="no"/>ne auxilio extrinseco fuisset in originali. 
+          <lb ed="#C" n="8"/>Ad aliam rationem partis aduerse nisi 
+          vir<lb ed="#C" n="9" break="no"/>go concepta fuisset in originali non fuisset 
+          <lb ed="#C" n="10"/>Christus vniuersalis redemptor. nego immo 
+          <lb ed="#C" n="11"/>perfectius fuit redemptor virginis isto 
+          mo<lb ed="#C" n="12" break="no"/>do scilicet preseruando ea a peccato quam ab 
+          ip<lb ed="#C" n="13" break="no"/>so eam releuando. Patet igitur quod numquam fuit in 
+          <lb ed="#C" n="14"/>originali / &amp; si preseruata ab originali etiam 
+          <lb ed="#C" n="15"/>preseruata fuit ab actuali / quod est magis 
+          fu<lb ed="#C" n="16" break="no"/>giendum quam originale saltem mortale. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

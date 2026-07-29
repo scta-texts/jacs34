@@ -1,0 +1,1828 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 2</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 2</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="421"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w49834"><!-- sent-l4d14q2 -->
+        <head xml:id="jacs34-w49834-Hd1e101">Quaestio 2</head>
+        <head xml:id="jacs34-w49834-Hd1e103" type="question-title">
+          An poenitetur secundum illas 
+          quattuor acceptiones sit actus 
+          virtutis et an aliquo 
+          illorum poenitere vt est actus virtutis requiratur ad 
+          delendum peccatum.
+        </head>
+        <p xml:id="jacs34-w49834-d1e106">
+          ¶ Secunda questio 
+          <lb ed="#C" n="17"/>IN ista questione duo sunt 
+          <lb ed="#C" n="18"/>articuli. in primo quaeritur an 
+          <lb ed="#C" n="19"/>penitetur secundum illas 
+          quat<lb ed="#C" n="20" break="no"/>tuor acceptiones sit actus 
+          <lb ed="#C" n="21"/>virtutis. In secundo 
+          articu<lb ed="#C" n="22" break="no"/>o ostenditur / an aliquo 
+          illo<lb ed="#C" n="23" break="no"/>rum penitere vt est actus virtutis requiratur ad 
+          <lb ed="#C" n="24"/>delendum peccatum.
+        </p>
+        <p xml:id="jacs34-w49834-d1e126">
+          ¶ Pro primo articulo ponun 
+          <lb ed="#C" n="25"/>tur quattuor conclusiones principales. prima / 
+          <lb ed="#C" n="26"/>Penitere potest esse actus virtuosus. pro cuius 
+          <lb ed="#C" n="27"/>decaratione notandum quod legissator iuste vin 
+          <lb ed="#C" n="28"/>dicat &amp; punit pecatam per quod transgredietur lex 
+          <lb ed="#C" n="29"/>igitur &amp; minister legislatoris. Patet consequentia / quando 
+          <lb ed="#C" n="30"/>cun que actus alicuius ministri est bonus hoc 
+          <lb ed="#C" n="31"/>ideo est quia est conformislegissatori cuius talis 
+          <lb ed="#C" n="32"/>est minister. sed sic est quodquilibet est minister 
+          <lb ed="#C" n="33"/>dei in puniendo &amp; vindicando pecatum suum: 
+          er<lb ed="#C" n="34" break="no"/>go secundum rectam rationem quilibet iuste vindicat 
+          <lb ed="#C" n="35"/>pcctnm suum. &amp; hoc est penitere de quo loqumur 
+          <lb ed="#C" n="36"/>igitur penitere est actus virtuosus.
+        </p>
+        <p xml:id="jacs34-w49834-d1e155">
+          ¶ Si que 
+          <lb ed="#C" n="37"/>ras / an vindicatur peccatam sua sit penitere isto 
+          pri<lb ed="#C" n="38" break="no"/>mo modo. Dico quod sic. Contra: ergo deus 
+          dici<lb ed="#C" n="39" break="no"/>tur peniterr / quia vindicat peccatam.
+        </p>
+        <p xml:id="jacs34-w49834-d1e165">
+          ¶ Rndetur quod 
+          <lb ed="#C" n="40"/>peniterr non solum dicit vindicare preccatum sed 
+          con<lb ed="#C" n="41" break="no"/>notat quod illud peccatum sit commissum ab ipsomet 
+          <lb ed="#C" n="42"/>vindicante. &amp; hoc connotat peniterur quod sibi 
+          ipsi<lb ed="#C" n="43" break="no"/>teneat penam &amp; obligetur sibi ipsi dare penam. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e176">
+          <lb ed="#C" n="44"/>¶ Contra / aliquis iuste penitet / &amp; tamen non habet 
+          <lb ed="#C" n="45"/>habitum virtutis: ergo peniterr non est actus 
+          vir<lb ed="#C" n="46" break="no"/>tutis.
+        </p>
+        <p xml:id="jacs34-w49834-d1e185">
+          ¶ Re spondetur / actus dicter esse actus virtu¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>tis tripliciter. Vno modo quia est elicitus ab 
+          <lb ed="#C" n="48"/>habitu quae dicitur virtus. Alio modo quia genera 
+          <lb ed="#C" n="49"/>virtutem &amp; hoc modo non oportet quod penit ere 
+          <lb ed="#C" n="50"/>sit actus virtutis. nam accidit actui virtuoso 
+          <lb ed="#C" n="51"/>vel quod producatur a virtute vel quod genet virtutem 
+        </p>
+        <p xml:id="jacs34-w49834-d1e201">
+          <lb ed="#C" n="52"/>¶ Tertio modo direr actus virtutis quia natus est 
+          <lb ed="#C" n="53"/>geneare vel augere virtutem. isto modo penitere est 
+          <lb ed="#C" n="54"/>actus virtutis. consequnter in secunda conclusione declarat 
+          <lb ed="#C" n="55"/>Sco. cuius virtutis est iste actus quod ditmr 
+          penite<lb ed="#C" n="56" break="no"/>re &amp; antequam accedat ad conclusionem praemittit vnum 
+          <lb ed="#C" n="57"/>notabile tale. Penitere requrit noticiam 
+          distin<lb ed="#C" n="58" break="no"/>ctam illius de quo aliquis penitet. Vnde quando 
+          ali<lb ed="#C" n="59" break="no"/>quis penitet sunt multa quam se habent per ordinem. 
+          <lb ed="#C" n="60"/>primo est velle imparatiuum imperans causas 
+          tri<lb ed="#C" n="61" break="no"/>sticie ad inuicem. Secundo sunt ipse cause ipsam 
+          <lb ed="#C" n="62"/>tristiciam causantes. Tertio est ipsa tristicia 
+          <lb ed="#C" n="63"/>Quarto est complacentia &amp; velle ipsius tristicie. 
+          <lb ed="#C" n="64"/>Quinto ex illo velle sequitur gaudium de 
+          tristi<lb ed="#C" n="65" break="no"/>cia. Secundum dictum Augustini. peccator 
+          de<lb ed="#C" n="66" break="no"/>pecato doleat &amp; de dolore gaudeat vt sortes 
+          <lb ed="#C" n="67"/>peccauit aliquo peccato puta fornicationis: 
+          ha<lb ed="#C" n="68" break="no"/>bet istum ordinem in penitendo. Nam primo 
+          ha<lb ed="#C" n="69" break="no"/>bet velle impaatiuum quo impeat causas tristicie 
+          <lb ed="#C" n="70"/>&amp; cause tristicie illius sunt due scilicet 
+          apprse<lb ed="#C" n="71" break="no"/>hensio illius fornicationis &amp; nole seu odio 
+          <lb ed="#C" n="72"/>hare illam fornicationem. Tunc dico o velle 
+          il<lb ed="#C" n="73" break="no"/>lud imparatiuum quo voluntas impeat 
+          intellectui<lb ed="#C" n="74" break="no"/>vt consideret &amp; apprehendat illam fornicationem 
+          <lb ed="#C" n="75"/>&amp; voluntati vt detestetur illam fornicationem 
+          <lb ed="#C" n="76"/>est primum. Secundum est apprehensio 
+          illiusfor<lb ed="#C" n="77" break="no"/>nicationis &amp; nolitio seu odium illius. Tertium 
+          <lb ed="#C" n="78"/>est ipsa tristicia que causatur ex apprehensio 
+          <lb ed="#C" n="79"/>ne fornicationis &amp; nolitione eiusdem. 
+          Quar<lb ed="#C" n="80" break="no"/>tum est vnum velle quo vult hate tristiciam. Quin 
+          <lb ed="#C" n="81"/>to ad illud velle quo vult harte tristiciam sequitur 
+          <lb ed="#C" n="82"/>gaudium. &amp; tunc verificatur dictum Aug. peccator 
+          de<lb ed="#C" n="83" break="no"/>pecato doleat &amp;c. Doctor ponit ordinem inter 
+          <lb ed="#C" n="84"/>ista. primum se habet vt causa principalis tristicie 
+          <lb ed="#C" n="85"/>remota. Secundum se habet vt causa proxima 
+          <lb ed="#C" n="86"/>tristice. Tertium se habet vt effectus. Quartum 
+          <lb ed="#C" n="87"/>se habet vt actus cadens supra tristiciam tanquam 
+          <lb ed="#C" n="88"/>super obm. Quntum se habet vt effectus sequens 
+          <lb ed="#C" n="89"/>ex illo actu. ¶Istis suppositis ponitur talis 
+          <lb ed="#C" n="90"/>propote. Nihil detur proprie &amp; per se vindicare nisi pri 
+          t<lb ed="#C" n="91" break="no"/>mum istorum quinque puta illud velle imparatiuum 
+          <lb ed="#C" n="92"/>quo quis imparat illas causas tristicie. Patet in vin 
+          <pb ed="#P" n="422"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>dicante superiore &amp; inferiore debet esse actus 
+          <lb ed="#C" n="2"/>vindicandi eiusdem rationis &amp; eiusdem 
+          spenei<lb ed="#C" n="3" break="no"/>Declaratur hoc / deus vult vindicare peccam 
+          <lb ed="#C" n="4"/>meum / deus est vindicans superior / ego est volo 
+          vi<lb ed="#C" n="5" break="no"/>dicare peccatu meum ego sum vindicans 
+          inferior<lb ed="#C" n="6" break="no"/>Dico quod illi actus sunt eiusdem ratiois quia siec vin 
+          <lb ed="#C" n="7"/>dicans superior vult infigetrmpenam est vindicans 
+          in<lb ed="#C" n="8" break="no"/>ferior perper pecatum &amp; sub eisdem circunstantiis / sed 
+          <lb ed="#C" n="9"/>sic est quod nihil vniforme seu simile in 
+          vindi<lb ed="#C" n="10" break="no"/>cante superiore &amp; inferiore nisi illud velle 
+          impera<lb ed="#C" n="11" break="no"/>tiuum: ergo illud velle imparatiuum deter vindicare 
+          <lb ed="#C" n="12"/>nam sicut vindicans inferior puta ego imperat 
+          cau<lb ed="#C" n="13" break="no"/>sas pene ita &amp; deus vidicans superior: ergo pro 
+          <lb ed="#C" n="14"/>pote vera scilicet quod vsest vindicarur nisi illud velle 
+          <lb ed="#C" n="15"/>imperatiuum. Item probatur ista propoteo a posteriori / quia 
+          a<lb ed="#C" n="16" break="no"/>lia quatuor pet esse a qubusdam causis 
+          indetermi<lb ed="#C" n="17" break="no"/>natis &amp; signanter secundum id est peet fieri bene &amp; 
+          ma<lb ed="#C" n="18" break="no"/>le a causa bona vrmala / sed de isto dicit Sco 
+          pa<lb ed="#C" n="19" break="no"/>rum est curandum. Hoc supposito sit hec 
+          conclu<lb ed="#C" n="20" break="no"/>sio / peniterur capiendo pro velle vindicare est actus 
+          <lb ed="#C" n="21"/>alicuius spenalis virtutis id est ille actus non 
+          parti<lb ed="#C" n="22" break="no"/>net indifferenter ad quamlibet virtutem sed ad 
+          cer<lb ed="#C" n="23" break="no"/>tam &amp; determinatam. Patet probatione communi qua 
+          de<lb ed="#C" n="24" break="no"/>bet aliquis probare de aliquo actu quod sit 
+          spenal<lb ed="#C" n="25" break="no"/>virtutis. Et hoc sic ille actus est spiailis virtutis 
+          <lb ed="#C" n="26"/>qui habet spenale obnne &amp; spenales circunstantias 
+          <lb ed="#C" n="27"/>sed iste actus puta velle vindicare est huiusmo 
+          i<lb ed="#C" n="28" break="no"/>ergo. hent enim spenale obn puta peccatum vindica 
+          <lb ed="#C" n="29"/>bile &amp; et spenales circunstantias scilicet perper 
+          debi<lb ed="#C" n="30" break="no"/>tum finem &amp; tali modo: ergo penitere primo moeo 
+          <lb ed="#C" n="31"/>est actus spenalis virtutis. Et ad videndum cuius 
+          <lb ed="#C" n="32"/>sit virtutis descendendum est per virtutes. Vnde 
+          vir<lb ed="#C" n="33" break="no"/>tus prima sui diuisione diuiditur in appetitiuam 
+          <lb ed="#C" n="34"/>&amp; intellectiuam. Vnde virtus intellectiua est que 
+          <lb ed="#C" n="35"/>est in intellectu quam vocatur prudentia quam incliat 
+          ali<lb ed="#C" n="36" break="no"/>quem ad recte iudicandum de aliquo quid sit 
+          facien<lb ed="#C" n="37" break="no"/>dum vel fugiendum. Tunc ponitur propote. Istud velle 
+          <lb ed="#C" n="38"/>vindicartr non est actus virtutis intellectine. Quia 
+          <lb ed="#C" n="39"/>est actus voluntatis vt voluntas estt Patet anes / istd 
+          <lb ed="#C" n="40"/>velle vindicarur non est nisi velle imparatiuum impranes 
+          <lb ed="#C" n="41"/>causas pene &amp; tale non conuenit nisi voluntati. 
+          <lb ed="#C" n="42"/>Noo ene conuenit potentie sensitiue quia nulla 
+          ta<lb ed="#C" n="43" break="no"/>lis habet imperare intellectui / neque voluntati / nequoe 
+          <lb ed="#C" n="44"/>conuenit intellectui quia intellectus non potest impraru 
+          <lb ed="#C" n="45"/>sibi ipsei &amp; voluntati: ergo solum conuenit volunta 
+          <lb ed="#C" n="46"/>ti. &amp;uia sola voluntas habet impeare sibiipsti &amp; 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>intellectui / secundum Augustinum voluntas 
+          co<lb ed="#C" n="48" break="no"/>pulat parentem cum ple. &amp; hoc quantum ad intellectum 
+          <lb ed="#C" n="49"/>&amp; quantum ad voluntatem voluntas imperat sibi vnde 
+          pro<lb ed="#C" n="50" break="no"/>les est actus intellectus vel voluntatis / parens est 
+          <lb ed="#C" n="51"/>intellectus vel voluntas / patet secundo ista 
+          <lb ed="#C" n="52"/>conclusio quia virtus intellectiua inclinat 
+          <lb ed="#C" n="53"/>habentem ad esse verum vel non esse verum 
+          <lb ed="#C" n="54"/>id est ad iudicandum de aliquo vero puta de 
+          ali<lb ed="#C" n="55" break="no"/>quo sic agendo vel non sic agendo / sed sic est quod 
+          <lb ed="#C" n="56"/>velle vindicare non est actus quo sic dictetur de 
+          <lb ed="#C" n="57"/>aliquo agendo vlfugiendo: ergo non est actus 
+          <lb ed="#C" n="58"/>virtutis intellectine. E quo sequitur quod velle 
+          vindi<lb ed="#C" n="59" break="no"/>care peccatuum non est actus virtutis intellectine sed 
+          <lb ed="#C" n="60"/>appetitine id est virtutis exnentis involuntate. Sed 
+          quan<lb ed="#C" n="61" break="no"/>ritur modo cuius virtutis appetitine.
+        </p>
+        <p xml:id="jacs34-w49834-d1e431">
+          ¶ Pro 
+          solu<lb ed="#C" n="62" break="no"/>tione notandum quod virtus appetitima est quodem 
+          habi<lb ed="#C" n="63" break="no"/>tus exnes in voluntate subiectine quam inclimat ad 
+          ali<lb ed="#C" n="64" break="no"/>quid volendum vffugiendum. Et diuiditur virtus 
+          ap<lb ed="#C" n="65" break="no"/>petitina. Quia quandam est ordinatina ad se / alia est 
+          or<lb ed="#C" n="66" break="no"/>dinatia circa alterum. Virtus appetitina 
+          ordina<lb ed="#C" n="67" break="no"/>tia ad se est illa quam inclinat hbnentem ad recte volendum 
+          <lb ed="#C" n="68"/>ea quam sunt circa se &amp; partinent ad ipsum. &amp; ista 
+          diui<lb ed="#C" n="69" break="no"/>ditur intemperantiam &amp; fortitudinem. nam iste due 
+          vir<lb ed="#C" n="70" break="no"/>tutes ordinant haebnentem circa ea quam partinent 
+          sibi<lb ed="#C" n="71" break="no"/>ipsi. Alia est quam est ordinatina circa alterum quam inclinat 
+          <lb ed="#C" n="72"/>ad reddendum alteri quod suum est / &amp; vocatur 
+          iusti<lb ed="#C" n="73" break="no"/>cia quam inclinat heanentem ad volendum alteri quod 
+          suun<lb ed="#C" n="74" break="no"/>est. Tunc ponitur talis propoteo. velle vindicare preccatu 
+          <lb ed="#C" n="75"/>ase commissum non est virtutis appetitine ordinantis 
+          <lb ed="#C" n="76"/>ad se. patet / istum actum quest vindicatur pecatu potest 
+          <lb ed="#C" n="77"/>aliquis elicere circa alterum sicut circa ipsum. vmo 
+          <lb ed="#C" n="78"/>si aliquis vindicet pecatu suum non vindicat se 
+          ni<lb ed="#C" n="79" break="no"/>si tanquam alterum: ergo sequituquo non est actus virtutis 
+          <lb ed="#C" n="80"/>ordinantis ad se &amp; per consequneus erit actus virtutis 
+          or<lb ed="#C" n="81" break="no"/>dinantis ad alterum. &amp; per conseques sequitur resolutorie quod 
+          <lb ed="#C" n="82"/>velle vindicarmr peccatum est actus iusticie. Dices 
+          <lb ed="#C" n="83"/>actus quo volo vindicare peccatuu meum non est 
+          <lb ed="#C" n="84"/>circa alterum: ergo non est iusticie / cum iusticia 
+          <lb ed="#C" n="85"/>inclinat ad reddendum alteri quod suum est. Rnedet 
+          <lb ed="#C" n="86"/>Sco. subtiliter quod iusticia est circa alterum 
+          vel<lb ed="#C" n="87" break="no"/>circa seipsum se hebentem ac si esset alter. Vnde accir 
+          <lb ed="#C" n="88"/>dit quod illemet qu vindicat peccatu sit ipsemet 
+          qui<lb ed="#C" n="89" break="no"/>peccauit puta ex commissone legisatoris scilicet 
+          <lb ed="#C" n="90"/>dei qua ex benignitate sua voluit quod quilibet 
+          hoeo<lb ed="#C" n="91" break="no"/>peccans esset mister in puniendo peccat suum. nam 
+          <lb ed="#C" n="92"/>sicut dicimus quod dato quod vindicem peccatu mene 
+          <pb ed="#P" n="423"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>ita quod illud vindicare accidit michi pro quao 
+          <lb ed="#C" n="2"/>deus voluit quod essem minster in puniendo peccata 
+          <lb ed="#C" n="3"/>meum / ideo si quilibet puniat peccatum fuum hoc est de 
+          per<lb ed="#C" n="4" break="no"/>accidens pro quanto ipsemet peccator est minster &amp; reus. 
+          <lb ed="#C" n="5"/>Patet igitur ex his quod velle vindicare peccatum 
+          <lb ed="#C" n="6"/>est actus iusticie. Diceret aliquis sub 
+          iusti<lb ed="#C" n="7" break="no"/>cia continentur due virtutes scilicet anicitia. vnde anicitia 
+          <lb ed="#C" n="8"/>est vnus hbitus inclinans voluntatem amici ad se 
+          con<lb ed="#C" n="9" break="no"/>formandum voluntati alterius in licitis &amp; 
+          ho<lb ed="#C" n="10" break="no"/>nestis / ad corrigendum etiam amicum si necesse 
+          <lb ed="#C" n="11"/>sit &amp; hoc vt amicus sit dignus amari. Et tunc 
+          <lb ed="#C" n="12"/>quaritur vtrum istd velle vindicare pecatuum sit actus 
+          <lb ed="#C" n="13"/>anicitie. Et arguitur quod sic / quia amicitia inclinat ad 
+          <lb ed="#C" n="14"/>reconsiliandum amicum sed per istam vindictam qua 
+          <lb ed="#C" n="15"/>quis vindicat pecatum suum quis reconsiliatur ipsi deo / 
+          er<lb ed="#C" n="16" break="no"/>go ille actus est actus amicitie
+        </p>
+        <p xml:id="jacs34-w49834-d1e540">
+          ¶ Pro solutoe 
+          <lb ed="#C" n="17"/>notandum quod lata est differentia inter vindictam &amp; 
+          <lb ed="#C" n="18"/>correctionem. Nam iusticia vindicatiua est vna 
+          <lb ed="#C" n="19"/>virtus quam inclinat ad puniendum aliquod pecatu 
+          secun<lb ed="#C" n="20" break="no"/>dum quod lex committit. Vnde vindicta respicit 
+          corres<lb ed="#C" n="21" break="no"/>potedentiam pene ad culpam secundum legem siue 
+          con<lb ed="#C" n="22" break="no"/>comittetur correctio puniti siue non. Vnde iusta 
+          <lb ed="#C" n="23"/>est pena qua aliquis sic punitur quod exterminetur 
+          <lb ed="#C" n="24"/>&amp; tamen non est correctio.
+        </p>
+        <p xml:id="jacs34-w49834-d1e561">
+          ¶ Si dicas si aliquis 
+          exter<lb ed="#C" n="25" break="no"/>minetur vsque ad mortem inclusiue est magna 
+          cru<lb ed="#C" n="26" break="no"/>delitas: ergo non est iusta vindicta.
+        </p>
+        <p xml:id="jacs34-w49834-d1e568">
+          ¶ Rnendetur 
+          <lb ed="#C" n="27"/>negando quod sit ibi crudelitas dato quod occidatur 
+          <lb ed="#C" n="28"/>quia finis ipsius correctionis non est vt ego 
+          <lb ed="#C" n="29"/>satier sed vt lex impleatur ita videlicet quod finis 
+          <lb ed="#C" n="30"/>cuiuslibet iuste vindicte debet esse bonum 
+          le<lb ed="#C" n="31" break="no"/>gis. ideo non est crudelitas.
+        </p>
+        <p xml:id="jacs34-w49834-d1e581">
+          ¶ Dices quis est finis 
+          <lb ed="#C" n="32"/>istius legis. Duplex est lex / diuina&amp; humana. 
+          <lb ed="#C" n="33"/>humana quam ponitur ab homnine &amp; ipsoius finis non est 
+          <lb ed="#C" n="34"/>legislatorsed bonum reipulice. sed finis 
+          le<lb ed="#C" n="35" break="no"/>gis diuine est ipse legislator. Vnde si quaratur 
+          <lb ed="#C" n="36"/>qure debet seruari ista lex diuina. Rnedetur perper 
+          le<lb ed="#C" n="37" break="no"/>gislatorem siue peroper amorem &amp; dlectationem eius 
+          <lb ed="#C" n="38"/>ratio est quia in lege humana bonum legislatoris 
+          <lb ed="#C" n="39"/>non estbonum tantmn sicut est bonum cone: sed in lege 
+          di<lb ed="#C" n="40" break="no"/>uina ipse legislator est maius bonum. Vnde tota 
+          <lb ed="#C" n="41"/>relatio debet referri ad ipsem legislatorem ita 
+          <lb ed="#C" n="42"/>quod si quaeratur quare punitur hoc ranendetur vt 
+          ser<lb ed="#C" n="43" break="no"/>uetur lex: sed quanre vis quod seruetur lex: randetur quod 
+          <lb ed="#C" n="44"/>propter bonum cone. Sed quare est bonum comne. Rne 
+          <lb ed="#C" n="45"/>detur quod propter ipsum deum quia deus est melius 
+          bo<lb ed="#C" n="46" break="no"/>num quam bonum cone.
+        </p>
+        <p xml:id="jacs34-w49834-d1e616">
+          ¶ Ex isto textu posset trahi¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>vnum subtilissimum argumentum ad probandum quod 
+          ma<lb ed="#C" n="48" break="no"/>gis debeant puniri peccatam quam sunt grauiora &amp; non 
+          <lb ed="#C" n="49"/>illa quam sunt magis contra bonum reipublice. Et 
+          <lb ed="#C" n="50"/>arguitur sic: bonum legis vltimum est bonum ipseius 
+          <lb ed="#C" n="51"/>dei quam est legislator: quia diximus quod bonum reip. 
+          <lb ed="#C" n="52"/>non est nisi propter bonum praseius dei: sed peccatam 
+          gra<lb ed="#C" n="53" break="no"/>uiora sunt magis offensiua dei quam minus 
+          gra<lb ed="#C" n="54" break="no"/>uia: ergo res publica magis debet punire 
+          <lb ed="#C" n="55"/>pctam grauiora. Et confirmatur: bonum dei non est 
+          <lb ed="#C" n="56"/>peroper bonum reipublice: sed ediuerso bonum 
+          reip<lb ed="#C" n="57" break="no"/>propter bonum dei: ergo magis debet res 
+          publi<lb ed="#C" n="58" break="no"/>ca punire peccatam quam sunt contra bonum dei quam quam sunt 
+          <lb ed="#C" n="59"/>contra bonum cone. &amp; sic fornicator magis 
+          de<lb ed="#C" n="60" break="no"/>bet puniri quam latro mile aureorum. habemus 
+          <lb ed="#C" n="61"/>resolutorie quod iusta vindicta respicit 
+          corre<lb ed="#C" n="62" break="no"/>spondentiam pene ad culpam secundum legem non 
+          <lb ed="#C" n="63"/>curando: siue sit correctio puniti siue non. 
+          <lb ed="#C" n="64"/>Sed de amicitia aliud est: quia si amicitia inclinac 
+          <lb ed="#C" n="65"/>ad puniendum aliquem non inclinat ad puniendum 
+          <lb ed="#C" n="66"/>illum nisi vt ille sit magis amabilis ita 
+          videli<lb ed="#C" n="67" break="no"/>cet quod amicitia non curat nisi illam punitionem quam 
+          <lb ed="#C" n="68"/>facit amicum magis amabilem siue illa punitio 
+          <lb ed="#C" n="69"/>sit magna siue pearua: ideo lata est differentia 
+          inter<lb ed="#C" n="70" break="no"/>vindictam &amp; animcitiam: quia vindicare non est actus 
+          ami<lb ed="#C" n="71" break="no"/>citie.
+        </p>
+        <p xml:id="jacs34-w49834-d1e675">
+          ¶ Consequenter ponitur solutio 
+          ratio<lb ed="#C" n="72" break="no"/>num quod penitere sit actus anicitie: anicitia est 
+          vir<lb ed="#C" n="73" break="no"/>tus hanens plures actus quorum vnus est reconsilia 
+          <lb ed="#C" n="74"/>re amicum id est reducere in amicitiam pristinam: sed 
+          <lb ed="#C" n="75"/>penitere est actus per quem quis reconsiliatur ipsi deo: 
+          <lb ed="#C" n="76"/>ergo penitere praemo modoscilicet vindicare peccatam est 
+          a<lb ed="#C" n="77" break="no"/>ctus amicitie.
+        </p>
+        <p xml:id="jacs34-w49834-d1e691">
+          ¶ Respoedetur quod licet ita sit quod per 
+          <lb ed="#C" n="78"/>amicitiam reconsiliemus nobis amicum 
+          sci<lb ed="#C" n="79" break="no"/>licet deum tamen penitentia seu penitere 
+          <lb ed="#C" n="80"/>non est propter hoc principaliter vt 
+          recon<lb ed="#C" n="81" break="no"/>silietur ipse deus.
+        </p>
+        <p xml:id="jacs34-w49834-d1e703">
+          ¶ Et si queras ad quem 
+          <lb ed="#C" n="82"/>ergo finem est penitentia / puta istud velle 
+          <lb ed="#C" n="83"/>vindicare.
+        </p>
+        <p xml:id="jacs34-w49834-d1e710">
+          ¶ Respondetur quod vt penitens 
+          <lb ed="#C" n="84"/>fiat immunis a pena ad quam obligatur 
+          <lb ed="#C" n="85"/>propeccato suo vt sit debita correspondentia pene 
+          <lb ed="#C" n="86"/>ad culpam eo modo sicut lex precepit. 
+          <lb ed="#C" n="87"/>Secundo arguitur sic: vnus actus amicitie est 
+          <lb ed="#C" n="88"/>corrigere amicum vt amicus sit dignus 
+          ama<lb ed="#C" n="89" break="no"/>ri. Hoc supposito ponitur talis maior. 
+          amici<lb ed="#C" n="90" break="no"/>tie est corrigere amicum vt amicus sit dignus 
+          <lb ed="#C" n="91"/>amari secluso illo quod repugnat honeste 
+          a<lb ed="#C" n="92" break="no"/>micitie: sed istud vindicare peccata est corrigere 
+          <pb ed="#P" n="424"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>amicum vt sit dignus amari. Patet minor / quia 
+          <lb ed="#C" n="2"/>si ille quo vindicat procae nuo vindicet vt ipsemet satietur 
+          <lb ed="#C" n="3"/>iniuste vindicat: ergo debet punire &amp; vindica 
+          <lb ed="#C" n="4"/>re gratia puniti.d it vt punitus sit amabilis: ergo 
+          <lb ed="#C" n="5"/>si vindicare debeat dici iustum debet dici actus 
+          <lb ed="#C" n="6"/>amicitie. Consilr dico quod vindicare peca n non 
+          <lb ed="#C" n="7"/>est principalir perper istum finem puta vt correctus 
+          <lb ed="#C" n="8"/>efficiatur amabilis / neque etiam vt ipse puniens 
+          <lb ed="#C" n="9"/>satietur ita videlicet quod vindicare pecatu non est 
+          peroper<lb ed="#C" n="10" break="no"/>vindicantem neque etiam propter vindicatum: sed 
+          era<lb ed="#C" n="11" break="no"/>legis scilicet vt lex illa quam praecipit punitionem 
+          pecca<lb ed="#C" n="12" break="no"/>ti impleatur. Et cum infertur ergo erit crudelitas. 
+          <lb ed="#C" n="13"/>nego consqueniam. &amp; ratio est: quia ratio crudelitatis 
+          tol<lb ed="#C" n="14" break="no"/>litur per hoc quod lex seruatur. Contra: dicit Arist. 
+          <lb ed="#C" n="15"/>secundo retho. quod magna est differentia inter 
+          puni<lb ed="#C" n="16" break="no"/>tionem &amp; correctionem. Quia correctio fit 
+          gria<lb ed="#C" n="17" break="no"/>correcti vt efficiatur amabilis &amp; desiderabilis / 
+          <lb ed="#C" n="18"/>sed punitio fit punientis gratia vt videlicet 
+          pu<lb ed="#C" n="19" break="no"/>niens satietur. &amp; istud secundum est crudelitas tam in 
+          <lb ed="#C" n="20"/>iudice quam in nuncio iudicis. Quia siue lex 
+          siue<lb ed="#C" n="21" break="no"/>minister vindicet vt satietur est ibi crudelitas: sed 
+          <lb ed="#C" n="22"/>ille quo vindicat peccatum non vindicat vt ipse satietur 
+          <lb ed="#C" n="23"/>ergo vidicat gria correcti vt correctus 
+          corri<lb ed="#C" n="24" break="no"/>gat. &amp; hoc est actus anicitie: ergo vindicare 
+          pec<lb ed="#C" n="25" break="no"/>catum est actus amicitie. Hoc autem tali modo 
+          <lb ed="#C" n="26"/>confirmatur. Nam magna est differentia 
+          <lb ed="#C" n="27"/>inter vindicantem &amp; corrigentem / quia corrigens vt 
+          <lb ed="#C" n="28"/>corrigens non corrigit nisi gratia correcti vt fiat 
+          <lb ed="#C" n="29"/>amabilis: sed vidicans non vindicat gratia 
+          corre<lb ed="#C" n="30" break="no"/>cti nec etiam gria ipsiusmet punientis / sed vt lex 
+          <lb ed="#C" n="31"/>impleatur. lon omnia illa argumenta ex ffa 
+          ymagi<lb ed="#C" n="32" break="no"/>natione procedunt scilicet quod vindicta fiat gratia 
+          correcti<lb ed="#C" n="33" break="no"/>quod est fim / vmo vindicta fit vt conseruetur 
+          <lb ed="#C" n="34"/>lex. Ex quo infert doctor quod iste actus scilicet 
+          <lb ed="#C" n="35"/>vindicare peccatu est vnus actus iustitie 
+          distin<lb ed="#C" n="36" break="no"/>guendo iustitiam contra iustitiam amicitiam &amp; 
+          contra<lb ed="#C" n="37" break="no"/>iustitiam commutatiuam quam iusticiam possumus 
+          <lb ed="#C" n="38"/>vocare iustitiam punitiuam. Queritur an iste 
+          a<lb ed="#C" n="39" break="no"/>ctus sit actus nobilis / raendetur quod iste actus quo est 
+          <lb ed="#C" n="40"/>vindicare pecataum est nobilior inter omnes actus 
+          iu<lb ed="#C" n="41" break="no"/>stitie capiendo iustitiam in sua comunitate excepto 
+          <lb ed="#C" n="42"/>vno scilicet actu praemiationis. Vnde isti duo actus scilicet 
+          <lb ed="#C" n="43"/>actus praemiationis &amp; actus punitionis seu actus 
+          <lb ed="#C" n="44"/>iustitie punitiue differunt ab aliins actibus 
+          iu<lb ed="#C" n="45" break="no"/>stitie: quia alii actus iustitie indifferenter penent 
+          <lb ed="#C" n="46"/>conuenire cuilibet persone siue publice siue pri¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>uate: sed isti duo actus solum conueniunt 
+          pso<lb ed="#C" n="48" break="no"/>nis publicis in republica puta legislatori&amp; 
+          <lb ed="#C" n="49"/>eius ministris / ideo ist i duo actus sunt ceterie 
+          <lb ed="#C" n="50"/>perfectiores: &amp; inter illa duo actus praemiandi est 
+          <lb ed="#C" n="51"/>nobilior / quia habet nobiliora extrema: nam 
+          <lb ed="#C" n="52"/>habet meritum &amp; habet praemium quod datur propter 
+          <lb ed="#C" n="53"/>meritum: sed actus puniendi non hadet talia 
+          ex<lb ed="#C" n="54" break="no"/>trema: sed habet pro extremis culpam &amp; penam. 
+          <lb ed="#C" n="55"/>Consequenter ponitur talis concso que magis 
+          de<lb ed="#C" n="56" break="no"/>clarat qualis actus sit actus vindicandi 
+          pecca<lb ed="#C" n="57" break="no"/>tum dicens quod est actus voluntatis quam voluntas 
+          <lb ed="#C" n="58"/>habet impeare sibi &amp; ipsi intellectui / &amp; istud 
+          <lb ed="#C" n="59"/>imperium partinet ad irascibilem. Dicit Sco. in 
+          <lb ed="#C" n="60"/>tertio / potentia irascibilis reperitur in parte 
+          sen<lb ed="#C" n="61" break="no"/>sitiua quam habet organum circa cor / &amp; ista potem 
+          <lb ed="#C" n="62"/>tia irascibilis habet proprium actum scilicet vindicare 
+          <lb ed="#C" n="63"/>offendens quod vindicare vocatur irasci: tunc 
+          di<lb ed="#C" n="64" break="no"/>co quod licet irascibilis proprie partineat ad 
+          par<lb ed="#C" n="65" break="no"/>tem sensitiuam in voluntate: tame reperitur aliquid 
+          si<lb ed="#C" n="66" break="no"/>mile potentie irascibili. Vnde voluntas potest 
+          di<lb ed="#C" n="67" break="no"/>cipotentia irascibilis pro quanto ipsa voluntas 
+          po<lb ed="#C" n="68" break="no"/>test harte hunc actum: volo punire offendens: ido 
+          <lb ed="#C" n="69"/>conclusio nostra principalis est vera / quod 
+          vindi<lb ed="#C" n="70" break="no"/>care peccatum est actus voluntatis cuius est 
+          im<lb ed="#C" n="71" break="no"/>perare imporio partinente ad potentiam 
+          irascibi<lb ed="#C" n="72" break="no"/>lem. Correlarium voluntas considerata vt 
+          ira<lb ed="#C" n="73" break="no"/>scibilis potentia habet hunc actum: scilicet vin 
+          <lb ed="#C" n="74"/>dicare peccatum a seipsa commissum. per cuius 
+          <lb ed="#C" n="75"/>declaratione notandum quod voluntas sine 
+          quacun<lb ed="#C" n="76" break="no"/>quue disfinctione in se nec reali nec formali 
+          vo<lb ed="#C" n="77" break="no"/>catur appetitus concupiscibilis &amp; 
+          irascibi<lb ed="#C" n="78" break="no"/>lis. Vnde vt est appepitus irascibilis 
+          conue<lb ed="#C" n="79" break="no"/>nit sibi punire aliquid quod est impeditiuum 
+          <lb ed="#C" n="80"/>alicuius boni: sed sic est quod peccatum est 
+          im<lb ed="#C" n="81" break="no"/>peditiuum boni nostri: scilicet glorie / ideo 
+          <lb ed="#C" n="82"/>voluntas volens punire peccatum quod est 
+          <lb ed="#C" n="83"/>impeditiuum boni nostrid icitur appetitus 
+          <lb ed="#C" n="84"/>irascibilis / ita quod voluntas vt irascibilis 
+          ha<lb ed="#C" n="85" break="no"/>bet vindicare / quod si vindicet offendentem 
+          <lb ed="#C" n="86"/>sequitur delectatio / si non vindicet 
+          sequi<lb ed="#C" n="87" break="no"/>tur ira / ideo vindicare est in appetitu 
+          irasci<lb ed="#C" n="88" break="no"/>bili. Sed appetitus concupiscibilis est qui 
+          <lb ed="#C" n="89"/>obiecto statim apprsehenso tanquam 
+          conuenienti<lb ed="#C" n="90" break="no"/>vel disconuenienti tendit super illud quod 
+          <lb ed="#C" n="91"/>nature sue est conueniens fugiendo disconueniens.
+        </p>
+        <p xml:id="jacs34-w49834-d1e936">
+          <pb ed="#P" n="425"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>QVERITVR quis actus est 
+          <lb ed="#C" n="2"/>nobilior vel actus 
+          chari<lb ed="#C" n="3" break="no"/>tatis puta dilectio dei vel 
+          <lb ed="#C" n="4"/>actus vindicandi peccatum. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e952">
+          <lb ed="#C" n="5"/>¶ Que actus vindicandi sit no 
+          <lb ed="#C" n="6"/>bilior patet: quia ille actus 
+          <lb ed="#C" n="7"/>est nobilior mediante quo 
+          <lb ed="#C" n="8"/>voluntas imperat alium actum: sed mediante 
+          <lb ed="#C" n="9"/>actu vindicandi voluntas imperat actum 
+          chari<lb ed="#C" n="10" break="no"/>tatis: ergo actus vindicandi est nobilior: 
+          pa<lb ed="#C" n="11" break="no"/>tet minor: nam voluntas volens vindicare 
+          pec<lb ed="#C" n="12" break="no"/>catum: ex hoc imperat sibiipsi vt amet / &amp; 
+          di<lb ed="#C" n="13" break="no"/>ligat deum.
+        </p>
+        <p xml:id="jacs34-w49834-d1e974">
+          ¶ Pro solutione ponitur talis 
+          propo<lb ed="#C" n="14" break="no"/>sitio: manifestum est quod actus charitatis est no 
+          <lb ed="#C" n="15"/>bilior quam actus vindicandi peccatum &amp; 
+          simili<lb ed="#C" n="16" break="no"/>ter illa virtus scilicet charitas est nobilior 
+          il<lb ed="#C" n="17" break="no"/>la virtute que inclinat ad vindicandum 
+          pec<lb ed="#C" n="18" break="no"/>catum. patet quia ille actus est nobilior 
+          quaoha<lb ed="#C" n="19" break="no"/>bet nobilius &amp; perfectius obiectum: sed actus 
+          <lb ed="#C" n="20"/>charitatis est huiusmodi: quia habet deum 
+          <lb ed="#C" n="21"/>pro obiecto quam actus vindicandi peccatum: 
+          er<lb ed="#C" n="22" break="no"/>go.
+        </p>
+        <p xml:id="jacs34-w49834-d1e996">
+          ¶ Correlarium. penitentia non est ita 
+          nobi<lb ed="#C" n="23" break="no"/>lis sicut charitas: aut sicut alia virtus 
+          theo<lb ed="#C" n="24" break="no"/>logica: immo non est nobilior virtus inter 
+          <lb ed="#C" n="25"/>virtutes quam sunt circa obiectum creatum.
+        </p>
+        <p xml:id="jacs34-w49834-d1e1006">
+          ¶ Ad 
+          ar<lb ed="#C" n="26" break="no"/>gumentum quo probatur quod actus 
+          peniten<lb ed="#C" n="27" break="no"/>di sit nobilior actu charitatis voluntas per 
+          se<lb ed="#C" n="28" break="no"/>mediante actu penitendi potest imperare dile 
+          <lb ed="#C" n="29"/>ctionem dei: ergo actus penitendi est 
+          nobi<lb ed="#C" n="30" break="no"/>lior. nego illam: &amp; ponitur talis propositio. 
+          <lb ed="#C" n="31"/>voluntas est ita potens quod mediantibus 
+          diuer<lb ed="#C" n="32" break="no"/>sis habitibus potest vti seipsa quasi 
+          circulari<lb ed="#C" n="33" break="no"/>ter. declaratur sic. Voluntas mediante 
+          chari<lb ed="#C" n="34" break="no"/>tate potest producere dilectionem dei: &amp; 
+          habi<lb ed="#C" n="35" break="no"/>ta dilectione dei potest ex hoc imperare: vt 
+          <lb ed="#C" n="36"/>sequatur detestatio &amp; vindicta peccati: 
+          simi<lb ed="#C" n="37" break="no"/>liter ediuerso ex actu vindicandi peccatum 
+          po<lb ed="#C" n="38" break="no"/>test etiam voluntas imperare amorem dei. Ideo 
+          <lb ed="#C" n="39"/>voluntas potest sibiipsi imperare. qu. circula 
+          <lb ed="#C" n="40"/>riter.
+        </p>
+        <p xml:id="jacs34-w49834-d1e1041">
+          ¶ Correlarium. virtutes dicuntur sorores 
+          <lb ed="#C" n="41"/>ex eo quod voluntas habens vnum actum virtutis 
+          <lb ed="#C" n="42"/>mediante illo immediate imperat actum alterius 
+          <lb ed="#C" n="43"/>virtutis.
+        </p>
+        <p xml:id="jacs34-w49834-d1e1050">
+          ¶ Correlarium. dato quod concedam quod 
+          <lb ed="#C" n="44"/>mediante actu vindicandi voluntas imperet 
+          di<lb ed="#C" n="45" break="no"/>lectionem dei non infertur ex hoc quod actus 
+          vin<lb ed="#C" n="46" break="no"/>dicandi sit nobilior quam dilectio dei.
+        </p>
+        <p xml:id="jacs34-w49834-d1e1059">
+          ¶ Notan¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>dum quod charitas &amp; iusticia punitiua sunt 
+          due<lb ed="#C" n="48" break="no"/>virtutes: ideo tota difficultas est 
+          quomo<lb ed="#C" n="49" break="no"/>do vna virtus potest inclinare ad aliam 
+          vir<lb ed="#C" n="50" break="no"/>tutem. Vnde aliquam virtutem inclinare ad 
+          <lb ed="#C" n="51"/>actum alterius virtutis potest intelligi dupliciter. 
+          <lb ed="#C" n="52"/>Vnomodo immediate &amp; sic est falsum: quia 
+          <lb ed="#C" n="53"/>virtus immediate inclinat ad actus tales ex 
+          <lb ed="#C" n="54"/>quibus genita est. Alio modo mediate 
+          sci<lb ed="#C" n="55" break="no"/>licet mediante actu suo &amp; sic dicit doc. quod 
+          ali<lb ed="#C" n="56" break="no"/>qua virtus mediate potest inclinare ad actum 
+          <lb ed="#C" n="57"/>virtutis alterius: immo ad actum alterius 
+          po<lb ed="#C" n="58" break="no"/>tentie scilicet intellectus vt velle detestari 
+          pec<lb ed="#C" n="59" break="no"/>catum suum partialiter inclinat ad actum 
+          cha<lb ed="#C" n="60" break="no"/>ritatis id est partialiter potest concurrere ad 
+          <lb ed="#C" n="61"/>actum charitatis. Displicentia enim pecti 
+          concur<lb ed="#C" n="62" break="no"/>rit ad actum dilectionis dei: immo etiam ad actum 
+          <lb ed="#C" n="63"/>intellectus falsum &amp; non rectum. dicit doc. quod 
+          <lb ed="#C" n="64"/>humilitas que est in voluntate inclinat ad 
+          <lb ed="#C" n="65"/>causandum iudicium quod iste est melior me cum 
+          <lb ed="#C" n="66"/>tamen sit oppositum communiter / dicunt tamen 
+          <lb ed="#C" n="67"/>aliqui quod istud iudicium quo iudico istum esse 
+          <lb ed="#C" n="68"/>meliorem me non prouenit ab humilitate sed 
+          <lb ed="#C" n="69"/>ex quibusdam coniecturis &amp; conditionibus 
+          <lb ed="#C" n="70"/>quas apprehendo in isto. Sicut ergo ista 
+          iu<lb ed="#C" n="71" break="no"/>sticia punitiua inclinat mediante actu suo 
+          <lb ed="#C" n="72"/>ad actum charitatis: ita charitas etiam ad actum 
+          iu<lb ed="#C" n="73" break="no"/>sticie punitiue. hinc est quod bonushomo non 
+          <lb ed="#C" n="74"/>diu manet in suo peccato. Ideo iste 
+          recipro<lb ed="#C" n="75" break="no"/>ce inclinant ad actus suos. Dices postquam 
+          re<lb ed="#C" n="76" break="no"/>ciproce inclinant ad actus suos que istarum 
+          <lb ed="#C" n="77"/>erit nobilior &amp; superior: Respoedet quod 
+          nobi<lb ed="#C" n="78" break="no"/>litas actuum &amp; habituum communiter 
+          accipi<lb ed="#C" n="79" break="no"/>tur secundum nobilitatem obiecti &amp; hoc 
+          secun<lb ed="#C" n="80" break="no"/>dum obiecta diuersa charitas de deo est: 
+          lu<lb ed="#C" n="81" break="no"/>sticia de ipso peccato: ergo charitas est 
+          nobi<lb ed="#C" n="82" break="no"/>lior iusticia. Vnde concludimus virtutem sim 
+          <lb ed="#C" n="83"/>pliciter esse nobiliorem alia que habet 
+          obie<lb ed="#C" n="84" break="no"/>ctum nobilius propter quod magis sibi 
+          conue<lb ed="#C" n="85" break="no"/>nit imperare: sed charitas habet obiectum no 
+          <lb ed="#C" n="86"/>bilissimum puta finem vltimum scilicet deum 
+          ex<lb ed="#C" n="87" break="no"/>quo sibi conuenit imperare actus aliarum 
+          vir<lb ed="#C" n="88" break="no"/>tutum: ergo est nobilior. Ista regula posita 
+          <lb ed="#C" n="89"/>declaratur per aliam regulam ciuilem / in 
+          pote<lb ed="#C" n="90" break="no"/>statibus ordinatis habens finem superiorem 
+          vti<lb ed="#C" n="91" break="no"/>tur aliis habentibus finem inferiorem: vt 
+          prin<lb ed="#C" n="92" break="no"/>ceps est in republica ad gubernandum totam 
+          <pb ed="#P" n="426"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>rempublicam prepositus Parisiene. estad 
+          gu<lb ed="#C" n="2" break="no"/>bernandum solum hanc ciuitatem Parisienem. 
+          rex<lb ed="#C" n="3" break="no"/>habet finem superiorem: &amp; ideo debet vti 
+          pre<lb ed="#C" n="4" break="no"/>posito tanquam subiecto suo qui habet finem in 
+          <lb ed="#C" n="5"/>feriorem / ad propositum applicando actus 
+          cha<lb ed="#C" n="6" break="no"/>ritatis habet finem superiorem scilicet deum: 
+          er<lb ed="#C" n="7" break="no"/>go debet vti aliis actibus virtutum haben 
+          <lb ed="#C" n="8"/>tium finem inferiorem. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e1185">
+          <lb ed="#C" n="9"/>¶ SC A PPARE T his dictis de primo 
+          actu<lb ed="#C" n="10" break="no"/>penitendiscilicet velle vindicare peccatum 
+          <lb ed="#C" n="11"/>Sco. recapitulat quam dicta sunt per ordinem dicens 
+          <lb ed="#C" n="12"/>quod velle vindicare peccatum est velle impera 
+          <lb ed="#C" n="13"/>tiuum. Secundo eius effectus est tristicia. 
+          Ter<lb ed="#C" n="14" break="no"/>tio illa tristicia causatur per aliqua 
+          instrumen<lb ed="#C" n="15" break="no"/>ta que sunt detestatio &amp; apprehensio 
+          pecca<lb ed="#C" n="16" break="no"/>ti. Quarto obiectum illius velle vindicare est 
+          <lb ed="#C" n="17"/>peccatum ipsum commissum. Quinto ille qui 
+          <lb ed="#C" n="18"/>vindicat habet auctoritatem vindicandi a 
+          le<lb ed="#C" n="19" break="no"/>gislatore scilicet deo qui cuilibet concessit 
+          <lb ed="#C" n="20"/>vt esset minister suiipsius. Sexto talis 
+          vin<lb ed="#C" n="21" break="no"/>dicat propter finem. Vnde finis est vt lex 
+          ad<lb ed="#C" n="22" break="no"/>impleatur &amp; vlterius propter bonum 
+          commu<lb ed="#C" n="23" break="no"/>ne &amp; tandem propter ipsem deum qui est 
+          legisla<lb ed="#C" n="24" break="no"/>tor. Septimo iste actus est specialis virtutis 
+          <lb ed="#C" n="25"/>scilicet iusticie punitiue existens in voluntate 
+          <lb ed="#C" n="26"/>quo ad partem siue vim irascibilem vel saltem 
+          <lb ed="#C" n="27"/>quo ad aliquid correspondens parti 
+          irascibi<lb ed="#C" n="28" break="no"/>li: ideo talis actus habet proprium subiectum 
+          <lb ed="#C" n="29"/>scilicet voluntatem. Octauo iste actus non est 
+          <lb ed="#C" n="30"/>tam nobilis sicut actus charitatis vel actus 
+          <lb ed="#C" n="31"/>alterius virtutis theologice / &amp; sic de primo 
+          <lb ed="#C" n="32"/>actu penitentie / &amp; omnes doctores loquentes 
+          <lb ed="#C" n="33"/>de isto primo actu consentiunt Scoto. &amp; 
+          dis<lb ed="#C" n="34" break="no"/>sentiunt ab illo in secundo actu vt videbitur. 
+          <lb ed="#C" n="35"/>que pE sEC VNpa Slo NFiC A 
+          TO<lb ed="#C" n="36" break="no"/>ne. Penitere secundomodo est detestari 
+          seu<lb ed="#C" n="37" break="no"/>odire peccatum a se commissum / &amp; talis actus 
+          <lb ed="#C" n="38"/>est actus virtutis id est fit conformiter ad rectam 
+          <lb ed="#C" n="39"/>rationem: sed cuius virtutis: Dicit Doc. quod 
+          <lb ed="#C" n="40"/>nullius virtutis determinate: sed omnim inde 
+          <lb ed="#C" n="41"/>terminate. Od autem detestari peccatum a se 
+          con<lb ed="#C" n="42" break="no"/>missum sit conforme recte rationi. Patet: quia 
+          <lb ed="#C" n="43"/>recta ratio dictat quod sicut complacendum est in 
+          <lb ed="#C" n="44"/>bono honesto: ita displicendum est de malo 
+          <lb ed="#C" n="45"/>inhonesto. ergo recta ratio dictat peccatum 
+          <lb ed="#C" n="46"/>esse detestandum &amp; fugiendum cum sit malum inho¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>nestum / ergo est actus virtutis. Regula omnis 
+          <lb ed="#C" n="48"/>virtus que inclinat ad delectandum in aliquo 
+          <lb ed="#C" n="49"/>obiecto inclinat ad detestandum oppositum 
+          illi<lb ed="#C" n="50" break="no"/>obiecti: vt castitas virginalis inclinat hoinem 
+          <lb ed="#C" n="51"/>adseruandum virginitatem. virginitas 
+          inclina<lb ed="#C" n="52" break="no"/>bit ad detestandum oppositum illius virtutis 
+          <lb ed="#C" n="53"/>scilicet verba impudica &amp; actus venereos. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e1287">
+          <lb ed="#C" n="54"/>¶ Contra. detestari obiectum quod est oppositum 
+          <lb ed="#C" n="55"/>obiecto quod acceptatur est totaliter alius actus 
+          <lb ed="#C" n="56"/>virtutis distinctus ab alio actu illius 
+          obie<lb ed="#C" n="57" break="no"/>cti quod acceptatur: ergo si prim est a bona 
+          vir<lb ed="#C" n="58" break="no"/>tute alius est ab opposito: vt volo seruare 
+          <lb ed="#C" n="59"/>virginitatem alius actus est ab illo quo nolo 
+          <lb ed="#C" n="60"/>corrumpi / nolo audire verba inhonesta? 
+        </p>
+        <p xml:id="jacs34-w49834-d1e1306">
+          <lb ed="#C" n="61"/>¶ Pro solutione notandumquod quandocumqesunt duo 
+          <lb ed="#C" n="62"/>actus alterius &amp; alterius obiecti nunquam 
+          pos<lb ed="#C" n="63" break="no"/>sunt esse ab eadem virtute in specie: sed bene 
+          <lb ed="#C" n="64"/>ab eadem in genere: &amp; ideo hoc debet 
+          intelli<lb ed="#C" n="65" break="no"/>gi in genere &amp; secundum aliam &amp; aliam speciem 
+          il<lb ed="#C" n="66" break="no"/>lius generis.
+        </p>
+        <p xml:id="jacs34-w49834-d1e1322">
+          ¶ Dico vltra quod virtus etiam in 
+          <lb ed="#C" n="67"/>specie quam inclinat ad acceptandum aliquod obie 
+          <lb ed="#C" n="68"/>ctum inclinat ad detestandum oppositum 
+          media<lb ed="#C" n="69" break="no"/>te scilicet mediante actu suo vt virginitas in 
+          <lb ed="#C" n="70"/>clinat ad actus virginitatis immediate: sed 
+          <lb ed="#C" n="71"/>mediante isto actu inclinabit ad actum alterius 
+          <lb ed="#C" n="72"/>virtutis quam erit detestari oppositum virginita 
+          <lb ed="#C" n="73"/>tis. Sicicer quia humilitas inclinat ad actum 
+          humi<lb ed="#C" n="74" break="no"/>litatis etiam inclinat ad detestandum actum super 
+          <lb ed="#C" n="75"/>bie oppositum actui humilitatis: &amp; sic de 
+          quali<lb ed="#C" n="76" break="no"/>bet virtute. Ideo regula vera scilicet quod que 
+          <lb ed="#C" n="77"/>cumque virtus inclinat ad coplacendum de bono 
+          <lb ed="#C" n="78"/>honesto etiam eadem virtus inclinat ad 
+          displi<lb ed="#C" n="79" break="no"/>cendum de bono inhonesto opposito illi 
+          bo<lb ed="#C" n="80" break="no"/>no honesto.
+        </p>
+        <p xml:id="jacs34-w49834-d1e1355">
+          ¶ E ista regula sequitur 
+          extra<lb ed="#C" n="81" break="no"/>textum quod non est inconueniens quod eadem virtus in 
+          <lb ed="#C" n="82"/>inclinet ad amorem &amp; ad odium: immo qualibet 
+          in<lb ed="#C" n="83" break="no"/>clinat ad amorem &amp; ad odium hoc tamen est 
+          respe<lb ed="#C" n="84" break="no"/>ctu diuersorum. Ex quo infertur quod detestari 
+          pec<lb ed="#C" n="85" break="no"/>catum indifferenter partinet ad quamlibet virtutem 
+          <lb ed="#C" n="86"/>supple appetitiuam: ita quod nulli/ specialis sed 
+          <lb ed="#C" n="87"/>cuiuscumque appetitiue.
+        </p>
+        <p xml:id="jacs34-w49834-d1e1373">
+          ¶ Contra. detestatio 
+          <lb ed="#C" n="88"/>pccti bene circunstantionata est virtuosa / ergo 
+          ali<lb ed="#C" n="89" break="no"/>cuius determinate virtutis scilicet 
+          temperan<lb ed="#C" n="90" break="no"/>tie / vel fortitudinis / vriusticie. Dico quod non 
+          <lb ed="#C" n="91"/>est determinate virtutis quir non datur 
+          determi<lb ed="#C" n="92" break="no"/>nata virtus ad quam spectet omnis talis detesta 
+          <pb ed="#P" n="427"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>tio. Nam non omnis detestatio omnium peccatorum 
+          <lb ed="#C" n="2"/>spectat ad temperantiam. Nec omnis ad fortitudi 
+          <lb ed="#C" n="3"/>nem. Nec omnis ad iusticiam sed aliqua ad 
+          temperan<lb ed="#C" n="4" break="no"/>tiam / aliqua ad fortitudinem / aliqua ad 
+          iusti<lb ed="#C" n="5" break="no"/>ciam. Nam vt dictum est: quaecunque virtus inclinat 
+          <lb ed="#C" n="6"/>ad acceptandum aliquodobiectum inclinat 
+          conse<lb ed="#C" n="7" break="no"/>quenter ad refugiendum obiectum contrarium. ergo 
+          <lb ed="#C" n="8"/>temperantia inclinat ad detestandum pecatum 
+          ten<lb ed="#C" n="9" break="no"/>perantie contrarium scilicet actum intemperantie: &amp; 
+          pro<lb ed="#C" n="10" break="no"/>consequnus detestatio peccati intemperantie spectat ad 
+          ten<lb ed="#C" n="11" break="no"/>perantiam. Sicier cum iusticia inclinat ad actum 
+          iu<lb ed="#C" n="12" break="no"/>sticie inclinabit ad refugiendum &amp; 
+          detestan<lb ed="#C" n="13" break="no"/>dum actum iniusticie / ergo detestatio actus 
+          iniu<lb ed="#C" n="14" break="no"/>sticie spectat ad iusticiam: &amp; sic dicendum de 
+          for<lb ed="#C" n="15" break="no"/>titudine.
+        </p>
+        <p xml:id="jacs34-w49834-d1e1423">
+          ¶ Resolutio ergo doc. est quod 
+          secun<lb ed="#C" n="16" break="no"/>dus actus penitentie ad nullam specialem 
+          virtu<lb ed="#C" n="17" break="no"/>tem spectat ad istum sensum quod sub nulla specia 
+          <lb ed="#C" n="18"/>li virtute continetur omnis detestatio peccati. Ex 
+          <lb ed="#C" n="19"/>quo infert Scot quod male dicunt aliqui doc. quod 
+          <lb ed="#C" n="20"/>detestatio peccati est actus alicuius spenalis 
+          <lb ed="#C" n="21"/>virtutis puta iusticie: sicut actus primus 
+          pe<lb ed="#C" n="22" break="no"/>nitentie: immo dicit contra eos quod detestari pecatu 
+          <lb ed="#C" n="23"/>est multo comunior actus quam velle vindicare pecatu 
+          <lb ed="#C" n="24"/>quia partinet ad quamlibet virtutem.
+        </p>
+        <p xml:id="jacs34-w49834-d1e1445">
+          ¶ Quantum 
+          <lb ed="#C" n="25"/>ad hoc Durandus inid isi. qu. de penitentia dicit 
+          <lb ed="#C" n="26"/>Si penitentia secundomodo capta / puta pr 
+          actu<lb ed="#C" n="27" break="no"/>detestatiuo esset solum detestari peccatuum: quia 
+          dif<lb ed="#C" n="28" break="no"/>forme recte rationi / penitere non partinet ad 
+          ali<lb ed="#C" n="29" break="no"/>quam specialem virtutem. Quia per vnum &amp; eundem 
+          <lb ed="#C" n="30"/>habitum placet vnicuique illud quod est conueniens 
+          <lb ed="#C" n="31"/>&amp; displicet illud quod est disconueniens: &amp; iddo 
+          <lb ed="#C" n="32"/>cum omnis virtus sit concors recte rationi peream 
+          pla<lb ed="#C" n="33" break="no"/>cet virtuoso quicquid est concors rationi &amp; 
+          <lb ed="#C" n="34"/>displicet quicquid discordat a recta ratione 
+          <lb ed="#C" n="35"/>propter quod secundum vnamquamque virtutem 
+          displi<lb ed="#C" n="36" break="no"/>cet peccatam quod est illi virtuti contrarium &amp; vna 
+          <lb ed="#C" n="37"/>queque virtus sufficit ad hoc: vt peccatu contra 
+          <lb ed="#C" n="38"/>eam commissum displiceat: sed quia penitentia 
+          <lb ed="#C" n="39"/>de qua loquuntur theologi &amp; sacra 
+          scriptu<lb ed="#C" n="40" break="no"/>ra plus importat videlicet displicentiam de 
+          pec<lb ed="#C" n="41" break="no"/>cato: quatenus est contra diuinum praeceptum 
+          <lb ed="#C" n="42"/>&amp; in eius iniuriam cum proposito 
+          satisfacien<lb ed="#C" n="43" break="no"/>di &amp; sub spe venie / quorum neutrum partinetad 
+          <lb ed="#C" n="44"/>aliquam vnam virtutem pure moralem. Et hoc 
+          <lb ed="#C" n="45"/>modo (dicit Durandus ) spectat ad iusticiam 
+          <lb ed="#C" n="46"/>detestari pecatu intemperantie vel timoris sub 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>taliratione praedicta scilicet quia dei offensiuuui 
+          <lb ed="#C" n="48"/>&amp;c. &amp; non spectat sub tali ratione ad 
+          temperan<lb ed="#C" n="49" break="no"/>tiam. Ratio est. omnis actus per quem redditur 
+          alte<lb ed="#C" n="50" break="no"/>ri quod suum est / est actus iusticie: sed talis actus 
+          <lb ed="#C" n="51"/>quo quis detestatur luxuriam vel intemperantiam 
+          <lb ed="#C" n="52"/>sub tali ratione: quia dei offensiuum cum 
+          smpore<lb ed="#C" n="53" break="no"/>venie &amp;c. est huiusmodi / ergo est actus 
+          iu<lb ed="#C" n="54" break="no"/>sticie. &amp; capitur hic iusticianon pro 
+          speciali<lb ed="#C" n="55" break="no"/>virtute sed pro iusticia legali. Nam omnis actus 
+          <lb ed="#C" n="56"/>qui fertur in obiectum sub ratione debiti 
+          spe<lb ed="#C" n="57" break="no"/>ctat ad iusticiam legalem / &amp; per hoc differt 
+          iusti<lb ed="#C" n="58" break="no"/>cia ab aliis virtutibus quam non feruntur in 
+          obie<lb ed="#C" n="59" break="no"/>ctum sub ratione debiti. Vnde dupliciter in 
+          <lb ed="#C" n="60"/>telligitur quod aliquis efficiatur debitor alteri. 
+          <lb ed="#C" n="61"/>Vnomodo quia ab altero iuste &amp; 
+          volun<lb ed="#C" n="62" break="no"/>tarie aliquid accepit puta vi mutui vel 
+          loca<lb ed="#C" n="63" break="no"/>tionis &amp;c. Aliomodo quia ab alio aliquid 
+          <lb ed="#C" n="64"/>iniuste &amp; violenter abstulit. Item nos 
+          effici<lb ed="#C" n="65" break="no"/>mur deo debitores dupliciter. Vnomodo 
+          <lb ed="#C" n="66"/>per hoc: quia aliquid a deo accepimus &amp; red 
+          <lb ed="#C" n="67"/>ditio huius debiti partinet ad virtutem latrie 
+          <lb ed="#C" n="68"/>per quam exhibemus deo debitum honorem 
+          <lb ed="#C" n="69"/>in oblationibus sacrificiis &amp; huiusmodi quo 
+          <lb ed="#C" n="70"/>actus latrie spectat ad iusticiam. Aliomodo 
+          <lb ed="#C" n="71"/>aliquis efficitur deo debitor ex eo quod 
+          contra<lb ed="#C" n="72" break="no"/>deum peccauit &amp; sic substraxit ei debitam 
+          <lb ed="#C" n="73"/>obedientiam / &amp; quo ad hoc reddit deo 
+          debi<lb ed="#C" n="74" break="no"/>tam penitentiam / &amp; argumentum Durandi tale est 
+          <lb ed="#C" n="75"/>Sicut latria ratione bonorum dicitur ad iusti 
+          <lb ed="#C" n="76"/>ciam spectare: quia omnis virtus moralis quam 
+          ordi<lb ed="#C" n="77" break="no"/>nat hominem ad alterum in ratione debiti perti 
+          <lb ed="#C" n="78"/>net ad iusticiam: ita penitentia quam est virtus 
+          mo<lb ed="#C" n="79" break="no"/>ralis: cum habeat actum humanum pro 
+          ob<lb ed="#C" n="80" break="no"/>iecto. Ordinat enme hominem ad alterum in 
+          ra<lb ed="#C" n="81" break="no"/>tione debiti: ergo partinet ad virtutem iusticie 
+          <lb ed="#C" n="82"/>ideo penitentia est virtus ad iusticiam spectans 
+          <lb ed="#C" n="83"/>&amp; non ad quamlibet virtutem.
+        </p>
+        <p xml:id="jacs34-w49834-d1e1579">
+          ¶ Debassolis 
+          <lb ed="#C" n="84"/>idem tenet &amp; arguit sic contra Scotum.
+        </p>
+        <p xml:id="jacs34-w49834-d1e1584">
+          ¶ Si 
+          <lb ed="#C" n="85"/>penitentia secundomodo ad vnamquamque 
+          vir<lb ed="#C" n="86" break="no"/>tutem spectaret / ergo esset aliquis actus 
+          pe<lb ed="#C" n="87" break="no"/>nitentie secundo modo capte qui esset actus 
+          <lb ed="#C" n="88"/>vindicatiuus. Patet consequentia: aliquis 
+          po<lb ed="#C" n="89" break="no"/>test offendere deum per actum oppositum 
+          <lb ed="#C" n="90"/>actui penitentie primomodo dicte / ergo 
+          si<lb ed="#C" n="91" break="no"/>actus detestandi pertinet ad virtutem 
+          oppo<lb ed="#C" n="92" break="no"/>sitam peccato pertinebit ad penitentiam pr¬ 
+          <pb ed="#P" n="428"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>momodo dictam / scilicet ad penitentiam vin 
+          <lb ed="#C" n="2"/>dicatiuam: quia per talem actum detestamur 
+          <lb ed="#C" n="3"/>&amp; istud est correlarium sequens ex doctore. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e1615">
+          <lb ed="#C" n="4"/>¶ Quod autem aliquis possit offendere deum 
+          <lb ed="#C" n="5"/>per actum oppositum virtuti penitentie 
+          pri<lb ed="#C" n="6" break="no"/>momodo dicte patet. Nam contingit aliquem 
+          <lb ed="#C" n="7"/>nolle vindicare peccatum id est nolle 
+          approxi<lb ed="#C" n="8" break="no"/>mare causas in vindictam peccati. ergo 
+          si<lb ed="#C" n="9" break="no"/>actus peccati pertinet ad virtutem cui 
+          oppo<lb ed="#C" n="10" break="no"/>nitur: pertinebit ad penitentiam 
+          primomo<lb ed="#C" n="11" break="no"/>do dictam. Secundo Doc. habet concedere 
+          <lb ed="#C" n="12"/>quod penitentia secundomodo immediate 
+          per<lb ed="#C" n="13" break="no"/>tinet ad charitatem / patet: contingit aliquem 
+          <lb ed="#C" n="14"/>peccare peccato opposito charitatis 
+          actui<lb ed="#C" n="15" break="no"/>puta odire deum: ergo si talis actus penitem 
+          <lb ed="#C" n="16"/>tie secundomodo dicte pertineat ad eam 
+          vir<lb ed="#C" n="17" break="no"/>tutem cui opponitur vitium sequitur quod 
+          per<lb ed="#C" n="18" break="no"/>tinebit ad charitatem: sed consequens est 
+          fal<lb ed="#C" n="19" break="no"/>sum: ergo &amp;c.
+        </p>
+        <p xml:id="jacs34-w49834-d1e1652">
+          ¶ Diceret doc. quod non est 
+          intel<lb ed="#C" n="20" break="no"/>ligendum quod spectet immediate &amp; proxime 
+          <lb ed="#C" n="21"/>ad illam virtutem. Nam actus immediatus 
+          <lb ed="#C" n="22"/>temperantie non est detestari vitium 
+          inten<lb ed="#C" n="23" break="no"/>perantie: sed amplecti temperantiam ipsam 
+          <lb ed="#C" n="24"/>sed mediate potest detestari. &amp; ista duo 
+          ar<lb ed="#C" n="25" break="no"/>gumenta tanquam duo correlaria ex dictis suis 
+          <lb ed="#C" n="26"/>sequentia habet concedere doctor. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e1670">
+          <lb ed="#C" n="27"/>¶ PE TERHo QVob Es T 
+          GRA<lb ed="#C" n="28" break="no"/>tanter / dicit doc. quod penitentia tertiomodo 
+          <lb ed="#C" n="29"/>est acceptio per quam voluntas acceptat 
+          il<lb ed="#C" n="30" break="no"/>lam tristiciam / hoc est penitere. tertiomodo 
+          <lb ed="#C" n="31"/>est gratanter acceptare penam inflictam 
+          pro<lb ed="#C" n="32" break="no"/>peccato / &amp; talis actus est virtuosus: quia est 
+          <lb ed="#C" n="33"/>conformis recte rationi / ergo est actus 
+          vir<lb ed="#C" n="34" break="no"/>tutis. Nam recta ratiodictat quod ratione 
+          pec<lb ed="#C" n="35" break="no"/>cati commissi sufferenda est pena / &amp; quantum ad 
+          <lb ed="#C" n="36"/>hoc non est difficultas: sed cuius virtutis 
+          <lb ed="#C" n="37"/>sit actus / est difficultas. Dicit doc. quod accepta 
+          <lb ed="#C" n="38"/>re gratanter penam infictam pro peccato non 
+          <lb ed="#C" n="39"/>est actus determinate virtutis: sed pertinet 
+          <lb ed="#C" n="40"/>indiffetenter ad quaplibet virtutem: ita quod 
+          <lb ed="#C" n="41"/>quelibet virtus inclinat ad gratenter 
+          acce<lb ed="#C" n="42" break="no"/>ptandum penam pro peccato commisso 
+          op<lb ed="#C" n="43" break="no"/>posito illi virtuti: ideo indifferenter potest 
+          <lb ed="#C" n="44"/>esse cuiuslibet virtutis actus.
+        </p>
+        <p xml:id="jacs34-w49834-d1e1712">
+          ¶ Et pro 
+          de<lb ed="#C" n="45" break="no"/>claratione supponendum est quod quicquid 
+          <lb ed="#C" n="46"/>potest esse principium acceptandi seu amam 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>di aliquod obiectum potest etiam ese 
+          prin<lb ed="#C" n="48" break="no"/>cipium acceptandi aliquid aliud in ordine 
+          <lb ed="#C" n="49"/>ad illud obiectum. hoc est / omnis virtus 
+          ac<lb ed="#C" n="50" break="no"/>ceprtans aliquid potest acceptare aliud in 
+          or<lb ed="#C" n="51" break="no"/>dine ad illud tanquam medium.
+        </p>
+        <p xml:id="jacs34-w49834-d1e1733">
+          ¶ Hoc 
+          decla<lb ed="#C" n="52" break="no"/>ratur: nam si charitas inclinat ad amandum 
+          <lb ed="#C" n="53"/>deum etiam inclinabit ad acceptandum 
+          me<lb ed="#C" n="54" break="no"/>dia perque poterit habere dei amorem / &amp; 
+          <lb ed="#C" n="55"/>in illum reduci / siue illa media sint pena 
+          vel<lb ed="#C" n="56" break="no"/>non vel aliquid huiusmodi. Similiter per 
+          <lb ed="#C" n="57"/>spem inclinor ad amandum bonum vite 
+          eter<lb ed="#C" n="58" break="no"/>ne / etiam per illam inclinor ad acceptandum 
+          <lb ed="#C" n="59"/>aliquam penam que me faciat dispositum ad 
+          <lb ed="#C" n="60"/>vitam eternam habendam. Similiter si ex 
+          vir<lb ed="#C" n="61" break="no"/>tute timoris timeo penas inferni eadem 
+          vir<lb ed="#C" n="62" break="no"/>tute gratenter accipiam aliquam penam: vt 
+          <lb ed="#C" n="63"/>non incidam in illam penam. Ad 
+          proposi<lb ed="#C" n="64" break="no"/>tum redeuntes supponendum ergo quod 
+          nun<lb ed="#C" n="65" break="no"/>quamaliquis acceptat penam de per se: sed solum 
+          <lb ed="#C" n="66"/>propter aliud inquantum illud penale est 
+          con<lb ed="#C" n="67" break="no"/>ducens ad aliquod bonum consequendum 
+          <lb ed="#C" n="68"/>Vnde non acceptatur potio amara nisi 
+          pro<lb ed="#C" n="69" break="no"/>pter bonum sanitatis. Similiter cum 
+          tristi<lb ed="#C" n="70" break="no"/>cia de per se sit obiectum nobile / de per 
+          ac<lb ed="#C" n="71" break="no"/>cidens autem est obiectum volitionis inquantum 
+          ac<lb ed="#C" n="72" break="no"/>ceptatur in ordine ad aliquod bonum. Et 
+          <lb ed="#C" n="73"/>talis acceptatio tristicie indifferenter potest 
+          <lb ed="#C" n="74"/>esse cuiuslibet virtutis actus: patet: eiusdem 
+          <lb ed="#C" n="75"/>virtutis est acceptare obiectum &amp; media ad 
+          <lb ed="#C" n="76"/>illud obiectum consequendum: sed per vnam 
+          <lb ed="#C" n="77"/>quamque virtutem potest acceptari aliquod 
+          bo<lb ed="#C" n="78" break="no"/>num per se &amp; consequenter acceptari illa 
+          tri<lb ed="#C" n="79" break="no"/>sticia in ordine ad illud bonum acceptatum 
+          <lb ed="#C" n="80"/>per illam virtutem: ergo ad vnamquamque 
+          vir<lb ed="#C" n="81" break="no"/>tutem spectat &amp;c. Nam si aliquis ex actu 
+          cha<lb ed="#C" n="82" break="no"/>ritatis qua diligit deum super omnia 
+          acce<lb ed="#C" n="83" break="no"/>ptet penam talis acceptatio spectat ad chari 
+          <lb ed="#C" n="84"/>tatem. Similiter si aliquis ex amore 
+          castita<lb ed="#C" n="85" break="no"/>tis acceptet penam pro actu opposito 
+          casti<lb ed="#C" n="86" break="no"/>tati / talis actus spectat ad castitatem: quia 
+          ta<lb ed="#C" n="87" break="no"/>lis pena non est per se acceptabilis: ideo 
+          spe<lb ed="#C" n="88" break="no"/>ctat ad virtutem per quam acceptatur illud 
+          <lb ed="#C" n="89"/>aliud ad quod refertur talis pena. sed 
+          acce<lb ed="#C" n="90" break="no"/>ptare penam potest esse cuiuslibet virtutis 
+          <lb ed="#C" n="91"/>Nam quelibet virtus inclinat ad gratanter 
+          <lb ed="#C" n="92"/>acceptandum aliquam penam pro peccato 
+          <pb ed="#P" n="429"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>commisso contra illam virtutem. Item 
+          in<lb ed="#C" n="2" break="no"/>clinat ad detestandum malum oppositum 
+          <lb ed="#C" n="3"/>sibi.
+        </p>
+        <p xml:id="jacs34-w49834-d1e1835">
+          ¶ Debassolis dicit / quoratio Doct. non 
+          <lb ed="#C" n="4"/>valet. quia quis actus per quem acceptatur 
+          <lb ed="#C" n="5"/>obiectum sit imperatus ab aliqua virtute: 
+          <lb ed="#C" n="6"/>non sequitur tamen quod sit ab illa elicitiue. 
+          <lb ed="#C" n="7"/>Vnde per actum fortitudinis / aliquando 
+          <lb ed="#C" n="8"/>im peratur actus temperantie. &amp; ex 
+          tempe<lb ed="#C" n="9" break="no"/>rantia acceptatur aliquid / licet aliud 
+          obie<lb ed="#C" n="10" break="no"/>ctum acceptetur aliquando in ordine ad 
+          <lb ed="#C" n="11"/>aliud obiectum / non sequitur quod actus quo 
+          <lb ed="#C" n="12"/>acceptat spectet ad illas virtutes elicitine: sed 
+          <lb ed="#C" n="13"/>solum imperatiue / &amp; per consequens 
+          do<lb ed="#C" n="14" break="no"/>ctor non dicit consequenter ad quam 
+          vir<lb ed="#C" n="15" break="no"/>tutem spectet talis acceptatio elicitiue id est qua 
+          <lb ed="#C" n="16"/>lis sit illa virtus / ex qua causatur 
+          immedia<lb ed="#C" n="17" break="no"/>te talis actus. Et dicit Debassolis quod talis 
+          <lb ed="#C" n="18"/>actus spectat ad iusticiam. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e1870">
+          <lb ed="#C" n="19"/>¶ DE o VARTo. PENTERE 
+          Quar<lb ed="#C" n="20" break="no"/>tomodo est patienter penam pro peccato 
+          <lb ed="#C" n="21"/>commisso sufferre. &amp; iste actus est actus 
+          pa<lb ed="#C" n="22" break="no"/>tientie: ad quam spectat omne penale. Ideo 
+          <lb ed="#C" n="23"/>est actus specialis virtutis.
+        </p>
+        <p xml:id="jacs34-w49834-d1e1883">
+          ¶ Circa 
+          quatu<lb ed="#C" n="24" break="no"/>or significationes predictas de penitere: 
+          de<lb ed="#C" n="25" break="no"/>quibus dictum est quod sunt actus virtuosi / 
+          so<lb ed="#C" n="26" break="no"/>let moueri talis questio.
+        </p>
+        <p xml:id="jacs34-w49834-d1e1892">
+          ¶ Vtrum 
+          contin<lb ed="#C" n="27" break="no"/>gat excedere in nimis penitendo vt puta in 
+          <lb ed="#C" n="28"/>nimis detestando peccatum suum / vel in nimis 
+          <lb ed="#C" n="29"/>velle vindicare?
+        </p>
+        <p xml:id="jacs34-w49834-d1e1901">
+          ¶ Si dicas / quod non contingit 
+          <lb ed="#C" n="30"/>excedere.
+        </p>
+        <p xml:id="jacs34-w49834-d1e1907">
+          ¶ Contra. penitentia est virtus 
+          <lb ed="#C" n="31"/>moralis: sed in qualibet virtute morali 
+          con<lb ed="#C" n="32" break="no"/>tingit reperire excessum / &amp; defectum. ergo 
+          <lb ed="#C" n="33"/>contingit excedere in penitendo.
+        </p>
+        <p xml:id="jacs34-w49834-d1e1916">
+          ¶ 
+          Respon<lb ed="#C" n="34" break="no"/>dent aliqui / quod in penitendo seu 
+          detestan<lb ed="#C" n="35" break="no"/>do peccatum contingit excedere. vt puta 
+          <lb ed="#C" n="36"/>ponendo casum / quod aliquis nimis 
+          deteste<lb ed="#C" n="37" break="no"/>tur peccatum: &amp; ex illa detestatione 
+          sequa<lb ed="#C" n="38" break="no"/>tur talis tristicia quod tandem sequatur mors / 
+          <lb ed="#C" n="39"/>quo facto si ille detestaretur tam magna 
+          de<lb ed="#C" n="40" break="no"/>testatione excederet in penitendo. ergo in 
+          <lb ed="#C" n="41"/>detestando peccatum contingit excedere. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e1936">
+          <lb ed="#C" n="42"/>¶ Et ex hoc posset trahi aliud argumentum. 
+          <lb ed="#C" n="43"/>quod aliquis esset perplexus in via salutis / 
+          po<lb ed="#C" n="44" break="no"/>natur quod aliquis commisit multa peccata 
+          gra<lb ed="#C" n="45" break="no"/>uia / &amp; dicatur ei a medicis si detesteris pec¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="46"/>cata tua ex illa sequetur tristicia / &amp; tandem 
+          <lb ed="#C" n="47"/>ex illa tristicia sequeretur mors: illo posito 
+          <lb ed="#C" n="48"/>quid debet talis agere. Si detestetur 
+          pecca<lb ed="#C" n="49" break="no"/>tum suum: iam est occasio sue mortis. Si non 
+          <lb ed="#C" n="50"/>detestetur / &amp; est in peccato mortali 
+          dece<lb ed="#C" n="51" break="no"/>det cum peccato de quo non egit 
+          peniten<lb ed="#C" n="52" break="no"/>tiam. ergo videtur quod ille sit perplexus. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e1965">
+          <lb ed="#C" n="53"/>¶ Respondetur per talem propositionem 
+          <lb ed="#C" n="54"/>probabilem / quantumcumque quis detestetur 
+          pec<lb ed="#C" n="55" break="no"/>catum contra deum non peccat. immo 
+          de<lb ed="#C" n="56" break="no"/>testatio quanto maior fuerit tanto melior / &amp; 
+          <lb ed="#C" n="57"/>hoc permissum est in lege diuina / sicut 
+          pa<lb ed="#C" n="58" break="no"/>tet ex multis passibus sacre scripture. Psal. 
+          <lb ed="#C" n="59"/>Leuaui oculos meos in montes &amp;c. Et cum 
+          <lb ed="#C" n="60"/>dicis. Ex illa magna detestatione sequitur 
+          <lb ed="#C" n="61"/>mors. Dico quod dato quod ita esset: non 
+          sequi<lb ed="#C" n="62" break="no"/>tur quod ille peccet. Vnde dispensatum est 
+          a<lb ed="#C" n="63" break="no"/>deo facere aliqua: que sunt abbreuiatiua 
+          vi<lb ed="#C" n="64" break="no"/>te. &amp; cum dicebatur penitentia est virtus 
+          mo<lb ed="#C" n="65" break="no"/>ralis: sed in omni virtute morali contingit 
+          <lb ed="#C" n="66"/>excedere &amp; deficere.
+        </p>
+        <p xml:id="jacs34-w49834-d1e1998">
+          ¶ Respondetur quod in 
+          <lb ed="#C" n="67"/>virtute morali reperire excessum &amp; 
+          defe<lb ed="#C" n="68" break="no"/>ctum: potest dupliciter intelligi. Vnomodo 
+          <lb ed="#C" n="69"/>penes intentionem actus: &amp; sic non est 
+          ve<lb ed="#C" n="70" break="no"/>rum vniuersaliter. Aliomodo penes circum 
+          <lb ed="#C" n="71"/>stantias &amp; modum agendi: &amp; hoc modo 
+          <lb ed="#C" n="72"/>dico quod contingit excedere &amp; deficere. vt 
+          si<lb ed="#C" n="73" break="no"/>quis detestando non faciat propter finem 
+          <lb ed="#C" n="74"/>illum: propter quem debet facere: deficit in 
+          <lb ed="#C" n="75"/>detestando. Contingit excedere si magis 
+          de<lb ed="#C" n="76" break="no"/>testetur paruum peccatum quam magnum: vel 
+          <lb ed="#C" n="77"/>si magis detestetur de amissione alicuius 
+          bo<lb ed="#C" n="78" break="no"/>ni temporalis / quam spiritualis. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e2027">
+          <lb ed="#C" n="79"/>¶ DE SEo VNDo PRNCP All. 
+          NN<lb ed="#C" n="80" break="no"/>primo articulo visum est ad quam virtutem 
+          <lb ed="#C" n="81"/>spectabat actus penitere / secundum illos 
+          <lb ed="#C" n="82"/>quatuor modos penitendi prius habitos. 
+          <lb ed="#C" n="83"/>De primo actu nullus aduersatur quin sit 
+          <lb ed="#C" n="84"/>actus iusticie. Secundus ad vnan quamque 
+          vir<lb ed="#C" n="85" break="no"/>tutem appetitiuam secundum doctorem 
+          per<lb ed="#C" n="86" break="no"/>tinet / secundum alios quia detestatio 
+          pec<lb ed="#C" n="87" break="no"/>cati non est solum: quia peccatum est 
+          con<lb ed="#C" n="88" break="no"/>tra rectam rationem: sed quia dei offensiuum 
+          <lb ed="#C" n="89"/>&amp; sic secundum eos illa ratio specialis 
+          po<lb ed="#C" n="90" break="no"/>nit eum in speciali virtute / scilicet iusticia. 
+          <pb ed="#P" n="430"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>sertius ad vnamquanque pertinet imperate / 
+          <lb ed="#C" n="2"/>sed non elicite. Quartus vero ad patientiam. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e2065">
+          <lb ed="#C" n="3"/>¶ In hoc autem articulo determinatur / an 
+          <lb ed="#C" n="4"/>penitere vt est actus virtutis requiratur ad 
+          <lb ed="#C" n="5"/>delendum peccatum? 
+        </p>
+        <p xml:id="jacs34-w49834-d1e2074">
+          <lb ed="#C" n="6"/>¶ Primo notandum quod dupliciter 
+          intelli<lb ed="#C" n="7" break="no"/>gitur actum esse alicuius virtutis. Vnomo 
+          <lb ed="#C" n="8"/>do quod sit a virtute elicitus: ita quod prefuerit 
+          ha<lb ed="#C" n="9" break="no"/>bitus virtutis partialiter concurrens ad 
+          il<lb ed="#C" n="10" break="no"/>lum actum producendum. Aliomodo quod 
+          <lb ed="#C" n="11"/>sit virtutis generatiuus: sicut actus generant 
+          <lb ed="#C" n="12"/>habitus. Et Doctor nititur ostendere tria. 
+          <lb ed="#C" n="13"/>Prinium quod non requiritur actus 
+          peniten<lb ed="#C" n="14" break="no"/>di ad delendum peccatum: prout est actus 
+          <lb ed="#C" n="15"/>determinate virtutis. Quia dictum est quod 
+          qui<lb ed="#C" n="16" break="no"/>libet illorum supradictorum sufficit. Nam 
+          <lb ed="#C" n="17"/>penitere primomodo est actus iusticie 
+          pru<lb ed="#C" n="18" break="no"/>nitiue. Et penitere secundomodo est 
+          indif<lb ed="#C" n="19" break="no"/>ferenter actus cuiuslibet virtutis. Similiter 
+          <lb ed="#C" n="20"/>tertiomodo est actus cuiuslibet virtutis. 
+          <lb ed="#C" n="21"/>Et quartomodo est actus patientie. Et 
+          quod<lb ed="#C" n="22" break="no"/>libet istorum sufficit ad delendum 
+          pecca<lb ed="#C" n="23" break="no"/>tum. ergo penitere( vt est actus 
+          determina<lb ed="#C" n="24" break="no"/>te virtutis non requiritur ad delendum 
+          pec<lb ed="#C" n="25" break="no"/>catum / puta vt est actus iusticie vel 
+          patien<lb ed="#C" n="26" break="no"/>tie.
+        </p>
+        <p xml:id="jacs34-w49834-d1e2122">
+          ¶ Secundum dictum / non requiritur 
+          <lb ed="#C" n="27"/>actus penitendi prout est actus alicuius 
+          vir<lb ed="#C" n="28" break="no"/>tutis / siue istius vel illius / hoc est prout est 
+          <lb ed="#C" n="29"/>actus a virtute genitus. non oportet quod 
+          <lb ed="#C" n="30"/>penitere quod debet esse deletiuum 
+          peccati<lb ed="#C" n="31" break="no"/>producatur effectiue ab habitu virtutis. 
+          <lb ed="#C" n="32"/>Patet: actus eque perfectus &amp; eque 
+          circun<lb ed="#C" n="33" break="no"/>stantionatus omnibus circunstantiis 
+          requi<lb ed="#C" n="34" break="no"/>sitis equaliter acceptatur a deo / &amp; est 
+          suffi<lb ed="#C" n="35" break="no"/>ciens ad remissionem peccati sicut alter 
+          sibi<lb ed="#C" n="36" break="no"/>consimilis: sed est possibile ante quencumque 
+          <lb ed="#C" n="37"/>habitum genitum virtuosum voluntatem 
+          <lb ed="#C" n="38"/>elicere actum detestatiuum peccati 
+          equali<lb ed="#C" n="39" break="no"/>ter circunstantionatum. Et cum tali &amp; tan 
+          <lb ed="#C" n="40"/>to conatu sicut actus procedens ab 
+          habitu<lb ed="#C" n="41" break="no"/>virtutis: ergo si talis actus sequens habitum 
+          <lb ed="#C" n="42"/>sit sufficiens ad deletionem peccati / ita &amp; 
+          <lb ed="#C" n="43"/>precedens. ergo non requiritur / relinquitur 
+          <lb ed="#C" n="44"/>ergo secundum dictum verum. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e2164">
+          <lb ed="#C" n="45"/>¶ CRC A TE / T VM queritur. vtrum 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="46"/>possibile sit quod actus non productus a 
+          vir<lb ed="#C" n="47" break="no"/>tute / sit eque intensus sicut actus productus 
+          <lb ed="#C" n="48"/>a virtute:? Respondetur quod non est dubium 
+          <lb ed="#C" n="49"/>immo vitiosus potest producere actum 
+          vir<lb ed="#C" n="50" break="no"/>tutis ita intensum sicut ille qui habet 
+          habi<lb ed="#C" n="51" break="no"/>tum virtutis. Et hoc propter maiorem 
+          co<lb ed="#C" n="52" break="no"/>natum. Tamen dico cum ceteris paribus id 
+          <lb ed="#C" n="53"/>est cum equali conatu perfectiorem actum 
+          <lb ed="#C" n="54"/>producit habens habitum virtutis quam non 
+          <lb ed="#C" n="55"/>habens.
+        </p>
+        <p xml:id="jacs34-w49834-d1e2193">
+          ¶ Tertium dictum in quo iacet 
+          to<lb ed="#C" n="56" break="no"/>ta difficultas articuli / an requiratur quod 
+          ta<lb ed="#C" n="57" break="no"/>lis actus requisitus ad delendum peccatum 
+          <lb ed="#C" n="58"/>sit informis vel formatus gratia. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e2202">
+          <lb ed="#C" n="59"/>¶ Pro solutione notandum quod de hoc sunt 
+          <lb ed="#C" n="60"/>controuersie: sed est notandum ex 
+          Docto<lb ed="#C" n="61" break="no"/>re / quod aliquem actum requiri ad deletionem 
+          <lb ed="#C" n="62"/>peccati dupliciter intelligitur. 
+          Vnomo<lb ed="#C" n="63" break="no"/>do vt dispositio preuia precedens 
+          remissio<lb ed="#C" n="64" break="no"/>nem peccati. Secundomodo vt dispositio 
+          <lb ed="#C" n="65"/>concomitans id est simul existens cum 
+          re<lb ed="#C" n="66" break="no"/>missione peccati. Primomodo illa 
+          disposi<lb ed="#C" n="67" break="no"/>tio vocatur attritio. Secundomodo 
+          voca<lb ed="#C" n="68" break="no"/>tur contritio. Secundo supponendum est 
+          <lb ed="#C" n="69"/>quod actum non habere omnes circunstantias 
+          <lb ed="#C" n="70"/>requisitas duplicer intelligitur. 
+          Vnomo<lb ed="#C" n="71" break="no"/>do quia talis actus habet vnam 
+          circunstan<lb ed="#C" n="72" break="no"/>tiam malam oppositam circunstantie bone 
+          <lb ed="#C" n="73"/>quam deberet habere. Secundomodo quod 
+          li<lb ed="#C" n="74" break="no"/>cet non habeat circunstantiam oppositam 
+          <lb ed="#C" n="75"/>illi bone: tamen illam bonam non habet 
+          pro<lb ed="#C" n="76" break="no"/>pter inaduertentiam intellectus aut 
+          negli<lb ed="#C" n="77" break="no"/>gentiam voluntatis. &amp; sic sortes potest 
+          de<lb ed="#C" n="78" break="no"/>testari peccata dupliciter. Vnomodo quia 
+          <lb ed="#C" n="79"/>detestando habet circunstantiam 
+          opposi<lb ed="#C" n="80" break="no"/>tam bone circunstantie puta quia refert illam 
+          <lb ed="#C" n="81"/>detestationem vltimate in aliquod creatum / 
+          <lb ed="#C" n="82"/>puta in vanam gloriam. Et deberet 
+          referre<lb ed="#C" n="83" break="no"/>vltimate in deum. Talis relatio in finem 
+          crea<lb ed="#C" n="84" break="no"/>tum repugnat remissioni peccati. Aliomo 
+          <lb ed="#C" n="85"/>do quia non habet omnes bonas 
+          circunstan<lb ed="#C" n="86" break="no"/>tias requisitas non propter hoc quod habeat 
+          <lb ed="#C" n="87"/>oppositam malam: sed quia vnam bonam 
+          <lb ed="#C" n="88"/>non posuit positiue: puta quia intellectus 
+          <lb ed="#C" n="89"/>non aduertit vel si aduertit adest 
+          negligen<lb ed="#C" n="90" break="no"/>tia voluntatis. Primomodo actus non be¬ 
+          <pb ed="#P" n="431"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>ne circunstantionatus non est sufficiens ad 
+          <lb ed="#C" n="2"/>deletionem peccati. Patet: quia talis actus est 
+          <lb ed="#C" n="3"/>malus / patet omnis actus habens 
+          circunstan<lb ed="#C" n="4" break="no"/>tiam malam necessario est malus in sensu 
+          con<lb ed="#C" n="5" break="no"/>posito: ideo talis actus non disponit ad 
+          gra<lb ed="#C" n="6" break="no"/>tiam: sed de secundomodo est difficultas 
+          <lb ed="#C" n="7"/>an sufficiat. Nam actus carens aliqua 
+          cir<lb ed="#C" n="8" break="no"/>cunstantia aliquando non est malus: immo 
+          <lb ed="#C" n="9"/>aliquando est indifferens. Verum 
+          proba<lb ed="#C" n="10" break="no"/>bilius &amp; verisimilius est dicere quod 
+          requiri<lb ed="#C" n="11" break="no"/>tur quod talis actus habeat omnes 
+          circunstan<lb ed="#C" n="12" break="no"/>tias requisitas ad actum bonum moralem 
+          <lb ed="#C" n="13"/>&amp; non sufficit quod non sit male 
+          circunstan<lb ed="#C" n="14" break="no"/>tionatus positiue.
+        </p>
+        <p xml:id="jacs34-w49834-d1e2310">
+          ¶ Hoc supposito 
+          vi<lb ed="#C" n="15" break="no"/>dendum est de isto actu preuio &amp; de 
+          con<lb ed="#C" n="16" break="no"/>comitante / quia requiritur vna dispositio 
+          <lb ed="#C" n="17"/>preuia ad infusionem gratie. Patet: quia 
+          a<lb ed="#C" n="18" break="no"/>lias deus esset acceptator personarum 
+          isti<lb ed="#C" n="19" break="no"/>infundendo gratiam &amp; non alteri &amp; 
+          nichi<lb ed="#C" n="20" break="no"/>lominus iste cui infunderet non haberet 
+          dis<lb ed="#C" n="21" break="no"/>positionem sicut nec alter cui non infunde 
+          <lb ed="#C" n="22"/>ret: sed consequens est falsum. ergo de lege 
+          <lb ed="#C" n="23"/>necessario requiritur aliqua dispositio 
+          pre<lb ed="#C" n="24" break="no"/>uia ad infusionem gratie &amp; delectionem 
+          pec<lb ed="#C" n="25" break="no"/>cati. Et hoc est contra Dionysium qui 
+          te<lb ed="#C" n="26" break="no"/>net oppositum vt postea dicetur. Nam 
+          di<lb ed="#C" n="27" break="no"/>cit quod gratia precedit natura illum actum qui 
+          <lb ed="#C" n="28"/>est contritio &amp; qui requiritur ad delectionem 
+          <lb ed="#C" n="29"/>peccati: quia talis effectus dicit ( Dionysius) 
+          <lb ed="#C" n="30"/>causatur a charitate. ergo talis est prior 
+          na<lb ed="#C" n="31" break="no"/>tura / cum omnis causa natura sit prior suo 
+          <lb ed="#C" n="32"/>effectu. Sed secundum Scotum requiritur 
+          <lb ed="#C" n="33"/>dispositio preuia bene circunstantionata 
+          <lb ed="#C" n="34"/>omnibus circunstantiis requisitis ad 
+          boni<lb ed="#C" n="35" break="no"/>tatem moralem. Vtrum requiratur quod talis 
+          <lb ed="#C" n="36"/>dispositio precedat tempore vel natura ita 
+          <lb ed="#C" n="37"/>quod illa posita in primo instanti elicitionis 
+          <lb ed="#C" n="38"/>causet gratiam &amp; remittatur peccatum. 
+          ni<lb ed="#C" n="39" break="no"/>hilominus talis dispositio est natura 
+          pre<lb ed="#C" n="40" break="no"/>uia ad illam remissionem peccati quamuis non 
+          <lb ed="#C" n="41"/>tempore prior. Et tota difficultas 
+          articuli<lb ed="#C" n="42" break="no"/>iacet in hoc puncto. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e2373">
+          <lb ed="#C" n="43"/>¶ Dicit doctor resolutorie quod requiritur quod 
+          <lb ed="#C" n="44"/>sit prior tempore. vt sit sortes qui peccauit 
+          <lb ed="#C" n="45"/>recogi a: peccatum suum tanquam dei offen¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="46"/>siuum &amp; tanquam demeritorium pene eterne. 
+          <lb ed="#C" n="47"/>lta recogitando potest secundum 
+          quancun<lb ed="#C" n="48" break="no"/>que istarum rationum detestari peccatum. 
+          <lb ed="#C" n="49"/>volo quod detestetur: quia dei offensiuum &amp; 
+          <lb ed="#C" n="50"/>propter deum / quaecito ista detestatio 
+          poni<lb ed="#C" n="51" break="no"/>tur non ponitur gratia: sed requiritur 
+          cer<lb ed="#C" n="52" break="no"/>ta temporis continuatio in cuius instanti 
+          termi<lb ed="#C" n="53" break="no"/>natiuo deus infundit gratiam. Et in illo toto 
+          <lb ed="#C" n="54"/>tempore precedente vocatur attritio. Et in 
+          <lb ed="#C" n="55"/>instanti terminante illud tempus vocatur 
+          <lb ed="#C" n="56"/>contritio. Et sic attritio &amp; contritio non 
+          di<lb ed="#C" n="57" break="no"/>stinguntur specie: quia eadem dispositio que 
+          <lb ed="#C" n="58"/>prius erat attritio / efficitur contritio. sed 
+          <lb ed="#C" n="59"/>differunt solum penes connotata / sicut quanm 
+          <lb ed="#C" n="60"/>do aliquis baptisatur non est in gratia: sed in 
+          <lb ed="#C" n="61"/>instanti terminante iam est primo in gratia 
+          <lb ed="#C" n="62"/>lta dicendum est de continuatione actus / 
+          <lb ed="#C" n="63"/>qui dicitur attritio quod in instanti 
+          terminan<lb ed="#C" n="64" break="no"/>te tempus illius continuationis dicitur 
+          seu<lb ed="#C" n="65" break="no"/>efficitur contritio. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e2428">
+          <lb ed="#C" n="66"/>¶ RESOL VHo ERgo 
+          poCro<lb ed="#C" n="67" break="no"/>ris est: quod ad detestationem esse 
+          contritio<lb ed="#C" n="68" break="no"/>nem requiritur certa temporis 
+          continua<lb ed="#C" n="69" break="no"/>tio ex parte penitentis / hoc est antequam remit 
+          <lb ed="#C" n="70"/>tatur peccatum &amp; infundatur gratia requi 
+          <lb ed="#C" n="71"/>ritur preuia dispositio penitentis: non 
+          so<lb ed="#C" n="72" break="no"/>lum natura precedens sed tempore. 
+          requiri<lb ed="#C" n="73" break="no"/>tur etiam certa intentio actus: ita quod continua 
+          <lb ed="#C" n="74"/>tio longior debet supplere intentionem 
+          <lb ed="#C" n="75"/>actus qui deficit &amp; maior intentio actus 
+          sup<lb ed="#C" n="76" break="no"/>plet minorem continuationem. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e2454">
+          <lb ed="#C" n="77"/>¶ Aliter dicunt alii: vt Occam / Dionysius / 
+          <lb ed="#C" n="78"/>Adam &amp; Gabriel / post eos: quod si sit aliqua 
+          de<lb ed="#C" n="79" break="no"/>testatio quantumcumque remissa gradualiter(dum 
+          <lb ed="#C" n="80"/>modo sit circunstantionata omnibus 
+          cir<lb ed="#C" n="81" break="no"/>cunstantiis requisitis &amp; precipue finis 
+          ta<lb ed="#C" n="82" break="no"/>lis sufficit ad remissionem peccati: ita quod quam 
+          <lb ed="#C" n="83"/>cito recogitat peccata &amp; detestatur illa 
+          pro<lb ed="#C" n="84" break="no"/>pter deum: licet remisse in illo instanti 
+          confer<lb ed="#C" n="85" break="no"/>tur gratia &amp; remittitur peccatum. Et est 
+          ma<lb ed="#C" n="86" break="no"/>gna apparentia pro ista opinione sicut dicit 
+          <lb ed="#C" n="87"/>Gabriel: quia non habetur passus in 
+          scriptu<lb ed="#C" n="88" break="no"/>ra quod requiratur certa temporis 
+          conti<lb ed="#C" n="89" break="no"/>nuatio. ideo ea facilitate contemnitur qua 
+          <lb ed="#C" n="90"/>approbatur. Si requiratur certa temporis 
+          <pb ed="#P" n="432"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>dontinuatio / homo obligatur non solum 
+          <lb ed="#C" n="2"/>vt conteratur: verum etiam vt atteratur: 
+          er<lb ed="#C" n="3" break="no"/>go ex sacris litteris hoc potest elici. Quia 
+          <lb ed="#C" n="4"/>ad nihil obligamur: nisi ex sacris litteris 
+          con<lb ed="#C" n="5" break="no"/>tineatur vel ex illis deducatur. Certa est 
+          <lb ed="#C" n="6"/>hec consequentia: Sortes peccat / &amp; iure 
+          di<lb ed="#C" n="7" break="no"/>uino obligatur ad certam temporis 
+          conti<lb ed="#C" n="8" break="no"/>nuationem: ergo ex sacris litteris potest 
+          ha<lb ed="#C" n="9" break="no"/>beri quod est obligatus ad illam. 
+          Con<lb ed="#C" n="10" break="no"/>sequentia tenet: quia totum ius diuinum 
+          <lb ed="#C" n="11"/>est scriptum in sacro canone. sunt pro ista 
+          <lb ed="#C" n="12"/>opinione auctoritates / quacunque hora 
+          in<lb ed="#C" n="13" break="no"/>gemuerit peccator omnium iniquitatum 
+          <lb ed="#C" n="14"/>non recordabor: ibidem capitur hora 
+          in<lb ed="#C" n="15" break="no"/>differenter pro quocunque tempore vel 
+          mo<lb ed="#C" n="16" break="no"/>mento. Item deus est pronior ad 
+          miseran<lb ed="#C" n="17" break="no"/>dum &amp; parcendum quam ad vindicandum: sed 
+          <lb ed="#C" n="18"/>quecunque transgressio libera / sequens 
+          ple<lb ed="#C" n="19" break="no"/>num dictamen: quantumcunque remissa 
+          fue<lb ed="#C" n="20" break="no"/>rit / est peccatum mortale / &amp; sufficit ad 
+          <lb ed="#C" n="21"/>ablationem gratie: ergo per oppositum 
+          <lb ed="#C" n="22"/>quecunque detestatio quantumcunque 
+          remis<lb ed="#C" n="23" break="no"/>sa &amp; parum continuata bene 
+          circunstan<lb ed="#C" n="24" break="no"/>tionata: est sufficiens ad deletionem 
+          pecca<lb ed="#C" n="25" break="no"/>ti. hoc patet. ysave decimooctauo. Si auer 
+          <lb ed="#C" n="26"/>sus fuerit peccator ab iniquitate sua vita 
+          vi<lb ed="#C" n="27" break="no"/>uet &amp; non morietur / non dicit / si multum 
+          <lb ed="#C" n="28"/>intense auersus fuerit. igitur &amp;c.
+        </p>
+        <p xml:id="jacs34-w49834-d1e2552">
+          ¶ 
+          Resolu<lb ed="#C" n="29" break="no"/>tio ergo huius opinionis est quod non 
+          requi<lb ed="#C" n="30" break="no"/>ritur certa intentio aut certa temporis continuatio: 
+        </p>
+        <p xml:id="jacs34-w49834-d1e2559">
+          <lb ed="#C" n="31"/>¶ Diceret Scotus ad istas obiectiones. 
+          Pri<lb ed="#C" n="32" break="no"/>mo ad primam quod licet non habeatur 
+          expres<lb ed="#C" n="33" break="no"/>se in sacris litteris quod requiratur certa 
+          tem<lb ed="#C" n="34" break="no"/>poris continuatio tamen apparenter 
+          habe<lb ed="#C" n="35" break="no"/>tur ex auctoritate quacunque hora 
+          inge<lb ed="#C" n="36" break="no"/>muerit peccator quod requiritur aliqualis 
+          con<lb ed="#C" n="37" break="no"/>tinuatio &amp; duratio temporis. Et ibidem 
+          <lb ed="#C" n="38"/>capitur hora pro tempore alicuius 
+          certe<lb ed="#C" n="39" break="no"/>durationis: ideo quamuis non habeatur 
+          ex<lb ed="#C" n="40" break="no"/>litteris quod requiratur tantum vel tantum 
+          tem<lb ed="#C" n="41" break="no"/>poris / habetur tamen quod requiritur 
+          ali<lb ed="#C" n="42" break="no"/>quantulum temporis quamuis illud sit 
+          no<lb ed="#C" n="43" break="no"/>bis ignotum. Dico ergo ad hoc in sequendo 
+          <lb ed="#C" n="44"/>doctorem quod non est notum quanta continuatio 
+          <lb ed="#C" n="45"/>requiratur. Ponatur quod requiratur vnius dimidie 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="46"/>ho re continuatio gratia exempli. Et Sortes per 
+          <lb ed="#C" n="47"/>totum illud tempus continuet talem detestationem 
+          <lb ed="#C" n="48"/>nihilominus in instanti terminante illam desistet 
+          <lb ed="#C" n="49"/>ab illa in quo quidem instanti debet infundi 
+          gra<lb ed="#C" n="50" break="no"/>tia. Et hoc potest fieri: quia habet 
+          liberta<lb ed="#C" n="51" break="no"/>tem etiam contrarietatis pro instanti: immo 
+          <lb ed="#C" n="52"/>potest in instanti elicere complacentiam in 
+          <lb ed="#C" n="53"/>peccatum. Vtrum tuncinfundatur gratia sorti. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e2615">
+          <lb ed="#C" n="54"/>¶ Primo dicit doctor si in tali instanti 
+          po<lb ed="#C" n="55" break="no"/>nat obicem per positionem actus 
+          morta<lb ed="#C" n="56" break="no"/>lis non infunditur ei gratia / quamuis merue 
+          <lb ed="#C" n="57"/>rit quod infundatur sibi. Veruntamen quia 
+          po<lb ed="#C" n="58" break="no"/>nit obicem non infunditur sibi sicut nec 
+          adul<lb ed="#C" n="59" break="no"/>to qui baptisatur ponenti obicem. Diceret 
+          <lb ed="#C" n="60"/>aliquis quod non potest ponere obicem: quia iam 
+          <lb ed="#C" n="61"/>meruit vt in illo instanti detur sibi gria. Sed 
+          <lb ed="#C" n="62"/>hoc nihil valet dicit doctor: quia quamuis non 
+          <lb ed="#C" n="63"/>possit quis in instanti praemiationis post 
+          meri<lb ed="#C" n="64" break="no"/>tum de condigno ponere obicem: tamen quia meruit 
+          <lb ed="#C" n="65"/>de congruo potest ponere obicem in illo instanti 
+          <lb ed="#C" n="66"/>in quo recipeet terminum mereri de congruo 
+          si<lb ed="#C" n="67" break="no"/>non esset obex. et ex hoc patet quod sit dicendun¬¬ 
+          <lb ed="#C" n="68"/>gruo.
+        </p>
+        <p xml:id="jacs34-w49834-d1e2650">
+          ¶ Et difficultas ex hoc prouenit: nam 
+          il<lb ed="#C" n="69" break="no"/>le talis nunquam habuit contritionem: immo 
+          <lb ed="#C" n="70"/>quencunque actum quem habet: habuit in 
+          <lb ed="#C" n="71"/>peccato mortali. ergo non videtur quod 
+          <lb ed="#C" n="72"/>infundatur ei gratia. Sed quod remittatur 
+          <lb ed="#C" n="73"/>illi / patet: quia habuit sufficiens meritum 
+          <lb ed="#C" n="74"/>de congruo seu dispositionem ad 
+          deletio<lb ed="#C" n="75" break="no"/>nem penccati. ergo illi debet remitti 
+          pecca<lb ed="#C" n="76" break="no"/>tum.
+        </p>
+        <p xml:id="jacs34-w49834-d1e2670">
+          ¶ Ponit Doctor duos modos 
+          dicen<lb ed="#C" n="77" break="no"/>di. Primus dicit quod in tali casu 
+          infundi<lb ed="#C" n="78" break="no"/>tur ei gratia. Et sic infunditur gratia ei quin 
+          <lb ed="#C" n="79"/>nunquam est nec fuit contritus: quia si non 
+          con<lb ed="#C" n="80" break="no"/>tinuet pro instanti non est contritus. nunquam 
+          <lb ed="#C" n="81"/>enim fuit contritus: quia nunquam habuit 
+          dis<lb ed="#C" n="82" break="no"/>plicentiam de peccatis cum gratia. Ideo 
+          se<lb ed="#C" n="83" break="no"/>cundum hunc modum dicendi alicui infunditur 
+          gra<lb ed="#C" n="84" break="no"/>tia post peccatum qui nec est nec fuit contritus. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e2690">
+          <lb ed="#C" n="85"/>¶ Aliter potest dici quod non infunditur nisim 
+          <lb ed="#C" n="86"/>pro tali instanti continuet illam detestatio 
+          <lb ed="#C" n="87"/>nem. Et sic diceret Doctor. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e2699">
+          <lb ed="#C" n="88"/>¶ Preterea sunt argumenta contra opinio 
+          <lb ed="#C" n="89"/>nem doctoris. Dicit enim doctor / quod antequam 
+          <lb ed="#C" n="90"/>remittatur peccatum requiritur certa inten¬ 
+          <pb ed="#P" n="433"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>sio actus &amp; certa temporis continuatio: ita 
+          <lb ed="#C" n="2"/>quod si minor intentio sit / requiritur maior 
+          <lb ed="#C" n="3"/>temporis continuatio / si maior intensio sit: 
+          <lb ed="#C" n="4"/>sufficit minor temporis continuatio. 
+          <lb ed="#C" n="5"/>Contra / ergo non potest alicui remitti 
+          peo<lb ed="#C" n="6" break="no"/>catum / vel infundi gratia pro actu detesta 
+          <lb ed="#C" n="7"/>tiuo peccati quantuncunque intenso &amp; 
+          be<lb ed="#C" n="8" break="no"/>ne circunstantionato in instanti pro 
+          elici<lb ed="#C" n="9" break="no"/>tione talis detestationis instantanee. 
+          Pa<lb ed="#C" n="10" break="no"/>tet consequentia: &amp; arguitur sic. sit ita quod 
+          re<lb ed="#C" n="11" break="no"/>quiratur pro detestatione intensa vt 
+          quat<lb ed="#C" n="12" break="no"/>tuor / continuatio per dimidiam horam: 
+          <lb ed="#C" n="13"/>ergo pro detestatione vt octo: sufficit 
+          con<lb ed="#C" n="14" break="no"/>tinuatio per quartam partem hore: quia 
+          <lb ed="#C" n="15"/>quanto est intentior sufficit minor 
+          conti<lb ed="#C" n="16" break="no"/>nuatio: ergo pro dupla intentione 
+          requi<lb ed="#C" n="17" break="no"/>ritur &amp; sufficit subdupla continuatio: 
+          er<lb ed="#C" n="18" break="no"/>go pro intensione / vt decimosexto requiritur 
+          <lb ed="#C" n="19"/>continuatio vnius quarte partis ad 
+          subdu<lb ed="#C" n="20" break="no"/>plam dimidiam horam. ergo pro instanta 
+          <lb ed="#C" n="21"/>nea elicitione requireretur infinita intensio: 
+          <lb ed="#C" n="22"/>quam non potest habere homo. ergo 
+          pro<lb ed="#C" n="23" break="no"/>nulla instantanea elicitione potest de lege 
+          <lb ed="#C" n="24"/>remitti peccatum / &amp; conferri gratia: sed hoc 
+          <lb ed="#C" n="25"/>est falsum.
+        </p>
+        <p xml:id="jacs34-w49834-d1e2767">
+          ¶ Patet sic. Sortes qui 
+          recogi<lb ed="#C" n="26" break="no"/>tat peccatum preteritum &amp; ex toto 
+          cona<lb ed="#C" n="27" break="no"/>tu in hoc instanti elicit detestationem 
+          pec<lb ed="#C" n="28" break="no"/>cati propter deum / talis in hoc instanti 
+          fa<lb ed="#C" n="29" break="no"/>cit quicquid &amp; quod in se est: ergo deus in 
+          <lb ed="#C" n="30"/>tali instanti non denegat ei gratiam: ergo 
+          sor<lb ed="#C" n="31" break="no"/>tes pro instantanea elicitione consequitur 
+          <lb ed="#C" n="32"/>gratiam &amp; remissionem peccati. 
+          <lb ed="#C" n="33"/>¶ltem si Sortes ex toto conatufaciens quic 
+          <lb ed="#C" n="34"/>quid sibi possibile est non consequeretur 
+          <lb ed="#C" n="35"/>remissionem peccati in instanti sequeretur quod 
+          <lb ed="#C" n="36"/>viator habens plenum vsum rationis esset 
+          <lb ed="#C" n="37"/>effectus impotens de lege ad remissionem 
+          <lb ed="#C" n="38"/>peccatorum habendam. Patet. est 
+          possibi<lb ed="#C" n="39" break="no"/>le quod secundum causas naturales non 
+          pos<lb ed="#C" n="40" break="no"/>sit viuere nisi per dimidiam horam: &amp; 
+          po<lb ed="#C" n="41" break="no"/>natur quod illa non sufficiat ad continuandum 
+          <lb ed="#C" n="42"/>detestationem peccatorum suorum / cum 
+          <lb ed="#C" n="43"/>ex casu est impotens ad viuendum vltra 
+          il<lb ed="#C" n="44" break="no"/>lud tempus quod non sufficit: ergo est 
+          ex<lb ed="#C" n="45" break="no"/>tra statum salutis totaliter: hoc est absur¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="46"/>dum. ergo &amp; illud ex quo sequitur.
+        </p>
+        <p xml:id="jacs34-w49834-d1e2818">
+          ¶ Ad 
+          <lb ed="#C" n="47"/>hoc dico quod doctor habet illum casum 
+          con<lb ed="#C" n="48" break="no"/>cedere tanquam correlarium sequens ex dictis 
+          <lb ed="#C" n="49"/>eius. Et ad aliud argumentum cum argue 
+          <lb ed="#C" n="50"/>batur Sortes in instanti facit quod in se est 
+          <lb ed="#C" n="51"/>ad remittendum peccatum: sequitur quod 
+          re<lb ed="#C" n="52" break="no"/>mittitur ei peccatum in tali instanti. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e2834">
+          <lb ed="#C" n="53"/>¶ Dico quod doctor habet hoc negare: &amp; 
+          da<lb ed="#C" n="54" break="no"/>tur simile. Sortes existens in peccato non 
+          <lb ed="#C" n="55"/>potest subito in hoc instanti facere 
+          indagi<lb ed="#C" n="56" break="no"/>nem ad recordationem sufficientem 
+          suo<lb ed="#C" n="57" break="no"/>rum peccatorum: sed requiritur certum 
+          <lb ed="#C" n="58"/>tempus: tunc capio minimum tempus in 
+          <lb ed="#C" n="59"/>quo potest: in medietate illius temporis 
+          fa<lb ed="#C" n="60" break="no"/>ciendo quicquid in se est non 
+          consequi<lb ed="#C" n="61" break="no"/>tur remissionem peccatorum: ergo non 
+          se<lb ed="#C" n="62" break="no"/>quitur. iste facit quicquid potest pro hoc 
+          <lb ed="#C" n="63"/>tempore: ergo remittitur ei peccatum. 
+          <lb ed="#C" n="64"/>Sed bene sequitur facit quicquid in se est: 
+          <lb ed="#C" n="65"/>&amp; continuat tantum quantum deus 
+          ordi<lb ed="#C" n="66" break="no"/>nauit continuare illam detestationem: 
+          er<lb ed="#C" n="67" break="no"/>go consequitur remissionem peccatorum. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e2869">
+          <lb ed="#C" n="68"/>¶ Quantum ad aliam replicam qua 
+          infer<lb ed="#C" n="69" break="no"/>tur. ergo est possibile quod Sortes in via sit 
+          <lb ed="#C" n="70"/>ita dispositus: quod protempore quo potest 
+          <lb ed="#C" n="71"/>naturaliter viuere id est secundum causas 
+          na<lb ed="#C" n="72" break="no"/>turales non potest vltra (nisi cum 
+          miseri<lb ed="#C" n="73" break="no"/>cordia dei &amp; preter legem)/ non potest 
+          con<lb ed="#C" n="74" break="no"/>sequi remissionem peccati / concedo &amp; hoc 
+          <lb ed="#C" n="75"/>habent concedere ferme omnes doctores. 
+          <lb ed="#C" n="76"/>Nam dicunt quod actus in instanti elicitus 
+          de<lb ed="#C" n="77" break="no"/>necessitate continuatur per tempus: sit 
+          sor<lb ed="#C" n="78" break="no"/>tes eliciens actum in instanti quo vult 
+          fu<lb ed="#C" n="79" break="no"/>rari: post illud necessario continuatur. &amp; 
+          <lb ed="#C" n="80"/>si tempus continuationis sit adequatum 
+          <lb ed="#C" n="81"/>tempus vite sue secundum causas 
+          natura<lb ed="#C" n="82" break="no"/>les: nonpotest consequi remissionem 
+          pec<lb ed="#C" n="83" break="no"/>cati: &amp; sic Sortes est ita dipositus quod per 
+          to<lb ed="#C" n="84" break="no"/>tum tempus vite sue non potest penitere: 
+          <lb ed="#C" n="85"/>quia necessario continuat necessitate 
+          natu<lb ed="#C" n="86" break="no"/>re: ergo istud correlarium est verum 
+          scili<lb ed="#C" n="87" break="no"/>cet quod aliquis in via esset taliter dispositus 
+          <lb ed="#C" n="88"/>ex communi cursu &amp; lege: quod non posset 
+          <lb ed="#C" n="89"/>consequi remissionem pecti: &amp; hoc videtur non esse 
+          <lb ed="#C" n="90"/>magnum inconueniens. Nam incurrens dementiam 
+          <pb ed="#P" n="434"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>ex culpa: &amp; existens in mortali / non 
+          po<lb ed="#C" n="2" break="no"/>test penitere in tali statu. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e2930">
+          <lb ed="#C" n="3"/>¶ Et sic secundum doctores ad hoc vt 
+          de<lb ed="#C" n="4" break="no"/>testatio peccati(que est precipuus actus 
+          pe<lb ed="#C" n="5" break="no"/>nitentie &amp; de illo hic loquimur / sit su 
+          ffici<lb ed="#C" n="6" break="no"/>ens: requiritur certa temporis continuatio. 
+          <lb ed="#C" n="7"/>Et quod breuiter doctor habet concedere / quod 
+          <lb ed="#C" n="8"/>nulla instantanea detestatio quantuncunque 
+          fue<lb ed="#C" n="9" break="no"/>rit intensa est sufficiens ad deletionem 
+          pec<lb ed="#C" n="10" break="no"/>cati: sed requiritur per tempus continuatio. 
+          <lb ed="#C" n="11"/>&amp; consequenter habet dicere: quod si intentio 
+          <lb ed="#C" n="12"/>actus sit maior id est cum maiori conatu elicita / 
+          <lb ed="#C" n="13"/>sufficit per breuius tempus continuatio. &amp; 
+          <lb ed="#C" n="14"/>ista est resolutio eius / quod antequam remittatur 
+          <lb ed="#C" n="15"/>peccatum &amp; infundatur gratia: requiritur 
+          <lb ed="#C" n="16"/>ex parte penitentis aliqua preuia 
+          disposi<lb ed="#C" n="17" break="no"/>tio non solum natura precedens: sed 
+          tem<lb ed="#C" n="18" break="no"/>pore.
+        </p>
+        <p xml:id="jacs34-w49834-d1e2967">
+          ¶ Iam restat declarare modum 
+          dicendi<lb ed="#C" n="19" break="no"/>aliorum: scilicet Ade / Gabrielis / ceterorumque 
+          <lb ed="#C" n="20"/>stat in duobus. Primum ad infusionem 
+          gra<lb ed="#C" n="21" break="no"/>tie / siue ad remissionem peccati / requiritur 
+          <lb ed="#C" n="22"/>aliqua dispositio preuia: non tempore / sed 
+          <lb ed="#C" n="23"/>natura.
+        </p>
+        <p xml:id="jacs34-w49834-d1e2980">
+          ¶ Secundum dictum. Detestatio 
+          <lb ed="#C" n="24"/>peccati bene circunstantionata omnibus 
+          <lb ed="#C" n="25"/>circunstantiis requisitis quantuncunque fuerit 
+          <lb ed="#C" n="26"/>gradualiter remissa est sufficiens. In primo 
+          <lb ed="#C" n="27"/>dicto stat opinio eorum. Et ratio illorum 
+          <lb ed="#C" n="28"/>est: quia quamcito homo auertitur a peccato / 
+          <lb ed="#C" n="29"/>&amp; conuertitur ad deum: deus ita cito 
+          con<lb ed="#C" n="30" break="no"/>uertitur ad hominem. ergo in auersione 
+          a<lb ed="#C" n="31" break="no"/>peccato: que est detestatio &amp; in 
+          conuersio<lb ed="#C" n="32" break="no"/>ne ad deum: que est circunstantia finalis 
+          il<lb ed="#C" n="33" break="no"/>lius conuersionis: licet exigatur illa 
+          dispo<lb ed="#C" n="34" break="no"/>sitio non tamen tempore postquam ita cito 
+          <lb ed="#C" n="35"/>deus conuertitur ad peccatorem quacito 
+          pecca<lb ed="#C" n="36" break="no"/>tor auertitur a suo peccato. Vnde deum se 
+          con<lb ed="#C" n="37" break="no"/>uertere ad peccatorem est infundere gratiam 
+          <lb ed="#C" n="38"/>&amp; remittere peccatum. Vltra dicunt quod 
+          de<lb ed="#C" n="39" break="no"/>testatio peccati bene circunstantionata est 
+          suf<lb ed="#C" n="40" break="no"/>ficiens: ita quod non requiritur certa intentio. 
+          <lb ed="#C" n="41"/>Et motiuum precipuum est quod 
+          assume<lb ed="#C" n="42" break="no"/>bamus contra Scotum. Deus eo quod in 
+          pre<lb ed="#C" n="43" break="no"/>ceptis suis non specificauit gradum ad quem 
+          <lb ed="#C" n="44"/>velit nos obligare: vt in precepto de 
+          dile<lb ed="#C" n="45" break="no"/>ctione / non specificauit in quot gradu di¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="46"/>lectionis diligeremus: sufficit illa adimple 
+          <lb ed="#C" n="47"/>re in aliquo gradu etiam quantuncunque 
+          mini<lb ed="#C" n="48" break="no"/>mo: quia quantuncunque paruus gradus est 
+          suffi<lb ed="#C" n="49" break="no"/>ciens.
+        </p>
+        <p xml:id="jacs34-w49834-d1e3042">
+          ¶ Obligatio enim non cadit super 
+          <lb ed="#C" n="50"/>gradus / siue non fertur super intentionem 
+          <lb ed="#C" n="51"/>graduum. Deus enim solum dicit 
+          peniten<lb ed="#C" n="52" break="no"/>tiam agite: &amp; non dicit intensam vel 
+          remis<lb ed="#C" n="53" break="no"/>sam agite: vel gradualiter multum 
+          inten<lb ed="#C" n="54" break="no"/>sam. Sequitur ergo quod non cadit obligatio 
+          <lb ed="#C" n="55"/>super gradum: sed solum super 
+          peniten<lb ed="#C" n="56" break="no"/>tiam in qualicunque gradu fuerit. Et vltra: 
+          si<lb ed="#C" n="57" break="no"/>non cadit obligatio super gradum / ergo 
+          <lb ed="#C" n="58"/>quantucunque paruus gradus erit suf ficiens 
+          <lb ed="#C" n="59"/>ad remissionem peccati / ideo relinquitur 
+          <lb ed="#C" n="60"/>secundum dictum verum. Et maior pars 
+          <lb ed="#C" n="61"/>doctorum hoc dicit videlicet quod illa preuia 
+          <lb ed="#C" n="62"/>dispositio est detestatio peccati: sed non 
+          <lb ed="#C" n="63"/>requiritur certus gradus in ea dummodo sit 
+          <lb ed="#C" n="64"/>bene circunstantionata talis est sufficiens. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e3077">
+          <lb ed="#C" n="65"/>¶ Aliqui dixerunt vt Broardinus in 
+          sum<lb ed="#C" n="66" break="no"/>ma sua. Et Pyonisius in quarto / quod ex 
+          par<lb ed="#C" n="67" break="no"/>te penitentis non requiritur actus 
+          positi<lb ed="#C" n="68" break="no"/>uus preuius natura tanquam dispositio natura 
+          <lb ed="#C" n="69"/>precedens infusionem gratie: licet bene 
+          re<lb ed="#C" n="70" break="no"/>quiratur tanquam preuium natura quod non 
+          <lb ed="#C" n="71"/>ponat obicem: sed non requiritur actus 
+          po<lb ed="#C" n="72" break="no"/>sitiuus preuius natura. Et in sua tertia 
+          con<lb ed="#C" n="73" break="no"/>clusione expresse dicit quod altera opinio erat 
+          <lb ed="#C" n="74"/>error Pelagianorum. Vult igitur dicere 
+          <lb ed="#C" n="75"/>Proardinus quod nunquam homo potest bene 
+          a<lb ed="#C" n="76" break="no"/>gere moraliter nisi ex gratia: ita quod nullus 
+          <lb ed="#C" n="77"/>est actus moraliter bonus nisi sit 
+          partiali<lb ed="#C" n="78" break="no"/>ter causatus ab ipsa gratia. Ideo dicit 
+          Do<lb ed="#C" n="79" break="no"/>nisius in quarto. in quarta conclusione 
+          de<lb ed="#C" n="80" break="no"/>penitentia / quod omnis detestatio sufficiens 
+          <lb ed="#C" n="81"/>ad remissionem peccati causatur 
+          partiali<lb ed="#C" n="82" break="no"/>ter a gratia: ergo est posterior natura &amp; non 
+          <lb ed="#C" n="83"/>prior: sed hoc alias a nobis impugnatum 
+          <lb ed="#C" n="84"/>est in materia de charitate. Et ista opinio 
+          <lb ed="#C" n="85"/>non bene se conformat sacris litteris. 
+          Ha<lb ed="#C" n="86" break="no"/>betur enim Conuertimini ad me &amp; ego 
+          <lb ed="#C" n="87"/>conuertar ad vos. ergo illud conuerti 
+          ex<lb ed="#C" n="88" break="no"/>parte peccatorum ad deum est prius 
+          na<lb ed="#C" n="89" break="no"/>tura quam deum conuerti ad peccatorem per 
+          <lb ed="#C" n="90"/>infusionem gratie. Ex illa auctoritate 
+          <pb ed="#P" n="435"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>videtur manifeste sequi quod peccatorem 
+          con<lb ed="#C" n="2" break="no"/>uerti ad deum est vna dispositio necessario 
+          <lb ed="#C" n="3"/>preuia adhoc quod deus conuertatur ad pecatorem. 
+          <lb ed="#C" n="4"/>Vnde non dicit auctoritas: conuertar ad 
+          <lb ed="#C" n="5"/>vos: &amp; conuert imini ad me. Igitur videtur 
+          <lb ed="#C" n="6"/>quod requiratur dispositio preuia necessario. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e3153">
+          <lb ed="#C" n="7"/>¶ Item sit sortes cui iam occurrunt sua 
+          pec<lb ed="#C" n="8" break="no"/>cata memorie: tunc ad hoc quod remittantur 
+          <lb ed="#C" n="9"/>illi. Vel requiritur quod nullum actum eliciat 
+          <lb ed="#C" n="10"/>vel quod eliciat actum bonum. Si dicas quod non 
+          <lb ed="#C" n="11"/>requiritur quod eliciat actum sed sufficit quod non 
+          ha<lb ed="#C" n="12" break="no"/>beat oppositum. ergo tunc remittuntur sine 
+          <lb ed="#C" n="13"/>actu bono voluntatis quod nemo diceret. 
+          <lb ed="#C" n="14"/>Si dicas quod vltra talem cognitionem 
+          pecca<lb ed="#C" n="15" break="no"/>torum requiritur quod eliciat actum volunta 
+          <lb ed="#C" n="16"/>tis. Tunc sequitur manifeste quod ille actus 
+          re<lb ed="#C" n="17" break="no"/>quiritur tanquam disposiuio preuia: &amp; meritum 
+          <lb ed="#C" n="18"/>de congruo ad hoc quod remittantur. Et hoc 
+          <lb ed="#C" n="19"/>argumentum manifeste conc iudit quod 
+          opi<lb ed="#C" n="20" break="no"/>nio Dyonisii nichil valet. &amp; inter omnes 
+          <lb ed="#C" n="21"/>opiniones secunda videtur probabilior. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e3188">
+          <lb ed="#C" n="22"/>¶ Sed circa modum dicendi illius secunde 
+          <lb ed="#C" n="23"/>opinionis sunt difficultates. Nam dicit 
+          il<lb ed="#C" n="24" break="no"/>la opinio / quod requiritur dispositio preuia 
+          <lb ed="#C" n="25"/>non necessario precedens tempore: sed 
+          na<lb ed="#C" n="26" break="no"/>tura. ita quod in instanti in quo Sortes habet 
+          <lb ed="#C" n="27"/>memoriam peccatorum / si detestetur 
+          pec<lb ed="#C" n="28" break="no"/>catum propter deum in eodem instanti in 
+          <lb ed="#C" n="29"/>sunditur gratia quamuis talis gratia sit 
+          poste<lb ed="#C" n="30" break="no"/>rior natura quam ista detestatio. Queritur 
+          mo<lb ed="#C" n="31" break="no"/>do vtrum talis detestatio sit meritoria 
+          vi<lb ed="#C" n="32" break="no"/>te eterne: Et videtur quod sic / quia talis 
+          dete<lb ed="#C" n="33" break="no"/>statio est actus bonus bene circunstantiona 
+          <lb ed="#C" n="34"/>tus / &amp; elicitur ab habente gratiam: quia 
+          ta<lb ed="#C" n="35" break="no"/>lis habet gratiam in illo instanti. ergo 
+          vide<lb ed="#C" n="36" break="no"/>tur quod pro tali instanti sit actus meritorius 
+          <lb ed="#C" n="37"/>vite eterne. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e3225">
+          <lb ed="#C" n="38"/>¶ Queritur ergo an illa detestatio sit 
+          meri<lb ed="#C" n="39" break="no"/>toria alicuius gradus glorie preter gloriam / 
+          <lb ed="#C" n="40"/>que debetur gratie que sibi infunditur? 
+        </p>
+        <p xml:id="jacs34-w49834-d1e3234">
+          <lb ed="#C" n="41"/>¶ Respondetu Hybernicus / &amp; Gabriel quod 
+          <lb ed="#C" n="42"/>non: quia quamuis eliciatur ab habente 
+          gra<lb ed="#C" n="43" break="no"/>tiam / tamen non elicitur ex gratia. Nam ad 
+          <lb ed="#C" n="44"/>actum meritorium: non sufficit quod eliciatur 
+          <lb ed="#C" n="45"/>ab habente gratiam: quia tunc actus indif¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="46"/>ferens elicitus ab habente gratiam esset 
+          me<lb ed="#C" n="47" break="no"/>ritorius: sed requiritur quod eliciatur ab habem 
+          <lb ed="#C" n="48"/>te gratiam / &amp; ex gratia. Nam si talis actus 
+          <lb ed="#C" n="49"/>eliceretur a gratia / esset actus gratie. &amp; 
+          per<lb ed="#C" n="50" break="no"/>consequens esset posterior gratia. Vnde 
+          di<lb ed="#C" n="51" break="no"/>cit Gabriel / quod continuatio illius actus 
+          se<lb ed="#C" n="52" break="no"/>quens erit meritoria vite eterne: sed non eli 
+          <lb ed="#C" n="53"/>citio. Vnde ista consequentia non valet. 
+          <lb ed="#C" n="54"/>lste actus est moraliter bonus / &amp; elicitur ab 
+          ha<lb ed="#C" n="55" break="no"/>bente gratiam. ergo est meritorius vite 
+          e<lb ed="#C" n="56" break="no"/>terne. Ideo apparet michi opinio 
+          Hyber<lb ed="#C" n="57" break="no"/>nici probabilior que stat in duobus dictis. 
+          <lb ed="#C" n="58"/>Primum: quod nullus actus requisitus ad 
+          remis<lb ed="#C" n="59" break="no"/>sionem peccati est meritorius vite eterne. 
+          <lb ed="#C" n="60"/>quia nullus talis est a gratia. Secundum / 
+          ali<lb ed="#C" n="61" break="no"/>quis talis id est similis est meritorius vite 
+          eter<lb ed="#C" n="62" break="no"/>ne. quia elicitur ab habente gratiam / &amp; ex 
+          gra<lb ed="#C" n="63" break="no"/>tia. Secundum quod occurrit est argumen 
+          <lb ed="#C" n="64"/>tum precipuum Broardini quod tale est. 
+          <lb ed="#C" n="65"/>Sortes elicit detestationem intensam vt 
+          qua<lb ed="#C" n="66" break="no"/>tuor: dimidietas illius est sufficiens ad 
+          re<lb ed="#C" n="67" break="no"/>missionem peccati / &amp; infusionem gratie. 
+          <lb ed="#C" n="68"/>ergo talis dimidietas est sufficiens ad 
+          com<lb ed="#C" n="69" break="no"/>mutationem pene eterne in temporalem. 
+          <lb ed="#C" n="70"/>ergo altera dimidietas illius detestationis 
+          <lb ed="#C" n="71"/>a fortiori erit sufficiens ad tollendam 
+          om<lb ed="#C" n="72" break="no"/>nem penam temporalem que restat pro 
+          pec<lb ed="#C" n="73" break="no"/>cato soluendam: &amp; sic nunquam remittitur 
+          pec<lb ed="#C" n="74" break="no"/>catum in aliquo quin tollatur omnis 
+          obli<lb ed="#C" n="75" break="no"/>gatio ad quancunque penam etiam 
+          tempo<lb ed="#C" n="76" break="no"/>poralem. Patet / quia ex illa opinione non 
+          <lb ed="#C" n="77"/>potest auferri peccatum quin eliciatur 
+          de<lb ed="#C" n="78" break="no"/>testatio peccati bene circunstantionata. ergo 
+          <lb ed="#C" n="79"/>erit alicuius certe intentionis. Tunc 
+          argui<lb ed="#C" n="80" break="no"/>tur sic cum talis detestatio sit aliqualiter intem 
+          <lb ed="#C" n="81"/>sa habet duas partes graduales / &amp; vna illa 
+          <lb ed="#C" n="82"/>rum est sufficiens ad commutandum penam 
+          <lb ed="#C" n="83"/>eternam in temporalem. &amp; per consequens 
+          <lb ed="#C" n="84"/>ad remittendum penam infinitam a parte 
+          <lb ed="#C" n="85"/>post / ergo a fortiori reliqua tollet 
+          omnen<lb ed="#C" n="86" break="no"/>penam quam restat. Negatur consequentia sicut dicit Adam 
+          <lb ed="#C" n="87"/>soluendo hoc argumentum quia argumentum 
+          <lb ed="#C" n="88"/>bene concluderet si remitteretur virtute 
+          so<lb ed="#C" n="89" break="no"/>lius detestationis preuie tanquam meritum de 
+          con<lb ed="#C" n="90" break="no"/>digno: sed ad remittendum peccatum magis 
+          <pb ed="#P" n="436"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>concurrit meritum Christi. Ideo est 
+          maior<lb ed="#C" n="2" break="no"/>misericordia quam in relaxatione pene que 
+          re<lb ed="#C" n="3" break="no"/>manet soluenda. sed per hoc quod opinio 
+          di<lb ed="#C" n="4" break="no"/>cit quod qualiscumque dispositio preuia est 
+          suffi<lb ed="#C" n="5" break="no"/>ciens vt isti applicetur meritum christi passionis / non 
+          <lb ed="#C" n="6"/>sequitur quod sit sufficiens ad totalem penam 
+          <lb ed="#C" n="7"/>aufferendam: quia deus ita ordinauit de vno 
+          <lb ed="#C" n="8"/>&amp; non de altero. Nam si qualiscunque 
+          dete<lb ed="#C" n="9" break="no"/>statio esset mneritoria de condigno / &amp; ex 
+          me<lb ed="#C" n="10" break="no"/>rito proprio / concluderet argumentum quod 
+          <lb ed="#C" n="11"/>nunquam remitteretur peccatum / quin 
+          auffer<lb ed="#C" n="12" break="no"/>retur obligatio ad quancunque penam: sed 
+          <lb ed="#C" n="13"/>per hoc quod est dispositio non sequitur. 
+          er<lb ed="#C" n="14" break="no"/>go est dispositio sufficiens: vt applicetur 
+          <lb ed="#C" n="15"/>meritum Christi ad totalem penam 
+          auffe<lb ed="#C" n="16" break="no"/>rendam. Ideo argumentum non concludit. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e3387">
+          <lb ed="#C" n="17"/>¶ Ex isto modo dicendi sequitur quod ad 
+          re<lb ed="#C" n="18" break="no"/>missionem grauioris peccati non 
+          requiri<lb ed="#C" n="19" break="no"/>tur maior detestatio / patet quecunque 
+          suffi<lb ed="#C" n="20" break="no"/>cit dum modo sit bene circunstantionata / 
+          <lb ed="#C" n="21"/>bene verum est tamen quod ad totalem 
+          aboli<lb ed="#C" n="22" break="no"/>tionem pene &amp; culpe requiritur maior: sed 
+          <lb ed="#C" n="23"/>vt re mittatur grauius peccatum quantum ad 
+          <lb ed="#C" n="24"/>culpam id est reatum ad penam eternam / 
+          <lb ed="#C" n="25"/>non requiritur maior detestatio.
+        </p>
+        <p xml:id="jacs34-w49834-d1e3409">
+          ¶ Conse 
+          <lb ed="#C" n="26"/>quenter querit doctor quis inter hos 
+          qua<lb ed="#C" n="27" break="no"/>tuor actus penitentie est magis sufficiens 
+          <lb ed="#C" n="28"/>&amp; perfectus:
+        </p>
+        <p xml:id="jacs34-w49834-d1e3418">
+          ¶ Respondet quod secundum quod 
+          <lb ed="#C" n="29"/>elicitur a maiori &amp; perfectiori virtute / ideo 
+          <lb ed="#C" n="30"/>si primus actus eliciatur ex sola iusticia / &amp; 
+          <lb ed="#C" n="31"/>secundus ex charitate: secundus erit 
+          perfe<lb ed="#C" n="32" break="no"/>ctior. Si secundus eliciatur ex sola castitate 
+          <lb ed="#C" n="33"/>&amp; primus ex iusticia: primus erit perfectior 
+          <lb ed="#C" n="34"/>Ideo sic comparando facile est videre quis 
+          <lb ed="#C" n="35"/>illorum est perfectior. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e3436">
+          <lb ed="#C" n="36"/>¶ AD AR VVENTA. Arguitur 
+          pri<lb ed="#C" n="37" break="no"/>mo quod actus requisitus ad delendum 
+          pecca<lb ed="#C" n="38" break="no"/>tum non sit actus virtuosus. Patet sic / 
+          nul<lb ed="#C" n="39" break="no"/>lus per passiones laudatur vel vituperatur 
+          <lb ed="#C" n="40"/>sed penitere est passio: quia tristicia. Nego 
+          <lb ed="#C" n="41"/>immo tristicia non est penitentia / quia 
+          peni<lb ed="#C" n="42" break="no"/>tentia est pene tenentia: &amp; tristicia est 
+          ipsa<lb ed="#C" n="43" break="no"/>met pena. Ideo tristicia non tenet penam. 
+          <lb ed="#C" n="44"/>ergo non est penitentia. lgitur. sed ipsa 
+          tri<lb ed="#C" n="45" break="no"/>sticia est effectus penitentie vel obiectum 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="46"/>secundum diuersitatem actuum: vt dictum 
+          <lb ed="#C" n="47"/>est in primo articulo. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e3467">
+          <lb ed="#C" n="48"/>¶ SEC VNDoarguitur / actus penitentie est: 
+          <lb ed="#C" n="49"/>virtuosus / quia electiuus: sed penitentia est in 
+          <lb ed="#C" n="50"/>uoluntaria. nullum ene penale est voluntarium. 
+          <lb ed="#C" n="51"/>Verum est volitione sequente affectionem 
+          con<lb ed="#C" n="52" break="no"/>modi.
+        </p>
+        <p xml:id="jacs34-w49834-d1e3480">
+          ¶ Item virtutes fuissent in statu inno 
+          <lb ed="#C" n="53"/>centie &amp; remanebunt in patria: sed 
+          peniten<lb ed="#C" n="54" break="no"/>tia non fuisset in tali statu / nec remanebit 
+          <lb ed="#C" n="55"/>in patria: nam in statu innocentie nullum 
+          <lb ed="#C" n="56"/>fuisset peccatum / ergo nec necessaria fuisset 
+          <lb ed="#C" n="57"/>penitentia.
+        </p>
+        <p xml:id="jacs34-w49834-d1e3494">
+          ¶ Nec in patria / quia in patria 
+          <lb ed="#C" n="58"/>nulla erit pena. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e3499">
+          <lb ed="#C" n="59"/>¶ HoC ARG VMENT VM 
+          QVE<lb ed="#C" n="60" break="no"/>rit vtrum in patria possit esse penitentia¬ 
+        </p>
+        <p xml:id="jacs34-w49834-d1e3506">
+          <lb ed="#C" n="61"/>¶ Dico quod sic / quantum ad habitus: vnde 
+          ha<lb ed="#C" n="62" break="no"/>bitus non habent actus contrarios in 
+          pa<lb ed="#C" n="63" break="no"/>tria / ideo non possunt corrumpi / &amp; per 
+          <lb ed="#C" n="64"/>consequens semper manebunt. Sed in 
+          pa<lb ed="#C" n="65" break="no"/>tria non est penitentia( capiendo 
+          peniten<lb ed="#C" n="66" break="no"/>tiam pro vltimo actu penitentie: quam est actus 
+          <lb ed="#C" n="67"/>tollerandi tristiciam) cum ibi nulla sit tristi 
+          <lb ed="#C" n="68"/>cia. nec erit penitentia pro tertio actu scilicet 
+          <lb ed="#C" n="69"/>acceptione voluntaria tristicie: sed bene erit 
+          <lb ed="#C" n="70"/>penitentia pro actu penitendi secundomo 
+          <lb ed="#C" n="71"/>do puta pro detestatione. Nam sanctus 
+          co<lb ed="#C" n="72" break="no"/>gitans se peccasse / potest habere illum actum 
+          <lb ed="#C" n="73"/>quo nollet se peccasse: sed ad illum non 
+          se<lb ed="#C" n="74" break="no"/>quitur tristicia cuius est naturaliter 
+          causa<lb ed="#C" n="75" break="no"/>tiuus / quia ibi est vehementissimum 
+          gau<lb ed="#C" n="76" break="no"/>dium quod expellit tristiciam / non solum 
+          <lb ed="#C" n="77"/>contrariam: sed etiam contingentem: vt 
+          <lb ed="#C" n="78"/>dicit Aristoteles. Non sequitur iste actus 
+          <lb ed="#C" n="79"/>non est in patria: ergo nec in via est virtus. 
+          <lb ed="#C" n="80"/>Nam elemosyna / comedere / bibere / patien/ 
+          <lb ed="#C" n="81"/>tia non essent actus virtuosi in via: quod est 
+          <lb ed="#C" n="82"/>falsum. quia tales non erunt in patria. 
+        </p>
+        <p xml:id="jacs34-w49834-d1e3556">
+          <lb ed="#C" n="83"/>¶ De statu innocentie / dico quod penitentia 
+          <lb ed="#C" n="84"/>nec patientia fuissent pro quanto obiecta illarum 
+          <lb ed="#C" n="85"/>virtutum repugnant illi statui: scilicet 
+          ad<lb ed="#C" n="86" break="no"/>uersum &amp; peccatum. Nam si obiectum 
+          ali<lb ed="#C" n="87" break="no"/>cuius virtutis repugnat alicui statui: etiam 
+          <lb ed="#C" n="88"/>actus illius virtutis repugnabit illi. Ideo il 
+          <lb ed="#C" n="89"/>le virtutes supradicte non fuissent quantum ad 
+          <lb ed="#C" n="90"/>habitus pro quanto obiectum illarum repugnat 
+          <pb ed="#P" n="437"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>tali statui innocentie. Item penitentia non 
+          <lb ed="#C" n="2"/>est actus virtutis: patet quia esset actus 
+          ele<lb ed="#C" n="3" break="no"/>ctiuus: sed hoc est falsum / patet primo. non 
+          <lb ed="#C" n="4"/>est velle quia est respectu mali / secundo non 
+          <lb ed="#C" n="5"/>est nolle / quia tunc non esset electio. Nam 
+          <lb ed="#C" n="6"/>electio non est respectu impossibilis. quia 
+          <lb ed="#C" n="7"/>non peccasse est impossibile: ergo 
+          actua<lb ed="#C" n="8" break="no"/>lis penitentia non est actus electiuus.
+        </p>
+        <p xml:id="jacs34-w49834-d1e3598">
+          ¶ Pro 
+          <lb ed="#C" n="9"/>so lutione dico quod electio capitur 
+          duplici<lb ed="#C" n="10" break="no"/>ter. Vnomodo vt est libera volitio aut no 
+          <lb ed="#C" n="11"/>litio alicuius / &amp; istomodo est respectu 
+          fi<lb ed="#C" n="12" break="no"/>nis: &amp; sic dilectio dei super omnia esset ele 
+          <lb ed="#C" n="13"/>ctio. Aliomodo capitur vt est duorum 
+          me<lb ed="#C" n="14" break="no"/>diorum ad vnum finem propositorum vnius 
+          pre<lb ed="#C" n="15" break="no"/>altero acceptatio: &amp; sic cepit aristoteles / &amp; 
+          <lb ed="#C" n="16"/>hoc modo non oportet quod omnis actus 
+          vir<lb ed="#C" n="17" break="no"/>tutis sit electio istomodo: quia 
+          secundomo<lb ed="#C" n="18" break="no"/>do capiendo est tantummodo respectu 
+          futu<lb ed="#C" n="19" break="no"/>rorum: ideo dico quod penitentia est electio 
+          pri<lb ed="#C" n="20" break="no"/>momodo &amp; large capiendo. Vltimo 
+          argui<lb ed="#C" n="21" break="no"/>tur / vel talis actus pertinet ad virtutem theo 
+          <lb ed="#C" n="22"/>logam vel humanam. Dico quod si habeat tan 
+          <lb ed="#C" n="23"/>tummodo peccatum pro obiecto / hoc est 
+          si<lb ed="#C" n="24" break="no"/>detestatio causata ex amore dei habeat 
+          tan<lb ed="#C" n="25" break="no"/>tummodo peccatum pro obiecto est pure 
+          hu<lb ed="#C" n="26" break="no"/>mana: quia habet obiectum pure humanum 
+          <lb ed="#C" n="27"/>sed si teneamus quod habeat deum &amp; peccatum 
+          <lb ed="#C" n="28"/>pro obiecto: vt detestari peccatum propter 
+          <lb ed="#C" n="29"/>deum vnico actu &amp; eodem partim erit 
+          hu<lb ed="#C" n="30" break="no"/>mana ratione vnius obiecti / &amp; partim erit 
+          <lb ed="#C" n="31"/>theologica ratione alterius obiecti. Alii 
+          di<lb ed="#C" n="32" break="no"/>cunt quod solum est humana: quia ratio virtu 
+          <lb ed="#C" n="33"/>tis attenditur non penes finem: sed solum 
+          <lb ed="#C" n="34"/>penes obiectum propinquum / sed hoc est 
+          <lb ed="#C" n="35"/>ad nomen &amp; vtrumque potest probabiliter 
+          <lb ed="#C" n="36"/>defensari. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

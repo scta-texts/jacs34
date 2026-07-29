@@ -1,0 +1,1077 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="286"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w20597"><!-- sent-l3d18q1 -->
+        <head xml:id="jacs34-w20597-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w20597-Hd1e103" type="question-title">
+          Utrum Christus in instanti suae conceptionis 
+          meruerit
+        </head>
+        <p xml:id="jacs34-w20597-d1e106">
+          ¶ Distinctio. xviii. 
+        </p>
+        <p xml:id="jacs34-w20597-d1e108">
+          <lb ed="#C" n="83"/>UTrum Christus in instan 
+          <lb ed="#C" n="84"/>ti sue conceptionis 
+          me<lb ed="#C" n="85" break="no"/>ruerit. Et ista questio ex 
+          <lb ed="#C" n="86"/>duobus habet 
+          difficul<lb ed="#C" n="87" break="no"/>tatem.
+        </p>
+        <p xml:id="jacs34-w20597-d1e121">
+          ¶ Primo ex hoc: 
+          <lb ed="#C" n="88"/>quod christus semper fuit 
+          bea<lb ed="#C" n="89" break="no"/>tus: &amp; statui beatitudinis 
+          <lb ed="#C" n="90"/>videtur esse repugnans meritum.
+        </p>
+        <p xml:id="jacs34-w20597-d1e131">
+          ¶ 
+          Secun<lb ed="#C" n="91" break="no"/>do habet difficultatem ex hoc quod in 
+          instan<lb ed="#C" n="92" break="no"/>ti non potest elici actus meritorius. vnde 
+          <pb ed="#P" n="287"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>dicunt multi doctores quod in primo 
+          instanti<lb ed="#C" n="2" break="no"/>nullus potest mereri / nec peccare: ergo apd 
+          <lb ed="#C" n="3"/>illos non meruit christus in primo 
+          instanti<lb ed="#C" n="4" break="no"/>sue conceptionis.
+        </p>
+        <p xml:id="jacs34-w20597-d1e151">
+          ¶ Pro solutione noto quod 
+          <lb ed="#C" n="5"/>mericum secundum Scotum est motus / vel 
+          <lb ed="#C" n="6"/>operatio voluntatis libere elicita 
+          accepta<lb ed="#C" n="7" break="no"/>ta ad aliquod premium retribuendum illi 
+          <lb ed="#C" n="8"/>qui operatur illam operationem: vel alicui 
+          <lb ed="#C" n="9"/>alteri ab eliciente.
+        </p>
+        <p xml:id="jacs34-w20597-d1e164">
+          ¶ Dicitur operatio: &amp; per 
+          <lb ed="#C" n="10"/>hoc sequitur primo quod nulla pura omissio 
+          <lb ed="#C" n="11"/>est meritoria &amp; hoc correlarium infert Dio 
+          <lb ed="#C" n="12"/>nyvsius in secundo: &amp; semper ab omibus 
+          do<lb ed="#C" n="13" break="no"/>qoribus ponitur in diffinitione meriti 
+          ope<lb ed="#C" n="14" break="no"/>ratio: ideo cum nulla pura onissio sit 
+          mo<lb ed="#C" n="15" break="no"/>tus / vel operatio: sequitur quod nulla talis est 
+          <lb ed="#C" n="16"/>meritoria.
+        </p>
+        <p xml:id="jacs34-w20597-d1e182">
+          ¶ Pro nunc dico quod nullus potest 
+          <lb ed="#C" n="17"/>mereri per puram omissionem: quia nulla 
+          <lb ed="#C" n="18"/>pura omissio refertur in deum: &amp; si referatur 
+          <lb ed="#C" n="19"/>hoc est per actum positiuum: &amp; sic non est 
+          <lb ed="#C" n="20"/>pura omissio / &amp; de ratione meriti est relatio 
+          <lb ed="#C" n="21"/>in deum.
+        </p>
+        <p xml:id="jacs34-w20597-d1e195">
+          ¶ Secundo sequitur quod nulla 
+          noli<lb ed="#C" n="22" break="no"/>tio vel volitio naturalis est meritoria: quia 
+          <lb ed="#C" n="23"/>dicitur libere a voluntate elicita. si libere: 
+          er<lb ed="#C" n="24" break="no"/>go que elicitur naturaliter non est 
+          merito<lb ed="#C" n="25" break="no"/>ria.
+        </p>
+        <p xml:id="jacs34-w20597-d1e206">
+          ¶ Mouetur difficultas &amp; Holcot 
+          que<lb ed="#C" n="26" break="no"/>rit vtrum deus posset acceptare adus 
+          natu<lb ed="#C" n="27" break="no"/>rales. &amp; si sic: tunc essent meritorii. hoc stat 
+          <lb ed="#C" n="28"/>in equinocatione de ly meritum. Vnde 
+          stri<lb ed="#C" n="29" break="no"/>cte capiendo meritum non erunt 
+          meritorii<lb ed="#C" n="30" break="no"/>quia de ratione meriti est esse liberum: &amp; 
+          per<lb ed="#C" n="31" break="no"/>ea que nobis insunt naturaliter: nec 
+          lauda<lb ed="#C" n="32" break="no"/>mur: nec vituperamur. sed quicquid sit de 
+          le<lb ed="#C" n="33" break="no"/>ge posita nullus actus naturalis est 
+          merito<lb ed="#C" n="34" break="no"/>rius. Dicitur acceptata ad retribuendumpre 
+          <lb ed="#C" n="35"/>mium elicienti: vel alteri ab eliciente.
+        </p>
+        <p xml:id="jacs34-w20597-d1e231">
+          ¶ Ex 
+          <lb ed="#C" n="36"/>ista particula infert Dyoni. quod nullus actus 
+          <lb ed="#C" n="37"/>reproborum est meritorius proprie 
+          capien<lb ed="#C" n="38" break="no"/>do: quia bene sequitur. lste est reprobus: 
+          er<lb ed="#C" n="39" break="no"/>go actus istius non acceptatur ad vitam 
+          eter<lb ed="#C" n="40" break="no"/>nam saltem ei conferendam: nec alteri: quia 
+          <lb ed="#C" n="41"/>nullus meretur alteri gloriam preter quam christus 
+          <lb ed="#C" n="42"/>qui meruit nobis: ergo. dicit Diony. 
+          nul<lb ed="#C" n="43" break="no"/>lus actus repbi est meritorius stricte capiendo 
+          <lb ed="#C" n="44"/>meritum. Et sic consequnter infert quod est in potestate  
+          mea<lb ed="#C" n="45" break="no"/>de actu / qu fuit meritorius quod non fuerit 
+          me<lb ed="#C" n="46" break="no"/>ritorius: quia est in potestate mea facere quod 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>nunquam fuerim predestinatus: quia est in 
+          po<lb ed="#C" n="48" break="no"/>testate mea finaliter peccare: etiam est in 
+          po<lb ed="#C" n="49" break="no"/>testate mea facere quod actus qui non fuit merin 
+          <lb ed="#C" n="50"/>torius: quod fuerit meritorius.
+        </p>
+        <p xml:id="jacs34-w20597-d1e268">
+          ¶ Quantum ad 
+          <lb ed="#C" n="51"/>hoc: regulariter doctores non sunt sue 
+          opi<lb ed="#C" n="52" break="no"/>nionis. nam consentiunt regulariter ommnes 
+          <lb ed="#C" n="53"/>doctores quod omnis actus elicitus in grai &amp; 
+          <lb ed="#C" n="54"/>ex gratia est meritorius: sed reprobi aliquam 
+          <lb ed="#C" n="55"/>do sunt in gratia: &amp; eliciunt operatones ex 
+          <lb ed="#C" n="56"/>gratia: ergo stat quod mereantur. Quomodo 
+          er<lb ed="#C" n="57" break="no"/>go exponitur ista particula / ad 
+          retribuen<lb ed="#C" n="58" break="no"/>dum premium acceptata. Dico quod exponitur 
+          re<lb ed="#C" n="59" break="no"/>tribuendum praemium acceptata secundum 
+          presen<lb ed="#C" n="60" break="no"/>tem iusticiam.
+        </p>
+        <p xml:id="jacs34-w20597-d1e292">
+          ¶ Vnde contingit dupliciter 
+          <lb ed="#C" n="61"/>uctum ad vitam eternam acceptari: vnomo 
+          <lb ed="#C" n="62"/>do secundum eternam predestinationem: 
+          <lb ed="#C" n="63"/>&amp; nichilaliud est / quam deum voluisse ab eter 
+          <lb ed="#C" n="64"/>no voluntate beneplaciti: &amp; velle pro illo 
+          <lb ed="#C" n="65"/>actu conferre vitam eternam. Nam bene se 
+          <lb ed="#C" n="66"/>quitur. Voluit voluntate beneplaciti &amp; ab 
+          <lb ed="#C" n="67"/>solute conferre vitam eternam: ergo 
+          confe<lb ed="#C" n="68" break="no"/>ret. nam bene sequitur. Acceptat ad vitam 
+          <lb ed="#C" n="69"/>eternam: ergo pro illo actu dabit vitam 
+          eter<lb ed="#C" n="70" break="no"/>nam: sed actum acceptari secundum 
+          presen<lb ed="#C" n="71" break="no"/>tem iusticiam est deum velle pro illo actu 
+          da<lb ed="#C" n="72" break="no"/>re vitam eternam. si taliter operans perseue 
+          <lb ed="#C" n="73"/>ret in eo statu in quo elicit vsque ad finem / 
+          pu<lb ed="#C" n="74" break="no"/>ta in gratia. &amp; dicunt tunc doctores quod illa 
+          <lb ed="#C" n="75"/>particula acceptata &amp;c. debet glossari / non 
+          <lb ed="#C" n="76"/>secundum eternam prescinam sed secundum 
+          <lb ed="#C" n="77"/>presentem iusticiam.
+        </p>
+        <p xml:id="jacs34-w20597-d1e331">
+          ¶ Quereret aliquis: 
+          ca<lb ed="#C" n="78" break="no"/>pio duos qui ex eadem charitate circa eandem 
+          <lb ed="#C" n="79"/>materiam / &amp; eodem conatu eliciunt 
+          equa<lb ed="#C" n="80" break="no"/>les actus: vnus tamen est reprobus: &amp; alter 
+          <lb ed="#C" n="81"/>predestinatus: &amp; sic actus vnius acceptatur 
+          <lb ed="#C" n="82"/>secundum eternam predestinationem: &amp; 
+          al<lb ed="#C" n="83" break="no"/>terius secundum presentem iusticiam. Vtrum 
+          <lb ed="#C" n="84"/>plus sit acceptari secundum eternam prede 
+          <lb ed="#C" n="85"/>stinationem: quam secundum presentem 
+          iustici<lb ed="#C" n="86" break="no"/>am. &amp; si sic: tunc actus illius qui acceptatur 
+          <lb ed="#C" n="87"/>secundum eternam predestinationem erit 
+          <lb ed="#C" n="88"/>magis meritorius &amp; melius. nam videtur quod 
+          <lb ed="#C" n="89"/>melius sit isti: quod actus eius acceptetur 
+          secun<lb ed="#C" n="90" break="no"/>dum eternam predestinationem quam secundum 
+          <lb ed="#C" n="91"/>presentem iusticiam. quia melius est / quod 
+          con<lb ed="#C" n="92" break="no"/>feratur ei b: atitudo quam sub conditione: puta 
+          <pb ed="#P" n="288"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>si perseuerauerit: ergo est magis meritorius: 
+          <lb ed="#C" n="2"/>ergo erunt duo / qui equaliter operantur: &amp; 
+          <lb ed="#C" n="3"/>tamen vnus plus meretur quam alter. Dico quod 
+          ii<lb ed="#C" n="4" break="no"/>le qui est praedestinatus non plus meretur quam al 
+          <lb ed="#C" n="5"/>ter: vnde plus mereri est actum ordinari ad 
+          <lb ed="#C" n="6"/>maiorem gloriam secundum presentem 
+          iu<lb ed="#C" n="7" break="no"/>sticiam: ideo actus reprobi ordinatur ad tan 
+          <lb ed="#C" n="8"/>tum gradum glorie ad quantum ordinatur 
+          ac<lb ed="#C" n="9" break="no"/>tus predestiati sed quia reprobus ponet 
+          o<lb ed="#C" n="10" break="no"/>bicem non conferetur ei: &amp; conferetur alte 
+          <lb ed="#C" n="11"/>ri.
+        </p>
+        <p xml:id="jacs34-w20597-d1e394">
+          ¶ Quantum ad vltimam partem sibi vel 
+          <lb ed="#C" n="12"/>alteri. sequitur ex hoc: quod aliquis potest alte 
+          <lb ed="#C" n="13"/>ri mereri de premio accidentali non est 
+          que<lb ed="#C" n="14" break="no"/>stio. nam posset alteri mereri: puta 
+          remisissi<lb ed="#C" n="15" break="no"/>onem pene in purgatorio. Sed de merito 
+          <lb ed="#C" n="16"/>glorie regulariter dicunt doctores quod 
+          nul<lb ed="#C" n="17" break="no"/>lus potest alteri mereri preter quam christus quo 
+          <lb ed="#C" n="18"/>meruit nobis omnibus quamuis Diony. dicat 
+          <lb ed="#C" n="19"/>oppositum.
+        </p>
+        <p xml:id="jacs34-w20597-d1e414">
+          ¶ Queritur in quo consistit 
+          ra<lb ed="#C" n="20" break="no"/>dix meriti id est quis actuum sit primo merito 
+          <lb ed="#C" n="21"/>rius: ita quod ille sit meritorius seclusis 
+          omni<lb ed="#C" n="22" break="no"/>pus aliis: &amp; nullus est meritorius secluso 
+          il<lb ed="#C" n="23" break="no"/>lo: &amp; similis est questio qua queritur in quo 
+          <lb ed="#C" n="24"/>consistit radix boni actus. dico quod radix 
+          <lb ed="#C" n="25"/>meriti consistit in dilectione dei que est 
+          <lb ed="#C" n="26"/>amor amicitie &amp; non in amore 
+          concupiscen<lb ed="#C" n="27" break="no"/>tie. Nec consistit in affectione iusticie: 
+          pro<lb ed="#C" n="28" break="no"/>ut regulat affectionem commodi: sed in 
+          af<lb ed="#C" n="29" break="no"/>tectione iusticie in se considerata non in qua 
+          <lb ed="#C" n="30"/>libet sed in amore amicitie dei.
+        </p>
+        <p xml:id="jacs34-w20597-d1e441">
+          ¶ Primus 
+          a<lb ed="#C" n="31" break="no"/>ctus meritorius de necessitate debet esse 
+          di<lb ed="#C" n="32" break="no"/>lectio qua diligitur deus amore amicitie. 
+          <lb ed="#C" n="33"/>Debet esse actus voluntatis quo bonitas 
+          dei<lb ed="#C" n="34" break="no"/>nobis placet in se considerata non relata ad 
+          <lb ed="#C" n="35"/>aliud: puta quod complacet nobis quod deus sit 
+          <lb ed="#C" n="36"/>summe bonus. iustus: &amp; illa volitio est 
+          me<lb ed="#C" n="37" break="no"/>ritoria secluso quocunque alio.
+        </p>
+        <p xml:id="jacs34-w20597-d1e459">
+          ¶ Ratio est. 
+          <lb ed="#C" n="38"/>Nullus actus est meritorius nisi procedat 
+          <lb ed="#C" n="39"/>ex inclinatione charitatis: hoc satis 
+          suppo<lb ed="#C" n="40" break="no"/>nitur. Sed charitas primo inclinat ad dilec 
+          <lb ed="#C" n="41"/>tionem dei: &amp; solum secundario ad 
+          diligen<lb ed="#C" n="42" break="no"/>dum creaturas propter deum: ergo primus 
+          <lb ed="#C" n="43"/>acdus meri:grius est ailecio aei cs 
+          icurdi<lb ed="#C" n="44" break="no"/>ximus quod primus actus fidei siue primum 
+          cre<lb ed="#C" n="45" break="no"/>dibile est hoc complexum. omne reuelatum 
+          <lb ed="#C" n="46"/>a deo est verum: ita primum diligibile ex cha¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>ritate est deus: &amp; nihil est diligibile ex 
+          cha<lb ed="#C" n="48" break="no"/>ritate nisi ex inclinatione actualis amoris 
+          dei<lb ed="#C" n="49" break="no"/>ergo primus actus charitatis est amor dei: 
+          <lb ed="#C" n="50"/>ergo est radix meriti: ergo radix meriti 
+          con<lb ed="#C" n="51" break="no"/>sistit in dilectione dei super omnia quo 
+          dili<lb ed="#C" n="52" break="no"/>gitur deus amore amicitie: quia est actus 
+          me<lb ed="#C" n="53" break="no"/>ritorius secluso quocumque alio: &amp; nullus est 
+          <lb ed="#C" n="54"/>meritorius nisi procedat ab illo: vel 
+          actua<lb ed="#C" n="55" break="no"/>liter: vel virtualiter.
+        </p>
+        <p xml:id="jacs34-w20597-d1e503">
+          ¶ Hoc supposito quod 
+          ra<lb ed="#C" n="56" break="no"/>dix meriti procedit siue est dilectio dei. Si sint 
+          <lb ed="#C" n="57"/>duo quorum vnus diligit deum amore 
+          ami<lb ed="#C" n="58" break="no"/>citie &amp; ex illa dilectione diligit etiam 
+          pro<lb ed="#C" n="59" break="no"/>ximum: alter vero diligit tantum modo deum. 
+        </p>
+        <p xml:id="jacs34-w20597-d1e514">
+          <lb ed="#C" n="60"/>¶ Queritur an dilectio proximi que 
+          proce<lb ed="#C" n="61" break="no"/>dit a dilectione dei superaddat aliquid 
+          me<lb ed="#C" n="62" break="no"/>riti super dilectionem dei super omnia: &amp; 
+          <lb ed="#C" n="63"/>arguitur quod non / quando est aliquis actus ita 
+          <lb ed="#C" n="64"/>bonus quod non est bonus nisi propter 
+          presen<lb ed="#C" n="65" break="no"/>tiam alterius: ita quod altero secluso non esset 
+          <lb ed="#C" n="66"/>amplius bonus: non superaddit bonitatem: 
+          <lb ed="#C" n="67"/>quia non est bonus nisi bonitate 
+          extrinse<lb ed="#C" n="68" break="no"/>ca: ergo similiter si sint duo actus 
+          meritorii<lb ed="#C" n="69" break="no"/>sed vnus est meritorius propter presentiam 
+          <lb ed="#C" n="70"/>alterius solum ita quod eo secluso non esset 
+          am<lb ed="#C" n="71" break="no"/>piius meritorius. videtur quod meritum quo 
+          <lb ed="#C" n="72"/>est meritus non est nisi meritum alterius: sed 
+          <lb ed="#C" n="73"/>ista dilectio proximi non est meritoria 
+          nisin<lb ed="#C" n="74" break="no"/>propter dilectionem dei: &amp; propter 
+          presen<lb ed="#C" n="75" break="no"/>tiam dilectionis dei: ergo videtur quod meritum 
+          <lb ed="#C" n="76"/>dilectionis proximi non est nisi meritum 
+          di<lb ed="#C" n="77" break="no"/>lectionis dei: &amp; sic ille qui diligit deum: &amp; 
+          <lb ed="#C" n="78"/>ex illa dilectione diligit proximum non plus 
+          <lb ed="#C" n="79"/>meretur quam ille qui diligit deum precise. 
+        </p>
+        <p xml:id="jacs34-w20597-d1e560">
+          <lb ed="#C" n="80"/>¶ Quantum ad hoc videntur michi antiqui 
+          <lb ed="#C" n="81"/>dicere quod non superaddit meritum sicut 
+          bo<lb ed="#C" n="82" break="no"/>nauentura. Dicunt enim quod non est attendem 
+          <lb ed="#C" n="83"/>dum quid fiat: quid fugiat: quid operetur 
+          <lb ed="#C" n="84"/>homo: sed ex quanto id est quanto amore dei: ergo 
+          to<lb ed="#C" n="85" break="no"/>tum meritum reponunt in amore dei: ergo 
+          <lb ed="#C" n="86"/>operatones multiplicate &amp; imparate ab amo 
+          <lb ed="#C" n="87"/>re dei nihil meriti habent.
+        </p>
+        <p xml:id="jacs34-w20597-d1e580">
+          ¶ Nichilominus 
+          <lb ed="#C" n="88"/>videtur michi probabilius: quod talis dilectio 
+          <lb ed="#C" n="89"/>superaddat meritum: quia nisi sic 
+          superssu<lb ed="#C" n="90" break="no"/>um esset operari opera consiliorum: dummo 
+          <lb ed="#C" n="91"/>do semper equaliter diligeretur deus si 
+          to<lb ed="#C" n="92" break="no"/>tum meritum consistat in dilectione dei. 
+          <pb ed="#P" n="289"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>Ideo dico qauis radix meriti sit dileciodei: 
+          <lb ed="#C" n="2"/>&amp; amor ille amicitie: &amp; primus actus 
+          meri<lb ed="#C" n="3" break="no"/>torius necessario sit ille. dico tamen quod dile 
+          <lb ed="#C" n="4"/>ctio proximi ex illo procedens superaddit 
+          <lb ed="#C" n="5"/>meritum. Ratio est: nam certum est quod 
+          dile<lb ed="#C" n="6" break="no"/>ctio proximi est actus bonus moraliter alia 
+          <lb ed="#C" n="7"/>bonitate quae sit ille actus diligendi deum super omnia 
+          <lb ed="#C" n="8"/>quia est liber alia libertate quam sit ille actus 
+          dili<lb ed="#C" n="9" break="no"/>gendi deum super omnia: quia praesupposito tali actu 
+          di<lb ed="#C" n="10" break="no"/>ligendi deum super omnia non necessario sequitur dile 
+          <lb ed="#C" n="11"/>ctio proximi: ergo habet nouam libertatem 
+          cir<lb ed="#C" n="12" break="no"/>ca proximum: ergo &amp; nouam bonitatem 
+          er<lb ed="#C" n="13" break="no"/>go &amp; nouum meritum.
+        </p>
+        <p xml:id="jacs34-w20597-d1e627">
+          ¶ Et ad argumentum quod 
+          <lb ed="#C" n="14"/>fiebat quando aliquis actus est bonus propter praesentiam 
+          <lb ed="#C" n="15"/>alterius solum non habet bonitatem nisi actus 
+          <lb ed="#C" n="16"/>per cuius presenciam est bonus. Ec Ocham 
+          <lb ed="#C" n="17"/>omnem talem vocat extrinsece bonum: id 
+          <lb ed="#C" n="18"/>est bonum bonitate aliena: sed nego 
+          ante<lb ed="#C" n="19" break="no"/>cedens: quamuis dicat contrarium Ocham: &amp; 
+          di<lb ed="#C" n="20" break="no"/>co quod dilectio proximi que habet deum non 
+          <lb ed="#C" n="21"/>pro obiecto: sed pro fine est bona noua 
+          bo<lb ed="#C" n="22" break="no"/>nitate propter nouam libertatem.
+        </p>
+        <p xml:id="jacs34-w20597-d1e649">
+          ¶ Notam 
+          <lb ed="#C" n="23"/>dum secundo quod meritum precedit premium 
+          <lb ed="#C" n="24"/>saltem natura. id est ordine nature. 
+          quare<lb ed="#C" n="25" break="no"/>quia bene sequitur hoc est iam istius: ergo 
+          <lb ed="#C" n="26"/>per nullum actum sequentem ipse efficit hoc 
+          <lb ed="#C" n="27"/>suum. Similiter bene sequitur hoc estiam 
+          <lb ed="#C" n="28"/>istius: ergo per nullum actum sequentem 
+          effi<lb ed="#C" n="29" break="no"/>cietur hoc sibi debitum.
+        </p>
+        <p xml:id="jacs34-w20597-d1e667">
+          ¶ Ex isto fundamen 
+          <lb ed="#C" n="30"/>to / aliquid mereri non est nisi effici illud 
+          sibi<lb ed="#C" n="31" break="no"/>debitum: vel effici suum / mereor aliquid id 
+          <lb ed="#C" n="32"/>est facio quod illud mihi debeatur: sed sic est quod 
+          <lb ed="#C" n="33"/>si iam sit meum per nullam operationem 
+          se<lb ed="#C" n="34" break="no"/>quentem facio quod sit meum de nouo: ergo 
+          <lb ed="#C" n="35"/>nunquam mereor per aliquam operationem se 
+          <lb ed="#C" n="36"/>quentem. ergo nunquam meritum sequitur 
+          pre<lb ed="#C" n="37" break="no"/>mium: ad minus oportet quod tempore aut 
+          na<lb ed="#C" n="38" break="no"/>tura precedat / &amp; bene meritum precedit 
+          prae<lb ed="#C" n="39" break="no"/>mium saltem natura. Nam non videtur 
+          re<lb ed="#C" n="40" break="no"/>pugnantia quin pro eodem instanti quo 
+          <lb ed="#C" n="41"/>mereor beatitudinem deus mihi conferat 
+          il<lb ed="#C" n="42" break="no"/>lam: &amp; tunc actus meritorius non precedit 
+          ten<lb ed="#C" n="43" break="no"/>pore sed natura: quia est causa sine qua non / 
+          <lb ed="#C" n="44"/>beatitudinis.
+        </p>
+        <p xml:id="jacs34-w20597-d1e702">
+          ¶ Ex quo sequitur quod 
+          respectu<lb ed="#C" n="45" break="no"/>iam habiti nullum est meritum sed habendi. Secumn 
+          <lb ed="#C" n="46"/>do sequitur / nullus perfecte beatus iam me¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>recur. Ratio: si sit aliquis perfecte beatus est 
+          <lb ed="#C" n="48"/>totaliter satiatus: nec amplius aliquid 
+          que<lb ed="#C" n="49" break="no"/>rit. ergo dicitur perfecte beatus. vnde anime 
+          <lb ed="#C" n="50"/>separate non sunt omnino beate. Nam 
+          si<lb ed="#C" n="51" break="no"/>cet habeant &amp; sint satiate quantum ad id quid 
+          <lb ed="#C" n="52"/>appetunt appetitu libero: sed appetitu 
+          na<lb ed="#C" n="53" break="no"/>turali non sunt perfecte satiate: quia 
+          appe<lb ed="#C" n="54" break="no"/>tunt informare corpus.
+        </p>
+        <p xml:id="jacs34-w20597-d1e728">
+          ¶ Similiter Christus 
+          <lb ed="#C" n="55"/>in via secundum portionem inferiorem non 
+          <lb ed="#C" n="56"/>erat perfecte beatus.
+        </p>
+        <p xml:id="jacs34-w20597-d1e735">
+          ¶ Notandum tertio / 
+          <lb ed="#C" n="57"/>meritum proprie acceptum pertinet ad 
+          por<lb ed="#C" n="58" break="no"/>tionem superiorem rationis primo &amp; pri 
+          <lb ed="#C" n="59"/>cipaliter. Nam bene sequitur meritum 
+          pri<lb ed="#C" n="60" break="no"/>mo &amp; principaliter consistit in actu dilectio 
+          <lb ed="#C" n="61"/>nis dei: quia diligitur amore amicitie: sed 
+          <lb ed="#C" n="62"/>talis actus pertinet ad portionem 
+          superio<lb ed="#C" n="63" break="no"/>rem. ita quod nullus actus est meritorius nisi sit 
+          <lb ed="#C" n="64"/>portionis superioris vel nisi imperetur ab 
+          <lb ed="#C" n="65"/>actu existente in portione superiori: id est 
+          <lb ed="#C" n="66"/>a dilectione dei super omnia.
+        </p>
+        <p xml:id="jacs34-w20597-d1e760">
+          ¶ Notandum 
+          <lb ed="#C" n="67"/>quarto. Christus fuit verus beatus &amp; 
+          ali<lb ed="#C" n="68" break="no"/>quantulum viator secundum diuersas 
+          po<lb ed="#C" n="69" break="no"/>tentias quod fuerit verus comprehensor 
+          pa<lb ed="#C" n="70" break="no"/>tet: quia habuit veram visionem &amp; 
+          tensio<lb ed="#C" n="71" break="no"/>nem. Etiam Christus aliquantulum fuit via 
+          <lb ed="#C" n="72"/>tor secundum portionem inferiorem 
+          ratio<lb ed="#C" n="73" break="no"/>nis: quia habuit sensualitatem passibilem 
+          <lb ed="#C" n="74"/>&amp; corpus mortale: sed ista repugnant 
+          bea<lb ed="#C" n="75" break="no"/>titudini corporis: ergo sequitur quod christus 
+          <lb ed="#C" n="76"/>fuit aliquantulum viator. &amp; hoc notum est. 
+        </p>
+        <p xml:id="jacs34-w20597-d1e784">
+          <lb ed="#C" n="77"/>¶ ouinto notandum quod nullam implicat 
+          <lb ed="#C" n="78"/>contradictionem quin actus beatificus sit 
+          <lb ed="#C" n="79"/>meritorius. Patet: non implicat 
+          contradi<lb ed="#C" n="80" break="no"/>ctionem aliquem beatum qui non est 
+          sum<lb ed="#C" n="81" break="no"/>me beatus puta quantum esse potest: quin illi 
+          <lb ed="#C" n="82"/>augeatur sua beatitudo. &amp; non implicat 
+          <lb ed="#C" n="83"/>quod actum quem habet qu est fruitio deusacceptet 
+          <lb ed="#C" n="84"/>ad augmentum beatitudinis.
+        </p>
+        <p xml:id="jacs34-w20597-d1e804">
+          ¶ Vnde tota 
+          dif<lb ed="#C" n="85" break="no"/>ficultas circa hoc est. Talis beatitudo secundum 
+          <lb ed="#C" n="86"/>quosdamsilice fruitio beatifica est totaliter a deo sic 
+          <lb ed="#C" n="87"/>quod nullomono a voluntate fruentis: ergo non est 
+          <lb ed="#C" n="88"/>lihere elicita a voluntate. Queritur modo qumo est 
+          <lb ed="#C" n="89"/>actus meritorius? tenet Gabriel quod quaelibet pars 
+          <lb ed="#C" n="90"/>beatitudinis est totaliter a deo: qumo ergo stat 
+          <lb ed="#C" n="91"/>quod sit meritoria &amp; non video qumo habeat hoc 
+          <lb ed="#C" n="92"/>dicere: &amp; sic non bene videtur aduertisse ad ea quae 
+          <pb ed="#P" n="290"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>supra dixi: &amp; ad sua fundamenta. Sed 
+          tenen<lb ed="#C" n="2" break="no"/>do cum Holcot quod deus potest acceptare actus 
+          <lb ed="#C" n="3"/>naturales: potest dicere quod deus potest illum actum 
+          <lb ed="#C" n="4"/>fruitionis acceptare. Vnde dicit Ocham &amp; ha: 
+          <lb ed="#C" n="5"/>quod habuitalteram dilectionem ab illa quam est 
+          totali<lb ed="#C" n="6" break="no"/>ter producta a deo: &amp; sic per illam meruit &amp; non 
+          per<lb ed="#C" n="7" break="no"/>primam.
+        </p>
+        <p xml:id="jacs34-w20597-d1e843">
+          ¶ In isto primo articulo iam 
+          decla<lb ed="#C" n="8" break="no"/>ratum quid sit meritum: &amp; in quo consistat 
+          <lb ed="#C" n="9"/>radix meriti: &amp; de Christo quomodo fuit 
+          <lb ed="#C" n="10"/>viator &amp; comprehensor: &amp; actui beatifico 
+          <lb ed="#C" n="11"/>an repugnet esse meritorium.
+        </p>
+        <p xml:id="jacs34-w20597-d1e854">
+          ¶ Sed in isto 
+          <lb ed="#C" n="12"/>vltimo notabili quia querebatur an 
+          Chri<lb ed="#C" n="13" break="no"/>stus meruit in instanti inuestigabimus an 
+          <lb ed="#C" n="14"/>ad meritum requiratur successio vel possit 
+          <lb ed="#C" n="15"/>esse in instanti. dico conformiter ad Scotum 
+          <lb ed="#C" n="16"/>&amp; ad Ocham / quod de ratione meriti non est 
+          <lb ed="#C" n="17"/>successio: sed in instanti potest esse meritum: 
+          <lb ed="#C" n="18"/>hoc est dicere / non est de ratione actus 
+          meri<lb ed="#C" n="19" break="no"/>torii quod producatur successiue: sed potest in 
+          <lb ed="#C" n="20"/>instanti &amp; totus simul produci. Hanc 
+          pro<lb ed="#C" n="21" break="no"/>positionem deducit Scotus in presenti 
+          di<lb ed="#C" n="22" break="no"/>stinctione: nam ad producendum actum 
+          me<lb ed="#C" n="23" break="no"/>ritorium tria sufficiunt: scilicet intellectus / 
+          <lb ed="#C" n="24"/>&amp; voluntas non impedita.
+        </p>
+        <p xml:id="jacs34-w20597-d1e885">
+          ¶ Secundo 
+          co<lb ed="#C" n="25" break="no"/>gnitio per quam obiectum presentatur 
+          vo<lb ed="#C" n="26" break="no"/>luntati. &amp; tertio charitas. Dicit ergo ad 
+          pr<lb ed="#C" n="27" break="no"/>ducendum actum meritorium primum 
+          re<lb ed="#C" n="28" break="no"/>quisitum est voluntas non impedita: quia 
+          <lb ed="#C" n="29"/>non potest produci nisi a voluntate. 
+          Secumn<lb ed="#C" n="30" break="no"/>dum est / cognitio per quam intellectus 
+          osten<lb ed="#C" n="31" break="no"/>dit voluntati obiecta circa que est eliciendus 
+          <lb ed="#C" n="32"/>actus meritorius: quia voluntas non potest 
+          <lb ed="#C" n="33"/>in incognitum. Non enim potest velle 
+          vel<lb ed="#C" n="34" break="no"/>nole amare vel odire nisi intellectus 
+          cogno<lb ed="#C" n="35" break="no"/>scat. inuisa enim diligere possumus 
+          incogni<lb ed="#C" n="36" break="no"/>ta nunquam. Et tertium est charitas. Ista tria 
+          suf<lb ed="#C" n="37" break="no"/>ficiunt: ergo quandocumque ista tria simul 
+          con<lb ed="#C" n="38" break="no"/>currunt potest produci effectus puta actus 
+          <lb ed="#C" n="39"/>merit orius. Patet consequentia / causis 
+          po<lb ed="#C" n="40" break="no"/>sitis sufficientibus ad producendum effectum 
+          <lb ed="#C" n="41"/>iam vel ponitur effectus. vel saltem pot est 
+          <lb ed="#C" n="42"/>poni: alias non essent cause sufficientes: quia 
+          <lb ed="#C" n="43"/>si non ponatur hoc est semper defectus 
+          ali<lb ed="#C" n="44" break="no"/>cuius: sed sic est quod ille tres cause possunt 
+          po<lb ed="#C" n="45" break="no"/>ni in eodem instanti. Nam de voluntate 
+          <lb ed="#C" n="46"/>non est difficultas. Similiter quod possit poni¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>tognitio patet: quia cognitio est res 
+          per<lb ed="#C" n="48" break="no"/>manens / ergo datur vnum instans in quo est 
+          <lb ed="#C" n="49"/>&amp; eodem modo dicatur de charitate: ergo 
+          <lb ed="#C" n="50"/>datur instans in quo ista tria simul 
+          concur<lb ed="#C" n="51" break="no"/>runt. &amp; ista est resolutio Scoti. vnde 
+          posi<lb ed="#C" n="52" break="no"/>tis causis sufficientibus potest poni effectus 
+          <lb ed="#C" n="53"/>Nam si sit causa naturalis ponitur effectus. 
+          <lb ed="#C" n="54"/>Si cau sa libera potest poni: sed pro eodem 
+          <lb ed="#C" n="55"/>instanti ponuntur omnes cause vt dictum 
+          <lb ed="#C" n="56"/>est. ergo.
+        </p>
+        <p xml:id="jacs34-w20597-d1e960">
+          ¶ Sed videbitur alicui quod ista ratio 
+          <lb ed="#C" n="57"/>non est sufficiens. Ponuntur omnes cause 
+          <lb ed="#C" n="58"/>sufficientes ad producendum calorem in 
+          in<lb ed="#C" n="59" break="no"/>stanti: quia non requiritur nisi ignis: &amp; 
+          ta<lb ed="#C" n="60" break="no"/>men pro illo instanti non potest poni 
+          calor<lb ed="#C" n="61" break="no"/>quia calor non producitur in instanti sed 
+          <lb ed="#C" n="62"/>successiue: ergo ista consequentia non valet 
+          <lb ed="#C" n="63"/>omnes cause ponuntur in instanti: ergo 
+          ef<lb ed="#C" n="64" break="no"/>fectus potest poni in instanti. Similiter 
+          cer<lb ed="#C" n="65" break="no"/>tum est quod cause efficientes &amp; sufficientes 
+          rei<lb ed="#C" n="66" break="no"/>successiue sunt in instanti: &amp; sunt res perma 
+          <lb ed="#C" n="67"/>nentes: &amp; effectus est res successiua: quia non 
+          <lb ed="#C" n="68"/>potest poni in instanti sicut patet de 
+          miotu<lb ed="#C" n="69" break="no"/>cuius causa est substantia permanens: ergo 
+          <lb ed="#C" n="70"/>ista consequentia non valet: cause 
+          ponun<lb ed="#C" n="71" break="no"/>tur in instanti: ergo effectus ponitur in instam 
+          <lb ed="#C" n="72"/>ti. Dico quod doc. debet sic intelligi.
+        </p>
+        <p xml:id="jacs34-w20597-d1e997">
+          ¶ 
+          Quan<lb ed="#C" n="73" break="no"/>docunque sunt cause sufficientes ad 
+          producen<lb ed="#C" n="74" break="no"/>dum effectum &amp; non repugnat effectui 
+          to<lb ed="#C" n="75" break="no"/>tum simul produci: &amp; non ponitur 
+          resisten<lb ed="#C" n="76" break="no"/>tia: &amp; in eodem instanti in quo cause sunt 
+          po<lb ed="#C" n="77" break="no"/>site ponitur sufficiens applicatio: iam 
+          poni<lb ed="#C" n="78" break="no"/>tur effectus. Tria ergo requiruntur vt dicat 
+          <lb ed="#C" n="79"/>verum. Primum / quod cause efficientes sint 
+          suf<lb ed="#C" n="80" break="no"/>ficienter applicate adinuicem. &amp; passum 
+          si<lb ed="#C" n="81" break="no"/>militer: &amp; quod ille cause non habeant 
+          resisten<lb ed="#C" n="82" break="no"/>tiam. vnde Aristoteles in septimo phisico 
+          <lb ed="#C" n="83"/>rum &amp; in quarto videtur dicere quod omnis 
+          <lb ed="#C" n="84"/>causa sit cum resistentia. &amp; propterea quan 
+          <lb ed="#C" n="85"/>do ignis producit calorem in aliquod 
+          pas<lb ed="#C" n="86" break="no"/>sum quamuis applicatio fuerit facta in 
+          tem<lb ed="#C" n="87" break="no"/>pore: tamen in instanti verum est dicere: 
+          <lb ed="#C" n="88"/>iam est sufficienter applicatus: 
+          nichilomi<lb ed="#C" n="89" break="no"/>nus non producitur in instanti ille calor: 
+          <lb ed="#C" n="90"/>quia habet resistentiam in passo. 
+          Requiri<lb ed="#C" n="91" break="no"/>tur ergo quod effectus ex natura sit in 
+          instanti<lb ed="#C" n="92" break="no"/>prducibilis: &amp; qod ei non repugnet. &amp; hoc di¬ 
+          <pb ed="#P" n="291"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>cto propter effectum qui est res successiua: 
+          <lb ed="#C" n="2"/>quamuis cause sufficientes ponantur in 
+          in<lb ed="#C" n="3" break="no"/>stanti implicat tmen effectum produci in in 
+          <lb ed="#C" n="4"/>stanti postquam est res successiua: ergo bene 
+          di<lb ed="#C" n="5" break="no"/>cit doc. quandocunque sunt cause sufficientes 
+          <lb ed="#C" n="6"/>applicate adinuicem &amp; in passo nulla est 
+          re<lb ed="#C" n="7" break="no"/>sistentia: &amp; effectui non repugnat totum 
+          si<lb ed="#C" n="8" break="no"/>mu l produci ex natura eius tunc de necessita 
+          <lb ed="#C" n="9"/>te si sint cause naturales producitur effectus 
+          <lb ed="#C" n="10"/>Si autem altera sit libera potest poni effectus. 
+        </p>
+        <p xml:id="jacs34-w20597-d1e1069">
+          <lb ed="#C" n="11"/>¶ Dices ergo quando ignis producit calo 
+          <lb ed="#C" n="12"/>rem sine resistentia ad minus producit in 
+          in<lb ed="#C" n="13" break="no"/>stanti. patet: potest esse aliquod corpus 
+          in<lb ed="#C" n="14" break="no"/>clinatum ad calorem: etiam secundum 
+          forman<lb ed="#C" n="15" break="no"/>substantialem non habens tantum calorem ad 
+          <lb ed="#C" n="16"/>quantum inclinatur. Certum est quod aer est 
+          na<lb ed="#C" n="17" break="no"/>turaliter calidus: &amp; stat quod in aere non sit 
+          tan<lb ed="#C" n="18" break="no"/>tus calor ad quantum inclinatur secundum 
+          <lb ed="#C" n="19"/>inclinationem forme sue substantialis si sit 
+          <lb ed="#C" n="20"/>d imidia pars: &amp; applicetur igni calefiet. &amp; 
+          <lb ed="#C" n="21"/>nulla est resistentia: ergo calefiet in instanti. 
+          <lb ed="#C" n="22"/>Dicitur quod si non sit obstaculum ille 
+          produ<lb ed="#C" n="23" break="no"/>cet illum calorem cuius est naturaliter 
+          pro<lb ed="#C" n="24" break="no"/>ductiuus. C Ecce ergo pro resolutione: 
+          po<lb ed="#C" n="25" break="no"/>test actus meritorius elici in instanti: &amp; 
+          ali<lb ed="#C" n="26" break="no"/>quis potest mereri in instanti. &amp; ista 
+          mate<lb ed="#C" n="27" break="no"/>ria tractatur in tertia distinctione secundi 
+          sen<lb ed="#C" n="28" break="no"/>tentiarum de angelis.
+        </p>
+        <p xml:id="jacs34-w20597-d1e1111">
+          ¶ Pro difficultate 
+          hu<lb ed="#C" n="29" break="no"/>ius materie &amp; pro fundamento. Dico si quis 
+          <lb ed="#C" n="30"/>mereatur aut demereatur in instanti non 
+          o<lb ed="#C" n="31" break="no"/>portet quod in quolibet instanti sequenti 
+          con<lb ed="#C" n="32" break="no"/>tinuatio tantum mereatur / vel demereatur 
+          <lb ed="#C" n="33"/>quantum in primo.
+        </p>
+        <p xml:id="jacs34-w20597-d1e1124">
+          ¶ Ratio / quia tunc in 
+          <lb ed="#C" n="34"/>quantocunque paruo tempore in quo 
+          conti<lb ed="#C" n="35" break="no"/>nuaret actum elicitum iam infinite mereretur 
+          <lb ed="#C" n="36"/>aut demereretur. Patet: sunt infinita instan 
+          <lb ed="#C" n="37"/>tia: ergo si in quolibet instanti mereatur equae 
+          <lb ed="#C" n="38"/>lem portionem beatitudinis sicut in primo 
+          <lb ed="#C" n="39"/>meretur infinitas equales non 
+          communican<lb ed="#C" n="40" break="no"/>tes: sed ex omnibus talibus equalibus non 
+          <lb ed="#C" n="41"/>communicantibus resultat infinita 
+          multitu<lb ed="#C" n="42" break="no"/>do: cum instantia non comunicant ergo 
+          me<lb ed="#C" n="43" break="no"/>retur infinitum premium intensiue: quod 
+          <lb ed="#C" n="44"/>est falsum. ergo non meretur tantum in quo 
+          <lb ed="#C" n="45"/>libet sequenti. &amp; sic oportet de necessitate 
+          <lb ed="#C" n="46"/>dicere quod in aliquibus: imoper infinitana¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>turaliter bene continuat. &amp; sic in illis 
+          nihil<lb ed="#C" n="48" break="no"/>de nouo meretur: aut demeretur. Vel 
+          opor<lb ed="#C" n="49" break="no"/>tet dicere quod postquam actus est elicitus in instan 
+          <lb ed="#C" n="50"/>ti nunquam aliquid in instanti sequenti meretur 
+          de<lb ed="#C" n="51" break="no"/>nouo nisi propter circunstantiam aduenien 
+          <lb ed="#C" n="52"/>tem.
+        </p>
+        <p xml:id="jacs34-w20597-d1e1170">
+          ¶ Vnde quregorius dat vnum tempus 
+          <lb ed="#C" n="53"/>in quo non potest desistere ab actu: &amp; 
+          vo<lb ed="#C" n="54" break="no"/>catur tempus naturalis continuationis: sed 
+          <lb ed="#C" n="55"/>potest desistere in instanti terminante illuq 
+          <lb ed="#C" n="56"/>tempus: &amp; si continuet in illo aliquid 
+          mere<lb ed="#C" n="57" break="no"/>tur: aut demeretur: quia libere / &amp; post illud 
+          <lb ed="#C" n="58"/>instans: iterum datur tempus naturalis 
+          con<lb ed="#C" n="59" break="no"/>tinuationis.
+        </p>
+        <p xml:id="jacs34-w20597-d1e1189">
+          ¶ Dicit Ocham in instanti eli 
+          <lb ed="#C" n="60"/>citionis aliquid meretur de nouo si sit 
+          bo<lb ed="#C" n="61" break="no"/>nus: sed non meretur de nouo in aliquo in 
+          <lb ed="#C" n="62"/>stanti sequenti: sed in temporesolum ratione 
+          con<lb ed="#C" n="63" break="no"/>tinuationis successiue quauis libere 
+          conser<lb ed="#C" n="64" break="no"/>uet in aliis instantibus: sed aliquid primo 
+          <lb ed="#C" n="65"/>est meritum vel demeritum quod meretur 
+          <lb ed="#C" n="66"/>in tempore proxime ad illud instans. Nam 
+          <lb ed="#C" n="67"/>oportet ymaginari ita esse in illa continuatio 
+          <lb ed="#C" n="68"/>ne successiua sicut est in productione 
+          succes<lb ed="#C" n="69" break="no"/>siua alicuius qualitatis. Nam quando qua 
+          <lb ed="#C" n="70"/>litas produeitur successiue in instanti quo 
+          <lb ed="#C" n="71"/>continuatur falsum est dicere aliquid 
+          produ<lb ed="#C" n="72" break="no"/>ctum est de nouo quia subito produceretur: sed 
+          <lb ed="#C" n="73"/>verum est dicere in hoc instanti: aliquid est 
+          <lb ed="#C" n="74"/>primo productum: scilicet quod producitur 
+          <lb ed="#C" n="75"/>in tempore: quia in illo instanti verum est 
+          <lb ed="#C" n="76"/>dicere: hoc totum est &amp; nunquam prius illud 
+          to<lb ed="#C" n="77" break="no"/>tum fuit: licet partes eius fuerint. Inde 
+          con<lb ed="#C" n="78" break="no"/>tinuans actum per horam in instanti 
+          elici<lb ed="#C" n="79" break="no"/>tionis meretur: sed in instanti medio 
+          nichil<lb ed="#C" n="80" break="no"/>meretur: sed in instanti medio est aliquid 
+          pri<lb ed="#C" n="81" break="no"/>mum quod meretur successiue 
+          continuan<lb ed="#C" n="82" break="no"/>do: &amp; merebatur illud successiue in cota 
+          pri<lb ed="#C" n="83" break="no"/>ma dimidietate hore. lta dicit Ocham. &amp; 
+          <lb ed="#C" n="84"/>illa opinio est probabilior.
+        </p>
+        <p xml:id="jacs34-w20597-d1e1246">
+          ¶ Dico notan 
+          <lb ed="#C" n="85"/>ter nisi superueniat circunstantia noua in 
+          <lb ed="#C" n="86"/>continuatione: quia stat demereri in 
+          instan<lb ed="#C" n="87" break="no"/>ti nouam penam quam non demerebatur 
+          <lb ed="#C" n="88"/>sortes quando continuabat. Vnde ipse 
+          eli<lb ed="#C" n="89" break="no"/>ciens actum qui nondum est prohibitus 
+          si<lb ed="#C" n="90" break="no"/>bi continuando illum non demeretur: &amp; 
+          <lb ed="#C" n="91"/>in instanti medie hore erit prohibitus: 
+          ni<lb ed="#C" n="92" break="no"/>chilominus continuatillum per totam ho¬ 
+          <pb ed="#P" n="292"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>tam in instanti medie hore demeretur aliquid 
+          <lb ed="#C" n="2"/>de nouo: ac si illum de nouo eliceret: quia est 
+          <lb ed="#C" n="3"/>noua circunstantia superioris puta 
+          obliga<lb ed="#C" n="4" break="no"/>tio noua ad non habendum illum actum. 
+          <lb ed="#C" n="5"/>Vnde Ocham &amp; alii qui dicunt quod actus 
+          pro<lb ed="#C" n="6" break="no"/>ducitur in instanti concedere debent quod in in 
+          <lb ed="#C" n="7"/>stanti continuationis potest aliquid 
+          deme<lb ed="#C" n="8" break="no"/>reri de nouo: sed hoc nunquam est nisi propter 
+          <lb ed="#C" n="9"/>nouam circunstantiam que concurrit in illo instam 
+          <lb ed="#C" n="10"/>ti &amp; nunquam prius erat. ¶stis suppositis sit 
+          <lb ed="#C" n="11"/>prima conclusio. Christus nobis &amp; sibi 
+          me<lb ed="#C" n="12" break="no"/>ruit non obstante quod toto tempore vie esset 
+          cum<lb ed="#C" n="13" break="no"/>prehensor &amp; viator. Prima pars patet per 
+          pau<lb ed="#C" n="14" break="no"/>lum ad Ephesios primo. Gratificauit nobis 
+          <lb ed="#C" n="15"/>pater in dilecto filio suo in quo habemus 
+          re<lb ed="#C" n="16" break="no"/>demptionem per sanguinem eius in remissionem 
+          <lb ed="#C" n="17"/>peccatorum: ergo sequitur quod christus meruic 
+          no<lb ed="#C" n="18" break="no"/>bis remissionem peccatorum in effusione san 
+          <lb ed="#C" n="19"/>guinis sui. Secunda pars patet: christus meruit 
+          si<lb ed="#C" n="20" break="no"/>bi. Patet per illud ad philippenses secundo. 
+          <lb ed="#C" n="21"/>Exinaniuit semetipsum. &amp; sequitur propter quod 
+          <lb ed="#C" n="22"/>deus exaltauit illum. ergo christus meruit 
+          exalta<lb ed="#C" n="23" break="no"/>ri: &amp; meruit habere nomen quod est super 
+          omne<lb ed="#C" n="24" break="no"/>nomem. Christus ergo meruit nobis. sed quod? 
+          <lb ed="#C" n="25"/>Dico quod apertionem regni: remissionem 
+          pecca<lb ed="#C" n="26" break="no"/>ti: gloriam &amp; gratiamecdsltem Christus meruit 
+          <lb ed="#C" n="27"/>sibi exaltari / habere nomen quod est super 
+          omne<lb ed="#C" n="28" break="no"/>nomen quod est deus.
+        </p>
+        <p xml:id="jacs34-w20597-d1e1331">
+          ¶ Conrta. Christus 
+          <lb ed="#C" n="29"/>semper est &amp; fuit deus: ergo non meruit 
+          sibi<lb ed="#C" n="30" break="no"/>hoc nomene deus. dicunt doc. meruit hoc 
+          no<lb ed="#C" n="31" break="no"/>men deus quantum ad cognitionem &amp; noticiam 
+          <lb ed="#C" n="32"/>hominum: hoc est meruit cognosci &amp; credi quod 
+          <lb ed="#C" n="33"/>esset deus ab hominibus.
+        </p>
+        <p xml:id="jacs34-w20597-d1e1344">
+          ¶ Secunda 
+          con<lb ed="#C" n="34" break="no"/>clusio. Christus nedum meruit nobis 
+          gra<lb ed="#C" n="35" break="no"/>tiam: gloriam: &amp; remissionem peccatorum 
+          acti<lb ed="#C" n="36" break="no"/>bus imperatis passione sua: similiter actibus 
+          <lb ed="#C" n="37"/>sensualitatis sed etiam actu beatifico 
+          por<lb ed="#C" n="38" break="no"/>tionis superioris rationis. Ista conclusio 
+          ha<lb ed="#C" n="39" break="no"/>bet duas partes. Prima quod illis actibus partis 
+          <lb ed="#C" n="40"/>inferioris &amp; potentie executiue meruit. 
+          Pa<lb ed="#C" n="41" break="no"/>tet. Christus omnia ista obtulit deo patri 
+          pro<lb ed="#C" n="42" break="no"/>nobis &amp; hostiam viuam pro nobis: ergo christus 
+          <lb ed="#C" n="43"/>illis omnibus meruit pro nobis. Secunda pars 
+          <lb ed="#C" n="44"/>est quod etiam actu beatifico. vnde nunquam est 
+          <lb ed="#C" n="45"/>meritum quin radix sit in parte 
+          superiori<lb ed="#C" n="46" break="no"/>portionisronis: id est in amore dei: ergo pri¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>mus actus meritorius Christi erat amor 
+          dei<lb ed="#C" n="48" break="no"/>super omnia: sed ille actuseret beeatificus: 
+          er<lb ed="#C" n="49" break="no"/>go actubeatifico meruit nobis illa. vult 
+          di<lb ed="#C" n="50" break="no"/>cere condlusio quod nunqm aliquis actus poten 
+          <lb ed="#C" n="51"/>tie executiue est meritorius nisi procedat ab 
+          <lb ed="#C" n="52"/>amore deisuper omnia: &amp; ab actu 
+          portio<lb ed="#C" n="53" break="no"/>nis superioris.
+        </p>
+        <p xml:id="jacs34-w20597-d1e1392">
+          ¶ Contra / si deus infunderet 
+          <lb ed="#C" n="54"/>mihi suum amorem se solo: ita quod 
+          necessita<lb ed="#C" n="55" break="no"/>ret me deus ad amandum ipsum amore 
+          ami<lb ed="#C" n="56" break="no"/>citie talis non est mihi meritorius: quia non 
+          <lb ed="#C" n="57"/>venio laudandus propter illum actum quia ille 
+          <lb ed="#C" n="58"/>actus non est ame / &amp; respectu illius non 
+          me<lb ed="#C" n="59" break="no"/>habeo libere sed pure passiue &amp; 
+          naturali<lb ed="#C" n="60" break="no"/>ter in me productus est: ergo videtur quod 
+          ta<lb ed="#C" n="61" break="no"/>lis non sit meritorius. Dico quod quamuis ille actus 
+          <lb ed="#C" n="62"/>sit in me naturaliter productus: &amp; nullo 
+          mo<lb ed="#C" n="63" break="no"/>do me habeam libere ad eum sed pure 
+          passin<lb ed="#C" n="64" break="no"/>ue: tamen mediante illo actu possum libere 
+          <lb ed="#C" n="65"/>elicere circa creaturam puta ex illo actu dile 
+          <lb ed="#C" n="66"/>ctionis dei super omnia asolo deo causato 
+          <lb ed="#C" n="67"/>in me possum libere diligere proximum: 
+          <lb ed="#C" n="68"/>quia non necessitor ad diligendum 
+          proxi<lb ed="#C" n="69" break="no"/>mum: nec impedior: &amp; illa dilectio videtur 
+          <lb ed="#C" n="70"/>meritoria: cum sit bene circunstantionata &amp; 
+          <lb ed="#C" n="71"/>libere elicita conformiter ad dictamen rectum: 
+          <lb ed="#C" n="72"/>&amp; propter debitum finem scilicet propter 
+          <lb ed="#C" n="73"/>deum. ergo videtur quod aliquis actus circa 
+          crea<lb ed="#C" n="74" break="no"/>turam sit miritorius qmuis actus circa deum 
+          <lb ed="#C" n="75"/>non sit meritorius. quia stat actum circa deum 
+          <lb ed="#C" n="76"/>non esse liberum in ordine ad eum qui 
+          dili<lb ed="#C" n="77" break="no"/>git. &amp; tamen actus qui erit circa creaturam 
+          <lb ed="#C" n="78"/>erit liber. ideo non haberem pro 
+          inconue<lb ed="#C" n="79" break="no"/>nienti quod per dilectionem crcature mererer: 
+          <lb ed="#C" n="80"/>&amp; non per dilectionem dei: quia illa dilectio 
+          <lb ed="#C" n="81"/>non est libera. Sed regulariter primus actus 
+          <lb ed="#C" n="82"/>meritorius est dilectio dei super omnia. 
+        </p>
+        <p xml:id="jacs34-w20597-d1e1457">
+          <lb ed="#C" n="83"/>¶ Tertia conclusio. christus nunquam sibi meruit 
+          bea<lb ed="#C" n="84" break="no"/>titudinem id est claram visionem neque fruitionem. 
+          Pa<lb ed="#C" n="85" break="no"/>tet. chrstus nunquam meruit sibi illud quo numquam 
+          ca<lb ed="#C" n="86" break="no"/>ruit: sed numquam caruit beatitudine. sempereni fuit 
+          <lb ed="#C" n="87"/>beatus christus in vtero / extra vterum &amp; in passio 
+          <lb ed="#C" n="88"/>ne: &amp;c. ergo numquam meruit beatitudinem in instam 
+          <lb ed="#C" n="89"/>ti conceptionis: quia vel meruit ipsam per semetipsan 
+          <lb ed="#C" n="90"/>velper aliquid aliud: non per semetipsam vt notum 
+          <lb ed="#C" n="91"/>est: neque per aliquid aliud: quia illud aliud prius 
+          <lb ed="#C" n="92"/>habuisset: quambeatitudinem quod est falsum: igitur. 
+          <pb ed="#P" n="293"/>
+          <cb ed="#P" n="a"/>
+        </p>
+        <p xml:id="jacs34-w20597-d1e1487">
+          <lb ed="#C" n="1"/>¶ Quarta conclusio. Christus meruit 
+          sibi<lb ed="#C" n="2" break="no"/>impa ssibilitatem / &amp; gloriam corporis per 
+          <lb ed="#C" n="3"/>actus imperatos / &amp; per suam fruitionem. 
+          Pa<lb ed="#C" n="4" break="no"/>tet ex prehabitis: quia omnis actus Christi 
+          <lb ed="#C" n="5"/>suit meritorius. Patet / nullum habuit actum 
+          <lb ed="#C" n="6"/>elicitum / aut imperatum quin fuerit liber 
+          <lb ed="#C" n="7"/>conformis dictamini rationis: igitur 
+          semper<lb ed="#C" n="8" break="no"/>fuit meritorius. quod meruerit sua fruitione. 
+          <lb ed="#C" n="9"/>Patet: quia si non fruitione meruissec nullo alio 
+          <lb ed="#C" n="10"/>actu imperato meruisset. Hic arguit scotus 
+          <lb ed="#C" n="11"/>satis apparenter. Quandocunque aliquid 
+          habe<lb ed="#C" n="12" break="no"/>tur sine merito omnia que sequuntur ad illud 
+          <lb ed="#C" n="13"/>non cadunt sub merito:quando sequuntur 
+          ne<lb ed="#C" n="14" break="no"/>cessario necessitate naturali: quia ad haben 
+          <lb ed="#C" n="15"/>dum illud non oportet mereri: sed solum 
+          <lb ed="#C" n="16"/>aufferre obstaculum si non sequatur: sed sic 
+          <lb ed="#C" n="17"/>est quod gloria anime Christi non cadit sub 
+          me<lb ed="#C" n="18" break="no"/>rito: &amp; ad illam necessario necessitate 
+          natu<lb ed="#C" n="19" break="no"/>rali sequitur gloria corporis ex re dundantia 
+          <lb ed="#C" n="20"/>in corpus: ita quod ex illa sequitur 
+          impassibili<lb ed="#C" n="21" break="no"/>tas / agilitas / &amp;c. Cum ergo gloria anime non 
+          <lb ed="#C" n="22"/>cadat sub merito: &amp; ad illam sequatur glo 
+          <lb ed="#C" n="23"/>ria corporis si non ponatur obstaculum: ergo 
+          <lb ed="#C" n="24"/>est solum opus remouere obstaculum: 
+          er<lb ed="#C" n="25" break="no"/>go immortalitas non cadit sub merito. 
+        </p>
+        <p xml:id="jacs34-w20597-d1e1544">
+          <lb ed="#C" n="26"/>¶ Dico quod primum cadit sub merito inquam 
+          <lb ed="#C" n="27"/>tum amotio obstaculi cadit sub merito / quam 
+          <lb ed="#C" n="28"/>uis ergo ad gloriam anime si non fuisset 
+          ob<lb ed="#C" n="29" break="no"/>staculum fuisset subsecuta gloria corporis 
+          <lb ed="#C" n="30"/>&amp; gloria anime non cadebat sub merito: 
+          di<lb ed="#C" n="31" break="no"/>cotamen quod gloria corporis cadit sub meri 
+          <lb ed="#C" n="32"/>to: quia impedimentum erat / non concursus 
+          <lb ed="#C" n="33"/>dei cum gloria anime. Amouere enim obsta 
+          <lb ed="#C" n="34"/>culum est deum concurrere: &amp; potest 
+          mereri<lb ed="#C" n="35" break="no"/>quod deus concurrat: &amp; sic quod habeat dotes 
+          cor<lb ed="#C" n="36" break="no"/>poris cadit sub merito. Christusenim meruit 
+          <lb ed="#C" n="37"/>quod deus non amplius suam actiuitatem 
+          suspen<lb ed="#C" n="38" break="no"/>deret ad concurrendum cum gloria anime ad glo 
+          <lb ed="#C" n="39"/>riam corporis.
+        </p>
+        <p xml:id="jacs34-w20597-d1e1577">
+          ¶ Quinta conclusio. 
+          Chri<lb ed="#C" n="40" break="no"/>stus non solum meruit in passione. Patet in 
+          <lb ed="#C" n="41"/>instanti conceptionis habuit omnia requisita ad 
+          <lb ed="#C" n="42"/>meritum: scilicet voluntatem &amp; charitatem / 
+          <lb ed="#C" n="43"/>ergo verificabile est quod meruit. Dicunt doct. 
+          <lb ed="#C" n="44"/>quod imn instanti sue conceptionis elegit mori pro 
+          <lb ed="#C" n="45"/>redemptione geneis humani: &amp; in eodem instanti 
+          <lb ed="#C" n="46"/>tristabatur de ingratitudine iudeorum: &amp;c. 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>ita quod nunquam secundum humanitatem fuit 
+          si<lb ed="#C" n="48" break="no"/>ne tristicia.
+        </p>
+        <p xml:id="jacs34-w20597-d1e1601">
+          ¶ Sexta conclusio. lllud idem qud 
+          <lb ed="#C" n="49"/>meruit in instanti conceptionis meruit in 
+          ten<lb ed="#C" n="50" break="no"/>pore / &amp; in vita: &amp; nihil de nouo: ergo 
+          me<lb ed="#C" n="51" break="no"/>ruit idem quod prius merebatur: &amp; sic 
+          meri<lb ed="#C" n="52" break="no"/>tum in tempore vite non erat noui 
+          premii<lb ed="#C" n="53" break="no"/>sed eiusdem premii / quod merebatur in instan 
+          <lb ed="#C" n="54"/>ti conceptionis.
+        </p>
+        <p xml:id="jacs34-w20597-d1e1617">
+          ¶ Resolutorie patet quomodo 
+          <lb ed="#C" n="55"/>christus meruit nobis / &amp; sibi: sicut deductum est 
+          <lb ed="#C" n="56"/>per sex conclu siones: quod meruit nobis 
+          glo<lb ed="#C" n="57" break="no"/>riam: &amp; gratiam tam actibus portionis 
+          supe<lb ed="#C" n="58" break="no"/>rioris / quam actibus portionis inferioris: &amp; ab 
+          <lb ed="#C" n="59"/>instanti conceptionis inclusiue: hoc est quod in 
+          <lb ed="#C" n="60"/>illo instanti merebatur.
+        </p>
+        <p xml:id="jacs34-w20597-d1e1633">
+          ¶ Insup quod meruit 
+          <lb ed="#C" n="61"/>sibi impassibilitatem / &amp; immortalitatem &amp; 
+          <lb ed="#C" n="62"/>cunctas dotes corporis.
+        </p>
+        <p xml:id="jacs34-w20597-d1e1641">
+          ¶ Iam mouetur 
+          du<lb ed="#C" n="63" break="no"/>bium contra illud quod dictum est in tertio 
+          no<lb ed="#C" n="64" break="no"/>tabili &amp; in vna conclusione: quod actus 
+          beati<lb ed="#C" n="65" break="no"/>ficus christi erat meritorius: quia actus 
+          frui<lb ed="#C" n="66" break="no"/>tionis quo fruebatur deo erat meritorius: quia 
+          <lb ed="#C" n="67"/>prima radix in qua principaliter &amp; primo 
+          <lb ed="#C" n="68"/>consistit meritum / est amor dei amicitie. 
+          Cer<lb ed="#C" n="69" break="no"/>tum est quod illa fruitio christi erat beatifica: quia erat 
+          <lb ed="#C" n="70"/>beatus. Iam instatur tripliciter contra illam 
+          conclu<lb ed="#C" n="71" break="no"/>sionem. Omnes conditiones requisite ad actum merito 
+          <lb ed="#C" n="72"/>rium repugnant actui beatifico. patet anes / de 
+          <lb ed="#C" n="73"/>ratione meriti est quod sit actus contigentis id est 
+          <lb ed="#C" n="74"/>liber libertate contradictionis: sed actus 
+          beati<lb ed="#C" n="75" break="no"/>ficus non est liber libertate contradictionis: 
+          <lb ed="#C" n="76"/>quia non est in pestante beati facere se beatum &amp; 
+          <lb ed="#C" n="77"/>desistere: postea inchoare illum actum: ergo sequi 
+          <lb ed="#C" n="78"/>tur quod aliquid requiritur ad actum meritorium: 
+          <lb ed="#C" n="79"/>quod repugnat actui beatifico. Secundo / quod 
+          <lb ed="#C" n="80"/>meritum eliciatura merente: sed actus beatificus 
+          <lb ed="#C" n="81"/>non elicitur a merente: sed est a solo deo: ergo 
+          <lb ed="#C" n="82"/>actus beatificus non est meritorius. Et tertion / 
+          <lb ed="#C" n="83"/>anima christi secundum portionem superiorem erat totaliter 
+          <lb ed="#C" n="84"/>beata: ergo secundum illam nullo modo poterat 
+          <lb ed="#C" n="85"/>mereri: &amp; per consequnus non erat actus meritorius. 
+        </p>
+        <p xml:id="jacs34-w20597-d1e1693">
+          <lb ed="#C" n="86"/>¶ Quantum ad hoc dubium ex praehabitis 
+          triple<lb ed="#C" n="87" break="no"/>citer ranendere possumus. Primo certum est quod 
+          <lb ed="#C" n="88"/>Christus habebat dilectionem beatificam quam non 
+          <lb ed="#C" n="89"/>erat effectiue a voluntate / sed a deo solum 
+          <lb ed="#C" n="90"/>secundum Ocham / potest dici quod talis dilectio 
+          nul<lb ed="#C" n="91" break="no"/>lo modo erat meritoria: &amp; hoc est multum appa 
+          <lb ed="#C" n="92"/>rens: sed cum in ipsa potentia scilicet anima sint omnia 
+          <pb ed="#P" n="294"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>que requiruntur de necessitate ad 
+          producen<lb ed="#C" n="2" break="no"/>dum volitiones: scilicet libertas / cognitio 
+          <lb ed="#C" n="3"/>obiecti: ipsa voluntas Christi cum illa 
+          cogni<lb ed="#C" n="4" break="no"/>tione potest exire in actum diligendi. Ecce quauis 
+          <lb ed="#C" n="5"/>deus infunderet anime Christi vnum amorem: 
+          <lb ed="#C" n="6"/>sicut infundit singulis beatis nihilominus 
+          <lb ed="#C" n="7"/>potentia beata cum cognitione est causa 
+          suf<lb ed="#C" n="8" break="no"/>ficiens ad producendum amorem distinctum 
+          <lb ed="#C" n="9"/>specie ab illo / quem producit deus: quia 
+          il<lb ed="#C" n="10" break="no"/>le non est producibilis a creatura: ergo 
+          distin<lb ed="#C" n="11" break="no"/>guitur specie ab illo / qui producitur a 
+          crea<lb ed="#C" n="12" break="no"/>tura. Iam dico quod Christus per secundum 
+          amo<lb ed="#C" n="13" break="no"/>tem meretur diligendo deum non per amorem 
+          <lb ed="#C" n="14"/>qui est beatificus proprie: sed per amorem 
+          <lb ed="#C" n="15"/>qui producitur a voluntate christi libere &amp; 
+          ip<lb ed="#C" n="16" break="no"/>sa cognitione. &amp; quando doct. dicunt quod meretur 
+          <lb ed="#C" n="17"/>per actumbeatificum id est qui ratione obiecti erat 
+          <lb ed="#C" n="18"/>beatificus: &amp; non per actum qui formaliter est 
+          <lb ed="#C" n="19"/>beatitudo: quia nullo modo est a volunta 
+          <lb ed="#C" n="20"/>te: sed meretur per actum qui est de eodem obie 
+          <lb ed="#C" n="21"/>cto / de quo est actus formalis beatificus: &amp; 
+          <lb ed="#C" n="22"/>non est difficultas sic dicendo. Potest 
+          dici<lb ed="#C" n="23" break="no"/>secundo. qamuis actus portionis superoris / qui 
+          <lb ed="#C" n="24"/>necessario requiritur ad meritum non sit 
+          meri<lb ed="#C" n="25" break="no"/>torius: non sequitur quin actus portionis 
+          infe<lb ed="#C" n="26" break="no"/>rioris sit meritorius: licet enim deus 
+          produ<lb ed="#C" n="27" break="no"/>ceret in me actum dilectionis sue modo 
+          beatifi<lb ed="#C" n="28" break="no"/>co: &amp; necessitaret me vt nullo modo liber essem 
+          <lb ed="#C" n="29"/>libertate contradictionis: nihilominus ex illo 
+          <lb ed="#C" n="30"/>amore possem consequenter &amp; libere elicere actus 
+          <lb ed="#C" n="31"/>circa creaturas. Nec sequitur. necessitat 
+          me<lb ed="#C" n="32" break="no"/>ad dilectionem finis: ergo &amp; mediorum. Isto 
+          <lb ed="#C" n="33"/>supposito falsum esset quod mererer per dilectio 
+          <lb ed="#C" n="34"/>nem dei: quia actus ille nullo modo est liber 
+          <lb ed="#C" n="35"/>nihilominus mererer per actus portionis 
+          ratio<lb ed="#C" n="36" break="no"/>nis: quia isti actus circa creaturas libere 
+          elici<lb ed="#C" n="37" break="no"/>untur a me: &amp; sunt conformes recte 
+          rationi<lb ed="#C" n="38" break="no"/>&amp; propter debitum finem: ergo oportet dicere 
+          <lb ed="#C" n="39"/>quod illi actus sunt boni: ergo meritorii. Eodem 
+          <lb ed="#C" n="40"/>modo posset dici de Christo: quod quamuis 
+          Chri<lb ed="#C" n="41" break="no"/>stus fuerit necessitatus ad amorem dei: 
+          nichi<lb ed="#C" n="42" break="no"/>lominus ex illo amore ad quem necessitabatur 
+          <lb ed="#C" n="43"/>libere eliciebat multas alias volitiones: &amp; 
+          <lb ed="#C" n="44"/>potest dici quod in illis consistebat meritum: &amp; 
+          <lb ed="#C" n="45"/>sic oportet negare quod oporteat semper actum 
+          <lb ed="#C" n="46"/>meritorium esse actum diligendi deum 
+          <cb ed="#P" n="b"/>
+        </p>
+        <p xml:id="jacs34-w20597-d1e1817">
+          <lb ed="#C" n="47"/>¶ Tertio. potest bene dici quod Christus non 
+          <lb ed="#C" n="48"/>habuit unisi vnicum actum diligendi deum / 
+          <lb ed="#C" n="49"/>&amp; ille fuit beatificus. &amp; nullo modo liber 
+          <lb ed="#C" n="50"/>libertate contradictionis respectu ipsius 
+          chri<lb ed="#C" n="51" break="no"/>sti quo ad animam: sed solum respectu 
+          diui<lb ed="#C" n="52" break="no"/>nitatis: &amp; tunc per illum actum Christus 
+          me<lb ed="#C" n="53" break="no"/>rebatur: &amp; quamuis non esset contingentia in 
+          <lb ed="#C" n="54"/>actu: adhuc in illo consistebat meritum: quia 
+          <lb ed="#C" n="55"/>meritum est aliquid acceptatum a deo: sed 
+          <lb ed="#C" n="56"/>deus libere potest acceptare &amp; actum 
+          neces<lb ed="#C" n="57" break="no"/>sario productum: &amp; contingenter 
+          produ<lb ed="#C" n="58" break="no"/>ctum. nec est inconueniens dicere quod in illo 
+          <lb ed="#C" n="59"/>actu necessario respectu voluntatis create 
+          <lb ed="#C" n="60"/>adhuc consistebat meritum: sed primi duo 
+          <lb ed="#C" n="61"/>modi videntur probabiliores.
+        </p>
+        <p xml:id="jacs34-w20597-d1e1852">
+          ¶ Secundo 
+          du<lb ed="#C" n="62" break="no"/>bitatur. Dictum est in vna tertia conclusio 
+          <lb ed="#C" n="63"/>ne quod Christus non meruit sibi beatitudinem 
+          <lb ed="#C" n="64"/>Contra / deo est tribuendum quod glorio 
+          <lb ed="#C" n="65"/>sius est &amp; nobilius: sed habere beatitudinem 
+          <lb ed="#C" n="66"/>ex meritis est gloriosius / quam sine meritis / &amp; 
+          <lb ed="#C" n="67"/>pure liberaliter: sicut gloriosius est militi 
+          <lb ed="#C" n="68"/>habere bona a rege propter merita / quam sine 
+          <lb ed="#C" n="69"/>meritis.
+        </p>
+        <p xml:id="jacs34-w20597-d1e1872">
+          ¶ Qutum ad hoc: verum est quod glo 
+          <lb ed="#C" n="70"/>riosius quan do haberi potest ex meritis: sed 
+          <lb ed="#C" n="71"/>si non posset non est gloriosius. Iam dico 
+          <lb ed="#C" n="72"/>quod beatitudo christi nullo modo cadit sub 
+          <lb ed="#C" n="73"/>merito propter eius excellentiam / &amp; 
+          obtan<lb ed="#C" n="74" break="no"/>tam anime eius coniunctionem ad 
+          diuinita<lb ed="#C" n="75" break="no"/>tem nullo modo poterat cadere sub 
+          meri<lb ed="#C" n="76" break="no"/>to. Tertio dico quod gloriosius est habere ita 
+          <lb ed="#C" n="77"/>excellentem quam paruam que caderet sub 
+          me<lb ed="#C" n="78" break="no"/>rito.
+        </p>
+        <p xml:id="jacs34-w20597-d1e1894">
+          ¶ Tertio dubitatur. Dictum est in alia 
+          <lb ed="#C" n="79"/>conclusione quod Christus meruit in passione: 
+          <lb ed="#C" n="80"/>Contra. Nunquam meretur aliquid quod est 
+          <lb ed="#C" n="81"/>iam sibi debitum: ergo sequitur quod christus 
+          <lb ed="#C" n="82"/>in passione non meruit. Patet consequentia 
+          <lb ed="#C" n="83"/>Christus in instanti sue conceptionis prius 
+          <lb ed="#C" n="84"/>meruit: ergo in passsone erat iam sibi 
+          debi<lb ed="#C" n="85" break="no"/>tum. Sanctus Tho. &amp; Bonauem. dicunt quod 
+          me<lb ed="#C" n="86" break="no"/>remur tripliciter. Primo modo mereri est 
+          face<lb ed="#C" n="87" break="no"/>re de eo quod non est debitum esse debitum: &amp; sic 
+          <lb ed="#C" n="88"/>Christus meruit in instanti conceptionis: &amp; 
+          <lb ed="#C" n="89"/>nunquam postea meruit capiendo mereri isto 
+          <lb ed="#C" n="90"/>primo modo.
+        </p>
+        <p xml:id="jacs34-w20597-d1e1924">
+          ¶ Secundo modo mereri est 
+          <lb ed="#C" n="91"/>de debito paruo facere maius debitum. &amp; 
+          <lb ed="#C" n="92"/>isto modo dicit Tho. meremur quotidie 
+          <pb ed="#P" n="295"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>quando per gratiam operamur quod 
+          faci<lb ed="#C" n="2" break="no"/>mus / quod maior gloria debeatur nobis quam 
+          <lb ed="#C" n="3"/>prius: &amp; isto modo Christus non meruit in 
+          <lb ed="#C" n="4"/>instanti conceptionis &amp;c.
+        </p>
+        <p xml:id="jacs34-w20597-d1e1944">
+          ¶ Tertio 
+          mo<lb ed="#C" n="5" break="no"/>do mereri est de eo quod est debitum ex vna 
+          <lb ed="#C" n="6"/>causa facere &amp; pluribus causis debitum: &amp; 
+          <lb ed="#C" n="7"/>isto modo Christus meruit id est fecit quod 
+          ex<lb ed="#C" n="8" break="no"/>pluribus causis deberetur nobis gloria / quam 
+          <lb ed="#C" n="9"/>prius: &amp; meruit sibi impassibilitatem / &amp; 
+          im<lb ed="#C" n="10" break="no"/>mortalitatem. Debebatur enim ex actibus 
+          <lb ed="#C" n="11"/>interioribus: &amp; fecit quod ex sufferentia / &amp; 
+          pas<lb ed="#C" n="12" break="no"/>sione deberetur. Certum est quod nullus 
+          me<lb ed="#C" n="13" break="no"/>retur quod est sibi debitum: sed bene 
+          mere<lb ed="#C" n="14" break="no"/>tur secundo / &amp; tertio modis.
+        </p>
+        <p xml:id="jacs34-w20597-d1e1968">
+          ¶ Hic est vna 
+          <lb ed="#C" n="15"/>difficultas. Actus exterior nunquam addit 
+          su<lb ed="#C" n="16" break="no"/>pra meritum essentiale / &amp; respectu actus 
+          in<lb ed="#C" n="17" break="no"/>terioris tantum merebatur Christus per 
+          vo<lb ed="#C" n="18" break="no"/>litionem efficacem sufferendi mortem quam 
+          <lb ed="#C" n="19"/>habuit in instanti conceptionis: quantum 
+          <lb ed="#C" n="20"/>merebatur per passionem.
+        </p>
+        <p xml:id="jacs34-w20597-d1e1984">
+          ¶ Sed difficultas 
+          <lb ed="#C" n="21"/>est: quamuis volitio dandi elemosynam sit 
+          <lb ed="#C" n="22"/>eque meritoria ac si non detur: quia 
+          poni<lb ed="#C" n="23" break="no"/>tur obstaculum: non est tamen eque 
+          satisfa<lb ed="#C" n="24" break="no"/>ctoria: immo satisfactio proprie respicit 
+          so<lb ed="#C" n="25" break="no"/>lum actum exteriorem penalem. Videtur 
+          <lb ed="#C" n="26"/>ergo eodem modo quod qauis Christus 
+          equa<lb ed="#C" n="27" break="no"/>liter meruit de premio essentiali: non 
+          tamen<lb ed="#C" n="28" break="no"/>equaliter de remissione pene. vnde regula 
+          <lb ed="#C" n="29"/>riter dicunt doctoresquod volens dare elemo 
+          <lb ed="#C" n="30"/>synam &amp; dans plus satisfacit quam volens dare 
+          <lb ed="#C" n="31"/>equali volitione: &amp; non dans. videtur 
+          er<lb ed="#C" n="32" break="no"/>go quod ipsa passio plus fuerit satisfactoria quam 
+          <lb ed="#C" n="33"/>volitio: &amp; videtur mihi dicendum quod 
+          Chri<lb ed="#C" n="34" break="no"/>stus non meruit totaliter liberationem a 
+          pe<lb ed="#C" n="35" break="no"/>na vsque ad passionem. Certum est quod patres 
+          <lb ed="#C" n="36"/>in lymbo nunquam fuerunt absolutia pena quo 
+          <lb ed="#C" n="37"/>usque Christus fuerit passus immo semper 
+          pa<lb ed="#C" n="38" break="no"/>tiebantur: ergo non erat adhuc satisfactum 
+          <lb ed="#C" n="39"/>pro pena eorum. nam bene sequitur in 
+          in<lb ed="#C" n="40" break="no"/>stanti conceptionis erat satisfactum pro 
+          pe<lb ed="#C" n="41" break="no"/>na: ergo non erant amplius debitores 
+          pe<lb ed="#C" n="42" break="no"/>ne: ergo nunquam deus dedisset eis penam ab 
+          <lb ed="#C" n="43"/>instanti conceptionis Christi: quia nulli deus 
+          <lb ed="#C" n="44"/>infligit penam quin sit debitor illius. Si 
+          di<lb ed="#C" n="45" break="no"/>cas quod ille anime fuerunt debitrices vsque ad 
+          <lb ed="#C" n="46"/>instans mortis Cchristi. Contra. ergo Chui¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>stus non satisfecit pro pena vsque ad 
+          passio<lb ed="#C" n="48" break="no"/>nem: ergo illa satisfactio erat alicuius 
+          meri<lb ed="#C" n="49" break="no"/>toria accidentalis: cuius non erat 
+          merito<lb ed="#C" n="50" break="no"/>rius actus interior.
+        </p>
+        <p xml:id="jacs34-w20597-d1e2054">
+          ¶ Dico quod non est 
+          incon<lb ed="#C" n="51" break="no"/>ueniens quod per aggregatum ex actu interig 
+          <lb ed="#C" n="52"/>ri &amp; exteriori mereatur quo ad 
+          satisfactio<lb ed="#C" n="53" break="no"/>nem pene: cum satisfactio resultat ex actu 
+          ex<lb ed="#C" n="54" break="no"/>teriori penali.
+        </p>
+        <p xml:id="jacs34-w20597-d1e2065">
+          ¶ Dubitatur quo modo 
+          po<lb ed="#C" n="55" break="no"/>tuit mereri per portionem superiorem: cum 
+          <lb ed="#C" n="56"/>cuncti beati non mereantur. Dico quod deus 
+          <lb ed="#C" n="57"/>non acceptat aliorum beatorum actus ad 
+          <lb ed="#C" n="58"/>gloriam reddendam pro illis: sed acceptat 
+          <lb ed="#C" n="59"/>actus Christi ad gloriam reddendam pro 
+          no<lb ed="#C" n="60" break="no"/>bis. hoc totum est sumendum ex constitutione 
+          <lb ed="#C" n="61"/>diuina: &amp; non ex conditione meritorum. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

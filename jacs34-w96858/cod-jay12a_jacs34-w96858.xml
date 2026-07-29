@@ -1,0 +1,429 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="637"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w96858"><!-- sent-l4d36q1 -->
+        <head xml:id="jacs34-w96858-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w96858-Hd1e103" type="question-title">
+          Utrum seruitus 
+          impediat matrimonium 
+          contrahendum; Utrum 
+          aetas puerilis
+        </head>
+        <p xml:id="jacs34-w96858-d1e106">
+          <lb ed="#C" n="4"/>Distinctio. xxxvi.
+        </p>
+        <p xml:id="jacs34-w96858-d1e111">
+          <lb ed="#C" n="5"/>QVERIT duas questiones 
+          <lb ed="#C" n="6"/>prima vtrum seruitus 
+          im<lb ed="#C" n="7" break="no"/>pediat matrimonium 
+          con<lb ed="#C" n="8" break="no"/>trahendum. secunda vtrum 
+          <lb ed="#C" n="9"/>etas puerilis. Quantum ad 
+          <lb ed="#C" n="10"/>primum dicitur quod 
+          serui<lb ed="#C" n="11" break="no"/>tus impedit: quia seruus 
+          <lb ed="#C" n="12"/>non potest dare quod non est eius: sed 
+          ser<lb ed="#C" n="13" break="no"/>uus non habet dominium sui corporis sed 
+          <lb ed="#C" n="14"/>est domini sui: &amp; per consequens non 
+          po<lb ed="#C" n="15" break="no"/>test contrahere. In oppositum arguitur per 
+          <lb ed="#C" n="16"/>primum capitulum de coniugio seruorum 
+          <lb ed="#C" n="17"/>habetur quod etiam contradicente domino 
+          ma<lb ed="#C" n="18" break="no"/>trimonium contractum inter seruos est 
+          ve<lb ed="#C" n="19" break="no"/>rum matrimonium: quia in christo Iesu non 
+          <lb ed="#C" n="20"/>est seruus &amp;c. Doc. in hac questione duo 
+          fa<lb ed="#C" n="21" break="no"/>cit: primo inqurit quomodo est introducta 
+          <lb ed="#C" n="22"/>seruitus: secundo respondent ad 
+          questio<lb ed="#C" n="23" break="no"/>nem. vnde supponitur quod multiplices sunt 
+          <lb ed="#C" n="24"/>serui: quidem sunt locaticii qui locant certo 
+          <lb ed="#C" n="25"/>domino operas suorum corporum pr certo 
+          <lb ed="#C" n="26"/>tempore &amp; passim sunt tales: sed de ista 
+          ser<lb ed="#C" n="27" break="no"/>uitute locaticia nihil ad rem. Alii sunt 
+          serui<lb ed="#C" n="28" break="no"/>glebales seu ascripticii qui ita sunt addicti 
+          <lb ed="#C" n="29"/>glebe seu terre quam habent a daneo quod non 
+          <lb ed="#C" n="30"/>possunt a domino vendi nisi vendatur gle 
+          <lb ed="#C" n="31"/>ba. &amp; de ratione huius seruitutis duo sunt 
+          <lb ed="#C" n="32"/>primum non possunt renuntiare neque dese 
+          <lb ed="#C" n="33"/>rere terram nisi consentiente domino: &amp; 
+          si<lb ed="#C" n="34" break="no"/>fugiant potest dominus illos persequi &amp; 
+          co<lb ed="#C" n="35" break="no"/>gere ad colendum glebam / secundum est quia 
+          <lb ed="#C" n="36"/>non possunta domino vendi: id est 
+          transfer<lb ed="#C" n="37" break="no"/>ri a gleba ipsis inuitis: &amp; in aliquibus locis 
+          <lb ed="#C" n="38"/>reperiuntur tales serui vt in burgundia / 
+          vn<lb ed="#C" n="39" break="no"/>de qamuis ista seruitus impediat a 
+          susceptio<lb ed="#C" n="40" break="no"/>ne ordinum. quia non possunt ordinari in 
+          <lb ed="#C" n="41"/>uito domino non impedit tamen a contra 
+          <lb ed="#C" n="42"/>hendo matrimonio. dicunt hic doc. quodtalis 
+          <lb ed="#C" n="43"/>seruitus impedit quod non potest licite 
+          suscipe<lb ed="#C" n="44" break="no"/>re sacros ordines quia obligatur ad quedam 
+          <lb ed="#C" n="45"/>opera que sunt in honesta sacerdoti aut 
+          con<lb ed="#C" n="46" break="no"/>stituto in ordinibus: scilicet ad seruitia cor¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>poralia propterea quantum ad hoc est illis 
+          pro<lb ed="#C" n="48" break="no"/>hibitum nisi de consensu domini suscipere 
+          sa<lb ed="#C" n="49" break="no"/>cros ordines: sed quia non possunt ad 
+          vo<lb ed="#C" n="50" break="no"/>luntatem domini inferri huc vel illuc hinc 
+          <lb ed="#C" n="51"/>est quod possunt contrahere matrimonium: 
+          <lb ed="#C" n="52"/>quia per talem seruitutem non impediuntur: 
+          <lb ed="#C" n="53"/>quin possint petere &amp; reddere debitum: sed 
+          <lb ed="#C" n="54"/>solum sunt adstricti colere terram quam 
+          ha<lb ed="#C" n="55" break="no"/>bent a domino. Ali i sunt serui venales 
+          qui<lb ed="#C" n="56" break="no"/>sunt dominorum quemadmodum pecudes 
+          quan<lb ed="#C" n="57" break="no"/>tum ad emptionem &amp; venditionem: &amp; 
+          ta<lb ed="#C" n="58" break="no"/>les serui non possunt sibi aliud acquirere: 
+          <lb ed="#C" n="59"/>quia non habent vsum corporis sui ad quam 
+          <lb ed="#C" n="60"/>cunque laborem / sed acquirunt domino. &amp; 
+          <lb ed="#C" n="61"/>tales in omnibus licitis &amp; honestis 
+          precep<lb ed="#C" n="62" break="no"/>tis a domino tenentur obedire non 
+          solum<lb ed="#C" n="63" break="no"/>ad labores manuales sed in omnibus licitis 
+          <lb ed="#C" n="64"/>non transcendentibus potestatem eorum: 
+          <lb ed="#C" n="65"/>&amp; dummodo non sit in detrimentum 
+          sue<lb ed="#C" n="66" break="no"/>nature: quia hoc esset contra legem nature. 
+          <lb ed="#C" n="67"/>tertio est in potestate domini alienare 
+          seu<lb ed="#C" n="68" break="no"/>vendere eum pro pecunia etiam extraneo: 
+          <lb ed="#C" n="69"/>nam ista seruitus facit seruum esse 
+          domini<lb ed="#C" n="70" break="no"/>sicut pecus est domini hoc solo secluso quod 
+          <lb ed="#C" n="71"/>dominus potest interficere pecus &amp; non 
+          ser<lb ed="#C" n="72" break="no"/>uum. Sed quomodo est incroducta talis 
+          ser<lb ed="#C" n="73" break="no"/>uitus. non iure naturali. quia omnes 
+          nascun<lb ed="#C" n="74" break="no"/>tur liberi. iure naturali est bene subiectio 
+          fi<lb ed="#C" n="75" break="no"/>lialis in ordine ad patrem: sed illa non est 
+          <lb ed="#C" n="76"/>seruitus / quia pater non potest vendere 
+          fili<lb ed="#C" n="77" break="no"/>um. ista seruitus ergo non est de iure 
+          natu<lb ed="#C" n="78" break="no"/>rali. vnde sicut dictum est distinctione. xv. 
+          <lb ed="#C" n="79"/>quod dominia &amp; apropriationes sunt incroducta 
+          <lb ed="#C" n="80"/>iure positiuo ita &amp; ista seruitus. Sicut apro 
+          <lb ed="#C" n="81"/>priatio huius rei ad istum certum dominum 
+          <lb ed="#C" n="82"/>est de iure positiuo: ita ista apropriatio 
+          ser<lb ed="#C" n="83" break="no"/>ui est de iure positino &amp; hoc oportet fateri: sed 
+          <lb ed="#C" n="84"/>altera istarum duarum viarum scilicet aliquis 
+          <lb ed="#C" n="85"/>pure liber qui habet potestatem 
+          omnimo<lb ed="#C" n="86" break="no"/>dam in corpus suum ad quencunque actum 
+          ex<lb ed="#C" n="87" break="no"/>ercendum pro aliqua necessitate alteri 
+          ven<lb ed="#C" n="88" break="no"/>didit pro certo nummismate transtulit in alium 
+          <lb ed="#C" n="89"/>&amp; cum hoc transtulit in eum iterum 
+          pote<lb ed="#C" n="90" break="no"/>statem transferendi in alterum secundum 
+          be<lb ed="#C" n="91" break="no"/>neplacitum eius / ergo vna causarum 
+          intro<lb ed="#C" n="92" break="no"/>ductionis seruitutis est ex venditione aut da¬ 
+          <pb ed="#P" n="638"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>tione illius qui erat omnino &amp; totaliter 
+          suin<lb ed="#C" n="2" break="no"/>eorporis dominus. Sed est bene difficile vide 
+          <lb ed="#C" n="3"/>re quomodo iste contractus erat iustus. 
+          vn<lb ed="#C" n="4" break="no"/>de dicitur in communi prouerbio / non 
+          be<lb ed="#C" n="5" break="no"/>ne pro toto libertas venditur auro / ergo non 
+          <lb ed="#C" n="6"/>potest esse iustum pretium quo ista libertas 
+          <lb ed="#C" n="7"/>potest vendi vel emi: quia nulla bona 
+          tem<lb ed="#C" n="8" break="no"/>poralia equparantur libertati / ergo non est 
+          <lb ed="#C" n="9"/>precium possibile dari quod sit tanti valoris 
+          si<lb ed="#C" n="10" break="no"/>cut libertas / ergo non potest esse iustum 
+          prae<lb ed="#C" n="11" break="no"/>cium. &amp; vltra / ergo non potest esse talis 
+          vese<lb ed="#C" n="12" break="no"/>ditio iusta / ergo introductio talis 
+          seruitu<lb ed="#C" n="13" break="no"/>tis non potest esse iusta. Quantum ad hoc 
+          di<lb ed="#C" n="14" break="no"/>co quod equitas &amp; iustitia in contractibus non 
+          <lb ed="#C" n="15"/>est attendenda penes valorem rerum in se / 
+          <lb ed="#C" n="16"/>nullum est precium tanti valoris sicut liber 
+          <lb ed="#C" n="17"/>tas / neque bos posset vendi pro toto auro 
+          <lb ed="#C" n="18"/>mundi: &amp; sic si attenderetur equitas &amp; 
+          iusti<lb ed="#C" n="19" break="no"/>tia secundum valorem rerum in se non 
+          pos<lb ed="#C" n="20" break="no"/>set vendi libertas iusto precio: sed 
+          attendi<lb ed="#C" n="21" break="no"/>tur equitas secundum quod illa res venit in 
+          con<lb ed="#C" n="22" break="no"/>modum &amp; vtilitatem hominum: vt sit 
+          prla<lb ed="#C" n="23" break="no"/>to qui est empturus sortem dat certum 
+          pre<lb ed="#C" n="24" break="no"/>cium quod est sorti tanti valoris ad 
+          commo<lb ed="#C" n="25" break="no"/>dum eius quanti valoris est tota opera &amp; totum 
+          <lb ed="#C" n="26"/>seruitium quod potest sortes exibere plato 
+          <lb ed="#C" n="27"/>ni: &amp; tunc illud precium est iustum precium 
+          <lb ed="#C" n="28"/>illius communis quo sortes se vendidit / 
+          iu<lb ed="#C" n="29" break="no"/>stum tanquam ex parte ementis: sed ex parte 
+          sor<lb ed="#C" n="30" break="no"/>tis se vendentis nisi sit magna necessitas est 
+          <lb ed="#C" n="31"/>raro iustitia: sed Pato dummodo det 
+          pre<lb ed="#C" n="32" break="no"/>cium conueniens secundum operas que in 
+          <lb ed="#C" n="33"/>vsu sunt non committit iniusticiam: &amp; sic ex 
+          <lb ed="#C" n="34"/>parte ementis potest esse iustitia. Secundus 
+          <lb ed="#C" n="35"/>modus per quem introducta est hec 
+          serui<lb ed="#C" n="36" break="no"/>tus est peccatum ipsius qui efficitur seruus 
+          <lb ed="#C" n="37"/>nam stat aliquem peccare qui est in potesta 
+          <lb ed="#C" n="38"/>te illius qui gerit vices reipublice &amp; potest 
+          <lb ed="#C" n="39"/>illum dare morti iuste / ergo a fortiori si 
+          po<lb ed="#C" n="40" break="no"/>test eum morte punire potest eum facere 
+          ser<lb ed="#C" n="41" break="no"/>uum &amp; talis inductio est iusta propter 
+          <lb ed="#C" n="42"/>peccatum illius: nam si pro iusta causa 
+          po<lb ed="#C" n="43" break="no"/>test adimere vitam / ergo eum reddere 
+          ser<lb ed="#C" n="44" break="no"/>uum / alii ponunt certium modum de bel 
+          <lb ed="#C" n="45"/>lo iusto: nam aliquis liber capitur in bello 
+          iu<lb ed="#C" n="46" break="no"/>sto ex parte capientis efficitur seruus capientis 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>quin poterat eum licite interficere: sicut patet 
+          <lb ed="#C" n="48"/>in secundo modo ante dicto / ergo ex eadem 
+          <lb ed="#C" n="49"/>radice potest eum redigere in seruitutem. 
+          <lb ed="#C" n="50"/>Vnde si sit bellum pro repetundis rebus 
+          <lb ed="#C" n="51"/>non oportet ymo quam cito habet res suas ille quo 
+          <lb ed="#C" n="52"/>repetit tenetur cessare &amp; restituere si quid 
+          vl<lb ed="#C" n="53" break="no"/>tra acceperit: sed quando est bellum iustum 
+          <lb ed="#C" n="54"/>ex eo quod inferiores bellant contra superiores 
+          <lb ed="#C" n="55"/>tunc in bello iusto ex parte capientis 
+          secun<lb ed="#C" n="56" break="no"/>dum leges efficitur capientis. Sed doct. non 
+          <lb ed="#C" n="57"/>bene videt equitatem in isto tertio modo 
+          <lb ed="#C" n="58"/>bene verum est quod capiens potest 
+          interfice<lb ed="#C" n="59" break="no"/>re captum in ipso confuctu &amp; aggressu: 
+          <lb ed="#C" n="60"/>sed postquam capienti non imminet amplius 
+          <lb ed="#C" n="61"/>periculum &amp; alius fugit vel captus est: non 
+          <lb ed="#C" n="62"/>potest licite interficere: ymo nec fugientem 
+          <lb ed="#C" n="63"/>quando non plus resistit nec imminet 
+          am<lb ed="#C" n="64" break="no"/>plius periculum / ergo pariforma: non licet 
+          <lb ed="#C" n="65"/>inducere in seruitutem: &amp; sic doct. est 
+          hu<lb ed="#C" n="66" break="no"/>ius sententie quod inductio seruitutis per bellum 
+          <lb ed="#C" n="67"/>iustum non est iusta / ratio est. est possibile quod 
+          <lb ed="#C" n="68"/>vterque bellando iuste operetu: puta sunt 
+          subdi<lb ed="#C" n="69" break="no"/>ti quotenentur parare suis superioribus nec tenenf 
+          <lb ed="#C" n="70"/>inquirere an sit iusta causa bellandi velnon/ 
+          <lb ed="#C" n="71"/>stat ergo quod vterque iuste agat. ergo si sortes 
+          <lb ed="#C" n="72"/>accipiat prlatonem qui non peccat bellando 
+          <lb ed="#C" n="73"/>quia non tenetur scire de iniusta causa 
+          belli<lb ed="#C" n="74" break="no"/>quando est captus non licet eum 
+          interfice<lb ed="#C" n="75" break="no"/>re neque aliqua pena siue peccato punire. 
+          er<lb ed="#C" n="76" break="no"/>go talis inductio seruitutis ex bello iusto non 
+          <lb ed="#C" n="77"/>videtur licita. Ecce ergo quomodo seruitus 
+          <lb ed="#C" n="78"/>est inducta non iure naturali sed positiuo. 
+          <lb ed="#C" n="79"/>Dices / aristoteles dicit quod aliqui naturaliter 
+          <lb ed="#C" n="80"/>sunt serui &amp; alii naturaliter aliis 
+          dominan<lb ed="#C" n="81" break="no"/>tur. ergo iure naturali est inducta seruitus 
+          <lb ed="#C" n="82"/>dico quod non dicit quod sint iure naturali 
+          domi<lb ed="#C" n="83" break="no"/>ni. sed a natura habent quandam inclinato 
+          <lb ed="#C" n="84"/>nem &amp; habitum ad dominandum 
+          domi<lb ed="#C" n="85" break="no"/>nio directo id est habent naturalem 
+          habitudi<lb ed="#C" n="86" break="no"/>nem per quam possunt alios dirigere / &amp; 
+          a<lb ed="#C" n="87" break="no"/>lii ebetiores &amp; ruditiores optemperant 
+          ap<lb ed="#C" n="88" break="no"/>tioribus spiritu. GHoc supposito iam videm 
+          <lb ed="#C" n="89"/>dum est de secundo: vtrum seruus possit 
+          con<lb ed="#C" n="90" break="no"/>trahere matrimonium / aliqui nituntur 
+          pro<lb ed="#C" n="91" break="no"/>bare quod seruitus non impedit matrimonium 
+          <lb ed="#C" n="92"/>contrahendum. ratio istorum est / dominus 
+          <pb ed="#P" n="639"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>non habet omimmodam potestatem 
+          corpo<lb ed="#C" n="2" break="no"/>ris serui: sed seruus habet aliquam 
+          potesta<lb ed="#C" n="3" break="no"/>tem sui corporis puta potestatem 
+          sustenten<lb ed="#C" n="4" break="no"/>di corpus alias non posset comedere / neque 
+          <lb ed="#C" n="5"/>bibere sine voluntate domini / nec potest 
+          il<lb ed="#C" n="6" break="no"/>la potestate prsuari. Arguitur sic / non 
+          po<lb ed="#C" n="7" break="no"/>test priuari pot estate quam habet ad 
+          conser<lb ed="#C" n="8" break="no"/>uandum corpus. ergo nec potestate quam 
+          <lb ed="#C" n="9"/>habet ad conseruandum speciem / quia illud 
+          <lb ed="#C" n="10"/>est naturale. sed talis potestas non est nisi 
+          ha<lb ed="#C" n="11" break="no"/>bendi vxorem &amp; eam cognoscendi. 
+          Secun<lb ed="#C" n="12" break="no"/>da ratio ist orum est / matrimonium est de 
+          le<lb ed="#C" n="13" break="no"/>ge nature seruitus de iure positiuo. sed 
+          po<lb ed="#C" n="14" break="no"/>sitiuum non potest praeiudiciari natali iuri. 
+          er<lb ed="#C" n="15" break="no"/>go non potest seruitus preiudiciari matrinonio 
+          <lb ed="#C" n="16"/>ergo seruus potes contrahere matrimoni un 
+          <lb ed="#C" n="17"/>Certum est / mat rimonium aliquomodo est 
+          <lb ed="#C" n="18"/>de iure / quia iure naturali tenemur 
+          conser<lb ed="#C" n="19" break="no"/>uare speciem &amp; non potest licite nisi matri 
+          <lb ed="#C" n="20"/>monio / ergo seruitus cum sit de iure pure 
+          po<lb ed="#C" n="21" break="no"/>sitiuo non potest derogari iuri naturali / cum 
+          <lb ed="#C" n="22"/>ius inferioris non potest contraius superioris. 
+          <lb ed="#C" n="23"/>immo positiuum non habet robur nisi propter 
+          <lb ed="#C" n="24"/>conformitatem ad ius naturale. Dicit doct 
+          <lb ed="#C" n="25"/>quod iste rationes non sunt efficaces / quia quam 
+          <lb ed="#C" n="26"/>uis matrimonium sit de iure nature non 
+          ta<lb ed="#C" n="27" break="no"/>men deprimario iure nature / sed de multum 
+          <lb ed="#C" n="28"/>conformibus iuri nature. &amp; illis aliquando 
+          <lb ed="#C" n="29"/>positiuum preiudicat. Secundo quamuis 
+          matri<lb ed="#C" n="30" break="no"/>monium sit de iure nature / ex aliquo facto 
+          <lb ed="#C" n="31"/>potest esse quod sit de iure nature quod ille non 
+          co<lb ed="#C" n="32" break="no"/>trahat. Certum est quod appropriatio reruln est 
+          <lb ed="#C" n="33"/>de iure positiuo / postquam tamen tes sunt 
+          app<lb ed="#C" n="34" break="no"/>priate est de iure nature quod non aufferantur 
+          <lb ed="#C" n="35"/>ab illo cui sunt appropriate ipso inuito &amp; 
+          <lb ed="#C" n="36"/>qui auffert ab illo peccat contra ius nature. 
+          <lb ed="#C" n="37"/>nam certum est quod hoc preceptum non 
+          fur<lb ed="#C" n="38" break="no"/>tum facies est de iure nature quamuis talis 
+          app<lb ed="#C" n="39" break="no"/>priatio sit de iure positiuo. ipsa tamen facta 
+          <lb ed="#C" n="40"/>aufferre illam rem appropriatem est contra 
+          <lb ed="#C" n="41"/>ius nature. eodem modo dicerem quamuis 
+          <lb ed="#C" n="42"/>inductio seruitutis sit positiua postquam tamen 
+          <lb ed="#C" n="43"/>est facta transferre potestatem sui corporis in 
+          <lb ed="#C" n="44"/>aliquam aliam personam est contra ius 
+          na<lb ed="#C" n="45" break="no"/>ture / quia contra ius nature est transferre quod 
+          <lb ed="#C" n="46"/>est alterius ipso inuito. &amp; sic argumentum 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>non habet efficatiam quod seruus posset 
+          contra<lb ed="#C" n="48" break="no"/>here propterea / quia matrimoinum est de 
+          iu<lb ed="#C" n="49" break="no"/>re nature. &amp; seruitus de iure positiuo. Ad 
+          <lb ed="#C" n="50"/>secundum argumentum quilibet tenetur 
+          <lb ed="#C" n="51"/>se conseruare in esse &amp; suam speciem. verum est 
+          <lb ed="#C" n="52"/>si sit necessitas. &amp; tunc argumentum probaret 
+          <lb ed="#C" n="53"/>quod religiosi &amp; sacedotes tenerentur 
+          contra<lb ed="#C" n="54" break="no"/>here matrimonium. vnde si esset necessitas 
+          <lb ed="#C" n="55"/>nec seruitus nec votum possent impedire 
+          <lb ed="#C" n="56"/>sed cum non obligentur singuli intendere 
+          con<lb ed="#C" n="57" break="no"/>seruationi speciei argumentum non probat 
+          <lb ed="#C" n="58"/>quin seruitus impediat saltem seclusa 
+          ne<lb ed="#C" n="59" break="no"/>cessitate. &amp; quamuis non sint rationes efficaces 
+          <lb ed="#C" n="60"/>videndum est quid tenendum in ista 
+          mate<lb ed="#C" n="61" break="no"/>ria. Dicunt doctores primo quod seruitus non 
+          <lb ed="#C" n="62"/>impedit quin contrahat seruus cum serua &amp; 
+          <lb ed="#C" n="63"/>cum libera ex consensu domini &amp; inuito 
+          do<lb ed="#C" n="64" break="no"/>mino. Primo ex consensu domini seruus 
+          po<lb ed="#C" n="65" break="no"/>test contrahere quia quamuis corpus sit 
+          do<lb ed="#C" n="66" break="no"/>mini potest ipse consentire quod seruus in alte 
+          <lb ed="#C" n="67"/>rum transferat. &amp; sic ex consensu domini 
+          con<lb ed="#C" n="68" break="no"/>trahere. Sed queritur tunc an posset eum 
+          ven<lb ed="#C" n="69" break="no"/>dere extraneo. ita quod non posset amplius red 
+          <lb ed="#C" n="70"/>dere debitum. Regulariter dicunt doct. quod 
+          <lb ed="#C" n="71"/>non quia consentiendo renunciat omnibus 
+          <lb ed="#C" n="72"/>illis in quibus habebat ius que opponuntur 
+          <lb ed="#C" n="73"/>illi cuiconsentit sicut quando dominus 
+          con<lb ed="#C" n="74" break="no"/>sentit quod seruus ordinetur &amp;c. efficitur liber 
+          <lb ed="#C" n="75"/>ex tali consensu: quia seruitus repugnat 
+          sa<lb ed="#C" n="76" break="no"/>cro ordini / eodem modo consentiendo quod 
+          <lb ed="#C" n="77"/>contrahat licet non abneget a se omne 
+          domi<lb ed="#C" n="78" break="no"/>nium in illo tamen abnegat omne illud quod 
+          <lb ed="#C" n="79"/>exigitur pro exercendo actum naturalem: sed 
+          <lb ed="#C" n="80"/>talis alienatio videlicet quod inferatur in 
+          terra<lb ed="#C" n="81" break="no"/>longinquam repugnat omnino exercitio 
+          <lb ed="#C" n="82"/>coniugali: preterea quando dominus 
+          con<lb ed="#C" n="83" break="no"/>sentit quod contrahat non potest in 
+          longincan<lb ed="#C" n="84" break="no"/>transferre regionem nisi vxor secum vadat 
+          <lb ed="#C" n="85"/>Dico secundo quod contradicente domino 
+          po<lb ed="#C" n="86" break="no"/>test contrahere / patet sic: seruus non est sic 
+          do<lb ed="#C" n="87" break="no"/>mini quod semper oporteat eum esse in aliquo 
+          <lb ed="#C" n="88"/>opere pro domino suo: alias non liceret 
+          ei<lb ed="#C" n="89" break="no"/>dormire / ergo non sic est domini quin 
+          ali<lb ed="#C" n="90" break="no"/>quando sit ei potestas exercendi actum 
+          con<lb ed="#C" n="91" break="no"/>iugalem vt sit sortes seruus &amp; berta que est 
+          <lb ed="#C" n="92"/>libera cognoscit sortem ese seruum &amp; quod non 
+          <pb ed="#P" n="640"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>habet omnimodam potestatem super 
+          cor<lb ed="#C" n="2" break="no"/>pus suum sed aliqualem / &amp; vult tranferre 
+          po<lb ed="#C" n="3" break="no"/>testatem sui corporis pro illa quam habet 
+          <lb ed="#C" n="4"/>sortes: contractus ille est iustus. nam sicut 
+          di<lb ed="#C" n="5" break="no"/>ctum est. xv. distinctione quando sunt duo 
+          <lb ed="#C" n="6"/>contrahentes / vt habeo pannum &amp; sortes 
+          <lb ed="#C" n="7"/>habet vinum / pannus meus non tantum 
+          va<lb ed="#C" n="8" break="no"/>let sicut vinum sortis. &amp; ille bene 
+          cogno<lb ed="#C" n="9" break="no"/>uit nec habet errorem nichilominus vult 
+          con<lb ed="#C" n="10" break="no"/>municare ex sua libertate vinum suum cum 
+          <lb ed="#C" n="11"/>pano meo / talis contractus est iustus 
+          post<lb ed="#C" n="12" break="no"/>quam non est deceptio neque error: quia 
+          volen<lb ed="#C" n="13" break="no"/>ti &amp; consentienti non fit iniuria. eodemmo 
+          <lb ed="#C" n="14"/>do libera contrahens cum seruo quem scit 
+          <lb ed="#C" n="15"/>seruum esse / nec errore / nec deceptione / 
+          in<lb ed="#C" n="16" break="no"/>ducta. talis contractus valet &amp; sic inuito 
+          <lb ed="#C" n="17"/>domino. dummodo non sit error istius 
+          condi<lb ed="#C" n="18" break="no"/>tionis potest seruus contrahere cum libera 
+          <lb ed="#C" n="19"/>vt expresse habetur de coniugio seruorum 
+          <lb ed="#C" n="20"/>Sed est questio / vtrum tunc posset dominus 
+          <lb ed="#C" n="21"/>seruum suum alienigenis vendere. glo. in 
+          <lb ed="#C" n="22"/>primo capitulo videtur dicere quod non / sed 
+          <lb ed="#C" n="23"/>doct. aliter sentit / &amp; meo iuditio melius / 
+          <lb ed="#C" n="24"/>nam certum est quod in domino ante 
+          contra<lb ed="#C" n="25" break="no"/>ctum matrimonialem erat potestas 
+          transfe<lb ed="#C" n="26" break="no"/>rendi &amp; alienandi seruum etiam extraneis 
+          <lb ed="#C" n="27"/>sed nullus absque culpa sua &amp; sine 
+          consensu<lb ed="#C" n="28" break="no"/>proprio priuatur iure suo. &amp; iste dominus 
+          <lb ed="#C" n="29"/>non consensit quod contraheret. ergo ex illo 
+          <lb ed="#C" n="30"/>contractu domino inuito non priuatur 
+          do<lb ed="#C" n="31" break="no"/>minus tali facultate / &amp; per consequens in 
+          il<lb ed="#C" n="32" break="no"/>lo casu sicut poterat ante contractum 
+          alie<lb ed="#C" n="33" break="no"/>nare etiam potest post matrimonium. ideo 
+          <lb ed="#C" n="34"/>si contrahat domino inuito cum libera 
+          do<lb ed="#C" n="35" break="no"/>minus potest eum inuita vxore mittere ad 
+          a<lb ed="#C" n="36" break="no"/>lienam patriam &amp; vendere. vmo si seruus 
+          <lb ed="#C" n="37"/>vnius &amp; ancilla alterius domini 
+          contrahe<lb ed="#C" n="38" break="no"/>rent inuitis dominis suis potest dominus 
+          <lb ed="#C" n="39"/>seruivendere eum gallis &amp; dominus ancille 
+          <lb ed="#C" n="40"/>eam affricanis &amp; sic erunt omnino 
+          impossibi<lb ed="#C" n="41" break="no"/>litati ad actum matrimonialem / &amp; non est in 
+          <lb ed="#C" n="42"/>conueniens si contraxerunt dissentientibus danenis. 
+          <lb ed="#C" n="43"/>Dicotertio quod error istius conditionis 
+          pu<lb ed="#C" n="44" break="no"/>ta seruitutis impedit matrimonium. vt 
+          sor<lb ed="#C" n="45" break="no"/>tes liber contrax it cum ancilla / si ipse sciret 
+          <lb ed="#C" n="46"/>verissimile est quod non transferret totalem pestatem 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>sui corporis in illam. ergo talis contractus 
+          <lb ed="#C" n="48"/>non est liber libertate sufficiente. Dicunt 
+          er<lb ed="#C" n="49" break="no"/>go doc. quod talis error seruitutis impedit. Sed 
+          <lb ed="#C" n="50"/>vtrum impediat ex natura contractus vel 
+          ex<lb ed="#C" n="51" break="no"/>illegiti atone ecclesiastica &amp; statuto ecclesie 
+          <lb ed="#C" n="52"/>Dicit depalude quod error persone impedit ex 
+          na<lb ed="#C" n="53" break="no"/>tura contractus / &amp; error conditionis ex ille 
+          <lb ed="#C" n="54"/>gitinatione ecclesiastica. Sed videtur mihi 
+          pr<lb ed="#C" n="55" break="no"/>babilius quod impedit ex natura contractus / 
+          cer<lb ed="#C" n="56" break="no"/>tum est ex natura contractus si quis emat 
+          au<lb ed="#C" n="57" break="no"/>ricalcum credens aurum &amp; eo precio quo 
+          <lb ed="#C" n="58"/>venditur aurum contractus est nullus &amp; quod 
+          <lb ed="#C" n="59"/>vendidit tenetur ad restitutionem precii. 
+          er<lb ed="#C" n="60" break="no"/>go eodem modo qui dat potestatem 
+          ple<lb ed="#C" n="61" break="no"/>nam corporis pro semiplena in illo 
+          contra<lb ed="#C" n="62" break="no"/>ctu est inequalitas &amp; iniusticia. ergo 
+          contrac<lb ed="#C" n="63" break="no"/>tus nullus / dico ergo quod ex natura contractus 
+          <lb ed="#C" n="64"/>error conditionis persone id est seruitutis 
+          im<lb ed="#C" n="65" break="no"/>pedit matrimonium quemadmodum error 
+          per<lb ed="#C" n="66" break="no"/>sone.
+        </p>
+        <p xml:id="jacs34-w96858-d1e868">
+          ¶ Secunda questio. vtrum etas 
+          pueri<lb ed="#C" n="67" break="no"/>lis impediat / dico quod etas cum qua est 
+          impo<lb ed="#C" n="68" break="no"/>tentia ad actum carnalem impedit / quina si est 
+          <lb ed="#C" n="69"/>impotens non potest tranferre potestatem 
+          <lb ed="#C" n="70"/>ad illum actum. Sed illa impotentia cum 
+          di<lb ed="#C" n="71" break="no"/>scretione non impedit sponsalia. nam potesc 
+          <lb ed="#C" n="72"/>promittere potestatem sui corporis pro 
+          ten<lb ed="#C" n="73" break="no"/>pore quo habebit &amp;c. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

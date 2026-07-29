@@ -1,0 +1,544 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaesito 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaesito 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="398"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w45270"><!-- sent-l3d37q1 -->
+        <head xml:id="jacs34-w45270-Hd1e101">Quaesito 1</head>
+        <head xml:id="jacs34-w45270-Hd1e103" type="question-title">
+          Utrum ad praecepta 
+          decalogi alia legis praecepta reduci possint
+        </head>
+        <p xml:id="jacs34-w45270-d1e106">
+          <lb ed="#C" n="11"/>¶ Distinctio. xxx vii.
+        </p>
+        <p xml:id="jacs34-w45270-d1e111">
+          <lb ed="#C" n="12"/>POstea quam in praecedentibus 
+          de<lb ed="#C" n="13" break="no"/>terminauit magister de 
+          per<lb ed="#C" n="14" break="no"/>fectionibus capitis christi &amp; 
+          <lb ed="#C" n="15"/>membrorum habitualibus: hoc 
+          <lb ed="#C" n="16"/>est de habitibus virtutum &amp; 
+          <lb ed="#C" n="17"/>donis: nunc agit in quatuor 
+          di<lb ed="#C" n="18" break="no"/>stinctionibus vltimis de 
+          prae<lb ed="#C" n="19" break="no"/>ceptis decalogi: ideo quaeritur vtrum ad praecepta 
+          deca<lb ed="#C" n="20" break="no"/>logi alia legis precepta reduci possint. Pro 
+          <lb ed="#C" n="21"/>declaratione notandum primo quod ius diuinum 
+          <lb ed="#C" n="22"/>tria geneia praeceptorum continet moralia scilicet iuditia 
+          <lb ed="#C" n="23"/>lia &amp; ceremonialia. Moralia praecepta fuerunt 
+          <lb ed="#C" n="24"/>de actibus virtutum: de quorum numero est decalo 
+          <lb ed="#C" n="25"/>gus / &amp; spect ant ad ius naturale quia talia 
+          pre<lb ed="#C" n="26" break="no"/>cepta moralia multum sunt conformia naturali 
+          <lb ed="#C" n="27"/>iuditio rationis. Nam ius naturale explicatum 
+          <lb ed="#C" n="28"/>fuit in decem praeceptis decalogi exodi. xx. Prece 
+          <lb ed="#C" n="29"/>pta autem iudicialina sunt de actibus 
+          prticulari<lb ed="#C" n="30" break="no"/>bus iusticie obseruande inter honies: &amp; de 
+          cau<lb ed="#C" n="31" break="no"/>sarum decisionibus: vt est illud oculum pro oculo 
+          da<lb ed="#C" n="32" break="no"/>re / dentem pro dente. Ceremonialia vero fuerunt prae 
+          <lb ed="#C" n="33"/>cepta de actibus exterioribus diuini cultus 
+          <lb ed="#C" n="34"/>per quae determinabantur ea quam spectant ad cultum 
+          di<lb ed="#C" n="35" break="no"/>uinum: vt sunt sacrificia &amp; oblationes / vestes 
+          sa<lb ed="#C" n="36" break="no"/>cerdotales / templi introitus &amp;c. per illa enim 
+          <lb ed="#C" n="37"/>homines profitebantur diuinam seruitutem 
+          <lb ed="#C" n="38"/>Ceteris autem euacuatis remanserunt in no 
+          <lb ed="#C" n="39"/>ua lege sola moralia que per christum 
+          fue<lb ed="#C" n="40" break="no"/>runt declarata: Mathei. v. Decalogus igitur 
+          <lb ed="#C" n="41"/>decem continet precepta: quorum quedam 
+          <lb ed="#C" n="42"/>sunt prime tabule / quedam secunde / prime 
+          <lb ed="#C" n="43"/>tabule sunt tria ad deum pertinentia: 
+          quo<lb ed="#C" n="44" break="no"/>rum duo negatiue exponi debent. Primum 
+          <lb ed="#C" n="45"/>non habebis deos alienos. secundum / deo 
+          <lb ed="#C" n="46"/>non facies irreuerentiam / tertium est affir¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>matiuum / deus est diligendus / deus est colem 
+          <lb ed="#C" n="48"/>dus / reliqua septem proximum concernunt. 
+          <lb ed="#C" n="49"/>Notandum etiam quod triplex est lex: scilicet 
+          din<lb ed="#C" n="50" break="no"/>uina / nature / &amp; humana. Lex diuina est signum 
+          <lb ed="#C" n="51"/>nobis reuelatum notificatiuum voluntatis 
+          <lb ed="#C" n="52"/>diuine volentis creaturam rationalem ad 
+          <lb ed="#C" n="53"/>aliquid faciendum vel non faciendum teneri 
+          <lb ed="#C" n="54"/>pro consequutione beatitudinis eterne / duo 
+          <lb ed="#C" n="55"/>igitur requiniruntur ad hoc quod sit lex diuina 
+          <lb ed="#C" n="56"/>primum quod sit a deo reuelata / secundum quod sit 
+          <lb ed="#C" n="57"/>immediate pro consequutione felicitatis eter 
+          <lb ed="#C" n="58"/>ne. Ex quo sequitur quod licet lex positiua 
+          ca<lb ed="#C" n="59" break="no"/>nonica sit pro consecutione beatitudinis: 
+          <lb ed="#C" n="60"/>non tamen dicitur lex diuina: quia non est a 
+          <lb ed="#C" n="61"/>deo reuelata: sed est signum humanitus 
+          tra<lb ed="#C" n="62" break="no"/>ditum obligatiuum ad aliquid faciendum 
+          vr<lb ed="#C" n="63" break="no"/>non faciendum pro consecutione 
+          felicita<lb ed="#C" n="64" break="no"/>tis eterne: &amp; sic bene conuenit in fine cum 
+          <lb ed="#C" n="65"/>diuina: tamen non est tante obligationis 
+          si<lb ed="#C" n="66" break="no"/>cut diuina. vtrum autem legislator 
+          huma<lb ed="#C" n="67" break="no"/>nus possit obligare ad aliquid cuius 
+          trans<lb ed="#C" n="68" break="no"/>gressio inducit mortale tetigi in lectura 
+          o<lb ed="#C" n="69" break="no"/>cam de potestate summi pontificis. Tex 
+          na<lb ed="#C" n="70" break="no"/>ture est signum nobis inditum a natura no 
+          <lb ed="#C" n="71"/>tificatiuum recte rationis diuine volentis 
+          <lb ed="#C" n="72"/>creaturam teneri ad aliquid faciendum 
+          ves<lb ed="#C" n="73" break="no"/>non faciendum pro consecutione 
+          felicita<lb ed="#C" n="74" break="no"/>tis humane. Ex quo sequitur. quod lex nature 
+          du<lb ed="#C" n="75" break="no"/>pliciter differt a diuina / primo quia non est 
+          re<lb ed="#C" n="76" break="no"/>uelata sicut diuina / secundo: quia non est 
+          imme<lb ed="#C" n="77" break="no"/>diate pro consecutione felicitatis eterne sed 
+          hu<lb ed="#C" n="78" break="no"/>mane / &amp; quando dicit quod est signum nobis inditum 
+          <lb ed="#C" n="79"/>hoc est intelligendum quod lex nature est propoteo 
+          si<lb ed="#C" n="80" break="no"/>ue signum practicum cuius assensus causatur a 
+          noti<lb ed="#C" n="81" break="no"/>ciis terminorum: &amp; dicunt comnuniter doctores quod 
+          <lb ed="#C" n="82"/>tria prima praecepta decalogi puta non hembis 
+          de<lb ed="#C" n="83" break="no"/>os alienos / non facies irreuerentiam deo tuo: &amp; 
+          <lb ed="#C" n="84"/>diliges danem deum tuum / sunt proprie de lege 
+          natu<lb ed="#C" n="85" break="no"/>re proprie capta: saltem non est difficultas de 
+          duo<lb ed="#C" n="86" break="no"/>bus negatiuis. dices a quo lex nature habet 
+          <lb ed="#C" n="87"/>quod sit obligatoria / dit quod voluntate diuina. Nam 
+          <lb ed="#C" n="88"/>sicut deus est prima causa effectus sine quam num quam 
+          crea<lb ed="#C" n="89" break="no"/>tura praet agere ita voluntas diuina est prima lex 
+          <lb ed="#C" n="90"/>obligatoria sine qua leges alie numquam possunt 
+          <lb ed="#C" n="91"/>obligare: idno omnes obligationes tales sunt a deo 
+          <lb ed="#C" n="92"/>tamquama prio&amp; pricipali obligante / lex ergo na¬ 
+          <pb ed="#P" n="399"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>ture habet suamo bligationema voluntate 
+          diui<lb ed="#C" n="2" break="no"/>na imo si pr impo ssibile non esset voluntas diuina 
+          <lb ed="#C" n="3"/>non esst lex aliquam obligatoria. alia est lex positina 
+          <lb ed="#C" n="4"/>ciuilis &amp; est signum humanitus traditum id est ab 
+          ho<lb ed="#C" n="5" break="no"/>minibus obligatorium ad aliquid faciendum vel 
+          <lb ed="#C" n="6"/>non faciendum pro consecutione felicitatis humane &amp; 
+          <lb ed="#C" n="7"/>reipu. pacificatione. Hic solet quanestio moueri 
+          <lb ed="#C" n="8"/>an omnia praecepta decalogi sint de lege nature: 
+          <lb ed="#C" n="9"/>hoc est / vtrum praecepta decalogi sint propoteones 
+          pra<lb ed="#C" n="10" break="no"/>ctice per se note. Lex enim nature est propositio 
+          pra<lb ed="#C" n="11" break="no"/>ctica per se nota. vnde lex nature non dicitur esse 
+          si<lb ed="#C" n="12" break="no"/>gnum nobis inditum eo quod insit nobis a natura: 
+          <lb ed="#C" n="13"/>sed quia cognitis terminis naturaliter illi 
+          pro<lb ed="#C" n="14" break="no"/>positioni assentimus. Ad quaestionem respondet 
+          san<lb ed="#C" n="15" break="no"/>ctus Thomas quod lex nature est quandam pri cipia 
+          <lb ed="#C" n="16"/>practica per se nota quam cognoscuntur cognitis 
+          <lb ed="#C" n="17"/>terminis. vnde non solum propotiones practice per 
+          se<lb ed="#C" n="18" break="no"/>note dicuntur esse de lege nature: sed etiam ille quam 
+          <lb ed="#C" n="19"/>deducuntur ex ipsis in bona consequentia sunt etiam 
+          <lb ed="#C" n="20"/>de lege nature strictissime capta: ideo dicit 
+          <lb ed="#C" n="21"/>Tho. quod omnia praecepta decalogi sunt de lege 
+          na<lb ed="#C" n="22" break="no"/>ture habentia bonitatem intrinsecam secundum se 
+          or<lb ed="#C" n="23" break="no"/>dinatam ad vltimum finem: &amp; illa quam sunt phibitiua 
+          <lb ed="#C" n="24"/>malitiam annexam auertantem a fine vltimo sine 
+          <lb ed="#C" n="25"/>quam numquam possunt esse: vt hoc praeceptum diliges daem 
+          <lb ed="#C" n="26"/>deum tuum: habet bonitatem annexam &amp; inatam 
+          si<lb ed="#C" n="27" break="no"/>ne quam non potest ese: &amp; de negatiuis suo modo 
+          dicen<lb ed="#C" n="28" break="no"/>dum est. Ex quo sequitur. quod praecepta tam praeceptiua 
+          <lb ed="#C" n="29"/>quam prhibitiua dicuntur praecepta quia bona / &amp; non edi 
+          <lb ed="#C" n="30"/>uerso / prhibitiua sunt talia quia malitiam habent 
+          <lb ed="#C" n="31"/>intrinsecam. Et sic consequencer dicit Tho. quod 
+          <lb ed="#C" n="32"/>deus non potest dispensare in praeceptis decalogi: 
+          <lb ed="#C" n="33"/>siue prime: siue secunde tabule: ita quod deus non 
+          <lb ed="#C" n="34"/>potest facere quin ista precepta habeant 
+          boni<lb ed="#C" n="35" break="no"/>tatem vel suam propriam malitiam / quamobrem 
+          opposi<lb ed="#C" n="36" break="no"/>tum numquam licite fieri potest. Contra. deus dispensa 
+          <lb ed="#C" n="37"/>uit de homicidio / de furto / nam dicit abrahe 
+          <lb ed="#C" n="38"/>immola filium tuum&amp; de psansone. Respoedet scilicet 
+          <lb ed="#C" n="39"/>Tho. quod praecepta dupliciter capi possunt: 
+          vno<lb ed="#C" n="40" break="no"/>moo vt important solum actum. &amp; sic bene deus praet 
+          <lb ed="#C" n="41"/>dispensare: aliomon vt sunt perhibita: &amp; sic non. 
+          <lb ed="#C" n="42"/>Sed hoc non videtur conformiter dictum: nam dicit 
+          <lb ed="#C" n="43"/>quod sunt praecepta viephibita: quia bona vrmala / ideo 
+          <lb ed="#C" n="44"/>dato quod non phiberentur haberent adhuc suam 
+          per<lb ed="#C" n="45" break="no"/>priam malit iam aut bositatem: ido aliter dicunt 
+          alii<lb ed="#C" n="46" break="no"/>&amp; praecipus Scotus preueti distinctione / prino de¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>clarans quid sit dispensare / dicit enim quod 
+          din<lb ed="#C" n="48" break="no"/>spensare est ius reuocare vel ipsum 
+          declara<lb ed="#C" n="49" break="no"/>re. Reuocare ius est precipere oppositum 
+          iu<lb ed="#C" n="50" break="no"/>ris sicut videtur precepisse multis oppositum 
+          <lb ed="#C" n="51"/>istorum preceptorum saltem secunde tabule: 
+          <lb ed="#C" n="52"/>vt patet de Abrahe / psansone / &amp; filiis israel 
+          <lb ed="#C" n="53"/>qui ceperunt egiptiorum vasa: &amp; sic in 
+          mul<lb ed="#C" n="54" break="no"/>tis dispensauit. Sed declarare est ondere illud 
+          <lb ed="#C" n="55"/>ius vel legem non obligare in aliquo 
+          casu<lb ed="#C" n="56" break="no"/>ita quod ista declaratio est species iusticie quam 
+          vo<lb ed="#C" n="57" break="no"/>catur epileeva / &amp; a iuristis dispensatio. 
+          di<lb ed="#C" n="58" break="no"/>cit larson quod si velimus cognoscere 
+          declara<lb ed="#C" n="59" break="no"/>tionem iuris supponamus virum prudentem 
+          <lb ed="#C" n="60"/>esse petem: an talis iudicaret ius in tali casu 
+          obli<lb ed="#C" n="61" break="no"/>gare / vt sortes anbulando cadit &amp; interficit 
+          ho<lb ed="#C" n="62" break="no"/>minem a casu / sapiens iudicabit legem non 
+          <lb ed="#C" n="63"/>intendere obligare istum in tali casu. Istis 
+          <lb ed="#C" n="64"/>suppositis ponuntur alique propositiones: 
+          <lb ed="#C" n="65"/>prima. Non omnia precepta decalogi sunt 
+          <lb ed="#C" n="66"/>de lege nature stricte capta: patet. non 
+          om<lb ed="#C" n="67" break="no"/>nia illa precepta sunt principia practica 
+          ex<lb ed="#C" n="68" break="no"/>terminis euidentia: aut conclusiones ex illis 
+          <lb ed="#C" n="69"/>in consequentia necessaria illate: igitur / aenes 
+          <lb ed="#C" n="70"/>patet: precepta secunde tabule non sunt 
+          de<lb ed="#C" n="71" break="no"/>iure naturali stricte capto. quod patet / quam 
+          <lb ed="#C" n="72"/>do sunt aliqua practica per se nota assensus 
+          <lb ed="#C" n="73"/>illorum causatur ex noticiis terminorum 
+          <lb ed="#C" n="74"/>&amp; necessario ante omnem actum 
+          volunta<lb ed="#C" n="75" break="no"/>tis: ita quod circunscripto per impossibile quo 
+          <lb ed="#C" n="76"/>cumque actu voluntatis non minus 
+          causare<lb ed="#C" n="77" break="no"/>tur assensus illorum &amp; veritas: ergo si ista 
+          <lb ed="#C" n="78"/>praecepta secunde tabule essent per se nota intellectus 
+          <lb ed="#C" n="79"/>diuinus apprehendens terminos necessario 
+          <lb ed="#C" n="80"/>assentiret illis ane omnem actum voluntatis: ergo 
+          <lb ed="#C" n="81"/>deus necessario vellet illa / quod tamenffm est. deus 
+          <lb ed="#C" n="82"/>eim nflum actum voluntatis necessario habet 
+          circa<lb ed="#C" n="83" break="no"/>creaturam: sed solum circa ipsum puta necessario 
+          <lb ed="#C" n="84"/>diligit se. praecepta enim secunde tabule non hbent 
+          suan<lb ed="#C" n="85" break="no"/>rectitudinem nisi quia volita a deo / &amp; non hbent 
+          re<lb ed="#C" n="86" break="no"/>ctitudinem ex obiecto sicut praecepta prine 
+          tabu<lb ed="#C" n="87" break="no"/>le. neque eorum rectitudo aut bosoitas necessario 
+          <lb ed="#C" n="88"/>ordinatur in vltimum finem: neque malitia necessario 
+          <lb ed="#C" n="89"/>deordinat ab vltino fine: imo cum oppositis 
+          <lb ed="#C" n="90"/>istorum stat smplicitr dilectio dei. Secunda propote: duo 
+          <lb ed="#C" n="91"/>praecepta negatiua prine tabule sunt de lege 
+          na<lb ed="#C" n="92" break="no"/>ture accipiendo legem nature proprie. patet: nam 
+          <pb ed="#P" n="400"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>ssta non hembis deos alienos si non sit nota 
+          ex<lb ed="#C" n="2" break="no"/>terminis / tamen deducitur ex per se notis vt sic 
+          ar<lb ed="#C" n="3" break="no"/>guendo / nihil quod non est deus est colendus tanquam 
+          <lb ed="#C" n="4"/>deus: deus alienus non est deus: ergo deus alie 
+          <lb ed="#C" n="5"/>nus non est colendus &amp; habendus taquam deus. Siltr 
+          <lb ed="#C" n="6"/>ista / deo non est facienda i reuerentia. licet 
+          <lb ed="#C" n="7"/>forte diceret aliquis quod non est per se nota 
+          ex<lb ed="#C" n="8" break="no"/>terminis potest tamen deduci ex his que sunt 
+          <lb ed="#C" n="9"/>per se nota ex terminis vt sic arguendo / illi 
+          <lb ed="#C" n="10"/>cui summa debetur reuerentia non est 
+          facien<lb ed="#C" n="11" break="no"/>da irreuer estia: sed deo summa debetur 
+          reue<lb ed="#C" n="12" break="no"/>rentia. quia summe bonus / igitur.
+        </p>
+        <p xml:id="jacs34-w45270-d1e527">
+          ¶ Tertium 
+          pre<lb ed="#C" n="13" break="no"/>ceptum prime tabule est sabbata sanctifices 
+          <lb ed="#C" n="14"/>in quo intelligitur quod deus est colendus &amp; 
+          <lb ed="#C" n="15"/>amandus: tunc est difficultas vtrum sit de 
+          le<lb ed="#C" n="16" break="no"/>ge nature stricte capte. Respotedet Gabriel quod 
+          <lb ed="#C" n="17"/>circa hoc nihil vult dicere: sed credo quod 
+          ab<lb ed="#C" n="18" break="no"/>solute est de iure nature stricte capto / quia 
+          <lb ed="#C" n="19"/>deus est deus: ideo diligendus / &amp; habet 
+          re<lb ed="#C" n="20" break="no"/>ctitudinem ex obiectio / &amp; de hoc non facit 
+          dif<lb ed="#C" n="21" break="no"/>ficultatem Scotus: sed de ista deus est 
+          dilige<lb ed="#C" n="22" break="no"/>dus in aliquo tempore secus est: vnde hoc 
+          prae<lb ed="#C" n="23" break="no"/>ceptum deus est colendus includit duo alia 
+          <lb ed="#C" n="24"/>precepta: scilicet determ inatio nem 
+          tempo<lb ed="#C" n="25" break="no"/>ris: puta die dominica: &amp; quo ad negatiuam 
+          <lb ed="#C" n="26"/>prohibet actus similes quibus impeditur cul 
+          <lb ed="#C" n="27"/>tus diuinus pro determinato tempore / &amp; 
+          <lb ed="#C" n="28"/>arguit ad vtramque partem: nam si ista deus 
+          <lb ed="#C" n="29"/>est colendus in aliquo tempore non sit 
+          de<lb ed="#C" n="30" break="no"/>iure nature stricte capto / tunc posset deus ab 
+          <lb ed="#C" n="31"/>solute dispensare quod homo toto tempore 
+          vi<lb ed="#C" n="32" break="no"/>te sue non haberet actum circa deum: &amp; non 
+          <lb ed="#C" n="33"/>teneretur &amp; vltra / ergo neque circa creaturas 
+          <lb ed="#C" n="34"/>quia non possunt haberi boni actus 
+          com<lb ed="#C" n="35" break="no"/>pleti circa creaturas nisi in ordine ad deum 
+          <lb ed="#C" n="36"/>Sed istud magis videtur logicale quam 
+          theolo<lb ed="#C" n="37" break="no"/>gale: &amp; est casus quem fere omnes tractant 
+          <lb ed="#C" n="38"/>doctores quod aliquis teneatur diligere deum 
+          <lb ed="#C" n="39"/>in aliqua parte istius hore vtrum situr 
+          obliga<lb ed="#C" n="40" break="no"/>tus in prima vel secunda vel tertia &amp;c. seund 
+          <lb ed="#C" n="41"/>hoc alibi tractaui quaere &amp;c. puto tamen quod ista 
+          de<lb ed="#C" n="42" break="no"/>us est diligendus in aliquo tempore sit de lege 
+          natu<lb ed="#C" n="43" break="no"/>re stricte capta / non tam ista deus est diligendus 
+          <lb ed="#C" n="44"/>die danenico. Tertia propoteo / omnia praecepta secunde 
+          tabu<lb ed="#C" n="45" break="no"/>le non sunt de lege nature stricte: sed large 
+          ac<lb ed="#C" n="46" break="no"/>cepta. patet non cognoscuntur cognitis termi¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>nis / neque necessario deducuntur ex illis / sunt 
+          <lb ed="#C" n="48"/>tamen de lege nature large capta / id est sunt 
+          <lb ed="#C" n="49"/>consona illis que sunt de lege nature. 
+          Vn<lb ed="#C" n="50" break="no"/>de aliquid esse consonum legi nature 
+          nihil<lb ed="#C" n="51" break="no"/>aliud est quam illud esse simile &amp; assimilari 
+          illi<lb ed="#C" n="52" break="no"/>quod est de lege nature: nam ista est de lege 
+          <lb ed="#C" n="53"/>nature benefacienti benefaciendum est: sed 
+          <lb ed="#C" n="54"/>istud honorandi sunt parentes est consonum 
+          <lb ed="#C" n="55"/>legi nature: quia parentes benefecerunt. 
+          Simi<lb ed="#C" n="56" break="no"/>liter ista est de lege nature / proximus non est 
+          <lb ed="#C" n="57"/>iniuste damnificandus: &amp; precepta negatiua 
+          <lb ed="#C" n="58"/>secunde tabule sunt consona illi propositio 
+          <lb ed="#C" n="59"/>ni: &amp; assimilantur: ideo sunt de lege nature 
+          <lb ed="#C" n="60"/>large capta. Et sic concludit Scotus quod non 
+          <lb ed="#C" n="61"/>omnia precepta decalogi sunt de lege 
+          natu<lb ed="#C" n="62" break="no"/>re stricte capta / patet de preceptis secunde 
+          ta<lb ed="#C" n="63" break="no"/>bule / item inter precepta prime tabule 
+          con<lb ed="#C" n="64" break="no"/>cessum est duo negatiua esse de lege nature 
+          <lb ed="#C" n="65"/>stricte loquendo de tertio autem dubitatur 
+          <lb ed="#C" n="66"/>tandem dicit quod secunde tabule sunt bene 
+          conso<lb ed="#C" n="67" break="no"/>na legi nature: non autem de lege nature 
+          <lb ed="#C" n="68"/>stricte capta. Contra precepta secunde 
+          tabu<lb ed="#C" n="69" break="no"/>le sunt de iure nature stricte capto &amp; per se 
+          <lb ed="#C" n="70"/>nota / patet. sequuntur ex hoc: diliges 
+          pro<lb ed="#C" n="71" break="no"/>ximum. Nam secundum aposto. ad ro. non 
+          <lb ed="#C" n="72"/>mechaberis: non occides: &amp; si quod est alid 
+          <lb ed="#C" n="73"/>mandatum in hoc verbo instauratur. 
+          dili<lb ed="#C" n="74" break="no"/>ges proximum tuum sicut te ipsum: igitur 
+          <lb ed="#C" n="75"/>in illo precepto: diliges proximum tuum 
+          <lb ed="#C" n="76"/>includuntur necessario precepta secunde 
+          tabu<lb ed="#C" n="77" break="no"/>le: &amp; concludit ibi apostolus / qui diligit 
+          pro<lb ed="#C" n="78" break="no"/>ximum legem adimpleuit. Item saluator 
+          Ma<lb ed="#C" n="79" break="no"/>thei. xx. In his duobus mandatis tota lex 
+          pen<lb ed="#C" n="80" break="no"/>det &amp; prophete: si dilectio proximi necessa 
+          <lb ed="#C" n="81"/>rio sequitur ex hoc principio necessario deus 
+          <lb ed="#C" n="82"/>est diligendus: igitur de primo ad vltimum 
+          <lb ed="#C" n="83"/>omnia praecepta secunde tabule sequuntur 
+          neces<lb ed="#C" n="84" break="no"/>sario ex primo praecepto prine tabule: &amp; ita si 
+          pre<lb ed="#C" n="85" break="no"/>cepta prime tabule sunt stricte de lege 
+          natu<lb ed="#C" n="86" break="no"/>re quia includuntur in primo principio vel praecepto 
+          <lb ed="#C" n="87"/>quodest simpir de lege nature: sequitur quod 
+          praecep<lb ed="#C" n="88" break="no"/>ta secunde tabule etiam erunt stricte de lege 
+          na<lb ed="#C" n="89" break="no"/>ture: licet sint conclusiones eiusdem pricipii. 
+          <lb ed="#C" n="90"/>Doctor subtilis ad hoc argumentum dat tres 
+          <lb ed="#C" n="91"/>solutiones: prima quod ista propote: diliges dndem deum 
+          <lb ed="#C" n="92"/>tuum: si affirmatie capiatur non est de lege nature 
+          <pb ed="#P" n="401"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>stticte capta. si vero negatiue exponatur vt 
+          <lb ed="#C" n="2"/>deus est diligendus: id est non odiendus / 
+          ta<lb ed="#C" n="3" break="no"/>lis negatiua est de lege nature stricte capta 
+          <lb ed="#C" n="4"/>sed ad illam non sequitur ista / proximus est 
+          <lb ed="#C" n="5"/>diligendus / &amp; bene notetur semper quid 
+          in<lb ed="#C" n="6" break="no"/>telligimus per diligere proximum. Nam 
+          <lb ed="#C" n="7"/>diligere proximum non est aliud quam velle 
+          pro<lb ed="#C" n="8" break="no"/>ximum diligere deum / bene posset sequi / 
+          de<lb ed="#C" n="9" break="no"/>us est diligendus: ergo proximus est diligen 
+          <lb ed="#C" n="10"/>dus / si antecedens est de lege nature: sed 
+          du<lb ed="#C" n="11" break="no"/>bium est dicit Sco. Secunda solutio / dato 
+          <lb ed="#C" n="12"/>quod deus est diligendus sit de lege nature non 
+          <lb ed="#C" n="13"/>tamensequitur: ergo pr oximus est 
+          diligen<lb ed="#C" n="14" break="no"/>dus. Et cum arguitur dilectio deiest sine celo 
+          <lb ed="#C" n="15"/>tipia / ergo si deus est diligendus proximus 
+          <lb ed="#C" n="16"/>est diligendus: nego consequentiam: sed 
+          de<lb ed="#C" n="17" break="no"/>bes sic inferre: ergo non est volendum 
+          ali<lb ed="#C" n="18" break="no"/>quem tantum diligere deum / vt amor dei est 
+          <lb ed="#C" n="19"/>sine :celotipia / ergo non est volendum deum 
+          <lb ed="#C" n="20"/>diligitantum ab vno. Tertia solutio: dato 
+          <lb ed="#C" n="21"/>quod ista esset de lege nature proximus est 
+          dili<lb ed="#C" n="22" break="no"/>gendus: tamen ad istam nunquam sequitur / 
+          er<lb ed="#C" n="23" break="no"/>go furtum non est committendum / ergo non 
+          <lb ed="#C" n="24"/>est fornicandum: nam talia possunt simul 
+          <lb ed="#C" n="25"/>stare quod velim istum diligere deum &amp; habe 
+          <lb ed="#C" n="26"/>re vitam eternam: &amp; quod velim habere bona 
+          <lb ed="#C" n="27"/>sua. Ex istis clare patet quod ista que sunt 
+          secun<lb ed="#C" n="28" break="no"/>de tabule nunquam sunt de lege nature stricte 
+          <lb ed="#C" n="29"/>capta / dato etiam quod concedentur quod ista sit 
+          <lb ed="#C" n="30"/>de lege nature proximus est diligendus / quia 
+          <lb ed="#C" n="31"/>non sequitur proximus est diligendus / 
+          er<lb ed="#C" n="32" break="no"/>go non sunt accipienda bona sua / secundo 
+          <lb ed="#C" n="33"/>dato quod etiam ista deus est diligendus sit 
+          de<lb ed="#C" n="34" break="no"/>lege nature stricte capta: tamen ad ipsam num 
+          <lb ed="#C" n="35"/>quam / sequitur necessario ista / proximus est 
+          dili<lb ed="#C" n="36" break="no"/>gendus: sed bene sequitur ista / non est volem 
+          <lb ed="#C" n="37"/>dum aliquem tantum diligere deum &amp; 
+          vi<lb ed="#C" n="38" break="no"/>detur Gabriel dubius post Scotum de illa 
+          de<lb ed="#C" n="39" break="no"/>us est diligendns: an sit de lege nature 
+          stri<lb ed="#C" n="40" break="no"/>cte capta vel vtrum solum negatiua. videtur 
+          <lb ed="#C" n="41"/>tamen mihi quod est de lege nature stricte capta 
+          <lb ed="#C" n="42"/>imo deus necessario est diligendus ab 
+          ipso<lb ed="#C" n="43" break="no"/>met deo: &amp; dato quod sit: tamen non sequitur 
+          <lb ed="#C" n="44"/>ista / proximus est diligendus vt dictum est vnde 
+          ca<lb ed="#C" n="45" break="no"/>uendum est ne ponatur aliquis terminus faciens illam 
+          <lb ed="#C" n="46"/>es contigentem: quia tunc numquam esset per se nota / nam licet 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>aliqua contingens sit euidens: vt paries est 
+          <lb ed="#C" n="48"/>albus: tamen nulla contingens est per se 
+          no<lb ed="#C" n="49" break="no"/>ta: ideo si addatur terminus faciens illam 
+          con<lb ed="#C" n="50" break="no"/>tingentem non plus erit de lege nature 
+          stri<lb ed="#C" n="51" break="no"/>cte capta nec per se nota: vt deus est diligen 
+          <lb ed="#C" n="52"/>dus a creatura / deus aliquo tempore est 
+          di<lb ed="#C" n="53" break="no"/>ligendus. deus est diligendus a sorte / 
+          om<lb ed="#C" n="54" break="no"/>nes tales sunt contingentes. Sed hic iacet 
+          dif<lb ed="#C" n="55" break="no"/>ficultas secluso praecepto ecclesie: an sortes 
+          te<lb ed="#C" n="56" break="no"/>nebatur aliquo tempore vite sue diligere deum 
+          <lb ed="#C" n="57"/>Respondetur dupliciter: sicut nunc ista est 
+          <lb ed="#C" n="58"/>vera sortes adultus tenetur: in die 
+          domini<lb ed="#C" n="59" break="no"/>ca diligere deum: ita secluso illo 
+          preceptosor<lb ed="#C" n="60" break="no"/>tes tenetur aliquo tempore vite sue dilige 
+          <lb ed="#C" n="61"/>re deum. Contra / secluso illo precepto non 
+          <lb ed="#C" n="62"/>tenetur diligere deum nec in isto nec in illo 
+          <lb ed="#C" n="63"/>&amp;c. concedo nihil demonstrando totum 
+          temn<lb ed="#C" n="64" break="no"/>pore / ergo in nulla parte temporis tenetur 
+          di<lb ed="#C" n="65" break="no"/>ligere deum. Dico quod licet in nulla parte 
+          ten<lb ed="#C" n="66" break="no"/>poris teneatur. tamen in instanti 
+          terminan<lb ed="#C" n="67" break="no"/>te tempus omissum est &amp; est in culpa: &amp; 
+          ta<lb ed="#C" n="68" break="no"/>men nun quam omittebatur. Contra / ille peccat 
+          <lb ed="#C" n="69"/>qui sufficienter omittit ad cuius omissionem 
+          <lb ed="#C" n="70"/>sequitur perditio gratie: &amp; talem esse in 
+          pec<lb ed="#C" n="71" break="no"/>cato. sed in toto isto tempore capiendo 
+          to<lb ed="#C" n="72" break="no"/>tum cathegorice iste omittit omissione 
+          suf<lb ed="#C" n="73" break="no"/>ficienti ad peccatum / ergo toto illo 
+          tempo<lb ed="#C" n="74" break="no"/>re est in peccato. Respoedetur dupliciter quod quandocum 
+          <lb ed="#C" n="75"/>que obligatio cadit super aliquam partem in 
+          or<lb ed="#C" n="76" break="no"/>dine ad omnem partem disiuncti nulla 
+          omis<lb ed="#C" n="77" break="no"/>sio partis est sufficiens ad contrahendum peccatum 
+          <lb ed="#C" n="78"/>sed omissio totius est suficiens ad contrahendum 
+          <lb ed="#C" n="79"/>peccatum: &amp; hoc capiendo totum 
+          cathegoreu<lb ed="#C" n="80" break="no"/>matice / bene conceditur quod in toto illo tempore est 
+          <lb ed="#C" n="81"/>omissio sufficiens ad contrahendum peccatum: non 
+          pr<lb ed="#C" n="82" break="no"/>tunc: sed pro illo instanti in quo aufertur greia &amp; 
+          <lb ed="#C" n="83"/>non est sufficiens ad contrahendum peccatum 
+          pro<lb ed="#C" n="84" break="no"/>toto illo tempore. Hic solet quaeri: an sumus 
+          <lb ed="#C" n="85"/>obligati ad implere precepta decalogi 
+          inca<lb ed="#C" n="86" break="no"/>ritate / dicitur primo quod sumus obligati adin 
+          <lb ed="#C" n="87"/>plere illa tempore &amp; loco. Secuudo non 
+          su<lb ed="#C" n="88" break="no"/>mus obligati adimplere in charitate: imo 
+          ex<lb ed="#C" n="89" break="no"/>tra charitatem quis simpliciter potest illa 
+          <lb ed="#C" n="90"/>adimplere. Mirabile esset quod essemus 
+          obli<lb ed="#C" n="91" break="no"/>gati adimplere illa in statu / quem cum 
+          <lb ed="#C" n="92"/>difficultate possumus cognoscere. 
+          <pb ed="#P" n="402"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>Vnde diciti S. Bonauentu. &amp; Gerson quod 
+          sim<lb ed="#C" n="2" break="no"/>pliciter non tenemur adimplere illa praecepta 
+          <lb ed="#C" n="3"/>in charitate. Contra tenemur adimplere 
+          se<lb ed="#C" n="4" break="no"/>cundum intentionem praecipicientis sed 
+          inten<lb ed="#C" n="5" break="no"/>tio praecupicentis est quod per illorum 
+          adimpletio<lb ed="#C" n="6" break="no"/>nem mereamur vitam eternam / quod non 
+          po<lb ed="#C" n="7" break="no"/>test fieri sine caritate. Respondetur duplex 
+          <lb ed="#C" n="8"/>est intentio dei precipiscentis circa ista 
+          <lb ed="#C" n="9"/>precepta. vna est conditionalis / alia 
+          abso<lb ed="#C" n="10" break="no"/>luta: scilicet qua vult precepta adimpleri / 
+          con<lb ed="#C" n="11" break="no"/>ditionabilis est ista si vis ad vitam ingredi 
+          ser<lb ed="#C" n="12" break="no"/>ua mandata: hoc est si per precepta debeamus 
+          <lb ed="#C" n="13"/>mereri vitam eternam oportet illa adimplere 
+          <lb ed="#C" n="14"/>in gratia / &amp; hoc dicebat paulus. Si montes 
+          <lb ed="#C" n="15"/>transferam &amp; charitatem non habuerim 
+          ni<lb ed="#C" n="16" break="no"/>hil sum: suple quo ad meritum glorie eterne. 
+          <lb ed="#C" n="17"/>queritur vltra an saltem in die dominico 
+          il<lb ed="#C" n="18" break="no"/>lud preceptum de dilectione dei sit 
+          adimplen<lb ed="#C" n="19" break="no"/>dum in charitate. Gabriel dicit quod est 
+          inten<lb ed="#C" n="20" break="no"/>tio bonauenture sed non videtur verum: nam 
+          <lb ed="#C" n="21"/>credo quod non inuenitur passus scripture per 
+          <lb ed="#C" n="22"/>quem sic obligemur / &amp; quia pene sunt 
+          restrin<lb ed="#C" n="23" break="no"/>gende nisi inueniatur passus expressus 
+          cre<lb ed="#C" n="24" break="no"/>do quod non tenemur adimplere illud etiam 
+          <lb ed="#C" n="25"/>die dominico in gratia sub pena peccati 
+          mor<lb ed="#C" n="26" break="no"/>talis.
+        </p>
+        <p xml:id="jacs34-w45270-d1e973">
+          ¶ Quarta propositio in ordine est ista. 
+          <lb ed="#C" n="27"/>precepta legis naturalis stricte capta non sunt 
+          <lb ed="#C" n="28"/>dispensabilia quocumque modo capiatur 
+          di<lb ed="#C" n="29" break="no"/>spensatio. patet / illa fundantur in primis 
+          princi<lb ed="#C" n="30" break="no"/>piis euidentibus &amp; necessariis / &amp; quoniam 
+          <lb ed="#C" n="31"/>necessaria mutari non possunt: &amp; similiter 
+          <lb ed="#C" n="32"/>quoniam euidentia sunt declaratione non 
+          <lb ed="#C" n="33"/>egent: ideo neutro modo sunt dispensabilia 
+        </p>
+        <p xml:id="jacs34-w45270-d1e991">
+          <lb ed="#C" n="34"/>¶ Quinta propositio: deus simpliciter 
+          cir<lb ed="#C" n="35" break="no"/>ca obseruationem preceptorum secunde 
+          ta<lb ed="#C" n="36" break="no"/>bule dispensare posset per precepti 
+          relaxa<lb ed="#C" n="37" break="no"/>tionem: non tamen sic dispensat de facto 
+          pro<lb ed="#C" n="38" break="no"/>pter magnam eorum cum lege nature 
+          pro<lb ed="#C" n="39" break="no"/>prie proximationem. prima pars patet: quia 
+          <lb ed="#C" n="40"/>vt dictum est cum non sint de lege nature 
+          stri<lb ed="#C" n="41" break="no"/>cte non possunt deduci formaliter ex 
+          prin<lb ed="#C" n="42" break="no"/>cipiis necessariis in consequentia formali &amp; 
+          simplici<lb ed="#C" n="43" break="no"/>ter necessaria: ergo deus illa potest mutare 
+          <lb ed="#C" n="44"/>cum nullam implicat contradictionem: ideo 
+          <lb ed="#C" n="45"/>non est negandum quin possit alicui 
+          pre<lb ed="#C" n="46" break="no"/>cipere occidere innocentem / plenum enim 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>dominum habet deus &amp; viuificandi &amp; 
+          oc<lb ed="#C" n="48" break="no"/>cidendi. Potest igitur dispensare in 
+          precep<lb ed="#C" n="49" break="no"/>tis secunde tabule reuocando illa: id est non 
+          <lb ed="#C" n="50"/>plus obligando ad illa &amp; hoc sepe fecit: 
+          pri<lb ed="#C" n="51" break="no"/>mo reuocauit legem veterem quo ad 
+          om<lb ed="#C" n="52" break="no"/>nia ceremonialia voluit esse obligatos ad 
+          <lb ed="#C" n="53"/>illa: &amp; postea noluit esse obligatos. non enim 
+          <lb ed="#C" n="54"/>obligamur ad ceremonialia nisi de nouo 
+          in<lb ed="#C" n="55" break="no"/>stituta sint in hac lege / reuocauit etiam 
+          quan<lb ed="#C" n="56" break="no"/>do dixit abrahe quod immolaret filium suum: 
+          <lb ed="#C" n="57"/>&amp; in multis aliis. Secunda patet: quia 
+          cete<lb ed="#C" n="58" break="no"/>ris ceremonialibus &amp; iudicialibus 
+          cessanti<lb ed="#C" n="59" break="no"/>bus christus precepta decalogi in euangelio 
+          <lb ed="#C" n="60"/>confirmauit. Vltima propositio. Omnia 
+          <lb ed="#C" n="61"/>cetera precepta ad decalogum reducuntur 
+          <lb ed="#C" n="62"/>tam diuina quam humana vel vt principia: vel 
+          <lb ed="#C" n="63"/>vt conclusiones: vel vt ex eis 
+          rationabili<lb ed="#C" n="64" break="no"/>ter consona. patet. Generaliora precepta vt 
+          <lb ed="#C" n="65"/>sunt illa duo de dilectione dei &amp; proximi 
+          <lb ed="#C" n="66"/>sunt tanquam radices &amp; principia ad que 
+          ordi<lb ed="#C" n="67" break="no"/>natur decalogus: quia prime tabule 
+          precep<lb ed="#C" n="68" break="no"/>ta ordinant ad dilectionem dei: &amp; secunde 
+          <lb ed="#C" n="69"/>ad dilectionem proximi / cetera vero illis sunt 
+          <lb ed="#C" n="70"/>consona. Vnde notandum quod quando 
+          ali<lb ed="#C" n="71" break="no"/>qua propositio est de lege nature stricte 
+          ca<lb ed="#C" n="72" break="no"/>pta illa in quocumque statuerit semper de lege 
+          <lb ed="#C" n="73"/>nature stricte &amp; nunquam mutabitur. vnde 
+          si<lb ed="#C" n="74" break="no"/>cut dictum est in quarto: ista propositio omnia esse 
+          con<lb ed="#C" n="75" break="no"/>munia / nunquam fuit de lege nature stricte 
+          cap<lb ed="#C" n="76" break="no"/>ta: sed in statu innocentie erat de lege 
+          natu<lb ed="#C" n="77" break="no"/>re ad istum sensum quod erat consona legi 
+          na<lb ed="#C" n="78" break="no"/>ture: puta isti pacifice viuendum est / nunc 
+          <lb ed="#C" n="79"/>autem non est legi nature consona. Et sic 
+          <lb ed="#C" n="80"/>vna propositio potest esse consona legi 
+          na<lb ed="#C" n="81" break="no"/>ture pro vno statu: &amp; pro alio non. Nam 
+          <lb ed="#C" n="82"/>pro statu isto / ista est magis consona legi 
+          na<lb ed="#C" n="83" break="no"/>ture oportet possessiones esse distinctas quam 
+          <lb ed="#C" n="84"/>opposita que in statu innoscentie fuit 
+          ma<lb ed="#C" n="85" break="no"/>gis legi nature consona. &amp; que bona sunt 
+          <lb ed="#C" n="86"/>in vno statu mala sunt in alio. Vnde 
+          legi<lb ed="#C" n="87" break="no"/>slator semper accepit vnum principium de 
+          <lb ed="#C" n="88"/>lege nature quod non potest negari: &amp; 
+          <lb ed="#C" n="89"/>illo habito accipit multa per que melius 
+          <lb ed="#C" n="90"/>conseruari potest / non tamen necessario sequuntur 
+          <lb ed="#C" n="91"/>ad illud principium vt pacifice viuendum 
+          <lb ed="#C" n="92"/>est in regno: ergo tributa sunt imponen¬ 
+          <pb ed="#P" n="403"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>da ne poprulus superbiat &amp; cetera. &amp; 
+          le<lb ed="#C" n="2" break="no"/>ges &amp; statuta suam firmitatem ab illo 
+          prin<lb ed="#C" n="3" break="no"/>cipio capiunt. &amp; hec de questione. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

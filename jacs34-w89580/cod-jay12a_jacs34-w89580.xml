@@ -1,0 +1,657 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="603"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w89580"><!-- sent-l4d26q1 -->
+        <head xml:id="jacs34-w89580-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w89580-Hd1e103" type="question-title">
+          Utrum 
+          matrimonium fuerit immediate 
+          institutum a deo
+        </head>
+        <p xml:id="jacs34-w89580-d1e106">
+          <lb ed="#C" n="47"/>¶ De sacramento coniugii. 
+          <lb ed="#C" n="48"/>Distinctio vigesimasexta.
+        </p>
+        <p xml:id="jacs34-w89580-d1e113">
+          <lb ed="#C" n="49"/>CIRCA VIGESIMAM 
+          <lb ed="#C" n="50"/>sextam distinctionem 
+          que<lb ed="#C" n="51" break="no"/>ritur. Vtrum 
+          matrimo<lb ed="#C" n="52" break="no"/>nium fuerit immediate 
+          in<lb ed="#C" n="53" break="no"/>stitutum a deo.
+        </p>
+        <p xml:id="jacs34-w89580-d1e126">
+          ¶ Videtur 
+          <lb ed="#C" n="54"/>quod non Genesis secundo 
+          <lb ed="#C" n="55"/>ait Adam / hoc nunc os 
+          ex<lb ed="#C" n="56" break="no"/>ossibus meis. &amp; sequitur quamobrem 
+          relin<lb ed="#C" n="57" break="no"/>quet homo patrem &amp; matrem &amp; adherebit 
+          <lb ed="#C" n="58"/>vxori sue. &amp; Glo. ibidem dicit quod ibi fuit 
+          in<lb ed="#C" n="59" break="no"/>stitutum matrimonium. ergo Adam illud 
+          <lb ed="#C" n="60"/>instituit &amp; non deus.
+        </p>
+        <p xml:id="jacs34-w89580-d1e145">
+          ¶ In oppositum 
+          argui<lb ed="#C" n="61" break="no"/>tur per illud quod habetur Mathei 
+          deci<lb ed="#C" n="62" break="no"/>monono. quod deus coniunxit homo non 
+          <lb ed="#C" n="63"/>se paret. ergo matrimonium est a deo 
+          insti<lb ed="#C" n="64" break="no"/>tutum &amp; non ab homine.
+        </p>
+        <p xml:id="jacs34-w89580-d1e156">
+          ¶ Pro solutio¬ 
+          i<lb ed="#C" n="65" break="no"/>ne sit prima conclusio principalis. Ad 
+          pro<lb ed="#C" n="66" break="no"/>creandam prolem debite educandam 
+          ho<lb ed="#C" n="67" break="no"/>nestum est marem &amp; feminam. id est patrem 
+          <lb ed="#C" n="68"/>&amp; matrem vinculo indissolubili comiungi: 
+          <lb ed="#C" n="69"/>&amp; sibi mutuo obligari. Patet / concubitus 
+          <lb ed="#C" n="70"/>carnalis est actus bene 
+          circunstantionabi<lb ed="#C" n="71" break="no"/>lis quod patet / quia ille actus non est de 
+          se<lb ed="#C" n="72" break="no"/>bonus neque de se malus vt non possit recte 
+          <lb ed="#C" n="73"/>circunstantionari sicut est dare alienum quod 
+          <lb ed="#C" n="74"/>probatur / quia non magis est contra 
+          re<lb ed="#C" n="75" break="no"/>ctam rationem vel inclinationem 
+          natura<lb ed="#C" n="76" break="no"/>lem hominem saluare speciem suam quam alia 
+          <lb ed="#C" n="77"/>animalia suam secundo de anima. In viuen 
+          <lb ed="#C" n="78"/>tibus enim naturalissimum operum est vt 
+          <lb ed="#C" n="79"/>quodque perfectum alterum tale efficiat 
+          qua<lb ed="#C" n="80" break="no"/>le ipsum est. Hoc idem asserit Aristoteles 
+          <lb ed="#C" n="81"/>economi. primo. capitulo tertio. Si in cete 
+          <lb ed="#C" n="82"/>ris animantibus absque ratione id fit / &amp; 
+          in<lb ed="#C" n="83" break="no"/>quantum nature capatia sunt &amp; 
+          procrean<lb ed="#C" n="84" break="no"/>di gratia solum maximeque in humana 
+          na<lb ed="#C" n="85" break="no"/>tura conspicitur vt mas &amp; femina ope mu/ 
+          <lb ed="#C" n="86"/>tua coniungantur filiosque procreent / vt 
+          na<lb ed="#C" n="87" break="no"/>tura per hunc circuitum adimpleat sempi / 
+          <lb ed="#C" n="88"/>ternitatem / ex quo secundum numerum 
+          <lb ed="#C" n="89"/>non potest: at secundum speciem / sic enim 
+          <lb ed="#C" n="90"/>diuina pruidentia ordiuauit / vt patet ex Ari 
+          <lb ed="#C" n="91"/>sto. ibidem. Patet igitur quod talis concubitus non est 
+          <lb ed="#C" n="92"/>per se malus cum non sit contra dictamen rectum 
+          <pb ed="#P" n="604"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>conseruare suam speciem. immo secundum 
+          <lb ed="#C" n="2"/>rectam nature inclinationem. Secundo 
+          pro<lb ed="#C" n="3" break="no"/>batur quod non sit actus de se malus cum 
+          pre<lb ed="#C" n="4" break="no"/>ceptum sit a deo Genesis primo. crescite &amp; 
+          <lb ed="#C" n="5"/>multiplicamini &amp; replete terram / quia de 
+          <lb ed="#C" n="6"/>illicito non datur praeceptum. igitur. od autem non sit 
+          <lb ed="#C" n="7"/>actus de se bonus ex obiecto patet quia 
+          nul<lb ed="#C" n="8" break="no"/>lus est actus de se bonus ex obiecto nisi 
+          di<lb ed="#C" n="9" break="no"/>lectio dei super omnia cum non possit fieri 
+          con<lb ed="#C" n="10" break="no"/>tra rectam rationem vt declarauimus in 
+          pre<lb ed="#C" n="11" break="no"/>ludiis moralibus immo necessarium est 
+          secun<lb ed="#C" n="12" break="no"/>dum rectam rationem quod talis actus tendat 
+          <lb ed="#C" n="13"/>in tale obiectum quod est finis vltimus: sed 
+          <lb ed="#C" n="14"/>procreare prolem non est huiusmodi. igitur. 
+        </p>
+        <p xml:id="jacs34-w89580-d1e254">
+          <lb ed="#C" n="15"/>¶ Secunda conclusio talis est. Marem &amp; 
+          fe<lb ed="#C" n="16" break="no"/>minam potestatem suorum corporum sibi 
+          mu<lb ed="#C" n="17" break="no"/>tuo tradere ad prolem procreandam &amp; 
+          re<lb ed="#C" n="18" break="no"/>ligiose educandam honestum ac licitum est. 
+          <lb ed="#C" n="19"/>Probatur. Vna circunstantia vt actus sit 
+          bo<lb ed="#C" n="20" break="no"/>nus est referre illum actum in deum: sed velle 
+          <lb ed="#C" n="21"/>procreare prolem religiose educandam ad 
+          <lb ed="#C" n="22"/>cultum diuinum est actus referibilis in deum 
+          <lb ed="#C" n="23"/>tanquam in finem vltimum: &amp; qui de facto 
+          re<lb ed="#C" n="24" break="no"/>fertur. Vnde Augustinus nono super 
+          Ge<lb ed="#C" n="25" break="no"/>nesim. Bonum prolis non dicitur ipsa pro 
+          <lb ed="#C" n="26"/>les sed spes &amp; desiderium quo proles 
+          con<lb ed="#C" n="27" break="no"/>cipitur vt religiose educatur vel informetur. 
+          <lb ed="#C" n="28"/>Alia circunstantia est quod illa coniunctio sit 
+          <lb ed="#C" n="29"/>inter duas certas personas / quia alias 
+          igno<lb ed="#C" n="30" break="no"/>raretur quis esset pater. &amp; quod commune est 
+          <lb ed="#C" n="31"/>negligitur: &amp; proles non religiose educare 
+          <lb ed="#C" n="32"/>tur. Similiter proles ignoraret patrem / &amp; 
+          <lb ed="#C" n="33"/>sic non debitum honorem exhiberet / 
+          simi<lb ed="#C" n="34" break="no"/>liter hoc esset contra pacem &amp; bonum 
+          ciui<lb ed="#C" n="35" break="no"/>tatis.
+        </p>
+        <p xml:id="jacs34-w89580-d1e302">
+          ¶ Tertia conclusio est quod congruum fuit 
+          <lb ed="#C" n="36"/>illam mutuam translationem dominii 
+          seu<lb ed="#C" n="37" break="no"/>permutationem corporum a deo 
+          institui<lb ed="#C" n="38" break="no"/>&amp; approbari &amp; aliquod sacramentum ad. 
+          <lb ed="#C" n="39"/>iungi.
+        </p>
+        <p xml:id="jacs34-w89580-d1e313">
+          ¶ Circa hoc queritur quando fuit in 
+          <lb ed="#C" n="40"/>stitutum illud sacramentum / &amp; que sit 
+          for<lb ed="#C" n="41" break="no"/>ma illius / &amp; qualiter vna / quis minister 
+          il<lb ed="#C" n="42" break="no"/>lius &amp; qualiter vnus &amp; quis effectus illius 
+          <lb ed="#C" n="43"/>sacramenti. Difficultas est inter iuristas &amp; 
+          <lb ed="#C" n="44"/>theologos. vtrum matrimonium sit 
+          sacra<lb ed="#C" n="45" break="no"/>mentum. Notum est quod sacramentum 
+          capi<lb ed="#C" n="46" break="no"/>tur large pro omni signo alicuius rei sacre: 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>&amp; sic sacrificia veteris legis vocabantur 
+          sa<lb ed="#C" n="48" break="no"/>cramenta quia seruabant res sacras noue 
+          le<lb ed="#C" n="49" break="no"/>gis / isto modo capiendo matrimonium est 
+          <lb ed="#C" n="50"/>sacramentum / quia significat vnionem 
+          Chri<lb ed="#C" n="51" break="no"/>sti ad ecclesiam. Alio modo capitur 
+          sacra<lb ed="#C" n="52" break="no"/>mentum pro signo gratie inuisibili quam 
+          <lb ed="#C" n="53"/>gratiam inuisibilem efficit id est confert 
+          ex<lb ed="#C" n="54" break="no"/>vi operis operati. &amp; sic capitur 
+          sacramen<lb ed="#C" n="55" break="no"/>tum proprie quod virtute institutionis 
+          Chri<lb ed="#C" n="56" break="no"/>sti confert gratiam recte suscipienti. Et tunc est 
+          <lb ed="#C" n="57"/>difficultas vtrum matrimonium sit 
+          sacra<lb ed="#C" n="58" break="no"/>mentum isto modo proprie capiendo 
+          sa<lb ed="#C" n="59" break="no"/>cramentum. Dicunt iuriste quod non / &amp; aliqua 
+          <lb ed="#C" n="60"/>pars theologorum / vt Durandus / &amp; 
+          ali<lb ed="#C" n="61" break="no"/>videntur eis consentire in hoc. Dicunt ergo 
+          <lb ed="#C" n="62"/>quod ille consensus expressus per verba de 
+          pre<lb ed="#C" n="63" break="no"/>senti non confert gratiam ex vi operis 
+          opore<lb ed="#C" n="64" break="no"/>rati. &amp; mouentur multis rationibus adhoc 
+          <lb ed="#C" n="65"/>probandum quarum precipua eorum 
+          ra<lb ed="#C" n="66" break="no"/>tio talis est. Non potest alicui adiungi 
+          con<lb ed="#C" n="67" break="no"/>ditio pecuniaria quod confert gratiam 
+          spi<lb ed="#C" n="68" break="no"/>ritualem / vt si adiungerem conditionem 
+          spi<lb ed="#C" n="69" break="no"/>ritualem pro baptismate suscipiendo esset 
+          <lb ed="#C" n="70"/>symonia: sed in ista forma accipio te in meum 
+          <lb ed="#C" n="71"/>&amp; accipio te in meam / licite potest 
+          adiungi<lb ed="#C" n="72" break="no"/>conditio pecuniaria. puta si des mihi 
+          cen<lb ed="#C" n="73" break="no"/>tum &amp;c. ergo talis forma non confert 
+          gra<lb ed="#C" n="74" break="no"/>tiam ex vi operis operati: sed apud eos 
+          be<lb ed="#C" n="75" break="no"/>nedictio illa nuptialis in ecclesia confert 
+          gra<lb ed="#C" n="76" break="no"/>tiam ex opere operato: &amp; potest vocari 
+          sa<lb ed="#C" n="77" break="no"/>cramentum. &amp; ista est potissima ratio in qua 
+          <lb ed="#C" n="78"/>fundant se iuriste.
+        </p>
+        <p xml:id="jacs34-w89580-d1e402">
+          ¶ Theologi vero quo sunt 
+          <lb ed="#C" n="79"/>eius opinionis adducunt alias rationes. 
+          <lb ed="#C" n="80"/>Vna est / quodlibet sacramentum quod non 
+          <lb ed="#C" n="81"/>est necessitatis habet debitum ministrum / 
+          <lb ed="#C" n="82"/>quia non potest conferri nisi abillo 
+          mini<lb ed="#C" n="83" break="no"/>stro (dico quod non est necessitatis quia 
+          baptis<lb ed="#C" n="84" break="no"/>mus potest a quolibet conferri) sed sic est quod 
+          <lb ed="#C" n="85"/>sacramento matrimonii non potest 
+          assi<lb ed="#C" n="86" break="no"/>gnari debitus minister / ergo non videtur 
+          <lb ed="#C" n="87"/>proprie sacramentum.
+        </p>
+        <p xml:id="jacs34-w89580-d1e425">
+          ¶ Alia ratio 
+          fortis<lb ed="#C" n="88" break="no"/>sima inter alias / ordinatio ecclesie circa 
+          sa<lb ed="#C" n="89" break="no"/>cramenta quamuis sit de necessitate 
+          prece<lb ed="#C" n="90" break="no"/>pti nunquam est de necessitate 
+          sacramen<lb ed="#C" n="91" break="no"/>ti. vt ordinatio ecclesie circa baptismum quod 
+          <lb ed="#C" n="92"/>fiat cathegorisatio vel exorcisatio nunquam 
+          <pb ed="#P" n="605"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>est de necessitate sacramentibaptisare. 
+          Simi<lb ed="#C" n="2" break="no"/>liter ordinatio ecclesie circa consecrationem 
+          <lb ed="#C" n="3"/>puta quod dicantur preces ante &amp; post non est 
+          <lb ed="#C" n="4"/>de necessitate consecrationis / sed sic est quod 
+          <lb ed="#C" n="5"/>ordinatio ecclesie circa sacramentum 
+          matri<lb ed="#C" n="6" break="no"/>monii est de necessitate matrimonii &amp; non 
+          <lb ed="#C" n="7"/>solum de necessitate precepti. ergo non est 
+          <lb ed="#C" n="8"/>sacramentum. Patet minor / si sint persone 
+          <lb ed="#C" n="9"/>illegitime que tentent contrahere in secundo 
+          <lb ed="#C" n="10"/>vel tertio vel quarto gradibus nihil faciunt. 
+          <lb ed="#C" n="11"/>&amp; ante ordinationem ecclesie erat 
+          matrimo<lb ed="#C" n="12" break="no"/>nium in illis gradibus. &amp; si ecclesia non 
+          pro<lb ed="#C" n="13" break="no"/>hibuisset: nunc esset in illis &amp; realiter 
+          con<lb ed="#C" n="14" break="no"/>traherent / ergo ordinatio ecclesie in 
+          matri<lb ed="#C" n="15" break="no"/>monio non solum est de necessitate 
+          prece<lb ed="#C" n="16" break="no"/>pti sed de necessitate matrimonii. Videtur 
+          <lb ed="#C" n="17"/>ergo quod matrimonium non est sacramentum 
+          <lb ed="#C" n="18"/>Sed oppositum realiter tenent theologi / 
+          <lb ed="#C" n="19"/>quia matrimonium computatur vnum 
+          de<lb ed="#C" n="20" break="no"/>septem sacramentis. &amp; alia sex sunt 
+          sacramen<lb ed="#C" n="21" break="no"/>ta proprie dicta id est signa efficacia gratie / 
+          <lb ed="#C" n="22"/>ergo &amp; matrimonium est verum 
+          sacramen<lb ed="#C" n="23" break="no"/>tum.
+        </p>
+        <p xml:id="jacs34-w89580-d1e493">
+          ¶ De institutione matrimonii / notum 
+          <lb ed="#C" n="24"/>est quod in statu innocentie fuit institutum 
+          ma<lb ed="#C" n="25" break="no"/>trimonium: sed non fuit in illostatu 
+          insti<lb ed="#C" n="26" break="no"/>tutum sacramentum matrimonii. Nam tunc 
+          <lb ed="#C" n="27"/>non erant sacramenta cum omnia 
+          sacramen<lb ed="#C" n="28" break="no"/>ta habeant effica tiam a passione Christi 
+          pre<lb ed="#C" n="29" break="no"/>uisa vel exhibita. Et si perseuerasset status 
+          <lb ed="#C" n="30"/>innocentie non fuisset passio Christi 
+          preui<lb ed="#C" n="31" break="no"/>sa. Item sacramenta instituta sunt in 
+          remis<lb ed="#C" n="32" break="no"/>sionem peccati. Dico ergo quod ante legem 
+          no<lb ed="#C" n="33" break="no"/>uam non fuit institutum proprie sacramen 
+          <lb ed="#C" n="34"/>tum nisi contra originale. ideo 
+          matrimo<lb ed="#C" n="35" break="no"/>nium fuit institutum in noua lege. Sed 
+          que<lb ed="#C" n="36" break="no"/>ritur modo quando fuit institutum in 
+          noua<lb ed="#C" n="37" break="no"/>legec hoc est quando hoc sacramentum 
+          ha<lb ed="#C" n="38" break="no"/>buit efficaciam ad dandum gratiam ex 
+          ope<lb ed="#C" n="39" break="no"/>re operato. Non fuit data virtus illa istis 
+          <lb ed="#C" n="40"/>verbis in noua lege accipio tein meam &amp;c. 
+          <lb ed="#C" n="41"/>quia ante nouam legem illam virtutem 
+          con<lb ed="#C" n="42" break="no"/>trahendi habebant. ideo queritur quando 
+          <lb ed="#C" n="43"/>dedit Christus illi forme efficaciam 
+          respe<lb ed="#C" n="44" break="no"/>ctu gratie gratum facientis / ita quod vi verbo 
+          <lb ed="#C" n="45"/>rum conferretur gratia gratum faciens. 
+          Di<lb ed="#C" n="46" break="no"/>co quantum ad hoc non potest haberi textus 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>expressus quando Christus appropriauit illam 
+          <lb ed="#C" n="48"/>virtutem verbis. Bene habemus ex literisa 
+          <lb ed="#C" n="49"/>sacris quod oportet baptisari: sed non habetur 
+          <lb ed="#C" n="50"/>quando deus forme baptisma li dedit talem 
+          <lb ed="#C" n="51"/>virtutemben e praecepit baptisari: sed non 
+          habe<lb ed="#C" n="52" break="no"/>tur textus expressus quando precepit 
+          exce<lb ed="#C" n="53" break="no"/>pto sacramento eucharistie scilicet in cena. 
+          <lb ed="#C" n="54"/>Similiter dico quod alia instituit sacramenta: 
+          <lb ed="#C" n="55"/>sed non habetur textus quando illa instituit. 
+        </p>
+        <p xml:id="jacs34-w89580-d1e567">
+          <lb ed="#C" n="56"/>¶ Ad vltimum argumentum theologorum 
+          <lb ed="#C" n="57"/>ordinatio ecclesie circa sacramenta / licet sit 
+          <lb ed="#C" n="58"/>precepti non tamen est necessitatis. Dico 
+          <lb ed="#C" n="59"/>quod sunt aliqua sacramenta quorum nec 
+          ma<lb ed="#C" n="60" break="no"/>teria nec forma est subiecta iudicio ecclesie. 
+          <lb ed="#C" n="61"/>Aliqua vero sic se habent quod materia &amp; 
+          for<lb ed="#C" n="62" break="no"/>ma est subiecta iudicio ecclesie. Exemplum 
+          <lb ed="#C" n="63"/>primi / vt baptismus / confirmatio / sacer 
+          or<lb ed="#C" n="64" break="no"/>do materie &amp; forme illorum non subi iciuntur 
+          <lb ed="#C" n="65"/>iudicio humano. Ideo dico quod in talibus numquam 
+          <lb ed="#C" n="66"/>statutum ecclesie est de necessitate 
+          sacramenti<lb ed="#C" n="67" break="no"/>sed de precepto tantum / quia illa que sunt 
+          <lb ed="#C" n="68"/>sacramenta in se non subiciuntur iudicio 
+          ec<lb ed="#C" n="69" break="no"/>clesie / sic quod ecclesia nihil potest variare quantum 
+          <lb ed="#C" n="70"/>ad essentiam sacramenti. Aliud est 
+          sacramen<lb ed="#C" n="71" break="no"/>tum cuius materia subiicitur iudicio huma 
+          <lb ed="#C" n="72"/>no ecclesie vt in matrimonio / materia sunt 
+          <lb ed="#C" n="73"/>contrahentes ad inuicem. De penitentia est 
+          <lb ed="#C" n="74"/>difficultas an peccator qui confitetur sit 
+          ma<lb ed="#C" n="75" break="no"/>teria / in istis qui subiciuntur iudicio ecclesie 
+          <lb ed="#C" n="76"/>ordinatio ecclesie variat etiam sacramentum 
+          <lb ed="#C" n="77"/>Hinc dicunt doctores quod postquam aliquis 
+          pro<lb ed="#C" n="78" break="no"/>hibetur alteri confiteri non est sacramentum 
+          <lb ed="#C" n="79"/>si alteri confiteatur / quia natura illius 
+          sa<lb ed="#C" n="80" break="no"/>cramenti subiicitur iudicio humano 
+          eccle<lb ed="#C" n="81" break="no"/>sie. Eodem modo dico de matrimonio / 
+          or<lb ed="#C" n="82" break="no"/>dinatio ecclesie impedit quod non sit 
+          sacramen<lb ed="#C" n="83" break="no"/>tum.
+        </p>
+        <p xml:id="jacs34-w89580-d1e630">
+          ¶ Ad secundum / omne sacramentum 
+          <lb ed="#C" n="84"/>quod non est necessitatis habet certum 
+          mi<lb ed="#C" n="85" break="no"/>nistrum / nego. Aliquod est quod non 
+          po<lb ed="#C" n="86" break="no"/>test nisi a certo vt absolui a peccato est eque 
+          <lb ed="#C" n="87"/>necessitatis sicut adulto baptisari. 
+          Eodem<lb ed="#C" n="88" break="no"/>modo necessarium est peccatori 
+          confite<lb ed="#C" n="89" break="no"/>ri si sit copia. &amp; tamen est determinatus 
+          mi<lb ed="#C" n="90" break="no"/>nister. ideo necessitas &amp; non necessitas non 
+          <lb ed="#C" n="91"/>faciunt quod vnum a certo ministretur &amp; non alid 
+          <lb ed="#C" n="92"/>Ad argumentum primum quod est iuristarum. 
+          <pb ed="#P" n="606"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>Si vi operis operati per ista verba accipio 
+          <lb ed="#C" n="2"/>te in meam &amp;c. conferretur gratia. ergo illis 
+          <lb ed="#C" n="3"/>adiungere conditionem pecuniariam esset 
+          <lb ed="#C" n="4"/>symoniacum. Dico quod consequentia non valet / quia 
+          <lb ed="#C" n="5"/>matrimonium differt ab aliis sacramentis / 
+          <lb ed="#C" n="6"/>quia cum hoc quod est sacramentum est etiam 
+          con<lb ed="#C" n="7" break="no"/>tractus &amp; obligatio quedam. Nam dico quod 
+          si<lb ed="#C" n="8" break="no"/>ea ratione qua est sacramentum &amp; confertur 
+          gra<lb ed="#C" n="9" break="no"/>tia adiungeretur conditio pecuniaria / tunc 
+          <lb ed="#C" n="10"/>esset symonia: sed ea ratione qua est 
+          contra<lb ed="#C" n="11" break="no"/>ctus quidam habens obligationem difficulter 
+          <lb ed="#C" n="12"/>portabilem annexam / quia oportet 
+          suppor<lb ed="#C" n="13" break="no"/>tare onera matrimonii secundum illam 
+          ratio<lb ed="#C" n="14" break="no"/>nem conditio pecuniaria absque symonia 
+          po<lb ed="#C" n="15" break="no"/>test illi adiungi. In aliis autem sacramentis non 
+          <lb ed="#C" n="16"/>est simile / quia sunt solum sacramenta: &amp; non 
+          <lb ed="#C" n="17"/>contractus simul.
+        </p>
+        <p xml:id="jacs34-w89580-d1e693">
+          ¶ Restat alia difficultas 
+          <lb ed="#C" n="18"/>de forma. Dicis quod Christus instituit 
+          matri<lb ed="#C" n="19" break="no"/>monium ad hunc sensum / quod illi forme 
+          matri<lb ed="#C" n="20" break="no"/>monii deus dedit efficaciam respectu gratie 
+          <lb ed="#C" n="21"/>ex vi operis operati. queritur vtrum 
+          insti<lb ed="#C" n="22" break="no"/>tuerit determinatam formam. &amp; vtrum illi 
+          de<lb ed="#C" n="23" break="no"/>terminate forme dederit illam virtutem vel 
+          <lb ed="#C" n="24"/>dederit cuicumque signo equiualenti tali 
+          for<lb ed="#C" n="25" break="no"/>me sufficienti ad illum contractum? Nam 
+          li<lb ed="#C" n="26" break="no"/>cet regulari ter contrahatur matrimonium 
+          per<lb ed="#C" n="27" break="no"/>verba ista accipio te in meam. &amp; ediuerso 
+          ta<lb ed="#C" n="28" break="no"/>men si vir &amp; mulier vtantur aliis verbis 
+          vel<lb ed="#C" n="29" break="no"/>signis equiualentibus contrahitur 
+          matri<lb ed="#C" n="30" break="no"/>monium dummodo alia verba vel signa 
+          <lb ed="#C" n="31"/>vel nutus explicent consensum de presenti. 
+          <lb ed="#C" n="32"/>Queritur an per talia equiualentia 
+          confera<lb ed="#C" n="33" break="no"/>tur gratia / ficut per ista verba accipio te in 
+          <lb ed="#C" n="34"/>meam &amp;c. puta vtrum ille nutus vel signum 
+          <lb ed="#C" n="35"/>sensibile sit verum sacramentum 
+          matrimonii<lb ed="#C" n="36" break="no"/>Tertio &amp; difficultas maior / dicunt doc. quod 
+          <lb ed="#C" n="37"/>si post spoesalia ipsisponsi conueniant 
+          car<lb ed="#C" n="38" break="no"/>naliter in illa conuentione carnali est verum 
+          <lb ed="#C" n="39"/>matrimonium. vt dicit Richardus / &amp; etiam 
+          <lb ed="#C" n="40"/>in foro conscientie. &amp; absurdum esset 
+          dice<lb ed="#C" n="41" break="no"/>re quod ille actus carnalis esset sacramentum / &amp; 
+          <lb ed="#C" n="42"/>tamen est contractus matrimonialis. De ista 
+          <lb ed="#C" n="43"/>materia doc. est vagus / &amp; non determinat 
+          <lb ed="#C" n="44"/>se. Dicit quod si dicatur quod certe forme dedit 
+          il<lb ed="#C" n="45" break="no"/>lam efficaciam &amp; non cuicumque signo 
+          indif<lb ed="#C" n="46" break="no"/>ferenti. dicendum est consequenter quod est ali¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>quod matrimonium etiam in baptisatis quod 
+          <lb ed="#C" n="48"/>non est sacramentum. &amp; de facto rationabile est 
+          <lb ed="#C" n="49"/>sic dicere de illis qui de faccto post 
+          sponsa<lb ed="#C" n="50" break="no"/>lia conueniunt carnaliter. Dicere quod talis 
+          a<lb ed="#C" n="51" break="no"/>ctus esset sacramentum videtur absurdum 
+          <lb ed="#C" n="52"/>immo potius peccatum / &amp; tunc non dedit 
+          <lb ed="#C" n="53"/>Christus omni signo quod sufficit ad 
+          ma<lb ed="#C" n="54" break="no"/>trimonium contrahendum talem efficaciam. 
+        </p>
+        <p xml:id="jacs34-w89580-d1e778">
+          <lb ed="#C" n="55"/>¶ Queritur consequenter de forma. Et 
+          di<lb ed="#C" n="56" break="no"/>co quod sunt verba prolata ab vtrisque 
+          contra<lb ed="#C" n="57" break="no"/>hentium scilicet prolata a viro &amp; a muliere 
+          <lb ed="#C" n="58"/>tota simul. De ministro dico quod ipsi 
+          conua<lb ed="#C" n="59" break="no"/>hentes sibi inuicem ministrant / &amp; sunt 
+          mi<lb ed="#C" n="60" break="no"/>nistri. &amp; cum hoc materia / &amp; effectus 
+          pro<lb ed="#C" n="61" break="no"/>pinquus est obligatio mutua / &amp; effectus 
+          <lb ed="#C" n="62"/>remotus est gratia gratum faciens / &amp; sic 
+          pa<lb ed="#C" n="63" break="no"/>tet de quarta conclusione¬ 
+        </p>
+        <p xml:id="jacs34-w89580-d1e801">
+          <lb ed="#C" n="64"/>¶ In quinta vero querit que sunt de 
+          necessi<lb ed="#C" n="65" break="no"/>tate matrimonii. &amp; ipsius ponit triplicem 
+          <lb ed="#C" n="66"/>acceptionem vnde matrimonium aliquan 
+          <lb ed="#C" n="67"/>do capitur pro vinculo siue obligatione 
+          <lb ed="#C" n="68"/>mutua qua obligantur mutuo 
+          contrahen<lb ed="#C" n="69" break="no"/>tes / &amp; est perpetua ad vitam eorum. 
+          Secun<lb ed="#C" n="70" break="no"/>do modo capitur pro mutuo consensu 
+          par<lb ed="#C" n="71" break="no"/>tium contrahentium. &amp; est aggregatum 
+          vo<lb ed="#C" n="72" break="no"/>luntatum quas habent contrahentes. &amp; sic 
+          <lb ed="#C" n="73"/>improprie dicitur sacramentum siue 
+          matri<lb ed="#C" n="74" break="no"/>monium. Tertio modo pro signo 
+          sensibi<lb ed="#C" n="75" break="no"/>li quo explicatur consensus ille &amp; 
+          matrimo<lb ed="#C" n="76" break="no"/>nium hoc modo capiendo est sacramentum: 
+          <lb ed="#C" n="77"/>&amp; non primo modo neque secundo modo. 
+          <lb ed="#C" n="78"/>quia secundo modo capiendo non est signum 
+          <lb ed="#C" n="79"/>sensibile. Dico ergo quod matrimonium 
+          pri<lb ed="#C" n="80" break="no"/>modo est vinculum seu obligatio mutua 
+          <lb ed="#C" n="81"/>quaobligantur coniuges ad mutuo reddem 
+          <lb ed="#C" n="82"/>dum debitum. Sed difficultas est quid sit 
+          <lb ed="#C" n="83"/>matrimonium isto modo capiendo. Vel 
+          <lb ed="#C" n="84"/>importat obligationem in quamlibet partem 
+          <lb ed="#C" n="85"/>ad reddendum debitum alteri parti si petat. 
+          <lb ed="#C" n="86"/>Si sic / ego tunc infero quod de facto ille cuius 
+          <lb ed="#C" n="87"/>vxor est adultera non est amplius vir eius / 
+          <lb ed="#C" n="88"/>quia non habet amplius necessitatem 
+          tra<lb ed="#C" n="89" break="no"/>dendi corpus suum mulieri. immo potest renue 
+          <lb ed="#C" n="90"/>re si petat. vel importat solum potestatem 
+          <lb ed="#C" n="91"/>propinquam vtendi mutuo &amp; licite corpore 
+          <lb ed="#C" n="92"/>alterius ad vsumcarnalem. tunc sisic / ego infero 
+          <pb ed="#P" n="607"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>quod si vir &amp; vxor post matrimonium consum 
+          <lb ed="#C" n="2"/>matum ex communi consensu ingrediantur 
+          re<lb ed="#C" n="3" break="no"/>ligionem &amp; voueant quod alter non est amplius 
+          <lb ed="#C" n="4"/>coniunx alterius. Patet / quia neuter illorum 
+          <lb ed="#C" n="5"/>habet amplius facultatem talem: puta quod 
+          pos<lb ed="#C" n="6" break="no"/>sit licite vti corpore alterius quantum ad istum 
+          <lb ed="#C" n="7"/>actum carnalem. immo si vtantur peccant: &amp; 
+          <lb ed="#C" n="8"/>tamen vtrumque istorum illatorum est falsum 
+          <lb ed="#C" n="9"/>ergo oportet dicere quod aliud importat 
+          <lb ed="#C" n="10"/>istud vinculum. Dico quod matrimonium isto 
+          <lb ed="#C" n="11"/>primo modo nihil aliud importat nisi 
+          obli<lb ed="#C" n="12" break="no"/>gationem ad non vtendum corpore 
+          cuius<lb ed="#C" n="13" break="no"/>cunque alterius / vel ad non sumendam alteram 
+          <lb ed="#C" n="14"/>quamcunque partem in coniugem viuente 
+          <lb ed="#C" n="15"/>prima parte. Quanuis ergo vir non teneatur 
+          <lb ed="#C" n="16"/>reddere debitum vxori adultere 
+          nihilomi<lb ed="#C" n="17" break="no"/>nus non potest vir illa viuente alteram 
+          ca<lb ed="#C" n="18" break="no"/>pere in vxorem. Item si vouerit ex 
+          consen<lb ed="#C" n="19" break="no"/>su vtrarumque partium neutra potest alteram 
+          <lb ed="#C" n="20"/>partem capere viuente prima / ideo 
+          matri<lb ed="#C" n="21" break="no"/>monium primo modo captum importat 
+          <lb ed="#C" n="22"/>obligationem ad non capiendum alteram 
+          <lb ed="#C" n="23"/>viuente prima.
+        </p>
+        <p xml:id="jacs34-w89580-d1e921">
+          ¶ De tertia vero 
+          acceptio<lb ed="#C" n="24" break="no"/>ne matrimonium est sacramentum / &amp; 
+          nihil<lb ed="#C" n="25" break="no"/>aliud est quam signum efficax quo explicatur 
+          mu<lb ed="#C" n="26" break="no"/>tuus consensus aliquarum personarum 
+          le<lb ed="#C" n="27" break="no"/>gitimarum ad mutuo contrahendum &amp; 
+          pro<lb ed="#C" n="28" break="no"/>creandum prolem &amp; religiose educandam ad 
+          <lb ed="#C" n="29"/>cultum diuinum / ita quod debet proles esse 
+          fi<lb ed="#C" n="30" break="no"/>nis intentus non quod sit de necessitate 
+          matri<lb ed="#C" n="31" break="no"/>monii. Exemplum aggregatum ex istis 
+          ver<lb ed="#C" n="32" break="no"/>bis accipiote in meam / &amp; accipio te in 
+          me<lb ed="#C" n="33" break="no"/>um / vel aliquod aliud signum equalens quo 
+          ex<lb ed="#C" n="34" break="no"/>plicatur mutuus consensus illarum 
+          perso<lb ed="#C" n="35" break="no"/>narum dicitur matrimonium tertio modo. 
+        </p>
+        <p xml:id="jacs34-w89580-d1e950">
+          <lb ed="#C" n="36"/>¶ Consequenter dico vt habitum est quod in 
+          <lb ed="#C" n="37"/>matrimonio duo considerantur. Primum 
+          <lb ed="#C" n="38"/>est contractus / secundum est sacramentum. Dico 
+          <lb ed="#C" n="39"/>ergo primo quod matrimonium inquantum est 
+          <lb ed="#C" n="40"/>contractus fuit a deo institutum in statu in 
+          <lb ed="#C" n="41"/>nocentie Genesis secundo. quando dicit deus 
+          <lb ed="#C" n="42"/>Adam &amp; Eue crescite &amp; multiplicamini &amp; 
+          <lb ed="#C" n="43"/>replete terram &amp; que sequuntur. Secundo 
+          <lb ed="#C" n="44"/>fuit iterum illa institutio replicata a deo 
+          Ge<lb ed="#C" n="45" break="no"/>nesis tertio. post diluuium quando dictum 
+          <lb ed="#C" n="46"/>est Noe &amp; filiis &amp; filiabus eius crescite &amp; 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>multiplicamini. Nam non erat tunc 
+          institu<lb ed="#C" n="48" break="no"/>tum matrimonium vt sacramenium / sed vt 
+          con<lb ed="#C" n="49" break="no"/>tractus quidam naturalis. Tertio dicitur quod 
+          <lb ed="#C" n="50"/>illa institutio fuit facta per modum 
+          prece<lb ed="#C" n="51" break="no"/>pti affirmatiui crescite &amp; 
+          multiplicamini<lb ed="#C" n="52" break="no"/>obligantis cunctos &amp; cunctas tempore 
+          ne<lb ed="#C" n="53" break="no"/>cessitatis. Sed difficultas est inter doctores 
+          <lb ed="#C" n="54"/>que regulariter queritur. Vtrum illud 
+          pre<lb ed="#C" n="55" break="no"/>ceptum crescite &amp; multiplicamini adhuc 
+          <lb ed="#C" n="56"/>obliget. Dicitur communiter quod erat datum 
+          <lb ed="#C" n="57"/>omnibus hominibus &amp; non alicui 
+          particu<lb ed="#C" n="58" break="no"/>lari. Et hoc dicit Tho. Dico conformiter 
+          <lb ed="#C" n="59"/>ad doctorem quod tale preceptum erat datum 
+          <lb ed="#C" n="60"/>cuilibet / sed tale erat affirmatiuum obligans 
+          <lb ed="#C" n="61"/>non pro semper sed pro aliquando / &amp; 
+          obli<lb ed="#C" n="62" break="no"/>gat adhuc pro tempore necessitatis. Hocest 
+          <lb ed="#C" n="63"/>si ex bello vel clade vel diluuio vel ex alia 
+          <lb ed="#C" n="64"/>causa accideret paucitas hominum &amp; 
+          mu<lb ed="#C" n="65" break="no"/>lierum obligaretur quilibet etiam non 
+          ob<lb ed="#C" n="66" break="no"/>stante voto contrahere ad conseruandum 
+          <lb ed="#C" n="67"/>speciem humanam. Vnde sicut praeceptum de 
+          sub<lb ed="#C" n="68" break="no"/>ueniendo proximo non obligat nisi pro 
+          ten<lb ed="#C" n="69" break="no"/>pore pro quo indiget eodemmodo preceptum 
+          <lb ed="#C" n="70"/>istud crescite &amp; multiplicamini non est 
+          re<lb ed="#C" n="71" break="no"/>uocatum sed neminem obligat nisi pro 
+          ten<lb ed="#C" n="72" break="no"/>pore pro quo esset paucitas hominum 
+          va<lb ed="#C" n="73" break="no"/>cantium generationi. ideo si occurrat talis 
+          <lb ed="#C" n="74"/>casus tunc vnumquemque obligat.
+        </p>
+        <p xml:id="jacs34-w89580-d1e1039">
+          ¶ Dicitur 
+          <lb ed="#C" n="75"/>quarto quod indissolubilitas illius contractus 
+          <lb ed="#C" n="76"/>est ex institutione diuina pure positiua. 
+          <lb ed="#C" n="77"/>Nam est contractus in se / &amp; est indissolubilitas 
+          con<lb ed="#C" n="78" break="no"/>sequens contractum. Contractus est causa 
+          <lb ed="#C" n="79"/>vinculi / &amp; illa indissolubilitas non est 
+          de<lb ed="#C" n="80" break="no"/>lege nature primaria: sed ex lege positiua 
+          <lb ed="#C" n="81"/>diuina tantum / &amp; talis indissolubilitas 
+          in<lb ed="#C" n="82" break="no"/>stituta fuit Genesis secundo. Relinquet 
+          ho<lb ed="#C" n="83" break="no"/>mo patrem &amp; matrem &amp; adherebit 
+          vxori<lb ed="#C" n="84" break="no"/>adherentia perpetua. Et fuit confirmata 
+          Ma<lb ed="#C" n="85" break="no"/>thei decimonono. Quos deus coniunxit 
+          <lb ed="#C" n="86"/>homo non separet. Resolutio est / quod 
+          con<lb ed="#C" n="87" break="no"/>tractus matrimonii est institutus a deo in sta 
+          <lb ed="#C" n="88"/>tu innocentie &amp; confirmatus in statu 
+          natu<lb ed="#C" n="89" break="no"/>re lapse &amp; lege euangelica. &amp; 
+          indissolubili<lb ed="#C" n="90" break="no"/>tas et iam instituta in statu innocentie &amp; 
+          confir<lb ed="#C" n="91" break="no"/>mata in lege euangelica. Sed de mrateimonio 
+          <lb ed="#C" n="92"/>inqantum est sacramentum solum institutum in lege grte. 
+          <pb ed="#P" n="608"/>
+          <cb ed="#P" n="a"/>
+        </p>
+        <p xml:id="jacs34-w89580-d1e1085">
+          <lb ed="#C" n="1"/>¶ Circa predicta apparet difficultas ex 
+          di<lb ed="#C" n="2" break="no"/>ctis quod nunquam sit licitus actus matrimonialis 
+          <lb ed="#C" n="3"/>nisi fuerit relatus in procreationem prolis. 
+          <lb ed="#C" n="4"/>nam actus ille carnalis non est de se bonus nec 
+          <lb ed="#C" n="5"/>de se malus: sed est circunstantionabilis bonis 
+          <lb ed="#C" n="6"/>circunstantiis quarum vna est procreatio 
+          pro<lb ed="#C" n="7" break="no"/>lis. Et sic queruntur duo. Primum / vtrum 
+          <lb ed="#C" n="8"/>actus ille relatus solum in vitationem 
+          for<lb ed="#C" n="9" break="no"/>nicationis aut adulterii sit bonus vel sit 
+          pec<lb ed="#C" n="10" break="no"/>catum. &amp; si excusetur vbi &amp; per quid 
+          excu<lb ed="#C" n="11" break="no"/>satur &amp; vbi est institutum matrimonium ad 
+          <lb ed="#C" n="12"/>excusandum anctum talem. Similiter si sit 
+          ali<lb ed="#C" n="13" break="no"/>quis qui vtatur vxore referendo actum illum 
+          <lb ed="#C" n="14"/>solum ad perceptionem voluptatis &amp; 
+          dele<lb ed="#C" n="15" break="no"/>ctationis. vtrum excusetur / &amp; per quid 
+          ex<lb ed="#C" n="16" break="no"/>cusatur.
+        </p>
+        <p xml:id="jacs34-w89580-d1e1122">
+          ¶ Dico quod difficultas est inter 
+          do<lb ed="#C" n="17" break="no"/>ctores. sanctus Thomas &amp; bonauentura / &amp; 
+          <lb ed="#C" n="18"/>ferme omnes antiqui / dicunt quod si aliquis 
+          co<lb ed="#C" n="19" break="no"/>gnoscat vxorem vt vitet fornicationem in 
+          <lb ed="#C" n="20"/>vxore / puta quia vxor petit debitum. &amp; 
+          si<lb ed="#C" n="21" break="no"/>non reddat fortassis esset fornicatura talis 
+          <lb ed="#C" n="22"/>reddendo facit actum iusticie / quia reddit 
+          <lb ed="#C" n="23"/>quod debet non peccat. Sed si petat vt 
+          vi<lb ed="#C" n="24" break="no"/>tet fornicationem in se solo / &amp; non 
+          refe<lb ed="#C" n="25" break="no"/>rat in alium finem quod peccat venialiter. 
+          Ra<lb ed="#C" n="26" break="no"/>tio eorum est: quia vel cognoscit ad 
+          vitan<lb ed="#C" n="27" break="no"/>dum solum propter hoc quia mouetur ad 
+          <lb ed="#C" n="28"/>libidinem. si sic / notum est quod est veniale. 
+          si<lb ed="#C" n="29" break="no"/>non / iam ille vsus venereorum est 
+          superfiu<lb ed="#C" n="30" break="no"/>us postquam non sentit se inclinatum &amp; non 
+          fa<lb ed="#C" n="31" break="no"/>cit propter prolem / tunc dicunt quod actus ille est 
+          <lb ed="#C" n="32"/>peccatum. Sed tamem oppositum mihi 
+          vi<lb ed="#C" n="33" break="no"/>detur probabilius. Vnde apostolus 
+          pri<lb ed="#C" n="34" break="no"/>me ad corinthios. viii. qui non potest 
+          con<lb ed="#C" n="35" break="no"/>tinere nubac / hoc dico secundum 
+          permis<lb ed="#C" n="36" break="no"/>sionem non secundum preceptum. ergo 
+          ex<lb ed="#C" n="37" break="no"/>illa auctoritate Pauli videtur quod est mihi 
+          li<lb ed="#C" n="38" break="no"/>citum vti actu matrimoniali ad vitadum 
+          for<lb ed="#C" n="39" break="no"/>nicationem in me / solum referendo in illum 
+          <lb ed="#C" n="40"/>finem. Vnde matrimonium pro statu 
+          na<lb ed="#C" n="41" break="no"/>ture corrupte non est solum in officium sed 
+          <lb ed="#C" n="42"/>in remedium. ideo Paulus ait qui non 
+          po<lb ed="#C" n="43" break="no"/>test continere nubat in domino. ergo siquis 
+          <lb ed="#C" n="44"/>ordinet actum matrimonialem in ilsum 
+          fi<lb ed="#C" n="45" break="no"/>nem propter quem institutum est 
+          matrimo<lb ed="#C" n="46" break="no"/>nium pro tempore nature corrupte dicitur 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>referre in finem rectum: ergo est immunis 
+          a<lb ed="#C" n="48" break="no"/>peccato. &amp; iste modus videtur probabilior 
+          <lb ed="#C" n="49"/>puta quod cognoscere vxorem propter 
+          peri<lb ed="#C" n="50" break="no"/>culum puta quia sensio me inclinatum &amp; 
+          ha<lb ed="#C" n="51" break="no"/>beo necessario conuersari cum aliquibus ad 
+          <lb ed="#C" n="52"/>preueniendum illam cognosco / apparet quod 
+          <lb ed="#C" n="53"/>talis actus sit bonus &amp; meritorius. Qua tum 
+          <lb ed="#C" n="54"/>ad aliud est maior difficultas de illo qui 
+          co<lb ed="#C" n="55" break="no"/>gnouit vxorem referendo precise in delecta 
+          <lb ed="#C" n="56"/>tionem. Dico quod si tanto impetu moueatur 
+          <lb ed="#C" n="57"/>quod equaliter cognosceret aliam non vxorem: 
+          <lb ed="#C" n="58"/>tunc talis actus est mortalis: sed si cognoscat 
+          <lb ed="#C" n="59"/>affectu coniugali quod si non esset vxor non 
+          <lb ed="#C" n="60"/>vellet cognoscere: sed quia est vxor vult 
+          per<lb ed="#C" n="61" break="no"/>cipere delectationem eam cognoscendo. 
+          <lb ed="#C" n="62"/>Dicit Thomas &amp; Bonauentura quod talis actus 
+          <lb ed="#C" n="63"/>est venialis adminus. Sed Martinus 
+          niti<lb ed="#C" n="64" break="no"/>tur impugnare illam opinionem cum 
+          ap<lb ed="#C" n="65" break="no"/>parentia magna. Nam temperantia est 
+          vir<lb ed="#C" n="66" break="no"/>tus circa delectationes gustus / &amp; tactus / &amp;c 
+          <lb ed="#C" n="67"/>castitas habet moderari illas passiones siue 
+          <lb ed="#C" n="68"/>delectationes tactus / moderari. id est ad quod 
+          <lb ed="#C" n="69"/>dam temperamentum &amp; medium 
+          reduce<lb ed="#C" n="70" break="no"/>re. &amp; virtus que est circa passiones inclnnat 
+          <lb ed="#C" n="71"/>ad fugiendum passiones excessiuas / &amp; ad 
+          <lb ed="#C" n="72"/>capiendum passiones mediocres. Nam qui 
+          <lb ed="#C" n="73"/>nullo modo vellet passiones habere esset 
+          <lb ed="#C" n="74"/>insensibilis / ergo cum castitas inclinet ad 
+          <lb ed="#C" n="75"/>mediocriter percipiendum passiones me / 
+          <lb ed="#C" n="76"/>diocres tunc actus capiendi cum ea cum qua 
+          <lb ed="#C" n="77"/>capiende sunt est actus virtutis castitatis 
+          con<lb ed="#C" n="78" break="no"/>iugalis. ergo velle mediocres capere cum 
+          <lb ed="#C" n="79"/>quo oportet &amp; vbi oportet / talis actus 
+          vo<lb ed="#C" n="80" break="no"/>luntatis non est malus sed potius bonus. 
+          <lb ed="#C" n="81"/>Item delectari cum vxore non est malum / 
+          <lb ed="#C" n="82"/>alias quilibet cognoscens vxorem peccaret 
+          <lb ed="#C" n="83"/>&amp; si non sit malum / ergo non est 
+          prohibi<lb ed="#C" n="84" break="no"/>tum quod habeatur illa volitio cum non 
+          fera<lb ed="#C" n="85" break="no"/>tur circaaliquod prohibitum / ergo non est 
+          <lb ed="#C" n="86"/>mala ex obiecto: &amp; non habet 
+          circunstan<lb ed="#C" n="87" break="no"/>tiam malam finis / quia suppono quod non 
+          <lb ed="#C" n="88"/>referatur in malum finem alium. Ideo non 
+          <lb ed="#C" n="89"/>est actus malus / nam quod est per se 
+          ma<lb ed="#C" n="90" break="no"/>lum non potest bene fieri etiam propter 
+          <lb ed="#C" n="91"/>bonum finem / &amp; velle delectari cum 
+          vxo<lb ed="#C" n="92" break="no"/>re non est malum ex obiecto tunc adminus 
+          <pb ed="#P" n="609"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>est in differens ex obiecto. ergo si tale velle 
+          <lb ed="#C" n="2"/>non sit aliqua m ala circunstantia 
+          circunstan<lb ed="#C" n="3" break="no"/>tionatum talis actus non erit malus &amp; per 
+          con<lb ed="#C" n="4" break="no"/>sequens non oportet necessario quod omnis 
+          ac<lb ed="#C" n="5" break="no"/>tus quo vult actum exercere cum vxore 
+          gra<lb ed="#C" n="6" break="no"/>tia delectationis percipiende dummodo non 
+          <lb ed="#C" n="7"/>constituat delectationem tanquam supemum finem 
+          <lb ed="#C" n="8"/>sit malus. sed frequenter est excessus in 
+          talia<lb ed="#C" n="9" break="no"/>ctu. Ideo Augustinus &amp; alii dixerunt quod 
+          e<lb ed="#C" n="10" break="no"/>rat veniale peccatum propter vehementem 
+          <lb ed="#C" n="11"/>affectionem &amp; excessum. &amp; sic patet quid sit 
+          <lb ed="#C" n="12"/>dicendum &amp; de questione. Argumenta ex 
+          di<lb ed="#C" n="13" break="no"/>ctis facile soluuntur / quare non immoror am 
+          <lb ed="#C" n="14"/>plius in hac questione. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

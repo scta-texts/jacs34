@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="247"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w11949"><!-- sent-l3d11q1 -->
+        <head xml:id="jacs34-w11949-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w11949-Hd1e103" type="question-title">
+          Vtrum sicut Christus 
+          dicitur creator debeat etiam 
+          dici creatura
+        </head>
+        <p xml:id="jacs34-w11949-d1e106">
+          <lb ed="#C" n="54"/>¶ Distinctio Vndecima. 
+        </p>
+        <p xml:id="jacs34-w11949-d1e111">
+          <lb ed="#C" n="55"/>QVeritur consequenter.
+          <lb ed="#C" n="56"/>Vtrum sicut Christus 
+          di<lb ed="#C" n="57" break="no"/>citur creator debeat etiam 
+          <lb ed="#C" n="58"/>dici creatura. de ista 
+          pro<lb ed="#C" n="59" break="no"/>positione christus est 
+          crea<lb ed="#C" n="60" break="no"/>tornon est difficultas / quia 
+          <lb ed="#C" n="61"/>fide credendum quod est deus 
+          <lb ed="#C" n="62"/>Restat ergo difficultas an sit creatura. Pro 
+          <lb ed="#C" n="63"/>solutione noto quod creatura dupliciter 
+          capi<lb ed="#C" n="64" break="no"/>tur in proposito. Vno modo pro quolibet 
+          <lb ed="#C" n="65"/>entitate que habet esse post non esse. &amp; sic 
+          <lb ed="#C" n="66"/>omnis res facta dicitur creatura: &amp; ita 
+          capi<lb ed="#C" n="67" break="no"/>tur regulariter. Alio modo capitur 
+          creatu<lb ed="#C" n="68" break="no"/>ra pro re a solo deo producta ex nihilo: id 
+          <lb ed="#C" n="69"/>est cuius nulla pars praefuerat / isto modo 
+          an<lb ed="#C" n="70" break="no"/>gelus &amp; anima sunt creature. gratia: 
+          virtu<lb ed="#C" n="71" break="no"/>tes infuse &amp;c. Sed asinus non est creatura isto 
+          <lb ed="#C" n="72"/>modo: quia non est a solo deo productus: 
+          <lb ed="#C" n="73"/>etsam quando producitur aliqua pars eius 
+          <lb ed="#C" n="74"/>prefuit. Isto modo humanitas Christi non 
+          <lb ed="#C" n="75"/>est creatura / quia non a solo deo producta 
+          <lb ed="#C" n="76"/>est: nam vigo Maria actiue concurrit ad 
+          il<lb ed="#C" n="77" break="no"/>lam producendam &amp; aliquid eius 
+          prefue<lb ed="#C" n="78" break="no"/>rat: scilicet materia. Vnde idem est 
+          dice<lb ed="#C" n="79" break="no"/>re Christus secundum humanitatem est 
+          crea<lb ed="#C" n="80" break="no"/>tura: &amp; humanitas est creatura. &amp; de ista 
+          <lb ed="#C" n="81"/>non est difficultas: sed de ista Christus est 
+          <lb ed="#C" n="82"/>creatura sine addito. Magist er dicit 
+          simpli<lb ed="#C" n="83" break="no"/>citer quod non. Augustinus videtur dicere quod 
+          <lb ed="#C" n="84"/>sic: &amp; Paulus Cum venit plenitudo 
+          tempo<lb ed="#C" n="85" break="no"/>ris misit deus filium suum factum de mulie 
+          <lb ed="#C" n="86"/>re factum sub lege. ad galatas quarto. Dico 
+          <lb ed="#C" n="87"/>quod creatura vt dictum est capitur vno modo 
+          <lb ed="#C" n="88"/>pro entitate que post non esse habet esse: &amp; 
+          <lb ed="#C" n="89"/>sic ista est falsa: Christus est creatura: quia 
+          <lb ed="#C" n="90"/>ista est falsa Christus aliquando non fuit: 
+          <lb ed="#C" n="91"/>Secundo modo capitur creatura pro 
+          entita<lb ed="#C" n="92" break="no"/>que habet esse post non esse: velquam subsistit 
+          <pb ed="#P" n="248"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>in natura que habet esse post non esse: &amp; 
+          <lb ed="#C" n="2"/>isto modo christus est factus: quia subsistit 
+          <lb ed="#C" n="3"/>in natura humana que habet esse post non 
+          <lb ed="#C" n="4"/>esse. Nam bene sequitur est factus homo. 
+          er<lb ed="#C" n="5" break="no"/>go est factus: quia habet subsistentiam in 
+          na<lb ed="#C" n="6" break="no"/>tura humana habente esse post non esse: &amp; 
+          <lb ed="#C" n="7"/>sic capit Paulus ad galatas quarto. Pro isto 
+          <lb ed="#C" n="8"/>dubio dico quod regulariter theologi negant 
+          <lb ed="#C" n="9"/>istam Christus est creatura propter hereses 
+          <lb ed="#C" n="10"/>quia heretici voluerunt dicere quod Christus 
+          <lb ed="#C" n="11"/>est pura creatura. Ideo negatur illa christus 
+          <lb ed="#C" n="12"/>est creatura / &amp; non propter aliquam falsitatem. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

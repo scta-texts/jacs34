@@ -1,0 +1,487 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="388"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w43106"><!-- sent-l3d31q1 -->
+        <head xml:id="jacs34-w43106-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w43106-Hd1e103" type="question-title">
+          VTrum in patria sine 
+          imperfectione maneant 
+          virtutes
+        </head>
+        <p xml:id="jacs34-w43106-d1e106">
+          <lb ed="#C" n="32"/>¶ Distinctio. xxxi. 
+        </p>
+        <p xml:id="jacs34-w43106-d1e111">
+          <lb ed="#C" n="33"/>VTrum in patria sine 
+          imper<lb ed="#C" n="34" break="no"/>fectione maneant 
+          virtu<lb ed="#C" n="35" break="no"/>tes. Visum est in 
+          distin<lb ed="#C" n="36" break="no"/>ctione precedenti de dile 
+          <lb ed="#C" n="37"/>ctione inimici: vtrum sit 
+          <lb ed="#C" n="38"/>magis meritoria quam 
+          dile<lb ed="#C" n="39" break="no"/>ctio amici. &amp; resolutio 
+          <lb ed="#C" n="40"/>fuit quod aliquando magis: aliquando minus 
+          <lb ed="#C" n="41"/>aliquando equalis. Diximus tamen 
+          confor<lb ed="#C" n="42" break="no"/>miter ad Durandum quod ceteris paribus dile 
+          <lb ed="#C" n="43"/>ctio inimici est magis meritoria quam dilectio 
+          <lb ed="#C" n="44"/>aminci. Iam in ista distinctione queritur vtrum 
+          <lb ed="#C" n="45"/>in patria sine imperfectione maneant virtu 
+          <lb ed="#C" n="46"/>tes theologice.
+        </p>
+        <p xml:id="jacs34-w43106-d1e144">
+          ¶ Qutum ad istam questio 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>uum ponuntur notabilia / conclusiones / &amp; 
+          <lb ed="#C" n="48"/>dubia more solito. Et in primo notabili in 
+          <lb ed="#C" n="49"/>quiritur de actibus istarum virtutum. vuam 
+          <lb ed="#C" n="50"/>sint compossibiles beatitudini.
+        </p>
+        <p xml:id="jacs34-w43106-d1e158">
+          ¶ Et 
+          prode<lb ed="#C" n="51" break="no"/>claratione supponitur / post Ocham in 
+          pro<lb ed="#C" n="52" break="no"/>logo quod eiusdem obiecti possunt esse actus 
+          <lb ed="#C" n="53"/>specie distincti. Et probatur: quia nocicia 
+          in<lb ed="#C" n="54" break="no"/>tuitiua &amp; nocicia abstractiua differunt 
+          spe<lb ed="#C" n="55" break="no"/>cie. Et tamen sunt respectu eiusdem rei / ergo 
+          <lb ed="#C" n="56"/>non est inconueniens quod eiusdem rxi sint due 
+          <lb ed="#C" n="57"/>noticie differentes specie. Vt noticia 
+          intui<lb ed="#C" n="58" break="no"/>tiua causatur ab obiecto realiter presente: sed 
+          <lb ed="#C" n="59"/>abstractiua non / et tamen sub eadem ratione 
+          <lb ed="#C" n="60"/>formali representant obiectum tamen 
+          dif<lb ed="#C" n="61" break="no"/>ferunt specie propter diuersam approxima 
+          <lb ed="#C" n="62"/>tionem obiecti. Patet: quia perfectio actus 
+          <lb ed="#C" n="63"/>est a duobus: scilicet a potentia &amp; obiecto: &amp; 
+          <lb ed="#C" n="64"/>quando cause partiales respectu effectus non 
+          <lb ed="#C" n="65"/>sunt sufficienter approximate: tunc minus 
+          <lb ed="#C" n="66"/>perfecte agunt / &amp; tunc variatur perfectio 
+          a<lb ed="#C" n="67" break="no"/>ctionis &amp; effectus. Sic ad propositum 
+          respe<lb ed="#C" n="68" break="no"/>ctu actus visionis deus est in se presens in 
+          ra<lb ed="#C" n="69" break="no"/>tione visibilis intellectui: sed respectu actus 
+          <lb ed="#C" n="70"/>credendi non est in se presens hoc modo. 
+          <lb ed="#C" n="71"/>Similiter noticia euidens causatur ab 
+          obie<lb ed="#C" n="72" break="no"/>cto presente: &amp; noticia ineuidentis causatur 
+          <lb ed="#C" n="73"/>ab imperio voluntatis. Distinguuntur 
+          er<lb ed="#C" n="74" break="no"/>go specie assensus fidei &amp; assensus 
+          euiden<lb ed="#C" n="75" break="no"/>tie circa idem obiectum: immo habent 
+          repu<lb ed="#C" n="76" break="no"/>gnantiam formalem: quia actus 
+          volunta<lb ed="#C" n="77" break="no"/>tis quo quis vult sub ratione futuri 
+          distin<lb ed="#C" n="78" break="no"/>guitur ab actu voluntatis: quo quis vult subratione 
+          <lb ed="#C" n="79"/>pieqnentis / immo illi duo hbent formalem 
+          repugnan<lb ed="#C" n="80" break="no"/>tiam: quia implicat quod idem actus sit 
+          presen<lb ed="#C" n="81" break="no"/>tis &amp; absentis. Et ita actus spei differt specie 
+          <lb ed="#C" n="82"/>ab actu tentionis quem habent beati. Et cum 
+          <lb ed="#C" n="83"/>hoc formaliter repugnant.
+        </p>
+        <p xml:id="jacs34-w43106-d1e232">
+          ¶ Dicunt 
+          do<lb ed="#C" n="84" break="no"/>ctores / &amp; precipue Bonauentura quod tribus 
+          <lb ed="#C" n="85"/>actibus vie correspondent tres actus in 
+          pa<lb ed="#C" n="86" break="no"/>tria: scilicet tentio / clara visio / &amp; dilectio. 
+          <lb ed="#C" n="87"/>Sed est difficultas de ista tentione quis sit 
+          <lb ed="#C" n="88"/>ille actus tentionis. Dicitur quod tentio 
+          nichii<lb ed="#C" n="89" break="no"/>est aliud quam actus quo ego volo michi deum 
+          <lb ed="#C" n="90"/>tanquam presens. Et ita comprehensor 
+          ha<lb ed="#C" n="91" break="no"/>bet duos actus in patria / ita quod quamuis actus 
+          <lb ed="#C" n="92"/>spei non possit manere in patria: immo re¬ 
+          <pb ed="#P" n="389"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>pugnat: succedit camen in patria illi actui 
+          <lb ed="#C" n="2"/>spei actus tentionis qui erit amor 
+          concupi<lb ed="#C" n="3" break="no"/>scentie. Et sic comprehensor habet duos 
+          a<lb ed="#C" n="4" break="no"/>ctus / vnum qui est amor amicitie: &amp; alium 
+          <lb ed="#C" n="5"/>qui est amor concupiscentie non futuri 
+          con<lb ed="#C" n="6" break="no"/>modi: sed vt commodi presentis. &amp; cum 
+          <lb ed="#C" n="7"/>hoc est complacentia in ipsa dei presentia: 
+          <lb ed="#C" n="8"/>&amp; preterea apprehendit illud sibi 
+          commo<lb ed="#C" n="9" break="no"/>dum: &amp; talis actus vocatur tentio. Et ideo 
+          <lb ed="#C" n="10"/>sicut actus fidei habet formalem 
+          repugnan<lb ed="#C" n="11" break="no"/>tiam ad claram visionem. lta actus spei ad 
+          il<lb ed="#C" n="12" break="no"/>lam tentionem. Sed de actu charitatis dicunt 
+          <lb ed="#C" n="13"/>doctores quod actus charitatis vie non habet 
+          re<lb ed="#C" n="14" break="no"/>pugnantiam cum actu charitatis in patria. 
+          <lb ed="#C" n="15"/>Et hoc patet ex dictis Pauli. Et ratio / quia 
+          <lb ed="#C" n="16"/>euacuabitur quod ex parte est &amp; manebit quod 
+          pear<lb ed="#C" n="17" break="no"/>fectum est. Iam actus fidei qui est in parte: id 
+          <lb ed="#C" n="18"/>est qui fertur in obiectum modo imperfecto. 
+          <lb ed="#C" n="19"/>Et similiter actus spei euacuabitur. Et 
+          ma<lb ed="#C" n="20" break="no"/>nebit charitas que perfecte tendit in obiectum. 
+        </p>
+        <p xml:id="jacs34-w43106-d1e302">
+          <lb ed="#C" n="21"/>¶ Sed contra hoc replicatur: quia tunc eadem 
+          <lb ed="#C" n="22"/>ratione dicendum esset quod charitas non 
+          ma<lb ed="#C" n="23" break="no"/>net. Patet: quia charitas vie habet 
+          imperfe<lb ed="#C" n="24" break="no"/>ctionem in ordine ad charitatem patrie: 
+          im<lb ed="#C" n="25" break="no"/>mo charitas vie &amp; charitas patrie differunt 
+          <lb ed="#C" n="26"/>specie. Et non nisi penes perfectum &amp; 
+          im<lb ed="#C" n="27" break="no"/>perfectum. igitur si fides &amp; spes non 
+          ma<lb ed="#C" n="28" break="no"/>nent nec charitas. Ad hoc dico quod actus 
+          cha<lb ed="#C" n="29" break="no"/>ritatis vie nullo modo repugnat actibus 
+          <lb ed="#C" n="30"/>beatorum. Patet: quia secundum omnes 
+          do<lb ed="#C" n="31" break="no"/>ctores non ponuntur in beatis nisi isti tres 
+          <lb ed="#C" n="32"/>actus scilicet tentio / clara visio / &amp; dilectio 
+          <lb ed="#C" n="33"/>siue fruitio: sed nulli istorum repugnat 
+          cha<lb ed="#C" n="34" break="no"/>ritas: ideo charitas nullam habet 
+          repugnan<lb ed="#C" n="35" break="no"/>tiam formalem cum illis actibus in patria: 
+          <lb ed="#C" n="36"/>immo notum est quod est eadem charitas 
+          essen<lb ed="#C" n="37" break="no"/>tialis.
+        </p>
+        <p xml:id="jacs34-w43106-d1e341">
+          ¶ Sed vtrum charitas vie &amp; patrie 
+          di<lb ed="#C" n="38" break="no"/>stinguantur sicut magis perfectum &amp; minus 
+          <lb ed="#C" n="39"/>perfectum: &amp; si distinguantur specie. dicen 
+          <lb ed="#C" n="40"/>dum quod dupliciter possumus loqui de 
+          cha<lb ed="#C" n="41" break="no"/>ritate: vel de charitate infusa: vel de charita 
+          <lb ed="#C" n="42"/>te acquisita. Et vtraque istarum tendit in 
+          ob<lb ed="#C" n="43" break="no"/>iectum quantum ex se est &amp; inclinat potentiam 
+          <lb ed="#C" n="44"/>eque perfecte ad tendendum in obiectum / 
+          <lb ed="#C" n="45"/>ideo si sit imperfectio hoc non importatur in 
+          <lb ed="#C" n="46"/>ratione charitatis: sed solum propter indis¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>positionem ex parte obiecti applicati: etiam 
+          <lb ed="#C" n="48"/>potentialiter se habente. Sed vtrum differant 
+          <lb ed="#C" n="49"/>specie. Probabilius videtur dicendum quod 
+          <lb ed="#C" n="50"/>charitas infusa vie &amp; patrie non distinguntur 
+          <lb ed="#C" n="51"/>specie. immo est vna &amp; eadem. sed de 
+          aqui<lb ed="#C" n="52" break="no"/>sita cum obiectum aliter se habeat: &amp; 
+          habi<lb ed="#C" n="53" break="no"/>tus distinguantur penes obiecta potest 
+          dici<lb ed="#C" n="54" break="no"/>quod sic: quia charitas acquisita vie &amp; patrie 
+          <lb ed="#C" n="55"/>specie differunt: si fruitio vie &amp; fruitio 
+          pa<lb ed="#C" n="56" break="no"/>trie specie differant: quia ratio charitatis etiam 
+          <lb ed="#C" n="57"/>actiuitate vie in se non includit 
+          imperfectio<lb ed="#C" n="58" break="no"/>nem quia aliquem inclinat ad diligendum 
+          <lb ed="#C" n="59"/>deum in se: ideo non potest poni 
+          differen<lb ed="#C" n="60" break="no"/>tia nisi in modo.
+        </p>
+        <p xml:id="jacs34-w43106-d1e396">
+          ¶ Dices / actus beatifici 
+          supra<lb ed="#C" n="61" break="no"/>dicti nullomodo repugnant huic / omne 
+          re<lb ed="#C" n="62" break="no"/>uelatum a deo est verum / ergo male dictum est 
+          <lb ed="#C" n="63"/>quod fides non propter imperfectionem solum: 
+          <lb ed="#C" n="64"/>sed propter formalem repugnantiam non 
+          <lb ed="#C" n="65"/>potest manere in patria.
+        </p>
+        <p xml:id="jacs34-w43106-d1e409">
+          ¶ Dico / quod status 
+          pa<lb ed="#C" n="66" break="no"/>trie sit incompossibilis fidei hoc non est 
+          pro<lb ed="#C" n="67" break="no"/>pter illos actus: sed propter vnum actum quin 
+          <lb ed="#C" n="68"/>necessario necessitate nature sequitur ad 
+          il<lb ed="#C" n="69" break="no"/>los actus. Patet: clara visio non est aliquis 
+          <lb ed="#C" n="70"/>illorum actuum sed est aliquid sequens ad 
+          il<lb ed="#C" n="71" break="no"/>los actus. Et habet formalem repugnantiam 
+          <lb ed="#C" n="72"/>cum actu fidei. Eodemmodo ista 
+          proposi<lb ed="#C" n="73" break="no"/>tio seu assensus huius propositionis / deus 
+          <lb ed="#C" n="74"/>est trinus &amp; vnus non repugnat clare visio 
+          <lb ed="#C" n="75"/>ni aut fruitioni: sed ineuidenter assentire &amp; 
+          <lb ed="#C" n="76"/>non clare: ideo effectui illorum repugnat. 
+          <lb ed="#C" n="77"/>de actu spei si dicamus quod firmatentio 
+          essen<lb ed="#C" n="78" break="no"/>tialiter pertinet ad beatitudinem. Tunc actus 
+          <lb ed="#C" n="79"/>spei seu desiderii haberet formalem 
+          repu<lb ed="#C" n="80" break="no"/>gnantiam cum essentiali beatitudine: puta 
+          <lb ed="#C" n="81"/>cum illa firma tentione. opinio tamen 
+          com<lb ed="#C" n="82" break="no"/>munior est quod non sunt nisi duo de essentia 
+          <lb ed="#C" n="83"/>beatitudinis scilicet clara visio &amp; fruitio. 
+          <lb ed="#C" n="84"/>Ecce ergo quomodo illi actus fidei &amp; 
+          spei<lb ed="#C" n="85" break="no"/>repugnant beatitudini. Sed de actu charita 
+          <lb ed="#C" n="86"/>tis dicitur quod nullomodo repugnat. 
+        </p>
+        <p xml:id="jacs34-w43106-d1e458">
+          <lb ed="#C" n="87"/>¶ Iam videndum est de habitibus. &amp; vtrum 
+          <lb ed="#C" n="88"/>habitus fidei vel spei quos habemus stent cum 
+          <lb ed="#C" n="89"/>beatitudine in patria.
+        </p>
+        <p xml:id="jacs34-w43106-d1e467">
+          ¶ Quantum ad istam 
+          <lb ed="#C" n="90"/>difficultatem dico primo mihi videtur 
+          pro<lb ed="#C" n="91" break="no"/>babilius quod nullo modo habent 
+          repugnan<lb ed="#C" n="92" break="no"/>tiam cum beatitudine immo stant cum tota 
+          <pb ed="#P" n="390"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>beatitudine &amp; cum effectibus beatitudinis 
+          <lb ed="#C" n="2"/>Et ica dicit durandus. Et ratio eius est: quia 
+          <lb ed="#C" n="3"/>beatitudo consistit precise in actibus: puta 
+          <lb ed="#C" n="4"/>in visione vel fruitione. Sed habitus non 
+          re<lb ed="#C" n="5" break="no"/>pugnat actui. igitur. Et quod beatitudo 
+          consi<lb ed="#C" n="6" break="no"/>stat in actu. Patet: quia dicit Aristoteles 
+          de<lb ed="#C" n="7" break="no"/>cimo ethicorum quod felicitas consistit in 
+          opera<lb ed="#C" n="8" break="no"/>tione. Et in actu &amp; non in habitu. &amp; clarum 
+          <lb ed="#C" n="9"/>est quod Aristoteles loquebatur de felicitate 
+          hu<lb ed="#C" n="10" break="no"/>mana / ergo a fortiori beatitudo supnatura 
+          <lb ed="#C" n="11"/>lis consistit in actu &amp; non in habitu. Tunc 
+          <lb ed="#C" n="12"/>arguitur sic nullus habitus fidei habet 
+          for<lb ed="#C" n="13" break="no"/>malem repugnantiam cum beatitudine 
+          essen<lb ed="#C" n="14" break="no"/>tiali: quia nunquam habitus habet formalem 
+          re<lb ed="#C" n="15" break="no"/>pugnantiam cum actu / ergo fides infusa 
+          nul<lb ed="#C" n="16" break="no"/>lam habet repugnantiam cum beatitudine. Sed 
+          <lb ed="#C" n="17"/>contra arguitur / beatitudo causat aliquid quod 
+          <lb ed="#C" n="18"/>habet repugnantiam cum fide / quia causat 
+          da<lb ed="#C" n="19" break="no"/>ram visionem ergo habet repugnantiam 
+          ra<lb ed="#C" n="20" break="no"/>tione effectus: quia licet diceres habitus 
+          de<lb ed="#C" n="21" break="no"/>per se non repugnat actui. Tunc deperaccidens 
+          <lb ed="#C" n="22"/>actus repugnat habitui: vt puta inquantum 
+          <lb ed="#C" n="23"/>est natus causare habitum contrarium. 
+        </p>
+        <p xml:id="jacs34-w43106-d1e530">
+          <lb ed="#C" n="24"/>¶ Quantum ad istud habitus ille scilicet fidei 
+          <lb ed="#C" n="25"/>infuse habet repugnantiam cum clara 
+          visio<lb ed="#C" n="26" break="no"/>ne: nego immo dictum est quod fides infusa 
+          nul<lb ed="#C" n="27" break="no"/>li habitui repugnat / ergo a fortiori nec &amp; 
+          <lb ed="#C" n="28"/>actui. Sed bene fides acquisita etiam smpes 
+          ac<lb ed="#C" n="29" break="no"/>quisita vel charitas. clarum est quod habitus 
+          fi<lb ed="#C" n="30" break="no"/>dei infusus non habet repugnantiam cum 
+          <lb ed="#C" n="31"/>actu beatitudinis vel habitu. Eodem modo 
+          <lb ed="#C" n="32"/>dicendum est de habitu spei infuse. Et ex isto 
+          <lb ed="#C" n="33"/>dicto habemus quod fides infusa vel spes 
+          nul<lb ed="#C" n="34" break="no"/>lomodo repugnat actibus beatitudinis. 
+          <lb ed="#C" n="35"/>Durandus facit argumentum de Paulo in 
+          <lb ed="#C" n="36"/>raptu. clarum est quod ipse vidit deum clare vt 
+          <lb ed="#C" n="37"/>vident beati: &amp; tamen non perdidit fidem. Et 
+          <lb ed="#C" n="38"/>quando dicunt doctores quod fides infusa 
+          ha<lb ed="#C" n="39" break="no"/>bet repugnantiam cum actibus beatitudinis 
+          <lb ed="#C" n="40"/>intelligendum est quantum ad eius 
+          natura<lb ed="#C" n="41" break="no"/>lem inclinationem: quia fides infusa natura 
+          <lb ed="#C" n="42"/>liter est nata concurrere ad actus fidei / aliter 
+          <lb ed="#C" n="43"/>intelligentes quod fides infusa repugnat acti. 
+          <lb ed="#C" n="44"/>bus beatitudinis errant.
+        </p>
+        <p xml:id="jacs34-w43106-d1e578">
+          ¶ Sed forte dices quod 
+          <lb ed="#C" n="45"/>beati non habent euidentiam de ista 
+          propo<lb ed="#C" n="46" break="no"/>sitione Antichristus erit: ergo cum omni¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>bus effectibusbeatitudinis adhuc stat actus 
+          <lb ed="#C" n="48"/>fidei circa istud complexum Antichristus 
+          <lb ed="#C" n="49"/>erit. Et multi doctores tenent quod stat quod deus 
+          <lb ed="#C" n="50"/>non causet euidentiam de illa in beatis: &amp; 
+          <lb ed="#C" n="51"/>circa illam bene poterunt habere fidem: 
+          er<lb ed="#C" n="52" break="no"/>go actus fidei erit in patria.
+        </p>
+        <p xml:id="jacs34-w43106-d1e600">
+          ¶ Pro isto 
+          argu<lb ed="#C" n="53" break="no"/>mento dico secundum opinionem que 
+          sem<lb ed="#C" n="54" break="no"/>per mihi est visa probabilior: quod fides 
+          intu<lb ed="#C" n="55" break="no"/>sa immediate inclinat ad vnum obiectum 
+          pri<lb ed="#C" n="56" break="no"/>marium puta deus est verax. secundo dico 
+          <lb ed="#C" n="57"/>quod fides infusa nunquam concurrit ad aliquem 
+          <lb ed="#C" n="58"/>particularem assensum propositionis de 
+          fi<lb ed="#C" n="59" break="no"/>de nisi mediante illo actu primario. hoc 
+          sup<lb ed="#C" n="60" break="no"/>posito dico quod si actus fidei infuse circa illud 
+          <lb ed="#C" n="61"/>primarium obiectum sit incompossibilis: 
+          se<lb ed="#C" n="62" break="no"/>quitur quod nunquam poterit concurrere ad 
+          assen<lb ed="#C" n="63" break="no"/>sum aliarum propositionum: sed certum est 
+          <lb ed="#C" n="64"/>quod bene habent assensum euidentem quod deus 
+          <lb ed="#C" n="65"/>est verax: ex qua causatur assensus euidens: 
+          <lb ed="#C" n="66"/>quod omne reuelatum a deo est verum: ideo 
+          di<lb ed="#C" n="67" break="no"/>co quod cum primarius actus fidei sit 
+          incompos<lb ed="#C" n="68" break="no"/>sibilis beatitudini nunquam fides infusa potest 
+          <lb ed="#C" n="69"/>inclinare ad aliquem actum fidei.
+        </p>
+        <p xml:id="jacs34-w43106-d1e639">
+          ¶ Et tunc 
+          <lb ed="#C" n="70"/>ad argumentum nego quod in patria sit actus 
+          <lb ed="#C" n="71"/>fidei infuse: nec mediate / nec immediate: non 
+          <lb ed="#C" n="72"/>nego tamen supposito quod beati habeant 
+          ine<lb ed="#C" n="73" break="no"/>uidentiam de aliquibus propositionibus 
+          <lb ed="#C" n="74"/>vt antichristus erit: quin habeant assensum 
+          <lb ed="#C" n="75"/>fidei acquisite: quia potest manere assensus 
+          <lb ed="#C" n="76"/>de ista antichristus erit.
+        </p>
+        <p xml:id="jacs34-w43106-d1e658">
+          ¶ Sed dubitatur / 
+          <lb ed="#C" n="77"/>vtrum habitus maneant omnium preterito 
+          <lb ed="#C" n="78"/>rum cum nulla est repugnantia. Dico quod est 
+          <lb ed="#C" n="79"/>mihi magis probabile quod non manent illi 
+          ha<lb ed="#C" n="80" break="no"/>bitus in patria: licet aliqui dicant oppositum 
+          <lb ed="#C" n="81"/>&amp; ratio mea est: quia potentia mediantibus 
+          <lb ed="#C" n="82"/>illis habitibus nunquam exiret in actus: ideo ib 
+          <lb ed="#C" n="83"/>li habitus essent frustra: sed sic est quod in patria 
+          <lb ed="#C" n="84"/>nihil ponitur frustra: igitur.
+        </p>
+        <p xml:id="jacs34-w43106-d1e678">
+          ¶ Dubitatur. 
+          <lb ed="#C" n="85"/>vtrum saltem illis habitibus succedant in patria 
+          <lb ed="#C" n="86"/>alii habitus. Dicit Scotus quod non: &amp; ratio 
+          <lb ed="#C" n="87"/>eius est: quia nunquam ponuntur habitus in 
+          ali<lb ed="#C" n="88" break="no"/>qua potentia nisi ad faciendum potentiam 
+          <lb ed="#C" n="89"/>vt mediante illo habitu possit elicere actum 
+          <lb ed="#C" n="90"/>intensiorem: sed sic est quod actus beatitudins non elicium 
+          <lb ed="#C" n="91"/>tur intensiores vno tmrise quam imn alio: quia alias vnus 
+          <lb ed="#C" n="92"/>esset magis beatus vno temrie quam in alio: &amp; hoc 
+          <pb ed="#P" n="391"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>habetur ex prima conclusione. Et in primo 
+          du<lb ed="#C" n="2" break="no"/>bio de materia iam habita. Sunt tamen qui 
+          di<lb ed="#C" n="3" break="no"/>cant probabile esse charitatem acquisitam vie 
+          <lb ed="#C" n="4"/>in patria non manere: &amp; probatur: quia 
+          cha<lb ed="#C" n="5" break="no"/>ritas vie essentialiter includit imperfectionem: 
+          <lb ed="#C" n="6"/>sicut fides &amp; spes: quia inclinat ad diligendum 
+          <lb ed="#C" n="7"/>deum amore amicitie non petem.
+        </p>
+        <p xml:id="jacs34-w43106-d1e717">
+          ¶ Tertium 
+          <lb ed="#C" n="8"/>dubium est Vtrum charitas acquisita maneat 
+          <lb ed="#C" n="9"/>in patria.
+        </p>
+        <p xml:id="jacs34-w43106-d1e724">
+          ¶ Rndetur quod fruitio vie &amp; patrie 
+          <lb ed="#C" n="10"/>non solum differunt penes intensum &amp; 
+          re<lb ed="#C" n="11" break="no"/>missum. immo differunt specie. Quo non 
+          so<lb ed="#C" n="12" break="no"/>lum differunt penes intensum &amp; remissum: 
+          <lb ed="#C" n="13"/>probatur: quia tunc sequeretur quod viator 
+          pos<lb ed="#C" n="14" break="no"/>set seipsum beatificare. Probatur &amp; sit sortes 
+          <lb ed="#C" n="15"/>beatus qui habeat beatitudinem vt decem 
+          vl<lb ed="#C" n="16" break="no"/>centum: &amp; Pato viator qui habeat fruitio 
+          <lb ed="#C" n="17"/>nem vt quattuor sequitur quod si sint eiusdem 
+          <lb ed="#C" n="18"/>speciei quod Plato poterit augere beatitudinem 
+          <lb ed="#C" n="19"/>seu fruitionem ad equalitatem se maiorem: 
+          <lb ed="#C" n="20"/>ergo sequitur quod quando partinget ad equalitatem 
+          <lb ed="#C" n="21"/>erit tunc beatus: &amp; sic esset possibile seipsum 
+          <lb ed="#C" n="22"/>beatificare. Istud argumentum non est 
+          inuali<lb ed="#C" n="23" break="no"/>dnm contra Thomam: quia dicit quod 
+          beati<lb ed="#C" n="24" break="no"/>tudo consistit in visione &amp; non in amore: 
+          <lb ed="#C" n="25"/>ideo non sequitur si pertingat ad equalem 
+          <lb ed="#C" n="26"/>amorem: ergo erit beatus: &amp; ratio: quia non 
+          di<lb ed="#C" n="27" break="no"/>citur beatus ab amore: sed a visione: ideo 
+          te<lb ed="#C" n="28" break="no"/>nendo quod principalis pars beatitudinis est 
+          vi<lb ed="#C" n="29" break="no"/>sio: non est magna difficultas: tenendo quod 
+          isti<lb ed="#C" n="30" break="no"/>amores / seu fruitiones distinguuntur solum 
+          <lb ed="#C" n="31"/>secundum magis &amp; minus: sed tenendo quod 
+          <lb ed="#C" n="32"/>fruxitio vie &amp; patrie differunt specie: oportet 
+          <lb ed="#C" n="33"/>de necessitate concedere quod sicut fides excidit: 
+          <lb ed="#C" n="34"/>ita spes &amp; charitas acquisite.
+        </p>
+        <p xml:id="jacs34-w43106-d1e781">
+          ¶ Dico secundo 
+          <lb ed="#C" n="35"/>quod videtur mihi probabilius quod aliqua 
+          chari<lb ed="#C" n="36" break="no"/>tas vie est eque magna: immo maior quam 
+          cha<lb ed="#C" n="37" break="no"/>ritas patrie immo quicumque beatus habet 
+          tan<lb ed="#C" n="38" break="no"/>tam charitatem in via: sicut habet in patria. 
+          <lb ed="#C" n="39"/>Patet: quia numquam augetur charitas nisi 
+          virtu<lb ed="#C" n="40" break="no"/>te operis operati id est sacramenti: vel virtute 
+          <lb ed="#C" n="41"/>operis operantis id est boni motus. Insuper quando 
+          <lb ed="#C" n="42"/>quis est extra statum merendi nunquam post 
+          mor<lb ed="#C" n="43" break="no"/>tem augmentatur charitas: ergo tam intensa 
+          <lb ed="#C" n="44"/>est charitas vie sicut patrie. Et hoc tenet 
+          de<lb ed="#C" n="45" break="no"/>Gandauo in quolibetis. vt si paruulus 
+          dece<lb ed="#C" n="46" break="no"/>dat in sola gratia baptismali: non habebit ni¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>si illam: &amp; ita Plato adultus si decedat in 
+          gria<lb ed="#C" n="48" break="no"/>baptismali: &amp; cum aliquo opere meritorio in 
+          <lb ed="#C" n="49"/>patria non habebit aliud.
+        </p>
+        <p xml:id="jacs34-w43106-d1e818">
+          ¶ Resolutio est 
+          er<lb ed="#C" n="50" break="no"/>go quod aliquis in via habet maiorem 
+          charita<lb ed="#C" n="51" break="no"/>tem quam aliqui in patria: immo quicunque 
+          bea<lb ed="#C" n="52" break="no"/>tus non habet in patria nisi illam grtiam quam 
+          <lb ed="#C" n="53"/>habuit in via. Dico vltra quod actuales fruitio 
+          <lb ed="#C" n="54"/>nes ab istis procedentes differunt specie: quia 
+          <lb ed="#C" n="55"/>certum est quod noticie eiusdem obiecti quarum 
+          vna<lb ed="#C" n="56" break="no"/>fertur vt presens: &amp; alia vt absens differunt 
+          <lb ed="#C" n="57"/>specie: quia vna istarum est nata producere 
+          <lb ed="#C" n="58"/>effectum cui non est nata producere alia: 
+          er<lb ed="#C" n="59" break="no"/>go pari ratione si sint aliqui duo actus volum 
+          <lb ed="#C" n="60"/>tatis: quorum vnus feratur in obiectum vt 
+          pre<lb ed="#C" n="61" break="no"/>sens / &amp; alter non: eadem ratione dicendum 
+          <lb ed="#C" n="62"/>est quod ille fruitionesdifferunt specie: quia non 
+          <lb ed="#C" n="63"/>requiritur maior causa ad distinctionem 
+          spe<lb ed="#C" n="64" break="no"/>cificam actus voluntatis quam intellectus: sed 
+          di<lb ed="#C" n="65" break="no"/>stinctio actuum intellectus est sufficiens: 
+          er<lb ed="#C" n="66" break="no"/>go &amp; voluntatis: est ergo certum quod fruitio 
+          <lb ed="#C" n="67"/>nes vie &amp; patrie distinguuntur specie non 
+          <lb ed="#C" n="68"/>solum secundum magis &amp; minus. Et quamuis 
+          <lb ed="#C" n="69"/>istud argumentum non sit efficax ad 
+          proban<lb ed="#C" n="70" break="no"/>dum quod sequitur in omnibus: actus 
+          spe<lb ed="#C" n="71" break="no"/>cie differunt: ergo habitus: sed vt in pluribus 
+          <lb ed="#C" n="72"/>ita accidit. &amp; propterea vtraque opinio est 
+          pro<lb ed="#C" n="73" break="no"/>babilis: sed ista michi videtur probabilior: 
+          <lb ed="#C" n="74"/>quod differunt specie.
+        </p>
+        <p xml:id="jacs34-w43106-d1e876">
+          ¶ Correlarie sequitur quod 
+          <lb ed="#C" n="75"/>charitas acquisita non concurrit effectiue ad 
+          <lb ed="#C" n="76"/>fruitionem patrie: licet bene charitas infusa 
+          <lb ed="#C" n="77"/>Probatur: quia quamquam habitus infusus concurrat 
+          <lb ed="#C" n="78"/>ad actus specie distinctos sicut sol concurrit 
+          <lb ed="#C" n="79"/>tamquam vniuersalis causa ad diuersos effectus 
+          si<lb ed="#C" n="80" break="no"/>mul &amp; semel: habitus tamen acquisiti nunquam 
+          con<lb ed="#C" n="81" break="no"/>currunt nisi ad actus similes in specie: ergo 
+          <lb ed="#C" n="82"/>illa charitas que est habitus acquisitus non 
+          <lb ed="#C" n="83"/>concurrit actiue ad fruitionem patrie.
+        </p>
+        <p xml:id="jacs34-w43106-d1e898">
+          ¶ Et 
+          <lb ed="#C" n="84"/>si queratur Vtrum si per concursum dei 
+          spe<lb ed="#C" n="85" break="no"/>cialem ipsa charitas concurreret ad actum vtrum 
+          <lb ed="#C" n="86"/>tunc produceret habitum. Dico quod est 
+          pro<lb ed="#C" n="87" break="no"/>blema: propterea bene potest dici quod talis non 
+          <lb ed="#C" n="88"/>produceret habitum.
+        </p>
+        <p xml:id="jacs34-w43106-d1e911">
+          ¶ Finalicer Queritur 
+          <lb ed="#C" n="89"/>Vtrum in patria remaneat scnina Respondet 
+          <lb ed="#C" n="90"/>Bonauentura quod in patria remanet scientia 
+          <lb ed="#C" n="91"/>vie secundum essentiam seu quantum ad 
+          essen<lb ed="#C" n="92" break="no"/>tiam habitus sed non eodemmodo sicut in via. 
+          <pb ed="#P" n="392"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>Et non videtur mihi difficultas quin illi qui 
+          <lb ed="#C" n="2"/>sunt scientiores in via: erunt etiam 
+          scientio<lb ed="#C" n="3" break="no"/>res impatria: loquendo de scientia in 
+          proprio<lb ed="#C" n="4" break="no"/>gene: sed non oportet de scientia in verbo: 
+          <lb ed="#C" n="5"/>immo stat oppositum esse verum: &amp; hec 
+          suf<lb ed="#C" n="6" break="no"/>ficiant.
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

@@ -1,0 +1,1357 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="257"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w14142"><!-- sent-l3d14q1 -->
+        <head xml:id="jacs34-w14142-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w14142-Hd1e103" type="question-title">
+          Utrum intellectus 
+          Christi creatus omnia sciuit: 
+          que ab aeterno 
+          naturaliter verbum nouit
+        </head>
+        <p xml:id="jacs34-w14142-d1e106">
+          <lb ed="#C" n="55"/>¶ Distinctio decimaquarta. 
+          <lb ed="#C" n="56"/>QVeritur consequenter. 
+          <lb ed="#C" n="57"/>Vtrum intellectus 
+          Chri<lb ed="#C" n="58" break="no"/>sti creatus omnia sciuit: 
+          <lb ed="#C" n="59"/>que ab eterno 
+          naturali<lb ed="#C" n="60" break="no"/>ter verbum nouit: hoc est 
+          <lb ed="#C" n="61"/>vtrum secundum humani 
+          <lb ed="#C" n="62"/>tatem cognouit omnia: 
+          <lb ed="#C" n="63"/>que cognouit secundum diuinitatem.
+        </p>
+        <p xml:id="jacs34-w14142-d1e128">
+          ¶ 
+          In<lb ed="#C" n="64" break="no"/>primo articulo inquiritur vtrum 
+          humani<lb ed="#C" n="65" break="no"/>tas Christi cognouerit omnia cognitione 
+          <lb ed="#C" n="66"/>in verbo: siue cognitione matutina / que 
+          <lb ed="#C" n="67"/>verbum cognouit ab eterno.
+        </p>
+        <p xml:id="jacs34-w14142-d1e139">
+          ¶ In secundo 
+          <lb ed="#C" n="68"/>articulo inquiritur de cognitione 
+          Christi<lb ed="#C" n="69" break="no"/>in proprio genere: quomodo cognouit res 
+          <lb ed="#C" n="70"/>in proprio genere.
+        </p>
+        <p xml:id="jacs34-w14142-d1e149">
+          ¶ In terio mouentur dubia¬ 
+        </p>
+        <p xml:id="jacs34-w14142-d1e151">
+          <lb ed="#C" n="71"/>¶ Quantum ad primum articulum 
+          suppo<lb ed="#C" n="72" break="no"/>nendum est: quod certum est cuique quod sicut in 
+          chri<lb ed="#C" n="73" break="no"/>sto est duplex natura: ita est duplex cogni¬ ¬ 
+          <lb ed="#C" n="74"/>tio: quia quelibet naturarum Christ iest intel 
+          c<lb ed="#C" n="75" break="no"/>lectualis. In Christo est natura diuina. etis 
+          <lb ed="#C" n="76"/>in Christo est cognitio diuina: quam nihil aliud 
+          <lb ed="#C" n="77"/>est quam deus &amp; illa cognitio terminatur ad omnia 
+          <lb ed="#C" n="78"/>entia / preterita / presentia &amp; futura. Vnde 
+          <lb ed="#C" n="79"/>Christus cognitione verbi cognoscit 
+          distin<lb ed="#C" n="80" break="no"/>cte omnia possibilia: &amp; de hoc non est 
+          diffi<lb ed="#C" n="81" break="no"/>cultas. Alia est natura humana in Christo 
+          <lb ed="#C" n="82"/>que est creatura intellectualis etiam: &amp; sic in 
+          il<lb ed="#C" n="83" break="no"/>la: vel secundum illam habet Christus aliquam 
+          <lb ed="#C" n="84"/>cognitionem / quam distinguitur a verbo: quia non est 
+          <lb ed="#C" n="85"/>verbum sicut prima cognitio / neque est 
+          ani<lb ed="#C" n="86" break="no"/>ma sed accidens inherens anime: qua christus 
+          <lb ed="#C" n="87"/>formaliter cognoscit secundum humanita 
+          <lb ed="#C" n="88"/>tem sicut nos formaliter cognoscimus 
+          per<lb ed="#C" n="89" break="no"/>cognitiones nobis inherentes. &amp; sic non est 
+          <lb ed="#C" n="90"/>difficultas de prima cognitione quam 
+          ha<lb ed="#C" n="91" break="no"/>bet Christus secundum diuinitatem. sed est 
+          <lb ed="#C" n="92"/>solum difficultas de secunda quam habet secun¬ 
+          <pb ed="#P" n="258"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>dum humanitatem vtrum videlicet se extem 
+          <lb ed="#C" n="2"/>dat ad omnia obiecta ad que se extendit illa 
+          <lb ed="#C" n="3"/>quam habet secundum humanitatem. 
+        </p>
+        <p xml:id="jacs34-w14142-d1e212">
+          <lb ed="#C" n="4"/>¶ Secundo supponitur quod in Christo duplex 
+          <lb ed="#C" n="5"/>ponitur noticia loquendo de noticia 
+          sim<lb ed="#C" n="6" break="no"/>plicis apprehensionis seu simplicis visionis. 
+          <lb ed="#C" n="7"/>est quedam noticia qua cognoscit rem in 
+          ver<lb ed="#C" n="8" break="no"/>bo: &amp; est quedam qua cognouit rem in 
+          pro<lb ed="#C" n="9" break="no"/>prio genere. Vnde sicut quelibet res mundi 
+          <lb ed="#C" n="10"/>habet esse in sua propria natura: ita habet 
+          <lb ed="#C" n="11"/>esse in deo: &amp; eius ydea est in deo / deus est 
+          <lb ed="#C" n="12"/>vmago &amp; similitudo illius rei. Deus enim 
+          <lb ed="#C" n="13"/>est cuiuslibet rei noticia: quia noticia dei non 
+          <lb ed="#C" n="14"/>dist inguitur a deo: ergo deus est cuiuslibet 
+          <lb ed="#C" n="15"/>rei exemplar &amp; ymago etiam antequam res sint 
+          <lb ed="#C" n="16"/>quia ab eterno omnium rerum dicuntur esse 
+          <lb ed="#C" n="17"/>idee in deo / cum quelibet res siue presens siue 
+          <lb ed="#C" n="18"/>absens reluceat in verbo tanquam in speculo: &amp; 
+          <lb ed="#C" n="19"/>ibisit sua similitudo: quia verbum est sua 
+          si<lb ed="#C" n="20" break="no"/>militudo: &amp; videns verbum potest ipsum 
+          <lb ed="#C" n="21"/>videre secundum rationem secundum quam 
+          <lb ed="#C" n="22"/>est exemplar rei: vnde dicunt doc. ponentes 
+          <lb ed="#C" n="23"/>species quod ad cognoscendum rem in 
+          absen<lb ed="#C" n="24" break="no"/>tia rei oportet de necessitate se refectere 
+          sup<lb ed="#C" n="25" break="no"/>illam speciem que remanet in absentia &amp; in 
+          <lb ed="#C" n="26"/>illa specie cognoscitur res absens. Hinc 
+          di<lb ed="#C" n="27" break="no"/>cit Ggregorius quod omnis abstractiua 
+          noti<lb ed="#C" n="28" break="no"/>cia est intuitiua speciei: ita conformiter ad 
+          <lb ed="#C" n="29"/>cognoscendum rem absentem si deus sit 
+          no<lb ed="#C" n="30" break="no"/>bis presens illa relucet in deo tanquam in 
+          exem<lb ed="#C" n="31" break="no"/>plari. &amp; oportet apprehendere deum vt est 
+          <lb ed="#C" n="32"/>illius rei similitudo: talis noticia dicitur in 
+          <lb ed="#C" n="33"/>verbo: &amp; vocatur ab Augustino &amp; ab ali is 
+          <lb ed="#C" n="34"/>doctoribus noticia matutina: eo quod est 
+          per<lb ed="#C" n="35" break="no"/>fectior multo / quam noticia / qua cognoscitur 
+          <lb ed="#C" n="36"/>res in proprio genere. &amp; dicuntur res in verbo 
+          <lb ed="#C" n="37"/>cognosci quia verbum est exemplar illarum. 
+          Alii<lb ed="#C" n="38" break="no"/>dicunt quod res cognoscitur in verbo quando 
+          <lb ed="#C" n="39"/>videndo verbum deus infundit noticiam 
+          <lb ed="#C" n="40"/>rei quam alias non posset habere sine 
+          tali<lb ed="#C" n="41" break="no"/>infusione: quia res est absens. Sed primus 
+          <lb ed="#C" n="42"/>modus videtur probabilior.
+        </p>
+        <p xml:id="jacs34-w14142-d1e299">
+          ¶ Sed cogno 
+          <lb ed="#C" n="43"/>scere in proprio genere est cognoscere 
+          co<lb ed="#C" n="44" break="no"/>gnitione accepta ab ipsa re &amp; qualiter enti 
+          <lb ed="#C" n="45"/>tas habet esse in sua natura ita ab ipsa potest 
+          <lb ed="#C" n="46"/>capi cognitio eius. vnde cognitionem ac¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>cipere a re est ipsam cum potentia 
+          partiali<lb ed="#C" n="48" break="no"/>ter causare noticiam: &amp; illa vocatur vesper 
+          <lb ed="#C" n="49"/>tina.
+        </p>
+        <p xml:id="jacs34-w14142-d1e319">
+          ¶ Vltra supponendum / quod videtur 
+          <lb ed="#C" n="50"/>vel cognoscitur res &amp; in verbo &amp; in 
+          pro<lb ed="#C" n="51" break="no"/>prio genere: &amp; non est repugnantia. sicut in 
+          <lb ed="#C" n="52"/>materia noticiarum stat eandem rem 
+          simul<lb ed="#C" n="53" break="no"/>&amp; semel intuitiue &amp; abstractiue 
+          cognosce<lb ed="#C" n="54" break="no"/>re: &amp; dico simul &amp; semel. Vnde Christus 
+          <lb ed="#C" n="55"/>quando conuersabatur in mundo erant 
+          mul<lb ed="#C" n="56" break="no"/>ta sibi obiectiue presentia que erant in 
+          debi<lb ed="#C" n="57" break="no"/>ta approximationc / tales res ita presentes in 
+          <lb ed="#C" n="58"/>intellectu erant cause naturales ad produd 
+          <lb ed="#C" n="59"/>cendum noticiam illarum in proprio gene 
+          <lb ed="#C" n="60"/>re. Vltra / cum verbum erat presens anime 
+          <lb ed="#C" n="61"/>Christi que cognoscebat intuitiue verbum 
+          <lb ed="#C" n="62"/>poterat apprehendere verbum secundum 
+          <lb ed="#C" n="63"/>quod exemplar illius rei: &amp; tunc simul &amp; 
+          semel<lb ed="#C" n="64" break="no"/>habebat Christus alicuius rei cognitionem: 
+          <lb ed="#C" n="65"/>scilicet in verbo &amp; in proprio genere. &amp; 
+          il<lb ed="#C" n="66" break="no"/>le cognitiones adinuicem differunt specie. 
+          <lb ed="#C" n="67"/>Eorte dices / maius lumen offuscat minus: 
+          <lb ed="#C" n="68"/>sed noticia in verbo est maius lumen (queli 
+          <lb ed="#C" n="69"/>bet enim noticia est lumen anime)/ ergo no 
+          <lb ed="#C" n="70"/>ticia in verbo offuscat illam in proprio 
+          ge<lb ed="#C" n="71" break="no"/>nere.
+        </p>
+        <p xml:id="jacs34-w14142-d1e369">
+          ¶ Dico illud esse verum de lumine 
+          cor<lb ed="#C" n="72" break="no"/>porali &amp; non intellectuali: immo 
+          opposi<lb ed="#C" n="73" break="no"/>tum maius lumen confortat ad habendum 
+          <lb ed="#C" n="74"/>minus lumen intellectus: &amp; sic non est 
+          simi<lb ed="#C" n="75" break="no"/>le. lstis suppositis videlicet quod anima 
+          Chri<lb ed="#C" n="76" break="no"/>sti habuit istam noticiam scilicet in verbo / 
+          <lb ed="#C" n="77"/>&amp; in proprio genere. &amp; hoc de eadem re / 
+          <lb ed="#C" n="78"/>puta de matre sua presente (nunc autem an 
+          <lb ed="#C" n="79"/>geli habent de rebus presentibus in proprio 
+          <lb ed="#C" n="80"/>genere &amp; de absentibus solum in verbo) 
+          <lb ed="#C" n="81"/>ad noticiam in proprio genere requiritur 
+          <lb ed="#C" n="82"/>distantia: sed in verbo non requiritur 
+          acti<lb ed="#C" n="83" break="no"/>uitas mea. His ergo suppositis queritur. 
+          <lb ed="#C" n="84"/>vtrum Christus cognouit omnia in verbo 
+          <lb ed="#C" n="85"/>secundum humanitatem. Quantum ad hoc 
+          <lb ed="#C" n="86"/>dicit sanctus Tho. quod Christus secundum 
+          hu<lb ed="#C" n="87" break="no"/>manitatem cognouit omnia que 
+          cogno<lb ed="#C" n="88" break="no"/>uit verbum noticia visionis: sed non 
+          noti<lb ed="#C" n="89" break="no"/>cia simplicis scientie. Et isti antiqui vocant 
+          <lb ed="#C" n="90"/>noticiam visionis verbi: noticiam 
+          presen<lb ed="#C" n="91" break="no"/>tium preteritorum / &amp; futurorum ipsum 
+          <lb ed="#C" n="92"/>verbum: quia ipsummet verbum est sua¬ 
+          <pb ed="#P" n="259"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>noticia. &amp; dicitur simplicis 
+          apprehensio<lb ed="#C" n="2" break="no"/>nis respectu possibilium: &amp; est eadem res 
+          <lb ed="#C" n="3"/>que est noticia simplicis visionis / &amp; 
+          sim<lb ed="#C" n="4" break="no"/>plicis scientie. Sed in ordine ad diuersa ob 
+          <lb ed="#C" n="5"/>iecta totaliter vel taliter denominatur 
+          se<lb ed="#C" n="6" break="no"/>cundum Tho. quanto in aliqua re 
+          cognoscun<lb ed="#C" n="7" break="no"/>tur plures effectus tanto ipsa perfectius 
+          co<lb ed="#C" n="8" break="no"/>gnoscitur: ergo si cognoscuntur omnes 
+          effe<lb ed="#C" n="9" break="no"/>ctus possibiles in illa re: illa res 
+          comprehen<lb ed="#C" n="10" break="no"/>ditur. Exemplum: si in aliquo principio 
+          co<lb ed="#C" n="11" break="no"/>gnoscimus omnes conclusiones 
+          deducibi<lb ed="#C" n="12" break="no"/>les ex illo / dicimur comprehendere illud 
+          pri<lb ed="#C" n="13" break="no"/>cipium: sed est impossibile deum 
+          compre<lb ed="#C" n="14" break="no"/>hendi ab intellectu creato: ergo nec potest 
+          <lb ed="#C" n="15"/>intellectus creatus omnes effectus 
+          possibi<lb ed="#C" n="16" break="no"/>les in deo cognoscere. Et hec est ratio 
+          san<lb ed="#C" n="17" break="no"/>cti Thome. Vnde deum comprehendi non 
+          <lb ed="#C" n="18"/>est aliud quam deum cognosci quantum 
+          cogno<lb ed="#C" n="19" break="no"/>scibilis est: &amp; a se solo comprehenditur. 
+          vn<lb ed="#C" n="20" break="no"/>de quando noticia est tanta in genere 
+          noti<lb ed="#C" n="21" break="no"/>cie quanta est res cognita in genere 
+          cogni<lb ed="#C" n="22" break="no"/>tiuitatis: id est quando res tantum 
+          cogno<lb ed="#C" n="23" break="no"/>scitur quantum cognoscibilis est proprie 
+          di<lb ed="#C" n="24" break="no"/>citur comprehendi. Sed deus est infinite 
+          co<lb ed="#C" n="25" break="no"/>gnoscibilis: quia infinite perfectionis: &amp; sic 
+          <lb ed="#C" n="26"/>ab intellectu creato non potest comprehen 
+          <lb ed="#C" n="27"/>di. Scotus nititur probare quod illa ratio non 
+          <lb ed="#C" n="28"/>est alicuius efficacie nec apparentie. Nam 
+          si<lb ed="#C" n="29" break="no"/>sit aliquod principium puta. a. ex quo 
+          sequi<lb ed="#C" n="30" break="no"/>tur b. &amp; iterum ex. b. sequitur.c. Si ego 
+          co<lb ed="#C" n="31" break="no"/>gnoscam illud principium per hoc quod 
+          cogno<lb ed="#C" n="32" break="no"/>sco ex. b.c. non magis cognosco.a. quam prius. 
+          <lb ed="#C" n="33"/>&amp; non oportet quod quanto plures conclusio 
+          <lb ed="#C" n="34"/>nes cognoscuntur in illo principio quod 
+          tan<lb ed="#C" n="35" break="no"/>to perfectius cognoscatur illud principium. 
+          <lb ed="#C" n="36"/>immo deduco apparenter sit / a / principium 
+          <lb ed="#C" n="37"/>ex quo immediate sequuntur due conclusio 
+          <lb ed="#C" n="38"/>nes: scilicet. b. &amp;.c. per hoc quod cognosco.b. 
+          <lb ed="#C" n="39"/>conclusionem per. a. principium non 
+          cogno<lb ed="#C" n="40" break="no"/>sco perfectius. a. quam prius. Sufficit enim 
+          ap<lb ed="#C" n="41" break="no"/>plicare / a / principium ad. b. conclusionem: 
+          <lb ed="#C" n="42"/>&amp; per hoc quod ego applico in consequentia 
+          <lb ed="#C" n="43"/>euidentimon acquiro nouam noticiam / a / 
+          <lb ed="#C" n="44"/>principii: sed solum ecquiro noticiam 
+          no<lb ed="#C" n="45" break="no"/>uam / vel consequentie / vel consequentis: 
+          <lb ed="#C" n="46"/>ergo falsum est quod dicit Thomas / quo quanto 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>plures conclusiones cognoscuntur in 
+          prin<lb ed="#C" n="48" break="no"/>cipio aliquo cognoscitur perfectius illud 
+          <lb ed="#C" n="49"/>principium. Nam per talem applicationem 
+          <lb ed="#C" n="50"/>nihil penitus acquiritur de noticia 
+          principii<lb ed="#C" n="51" break="no"/>quia illa applicatio principii ad conclusio 
+          <lb ed="#C" n="52"/>nem non est ad probandum i a. principium 
+          <lb ed="#C" n="53"/>sed ad probandum conclusiones que 
+          dedu<lb ed="#C" n="54" break="no"/>cuntur ex. a. principio: ergo falsum est quod 
+          per<lb ed="#C" n="55" break="no"/>hoc quod in principio cognoscitur conclusio quod 
+          <lb ed="#C" n="56"/>oporteat illud principium perfectius cogno 
+          <lb ed="#C" n="57"/>sci. Item falsum est quod quando in causa 
+          cogno<lb ed="#C" n="58" break="no"/>scuntur plures effectus quod perfectius cogno 
+          <lb ed="#C" n="59"/>scatur. Est possibile quod peri a. noticiam 
+          co<lb ed="#C" n="60" break="no"/>gnoscam verbum. &amp; postea per noticiam 
+          <lb ed="#C" n="61"/>eandem in numero cognoscam verbum / 
+          <lb ed="#C" n="62"/>&amp; vnam creaturam / tres: quattuor &amp;c. &amp; est 
+          <lb ed="#C" n="63"/>opinio Scoti quam postea reprobabimus. 
+          <lb ed="#C" n="64"/>Non fistamus in opinione Tho. sed quan 
+          <lb ed="#C" n="65"/>tum est de opinione eius.
+        </p>
+        <p xml:id="jacs34-w14142-d1e565">
+          ¶ Vtrum posset 
+          <lb ed="#C" n="66"/>deffensari quod Christus cognouit disticte 
+          pre<lb ed="#C" n="67" break="no"/>sentia preterita &amp; futura: sed non possibilia 
+          <lb ed="#C" n="68"/>Et probo quod non: quinia si cognouit omnia 
+          praesen<lb ed="#C" n="69" break="no"/>tia distincte cognouit infinita: quia sunt in 
+          <lb ed="#C" n="70"/>finite partes proportionales. ergo. Dices quod 
+          <lb ed="#C" n="71"/>loquimur de totali. Contra cognouit 
+          distin<lb ed="#C" n="72" break="no"/>cte omnia presentia: ergo cognouit 
+          distin<lb ed="#C" n="73" break="no"/>cte suam noticiam per quam cognouit 
+          ver<lb ed="#C" n="74" break="no"/>bum: &amp; illa est vnum ens totale &amp; erat 
+          pre<lb ed="#C" n="75" break="no"/>sens. &amp; vltra cognouit distincte illam 
+          noti<lb ed="#C" n="76" break="no"/>ciam: ergo cognouit iterum distincte illam 
+          <lb ed="#C" n="77"/>noticiam secundam per quam cognouit 
+          pri<lb ed="#C" n="78" break="no"/>mam: &amp; tertiam per quam cognouit 
+          secun<lb ed="#C" n="79" break="no"/>dam / &amp; sic in infinitum: &amp; est argumentum 
+          <lb ed="#C" n="80"/>quod fit de noticiis reflexiuis. Cum ergo 
+          <lb ed="#C" n="81"/>ista secunda noticia per quam cognoscit 
+          di<lb ed="#C" n="82" break="no"/>stincte primam sit vnum ens cognouit 
+          eam<lb ed="#C" n="83" break="no"/>distincte &amp; non per semetipsam: quia nulla 
+          <lb ed="#C" n="84"/>potest esse distincta sui. &amp; tertiam per 
+          quar<lb ed="#C" n="85" break="no"/>tam: &amp; quartam per quintam. &amp; sic in 
+          infini<lb ed="#C" n="86" break="no"/>tum: ergo oportet de necessitate fateri quod 
+          ha<lb ed="#C" n="87" break="no"/>buit infinitas noticias distinctas. Nam tenem 
+          <lb ed="#C" n="88"/>do quod cognouit res distinctas per distinctas 
+          <lb ed="#C" n="89"/>noticias: non est possibile quin habuerit ifinitas 
+          <lb ed="#C" n="90"/>noticias: sicut optime deduxit argumentum. 
+          <lb ed="#C" n="91"/>Alia est opinio Henrici quod non cognoscit omnia 
+          <lb ed="#C" n="92"/>quae cognoscit verbum actualiter: quia tunc habuis¬ 
+          <pb ed="#P" n="260"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>set infinitas noticias actualiter / vel habetet 
+          <lb ed="#C" n="2"/>vnam infinite perfectionis secundum 
+          humani<lb ed="#C" n="3" break="no"/>tatem. Patet: infinita cognoscit verbum 
+          di<lb ed="#C" n="4" break="no"/>stincte. Si primum: puta distinctis noticiis 
+          <lb ed="#C" n="5"/>habetur propositum: si secundum puta 
+          vni<lb ed="#C" n="6" break="no"/>ca noticia: ergo est infinite perfectionis. 
+          Pa<lb ed="#C" n="7" break="no"/>tet. perfectior est noticia distincta duorum 
+          <lb ed="#C" n="8"/>obiectorum quam vnius: hinc est quod deus qui est 
+          <lb ed="#C" n="9"/>distincta noticia infinitorum obiectorum 
+          <lb ed="#C" n="10"/>est infinite perfectus. Dicit secundo 
+          Henri<lb ed="#C" n="11" break="no"/>cus / cognouit omnia distincte habitualiter 
+          <lb ed="#C" n="12"/>id est habuit habitum per quem poterat 
+          de<lb ed="#C" n="13" break="no"/>uenire ad distinctam noticiam / hoc est habuit 
+          <lb ed="#C" n="14"/>habitum infusum a deo per quem quando 
+          <lb ed="#C" n="15"/>volebat de presenti preterito vel 
+          possibili<lb ed="#C" n="16" break="no"/>cognoscere: poterat indistinctam noticiam 
+          <lb ed="#C" n="17"/>deuenire.
+        </p>
+        <p xml:id="jacs34-w14142-d1e667">
+          ¶ Scotus retorquet argumentum 
+          <lb ed="#C" n="18"/>in eum / quia ratio quam facit ad 
+          probatio<lb ed="#C" n="19" break="no"/>nem prime partis equaliter facit ad 
+          impro<lb ed="#C" n="20" break="no"/>bandum secundam. Dicit ergo Henricus 
+          <lb ed="#C" n="21"/>quod non potest per vnicam noticiam / quia 
+          <lb ed="#C" n="22"/>esset infinite perfectionis. Contra / inferam 
+          <lb ed="#C" n="23"/>ergo per vnum habitum non potest 
+          infini<lb ed="#C" n="24" break="no"/>ta cognoscere. Si ratio prime partis sit 
+          effi<lb ed="#C" n="25" break="no"/>cax puta quod distincta noticia duorum est per 
+          <lb ed="#C" n="26"/>fectior quam vnius: &amp; distincta quattuor quam trium 
+          <lb ed="#C" n="27"/>ergo distincta infinitorum est infinite 
+          per<lb ed="#C" n="28" break="no"/>fectionis. ego arguam quod habitus distinctus 
+          <lb ed="#C" n="29"/>duorum est perfectior quam vnius: &amp; 
+          quattuor<lb ed="#C" n="30" break="no"/>quam trium. &amp; sic in infinitum: ergo distinctus 
+          <lb ed="#C" n="31"/>infinitorum est infinite perfectionis.
+        </p>
+        <p xml:id="jacs34-w14142-d1e700">
+          ¶ Alia 
+          <lb ed="#C" n="32"/>est opinio varronis quod cogno cit omnia 
+          ha<lb ed="#C" n="33" break="no"/>bitu. id est habet vnam noticiam que potest 
+          <lb ed="#C" n="34"/>ei omne obiectum representare non per 
+          ha<lb ed="#C" n="35" break="no"/>bitum inclinantem ad directam 
+          cognitio<lb ed="#C" n="36" break="no"/>nem: sed habuit vnam noticiam per quam 
+          <lb ed="#C" n="37"/>vnumquodque obiectum cognoscibile 
+          pote<lb ed="#C" n="38" break="no"/>rat cognoscere. Vnde Varro dicit sicut Sco. 
+          <lb ed="#C" n="39"/>de noticia in verbo: scilicet quod illa per quam 
+          <lb ed="#C" n="40"/>video essentiam diuinam potest esse alterius 
+          <lb ed="#C" n="41"/>obiecti mediante ipsa inuariata quam nunc sit: 
+          <lb ed="#C" n="42"/>hoc est nunc representat mihi formaliter 
+          ver<lb ed="#C" n="43" break="no"/>bum &amp; a / creaturam. dico quod iprisia inuariata 
+          po<lb ed="#C" n="44" break="no"/>tetrepresentare cum / a / creatura / be/ creaturam 
+          <lb ed="#C" n="45"/>de nouo: ita quod potest mini representare aliud 
+          <lb ed="#C" n="46"/>obiectum mediatum quam nunc representet mi¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>chi non immediate: quia verbum est 
+          obid<lb ed="#C" n="48" break="no"/>ctum immediatum.
+        </p>
+        <p xml:id="jacs34-w14142-d1e742">
+          ¶ Dicit ergo Varro 
+          co<lb ed="#C" n="49" break="no"/>gnoscere omnia habitualiter in verbo est 
+          <lb ed="#C" n="50"/>cognoscere noticia qua immediate 
+          cogno<lb ed="#C" n="51" break="no"/>scit verbum. &amp; per illam inuariatam potest 
+          <lb ed="#C" n="52"/>omne cognoscibile cognoscere. Si inferas 
+          <lb ed="#C" n="53"/>ergo quilibet beatus cognoscit omnia 
+          pos<lb ed="#C" n="54" break="no"/>sibilia in verbo sicut Christus: dicit non est 
+          <lb ed="#C" n="55"/>simile / quia deus non vult presentare 
+          vnun<lb ed="#C" n="56" break="no"/>quodque obiectum cuilibet alteri sicut 
+          Chri<lb ed="#C" n="57" break="no"/>sto: verum est quod vnumquodque cognoscibile 
+          <lb ed="#C" n="58"/>potest cognoscere beatus: sed deus non 
+          dis<lb ed="#C" n="59" break="no"/>posuit ostendere / secus est de Christo. 
+          Ga<lb ed="#C" n="60" break="no"/>briel post Ocham impugnat hanc opinio 
+          <lb ed="#C" n="61"/>nem: puta quod non est possibile quod de nouo 
+          <lb ed="#C" n="62"/>transeat noticia in aliud obiectum in quod 
+          <lb ed="#C" n="63"/>nunc non transit / puta quod non est possibile 
+          <lb ed="#C" n="64"/>quod noticia que nunc representat verbum 
+          po<lb ed="#C" n="65" break="no"/>stea representet aliud obiectum. Ratio / quia 
+          <lb ed="#C" n="66"/>noticia naturaliter representat: &amp; est 
+          natu<lb ed="#C" n="67" break="no"/>ralis similitudo omnium que 
+          representan<lb ed="#C" n="68" break="no"/>tur per eam: ergo si vno tempore est 
+          simili<lb ed="#C" n="69" break="no"/>tudo: est alio tempore similitudo / quia 
+          si<lb ed="#C" n="70" break="no"/>hoc a natura sibi conuenit: non potest ab 
+          <lb ed="#C" n="71"/>ea aufferri: &amp; si ex natura conuenit ei non 
+          re<lb ed="#C" n="72" break="no"/>presentare nunc hoc obiectum non potest 
+          <lb ed="#C" n="73"/>alio tempore representare. Et est argumen 
+          <lb ed="#C" n="74"/>tum apparens: quod tamen facile solui 
+          pos<lb ed="#C" n="75" break="no"/>set. &amp; diceretur quod noticia qua videtur 
+          ver<lb ed="#C" n="76" break="no"/>bum representat illud naturaliter: &amp; alia 
+          ob<lb ed="#C" n="77" break="no"/>iecta non naturaliter: sed ad placitum dei: 
+          <lb ed="#C" n="78"/>quia deus est exemplar liberum: sed alia est 
+          <lb ed="#C" n="79"/>apparentior opinio &amp; fundamentum ocham 
+          <lb ed="#C" n="80"/>est quod nunquam vna noticia potest transire in ali. 
+          <lb ed="#C" n="81"/>quod obiectum quod prius non 
+          represen<lb ed="#C" n="82" break="no"/>tabat / pari forma si iam representat aliquod 
+          <lb ed="#C" n="83"/>obiectum nunquam potest remanere in esse 
+          no<lb ed="#C" n="84" break="no"/>ticie: &amp; non representare: quia naturaliter 
+          <lb ed="#C" n="85"/>illud representat &amp; non aliud. quare &amp; est. 
+        </p>
+        <p xml:id="jacs34-w14142-d1e825">
+          <lb ed="#C" n="86"/>¶ Recitate sunt quattuor opiniones: an 
+          <lb ed="#C" n="87"/>Christus secundum humanitatem videat 
+          <lb ed="#C" n="88"/>omnia que verbum videt. prima sho. quod 
+          <lb ed="#C" n="89"/>videt actu que verbum scit scientia visionis: 
+          <lb ed="#C" n="90"/>id est presentia praeterita &amp; futura. Henri. dicit 
+          <lb ed="#C" n="91"/>quod videt omnia habitu: sed non actu. id est 
+          <lb ed="#C" n="92"/>habec habirualem nocinciam mnas dianee arx¬ 
+          <pb ed="#P" n="261"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>potest producere vniuscuiusque obiecti 
+          vi<lb ed="#C" n="2" break="no"/>sionem. Varro dicit quod videt habitu id est habet 
+          <lb ed="#C" n="3"/>vnam noticiam quam potest ei omne obiectum repeqetare. 
+          <lb ed="#C" n="4"/>Consequenter Ocham. xii. qud quarti 
+          senten<lb ed="#C" n="5" break="no"/>tiarum. &amp; Gabriel supponit pro opinione 
+          <lb ed="#C" n="6"/>Ocham quod habet prima distinctione 
+          pri<lb ed="#C" n="7" break="no"/>mi quod visio beatifica &amp; fruitio est a solo deo 
+          <lb ed="#C" n="8"/>lta quod anima beati non se habet actiue 
+          respe<lb ed="#C" n="9" break="no"/>ctu illorum actuum: ita quod nihil agit: sed 
+          se<lb ed="#C" n="10" break="no"/>habet pure passiue sicut aqua se habet pure 
+          <lb ed="#C" n="11"/>passiue recipiendo caliditatem: notum est 
+          <lb ed="#C" n="12"/>quod deus agit gratiam se solo &amp; ista est 
+          suppo<lb ed="#C" n="13" break="no"/>sitio doc. ex doctrina Ocham quod anima 
+          pu<lb ed="#C" n="14" break="no"/>re passiue se habet respectu actuum 
+          beatifi<lb ed="#C" n="15" break="no"/>corum &amp; nullo modo actiue. &amp; sic non est 
+          <lb ed="#C" n="16"/>de ratione cognitionis quod sit apotentia 
+          cui<lb ed="#C" n="17" break="no"/>inheret. Ideo non sequitur hec potentia 
+          co<lb ed="#C" n="18" break="no"/>gnoscit per hanc noticiam: ergo agit illam: 
+          <lb ed="#C" n="19"/>quamuis Dealyaco contradicat sibi li cet 
+          gra<lb ed="#C" n="20" break="no"/>tia &amp; gloria sit a solo deo: tamen de ratione 
+          <lb ed="#C" n="21"/>noticie dicit quod sit effectiua a potentia cuius 
+          <lb ed="#C" n="22"/>est. Consequenter dicit Ocham sicut 
+          noti<lb ed="#C" n="23" break="no"/>cia beatifica que est verbi est a solo deo. lta 
+          <lb ed="#C" n="24"/>noticia in verbo creature est a solo deo. 
+          to<lb ed="#C" n="25" break="no"/>ta positio consistit in quattuor. Primum est 
+          <lb ed="#C" n="26"/>declaratum. secundum est sicut noticia 
+          ver<lb ed="#C" n="27" break="no"/>bi est a solo deo. ita noticia creature in 
+          ver<lb ed="#C" n="28" break="no"/>bo: &amp; illa vocatur in verbo quam deus 
+          in<lb ed="#C" n="29" break="no"/>fundit cum videtur verbum. Sed noticia in 
+          <lb ed="#C" n="30"/>verbo est a solo deo sicut noticia verbi. 
+        </p>
+        <p xml:id="jacs34-w14142-d1e912">
+          <lb ed="#C" n="31"/>¶ Ex quo sequitur quod potest videri verbum 
+          <lb ed="#C" n="32"/>nulla creatura visa in verbo / &amp; videri verbum 
+          <lb ed="#C" n="33"/>cum vna creatura aliis creaturis non visis 
+          <lb ed="#C" n="34"/>in verbo. nam verbum &amp; creatura 
+          distingun<lb ed="#C" n="35" break="no"/>tur: ergo deus potest infundere visionem 
+          <lb ed="#C" n="36"/>verbi &amp; alicuius creature &amp; non alterius / 
+          <lb ed="#C" n="37"/>&amp; solius verbi sine visione creature. tertium 
+          <lb ed="#C" n="38"/>punctum est in quo consistit. deus cum 
+          vi<lb ed="#C" n="39" break="no"/>detur verbum potest infundere vnam 
+          visio<lb ed="#C" n="40" break="no"/>nem creature in verbo que nullomodo erit 
+          <lb ed="#C" n="41"/>verbi: &amp; potest infundere vnam noticiam 
+          <lb ed="#C" n="42"/>creature in verbo que simul erit verbi / sicut 
+          <lb ed="#C" n="43"/>apud Ocham aliquando vnico actu 
+          diligi<lb ed="#C" n="44" break="no"/>tur deus &amp; creatura: aliquando distinctis 
+          <lb ed="#C" n="45"/>actibus ita stat quod videatur verbum &amp; 
+          crea<lb ed="#C" n="46" break="no"/>turain verbo eadem visione Sdistincis vi¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>sionibus: &amp; vtraque istarum erit beatifica. 
+          <lb ed="#C" n="48"/>Quarto dicit. illa noticia que est primo 
+          so<lb ed="#C" n="49" break="no"/>lius verbi nunquam potest effici noticia creatu 
+          <lb ed="#C" n="50"/>re. &amp; illa noticia que est vtriusque nunquam 
+          po<lb ed="#C" n="51" break="no"/>test remanere quin sit noticia vtriusque simul 
+          <lb ed="#C" n="52"/>ita quod non potest remanere &amp; sit notia solius 
+          <lb ed="#C" n="53"/>verbi. Tota ratio doctoris est / quia omnis 
+          <lb ed="#C" n="54"/>noticia est naturaliter noticia cuiuscum que 
+          cu<lb ed="#C" n="55" break="no"/>ius est noticia: &amp; naturalis similitudo &amp; 
+          na<lb ed="#C" n="56" break="no"/>turale exemplar eius. sicut est illud quod 
+          con<lb ed="#C" n="57" break="no"/>uenit naturaliter alicui ipso manente non 
+          <lb ed="#C" n="58"/>potest ab eo aufferri: ergo cum illa noticia que 
+          <lb ed="#C" n="59"/>simul est verbi &amp; creature in verbo sit 
+          notin<lb ed="#C" n="60" break="no"/>cia naturalis verbi &amp; creature: sicut non potest 
+          <lb ed="#C" n="61"/>remanere noticia verbi: quin sit noticia 
+          verbi<lb ed="#C" n="62" break="no"/>ita non potest remanere in verbo quin sit noticia 
+          <lb ed="#C" n="63"/>creature in verbo: eodem modo probatur 
+          secun<lb ed="#C" n="64" break="no"/>dum. Fuerunt aliqui dicentes: quod omnis 
+          noti<lb ed="#C" n="65" break="no"/>cia cuiuscunque rei per diuinam voluntatem 
+          <lb ed="#C" n="66"/>potest effici noticia alterius eiusdem speciei. 
+          <lb ed="#C" n="67"/>Sed dicitur quod noticia vnius rei non potest 
+          <lb ed="#C" n="68"/>effici noticia alterius rei: cuius non est 
+          mo<lb ed="#C" n="69" break="no"/>do noticia.
+        </p>
+        <p xml:id="jacs34-w14142-d1e1002">
+          ¶ Ex quo sequitur quod noticia qua 
+          <lb ed="#C" n="70"/>videtur verbum &amp; res in verbo simul &amp; 
+          il<lb ed="#C" n="71" break="no"/>la qua solum videtur verbum: distinguntur 
+          <lb ed="#C" n="72"/>specie. Ratio est quandocunque sunt duo &amp; 
+          <lb ed="#C" n="73"/>vni conuenit naturaliter aliquid quod alteri 
+          re<lb ed="#C" n="74" break="no"/>pugnat illa distinguntur / &amp; est bonum 
+          argu<lb ed="#C" n="75" break="no"/>mentum ad probandum distinctionem 
+          spe<lb ed="#C" n="76" break="no"/>cificam: hoc conuenit isti &amp; non illi. Igitur 
+          <lb ed="#C" n="77"/>distinguntur specie: sed sic est quod conuenit 
+          na<lb ed="#C" n="78" break="no"/>turaliter isti secunde noticie qua videntur duo 
+          <lb ed="#C" n="79"/>scilicet res in verbo &amp; ipsum verbum 
+          repre<lb ed="#C" n="80" break="no"/>sentare illa duo: &amp; alteri repugnat 
+          represen<lb ed="#C" n="81" break="no"/>tare illa duo: sed solum verbum representat. 
+          <lb ed="#C" n="82"/>igitur. Quandocunque sunt duo indiuidua: 
+          <lb ed="#C" n="83"/>&amp; aliquid ex natura rei conuenit vni quod y 
+          <lb ed="#C" n="84"/>repugnat alteri: illa distinguntur specie. 
+          <lb ed="#C" n="85"/>Dices / ergo noticia sortis / &amp; noticia plato 
+          <lb ed="#C" n="86"/>nis distinguerentur specie. &amp; hoc tangit 
+          <lb ed="#C" n="87"/>Ocham in quodam quolibeto. Patet: 
+          noti<lb ed="#C" n="88" break="no"/>cie sortis repugnat representare platonem: &amp; 
+          <lb ed="#C" n="89"/>hoc ex natura rei: quia ex natura rei conuenit 
+          ei<lb ed="#C" n="90" break="no"/>repqnntare sortem: ergo ex natura rei aliquid 
+          conue<lb ed="#C" n="91" break="no"/>uenit noticie sortis quod repugnat noticie 
+          <lb ed="#C" n="92"/>platonis: &amp; ccontra. ergo distinguntur specie: 
+          <pb ed="#P" n="262"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>sed hoc videtur falsum: quia penes distinctio 
+          <lb ed="#C" n="2"/>nem obiectorum attenditr distinctio noticiatum: 
+          <lb ed="#C" n="3"/>ergo illud quod dictum est non videtur 
+          suf<lb ed="#C" n="4" break="no"/>fidens: videlicet hoc conuenit huic indiui 
+          <lb ed="#C" n="5"/>duo ex natura rei &amp; repugnat alteri: ergo 
+          <lb ed="#C" n="6"/>differunt specie. Multi dicerent quod repugnat 
+          <lb ed="#C" n="7"/>be. calori producere calorem productum ab 
+          a<lb ed="#C" n="8" break="no"/>calore: vt calorem quem potest. a. ignis 
+          pro<lb ed="#C" n="9" break="no"/>ducere non potest. b. ignis producere. &amp; 
+          <lb ed="#C" n="10"/>ideo non sequitur / hoc ex natura rei 
+          compe<lb ed="#C" n="11" break="no"/>tit huic indiuiduo / &amp; hoc idem numero 
+          re<lb ed="#C" n="12" break="no"/>pugnat alteri: ergo distinguntur specie. Sed 
+          <lb ed="#C" n="13"/>bene sequitur hoc conuenit huic indiuiduo 
+          <lb ed="#C" n="14"/>&amp; alteri a tota specie non potest 
+          compete<lb ed="#C" n="15" break="no"/>re: ergo distinguntur specie. iam dico in 
+          pro<lb ed="#C" n="16" break="no"/>posito quis noticie platonis repugnet 
+          re<lb ed="#C" n="17" break="no"/>presentare sortem innumero: tamen non 
+          ei<lb ed="#C" n="18" break="no"/>repugnat reprisnsentare aliquid quod est 
+          eius<lb ed="#C" n="19" break="no"/>dem speciei cum sorte puta prlatonem. 
+          suf<lb ed="#C" n="20" break="no"/>ficit enim quod competat: vel natum sit 
+          compe<lb ed="#C" n="21" break="no"/>tere. Vnde dico quod ista noticia qua 
+          cogno<lb ed="#C" n="22" break="no"/>scitur verbum non potest repre sentare 
+          crea<lb ed="#C" n="23" break="no"/>turam nec aliquid eiusdem speciei. Et sic 
+          <lb ed="#C" n="24"/>adhuc argumentum currit quod differunt 
+          spe<lb ed="#C" n="25" break="no"/>cie.
+        </p>
+        <p xml:id="jacs34-w14142-d1e1113">
+          ¶ Secundo notandum quando dicitur 
+          <lb ed="#C" n="26"/>aliquid est in deo: potest multipliciter intel 
+          <lb ed="#C" n="27"/>ligi. Vno modo quod sit realiter secundum suan 
+          <lb ed="#C" n="28"/>essentiam in deo quemad modum dicimus 
+          ma<lb ed="#C" n="29" break="no"/>teria &amp; anima sunt in homine secundum 
+          pro<lb ed="#C" n="30" break="no"/>prias entitates: &amp; isto modo nihil est in deo. 
+          <lb ed="#C" n="31"/>Alio modo aliquid dicitur esse in deo 
+          ob<lb ed="#C" n="32" break="no"/>iectiue. id est cognoscitur a deo sicut omnes 
+          <lb ed="#C" n="33"/>creature ab eterno fuerunt in deo. llla enim 
+          <lb ed="#C" n="34"/>que cognoscuntur ab aliquo sunt in eo 
+          ob<lb ed="#C" n="35" break="no"/>iectiue. Tertio modo. Aliquid dicitur esse 
+          <lb ed="#C" n="36"/>in deo eminenter. id est continet omnem 
+          per<lb ed="#C" n="37" break="no"/>fectionem: &amp; omnes perfectiones creature 
+          <lb ed="#C" n="38"/>sunt in deo. Iam antequam respoedeatur est dif. 
+          <lb ed="#C" n="39"/>ficultas. Vtrum potentia creata possit simul 
+          <lb ed="#C" n="40"/>&amp; semel infinita cognoscere. Si non euidens 
+          <lb ed="#C" n="41"/>est quod anima christi non cognoscebat omnia quam deus 
+          co<lb ed="#C" n="42" break="no"/>gnouit. Si sic videndum est: an repugnet stel 
+          <lb ed="#C" n="43"/>lectui / non enim repugnat intellectui creato 
+          infi<lb ed="#C" n="44" break="no"/>nita confuse cognoscere: nam cognoscendo 
+          <lb ed="#C" n="45"/>hominem cognosco omnes homines possibiles 
+          <lb ed="#C" n="46"/>&amp; de hoc non est difficultas.
+        </p>
+        <p xml:id="jacs34-w14142-d1e1161">
+          ¶ Sed est dis¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>ficultas: an possit intellectus creatus 
+          infini<lb ed="#C" n="48" break="no"/>ta distincte cognoscere. vel distinctis 
+          no<lb ed="#C" n="49" break="no"/>ticiis vel vnica noticia simul &amp; semel. lta quod 
+          <lb ed="#C" n="50"/>quilibet eorum representabitur vnica 
+          noti<lb ed="#C" n="51" break="no"/>cia distincta in intellectu. De hoc duo sunt 
+          <lb ed="#C" n="52"/>modi dicendi: Grego. dicit quod potest 
+          infini<lb ed="#C" n="53" break="no"/>tis distinctis cognitionibus infinita 
+          cogno<lb ed="#C" n="54" break="no"/>scere: ita quod est possibile quod anima cognoscat 
+          <lb ed="#C" n="55"/>infinita distincte per infinitas distinctas no 
+          <lb ed="#C" n="56"/>ticias: ita quod singule noticie singula 
+          represen<lb ed="#C" n="57" break="no"/>tabunt obiecta. Ratio gre. non repugnat 
+          <lb ed="#C" n="58"/>quin deus producat in anma &amp; ponat 
+          sub<lb ed="#C" n="59" break="no"/>iectiue infinitas species: Supponamus quod sit 
+          <lb ed="#C" n="60"/>ponendum infinitum: &amp; anima est infinito 
+          <lb ed="#C" n="61"/>rum capax. Patet: quinandocunque aliquod 
+          <lb ed="#C" n="62"/>agens cum vno adiutorio producit vnum 
+          <lb ed="#C" n="63"/>effectum: si superueniente secundo 
+          adiuto<lb ed="#C" n="64" break="no"/>rio producat secundum: non potest 
+          argui<lb ed="#C" n="65" break="no"/>maior actiuitas illius potentie. exemplum 
+          <lb ed="#C" n="66"/>Gregorii. lumen in medio cum adiutorio 
+          <lb ed="#C" n="67"/>coloris approximati producit in medium 
+          <lb ed="#C" n="68"/>speciem coloris: &amp; illa species producitur 
+          <lb ed="#C" n="69"/>partialiter a lumine &amp; colore / hinc est quod in 
+          <lb ed="#C" n="70"/>tenebris non producuntur: ergo illud lumen 
+          <lb ed="#C" n="71"/>requiritur tanquam causa efficiens. Vltra si eidem 
+          <lb ed="#C" n="72"/>medio applicetur secundus color non 
+          ob<lb ed="#C" n="73" break="no"/>stante productione priorum specierum 
+          pro<lb ed="#C" n="74" break="no"/>ducet tantas sicut prius. Et si tertius 
+          appli<lb ed="#C" n="75" break="no"/>cetur: iterum tantas producet: &amp; sic in 
+          infi<lb ed="#C" n="76" break="no"/>nitum. &amp; ex hoc non arguitur maior actiui 
+          <lb ed="#C" n="77"/>tas illius luminis: &amp; si applicetur infinitus 
+          <lb ed="#C" n="78"/>color producet infinitas species. Eodem 
+          <lb ed="#C" n="79"/>modo: si intellectus cum vna specie 
+          produ<lb ed="#C" n="80" break="no"/>cit noticiam: &amp; cum secunda specie 
+          produ<lb ed="#C" n="81" break="no"/>cit aliam: &amp; sic consequenter / non potest 
+          ar<lb ed="#C" n="82" break="no"/>gui infinita actiuitas intellectus: quia 
+          pro<lb ed="#C" n="83" break="no"/>ducere infinitos actus cum adiutorio 
+          infi<lb ed="#C" n="84" break="no"/>nito non est infinite agere: vt dicit 
+          Grego<lb ed="#C" n="85" break="no"/>rius. &amp; hoc de intellecu separato &amp; non ag 
+          <lb ed="#C" n="86"/>grauato corpore. Si eso deus infunderet 
+          <lb ed="#C" n="87"/>infinitas distinctas species infinitorum 
+          ob<lb ed="#C" n="88" break="no"/>iectorum cum illis infinitis speciebus 
+          intel<lb ed="#C" n="89" break="no"/>lectus posset infinitas noticias producere. 
+          <lb ed="#C" n="90"/>Adhuc secundum Ocham non sequitur / hoc producit 
+          <lb ed="#C" n="91"/>infinitos effectus equales non comnicantes sine 
+          <lb ed="#C" n="92"/>adiutorio infinito: ergo est infinite actiuitatis 
+          <pb ed="#P" n="263"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>Nam si essent infinita pedalia applicata i a. 
+          <lb ed="#C" n="2"/>igni produceret ifinitos calores / vt a ignis 
+          <lb ed="#C" n="3"/>potest producere calorem vt quatuor in 
+          il<lb ed="#C" n="4" break="no"/>lis infinitis pedalibus si ponerentur 
+          pene<lb ed="#C" n="5" break="no"/>ratiue: ergo etiam si possent applicari. a. 
+          <lb ed="#C" n="6"/>ign i in quodlibet illorum producet calidita 
+          <lb ed="#C" n="7"/>tem vt quattuor. Nam si applicentur 
+          due<lb ed="#C" n="8" break="no"/>aque in duobus poculis ita quod non se iuuent 
+          <lb ed="#C" n="9"/>ad resistendum: quelibet erit ita cito 
+          calefa<lb ed="#C" n="10" break="no"/>cta ac si non esset nisi vna: &amp; ignis equae cito in 
+          <lb ed="#C" n="11"/>quamlibet producet calorem vt quattuor 
+          <lb ed="#C" n="12"/>ac si esset vna sola. Et si per impossibile / vel 
+          <lb ed="#C" n="13"/>possibile applicarentur infinite sine 
+          adiuto<lb ed="#C" n="14" break="no"/>rio infinito / infinitos produceret calores. 
+          <lb ed="#C" n="15"/>Nam passum non adiuuat actiue 
+          producen<lb ed="#C" n="16" break="no"/>do. Ideo ista consequentia non valet. Hoc 
+          <lb ed="#C" n="17"/>agit infinitos actus equales non 
+          communi<lb ed="#C" n="18" break="no"/>cantes: ergo hoc agens infinste agit: ergo non 
+          <lb ed="#C" n="19"/>potest argui. Hoc agens potest simul &amp; 
+          se<lb ed="#C" n="20" break="no"/>mel infinitos effectus producere: ergo 
+          infi<lb ed="#C" n="21" break="no"/>nite agit.
+        </p>
+        <p xml:id="jacs34-w14142-d1e1315">
+          ¶ Dices / Penes quid ergo 
+          atten<lb ed="#C" n="22" break="no"/>ditur infinita actiuitas. Dicit Ocham quod per 
+          <lb ed="#C" n="23"/>hoc quod est posse producere vnum 
+          effe<lb ed="#C" n="24" break="no"/>ctum: qui erit infinitus in vno passo / vnde 
+          <lb ed="#C" n="25"/>ingnis non potest in vno passo infinitum 
+          ca<lb ed="#C" n="26" break="no"/>lorem producere: immo quocunque 
+          produ<lb ed="#C" n="27" break="no"/>cto est alicuius certi gradus.
+        </p>
+        <p xml:id="jacs34-w14142-d1e1331">
+          ¶ Sed si daretur 
+          <lb ed="#C" n="28"/>aliquod agens quod posset infinitum pro 
+          <lb ed="#C" n="29"/>ducere in vno passo esset infinite actiuitatis: 
+          <lb ed="#C" n="30"/>&amp; sic concluditur infinitas apud Ocham. 
+        </p>
+        <p xml:id="jacs34-w14142-d1e1340">
+          <lb ed="#C" n="31"/>¶ Similiter non valet / intellectus potest 
+          si<lb ed="#C" n="32" break="no"/>mul infinita obiecta cognoscere: ergo est 
+          in<lb ed="#C" n="33" break="no"/>finite actiuitatis.
+        </p>
+        <p xml:id="jacs34-w14142-d1e1350">
+          ¶ Aliis videtur puta Ade 
+          <lb ed="#C" n="34"/>&amp; Andree de castro / quod non potest: non 
+          pro<lb ed="#C" n="35" break="no"/>pter hoc quod esset infinite actiuitatis: sicut 
+          osten<lb ed="#C" n="36" break="no"/>dunt Ocham / &amp; Gregorius: sed propter 
+          <lb ed="#C" n="37"/>hoc quia esset infinite cognoscibilitatis: &amp; 
+          <lb ed="#C" n="38"/>cognoscibilitas dicit perfectionem 
+          simpli<lb ed="#C" n="39" break="no"/>citer. E si concederetur infinite 
+          cognoscibi<lb ed="#C" n="40" break="no"/>litatis deberet concedi infinite perfectionis 
+          <lb ed="#C" n="41"/>Nam posse cognoscere vnum obiectum est 
+          <lb ed="#C" n="42"/>actus perfectionis / &amp; duo maioris / &amp; tria 
+          <lb ed="#C" n="43"/>simul &amp; semel: adhuc maioris: ergo posse 
+          <lb ed="#C" n="44"/>simul / &amp; semel infinita est infinite 
+          cognosci<lb ed="#C" n="45" break="no"/>bilitatis: &amp; tunc bene sequitur. hec 
+          poten<lb ed="#C" n="46" break="no"/>tia potestsimul / &amp; senel infinita cognosce¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>re: ergo est infinite cognoscibilitatis.
+        </p>
+        <p xml:id="jacs34-w14142-d1e1385">
+          ¶ 
+          An<lb ed="#C" n="48" break="no"/>dreas facit argumentum contra se: quod non 
+          <lb ed="#C" n="49"/>soluit: vult probare quod cum finita 
+          cognosci<lb ed="#C" n="50" break="no"/>bilicate adhuc stet infinita simul 
+          cognosce<lb ed="#C" n="51" break="no"/>re distincte: &amp; supponamus quod anima solum 
+          <lb ed="#C" n="52"/>sit cognoscibilitatis vt octo. est possibile 
+          <lb ed="#C" n="53"/>quod cognoscat vnum obiectum vt sex: adhuc 
+          <lb ed="#C" n="54"/>capacitas cognitionis nondum est 
+          comple<lb ed="#C" n="55" break="no"/>ta: potesta dhuc vt vnum aliud obiectum 
+          co<lb ed="#C" n="56" break="no"/>gnoscere &amp; cum dimidio: puta 
+          cognosce<lb ed="#C" n="57" break="no"/>ret vt septem cum dimidio: tunc diuidamus 
+          <lb ed="#C" n="58"/>octo per partes proportionales. primo in 
+          <lb ed="#C" n="59"/>quattuor: iterum in duo &amp; sic 
+          consequen<lb ed="#C" n="60" break="no"/>ter: tunc ex illis simul iunctis resultarent 
+          so<lb ed="#C" n="61" break="no"/>lum octo: si vna noticia vt quatuor esset in 
+          <lb ed="#C" n="62"/>anima respectu.d a. obiecti. secunda 
+          respectube<lb ed="#C" n="63" break="no"/>obiecti. &amp; sic in infinitum adhuc per istas 
+          in<lb ed="#C" n="64" break="no"/>finitas noticias se excedentes 
+          proportiona<lb ed="#C" n="65" break="no"/>liter repleretur solum capacitas intellectus 
+          <lb ed="#C" n="66"/>finite &amp; omnes sunt compossibiles in intel 
+          <lb ed="#C" n="67"/>lectu. Patet: aggregatum ex omnibus illis 
+          <lb ed="#C" n="68"/>cognitionibus resultaret solum vt octo: &amp; 
+          <lb ed="#C" n="69"/>habet capacitatem intellectualem vt octo. 
+          <lb ed="#C" n="70"/>igitur.
+        </p>
+        <p xml:id="jacs34-w14142-d1e1437">
+          ¶ Dico quod non est inconueniens 
+          ani<lb ed="#C" n="71" break="no"/>mam cognoscere infinita infinitis distinctis 
+          <lb ed="#C" n="72"/>noticiis dummodo ille noticie se excedant 
+          se<lb ed="#C" n="73" break="no"/>cundum proportionem: &amp; se habeant sicut 
+          par<lb ed="#C" n="74" break="no"/>tes proportionales alicuius continui / vel 
+          alicu<lb ed="#C" n="75" break="no"/>ius intentionis: &amp; hoc tenendo quod intentio 
+          <lb ed="#C" n="76"/>qualiscunque parua sufficit ad esse noticiam: 
+          <lb ed="#C" n="77"/>&amp; oportet capere noticias diuersarum 
+          spe<lb ed="#C" n="78" break="no"/>cierum: vel saltem que se non intendant.
+        </p>
+        <p xml:id="jacs34-w14142-d1e1457">
+          ¶ Dicit 
+          <lb ed="#C" n="79"/>ergo secunda opinio quod non est possibile quod 
+          <lb ed="#C" n="80"/>infinita cognoscat &amp; quod equae intense quod libet 
+          <lb ed="#C" n="81"/>illorum: quia tunc manifeste argueretur in 
+          <lb ed="#C" n="82"/>finita cognoscibilitas: &amp; per consequens in 
+          <lb ed="#C" n="83"/>finita perfectio.
+        </p>
+        <p xml:id="jacs34-w14142-d1e1470">
+          ¶ In primo articulo quere 
+          <lb ed="#C" n="84"/>batur. Vtrum anima Christi cognouit omv 
+          <lb ed="#C" n="85"/>nia in verbo / que verbum cognouir: &amp; 
+          po<lb ed="#C" n="86" break="no"/>situs est multiplex modus.
+        </p>
+        <p xml:id="jacs34-w14142-d1e1479">
+          ¶ Quantum ad 
+          <lb ed="#C" n="87"/>istum articulum inuestigandum est 
+          conse<lb ed="#C" n="88" break="no"/>quenter quid est cognostere in verbo 
+          secun<lb ed="#C" n="89" break="no"/>dum diuersas opiniones: &amp; vtrum sit 
+          ea<lb ed="#C" n="90" break="no"/>dem cognitio / qua cognoscitur res in 
+          ver<lb ed="#C" n="91" break="no"/>bo: &amp; ipsum verbum / &amp; postea alies res. 
+        </p>
+        <p xml:id="jacs34-w14142-d1e1493">
+          <lb ed="#C" n="92"/>¶ Et resolutorie dico quod non est eadem: 
+          <pb ed="#P" n="264"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>quia implicat nunc aliquam noticiam non 
+          <lb ed="#C" n="2"/>esse noticiam alicuius rei: &amp; postea esse 
+          no<lb ed="#C" n="3" break="no"/>tiam illius. Vnde bene verum est quod noticia 
+          <lb ed="#C" n="4"/>que nunc est noticia vnius potest non ese no 
+          <lb ed="#C" n="5"/>ticia illius: quia potest poni in subiecto non 
+          <lb ed="#C" n="6"/>vitaliter preceptiuo: sed si non est noticia 
+          <lb ed="#C" n="7"/>huius rei non potest postea effici nocicia 
+          il<lb ed="#C" n="8" break="no"/>lius. Respondendo ad questionem sit prima 
+          <lb ed="#C" n="9"/>conclusio.
+        </p>
+        <p xml:id="jacs34-w14142-d1e1522">
+          ¶ Anima Christi inverbo potest 
+          <lb ed="#C" n="10"/>cognoscere omnia nedum presentia / prete 
+          <lb ed="#C" n="11"/>rita / &amp; futura / sed etiam possibilia. Patet 
+          per<lb ed="#C" n="12" break="no"/>illud Ioannis primo. Plenum gratia &amp; 
+          ve<lb ed="#C" n="13" break="no"/>ritate: &amp; secundum expositionem 
+          Augusti<lb ed="#C" n="14" break="no"/>ni Veritas referturad sapientiam: &amp; si foret 
+          <lb ed="#C" n="15"/>aliquod possibile cognoscibile quod non 
+          <lb ed="#C" n="16"/>posset cognoscere Christus secundum an 
+          i<lb ed="#C" n="17" break="no"/>mam non esset plenus sapientia: ergo. Patet 
+          <lb ed="#C" n="18"/>etiam apoca. v. Dignus est agnus / qui 
+          oc<lb ed="#C" n="19" break="no"/>cisus est accipere deitatem / &amp; scientiam. glo. 
+          <lb ed="#C" n="20"/>id est omneme cognitionem. Item probatur 
+          <lb ed="#C" n="21"/>ex altero. Christus constitutus est iudex 
+          om<lb ed="#C" n="22" break="no"/>nium viuorum / &amp; mortuorum. &amp; hoc est 
+          <lb ed="#C" n="23"/>efficax argumentum ad probandum quod 
+          cogno<lb ed="#C" n="24" break="no"/>uit omnes actus humanos presentes / 
+          pre<lb ed="#C" n="25" break="no"/>teritos / &amp; futuros / &amp; possibiles 
+          quantum<lb ed="#C" n="26" break="no"/>cunque secretos. id est interiores: quia est 
+          con<lb ed="#C" n="27" break="no"/>stitutus iudex omnium: sed nullus potest 
+          be<lb ed="#C" n="28" break="no"/>ne iudicare: nisi de his que bene nouit: ergo 
+          <lb ed="#C" n="29"/>Christus nouit omnia ratione quorum 
+          iu<lb ed="#C" n="30" break="no"/>dicandi sunt viuentes preteriti &amp; futuri: christus 
+          <lb ed="#C" n="31"/>non solum secundum diuinitatem sed 
+          secun<lb ed="#C" n="32" break="no"/>dum humanitatem constitutus est omnium 
+          <lb ed="#C" n="33"/>iudex. Data est enim illi a deo patre omnis 
+          <lb ed="#C" n="34"/>potestas in celo / &amp; in terra. Relinquitur 
+          er<lb ed="#C" n="35" break="no"/>go quod Christus cognouit omnia / propter 
+          <lb ed="#C" n="36"/>que iudicandi sunt omnes homines: &amp; 
+          illi<lb ed="#C" n="37" break="no"/>sunt actus etiam interiores tam presentes / 
+          <lb ed="#C" n="38"/>preteriti quam futuri: &amp; vltra. ergo cognouit 
+          <lb ed="#C" n="39"/>omnia a fortiori que non sunt ex natura 
+          rei<lb ed="#C" n="40" break="no"/>occulta: ergo conclusio vera: videlicet quod 
+          chri<lb ed="#C" n="41" break="no"/>stus potest cognoscere secundum 
+          humani<lb ed="#C" n="42" break="no"/>tatem omnia possibilia in verbo.
+        </p>
+        <p xml:id="jacs34-w14142-d1e1596">
+          ¶ 
+          Corre<lb ed="#C" n="43" break="no"/>larium. Infinita possunt a Christo 
+          cogno<lb ed="#C" n="44" break="no"/>sci sincathegoreumatice / sed non 
+          cathego<lb ed="#C" n="45" break="no"/>reumatice. Patet sic. Omnia possibilia pet 
+          <lb ed="#C" n="46"/>a christo cognosci: capiendo omnia distributi 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>ue: sed infinita sunt possibilia capiendo sin 
+          <lb ed="#C" n="48"/>cathegoreumatice: ergo infinita possunt 
+          a<lb ed="#C" n="49" break="no"/>christo cognosci sincathegoreumatice: hec est 
+          <lb ed="#C" n="50"/>optima consequentia in Parii. Vnde 
+          qui<lb ed="#C" n="51" break="no"/>dam dicit quod non potest cognoscere infinita 
+          <lb ed="#C" n="52"/>cathegoreumatice: &amp; quod ista est falsa. 
+          Infini<lb ed="#C" n="53" break="no"/>ta possunt a Christo cognosci 
+          cathegoreu<lb ed="#C" n="54" break="no"/>matice: sed ego arguam eode modo ad 
+          pro<lb ed="#C" n="55" break="no"/>bandum hanc partem / sicut aliam. Eenesequit 
+          <lb ed="#C" n="56"/>Omnia possibilia possunt a christo 
+          cogno<lb ed="#C" n="57" break="no"/>scidistributiue: sed infinita sunt possibilia 
+          <lb ed="#C" n="58"/>cathegortumatice. ergo &amp;c. Eorte negas 
+          <lb ed="#C" n="59"/>minorem: quia non est possibile quod infinita 
+          <lb ed="#C" n="60"/>cathegoreumatice sint.
+        </p>
+        <p xml:id="jacs34-w14142-d1e1640">
+          ¶ Contra. 
+          Quamuis<lb ed="#C" n="61" break="no"/>non est possibile quod infinita sint simul / &amp; se 
+          <lb ed="#C" n="62"/>mel. tamen est possibile successiue sicut 
+          po<lb ed="#C" n="63" break="no"/>nit Aristo. infinitos homines sitempus in 
+          <lb ed="#C" n="64"/>finite duraret: &amp; tunc demonstrando omnes 
+          ho<lb ed="#C" n="65" break="no"/>mines / qui erunt ad intellectum: isti erunt 
+          in<lb ed="#C" n="66" break="no"/>finiti cathegoreumatice: vnde sortes &amp; 
+          pla<lb ed="#C" n="67" break="no"/>co qui nunqam erunt simul / tamen erunt 
+          suecn<lb ed="#C" n="68" break="no"/>cessiue tunc demonstrando illos ista est 
+          ve<lb ed="#C" n="69" break="no"/>ra. ista erunt entia: quia ad veritatem illius 
+          suf<lb ed="#C" n="70" break="no"/>ficit quod quelibet istarum sit vera: hoc est ens 
+          <lb ed="#C" n="71"/>&amp; illud est ens siue simul / siue successiue. Si 
+          <lb ed="#C" n="72"/>militer demonstratis omnibus futuris 
+          sup<lb ed="#C" n="73" break="no"/>ponendo quod sint infinita: sicut dicit Aristo. 
+          <lb ed="#C" n="74"/>ista est concedenda isti erunt: quia quelibet 
+          <lb ed="#C" n="75"/>illarum est vera: hic erit: hic erit: &amp;c. &amp; non 
+          <lb ed="#C" n="76"/>erunt finiti: ergo infiniti: &amp; quamuis falsa sit: 
+          hi<lb ed="#C" n="77" break="no"/>erunt: tamen ista est vera hi erunt possibiles: 
+          <lb ed="#C" n="78"/>ergo sunt possibiles infiniti 
+          cathegoreuma<lb ed="#C" n="79" break="no"/>tice: ergo infinita chathegoreumaticc sunt 
+          <lb ed="#C" n="80"/>possibilia: ergo infinita possibilia sunt 
+          co<lb ed="#C" n="81" break="no"/>gnoscibilia.
+        </p>
+        <p xml:id="jacs34-w14142-d1e1688">
+          ¶ Ad saluandum dictum doctoris 
+          <lb ed="#C" n="82"/>dicerem quod demonstratis duobus finitis qui 
+          <lb ed="#C" n="83"/>nunquam erunt simul ista est vera isti erunt. Sed 
+          <lb ed="#C" n="84"/>an ista sit vera isti erunt duo. videtur quod sit falsa. 
+          <lb ed="#C" n="85"/>Nam bene sequitur isti erunt duo / ergo isti erunt 
+          nu<lb ed="#C" n="86" break="no"/>merus binarius: sed ista est falsa: isti erunt 
+          nu<lb ed="#C" n="87" break="no"/>merus binarius: quia non pet aliqua facere 
+          nu<lb ed="#C" n="88" break="no"/>merum nisi sint sims &amp; semel: ergo cum isti numquam 
+          <lb ed="#C" n="89"/>erunt simul / oportet quod isti numquam faciunt numerum 
+          <lb ed="#C" n="90"/>binarium: &amp; per conseques videtur mihi dicendum quod numque 
+          <lb ed="#C" n="91"/>isti erunt duo: nec nunerus. Eodem modo dico 
+          de<lb ed="#C" n="92" break="no"/>infinitis futuris successiue: ista est neganda: 
+          <pb ed="#P" n="265"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>hec erunt infinita. Sed apparet mihi 
+          probabi<lb ed="#C" n="2" break="no"/>lius quod infinita sunt cognoscibilia cathego 
+          <lb ed="#C" n="3"/>reumatice: sicut &amp; sincathegoreumatice. 
+        </p>
+        <p xml:id="jacs34-w14142-d1e1725">
+          <lb ed="#C" n="4"/>¶ Secunda propositio. Aima christisti non 
+          cogno<lb ed="#C" n="5" break="no"/>uit omnia in verbo distincte / &amp; singulariter quam 
+          <lb ed="#C" n="6"/>cognouit verbum. Patet vnica ratione. 
+          Vel<lb ed="#C" n="7" break="no"/>hoc est vnica cognitione / vel distinctis 
+          co<lb ed="#C" n="8" break="no"/>gnitionibus. Si vnica cognitione / que est 
+          di<lb ed="#C" n="9" break="no"/>stincta omnium / que cognouit verbum: 
+          er<lb ed="#C" n="10" break="no"/>go est infinite perfecta: sed hoc est 
+          impossi<lb ed="#C" n="11" break="no"/>bile. puta quod sit aliqua cognitio 
+          accidenta<lb ed="#C" n="12" break="no"/>lis infinite perfecta: sed bene est aliqua 
+          co<lb ed="#C" n="13" break="no"/>gnitio essentialis infinite perfecta: que est 
+          di<lb ed="#C" n="14" break="no"/>stincta omnium cognoscibilium: scilicet 
+          co<lb ed="#C" n="15" break="no"/>gnitio dei / que est ipse deus.
+        </p>
+        <p xml:id="jacs34-w14142-d1e1755">
+          ¶ Si distinctis 
+          <lb ed="#C" n="16"/>cognitionibus cognouit omnia quam cognouit 
+          <lb ed="#C" n="17"/>verbum / ergo est infinita multitudo notitiarum 
+          <lb ed="#C" n="18"/>distinctarum non facientium vnum. Patet 
+          <lb ed="#C" n="19"/>Verbum cognouit infinita distincte: quia 
+          <lb ed="#C" n="20"/>omnia possibilia distincte: ergo anima 
+          chri<lb ed="#C" n="21" break="no"/>sti cognouit infinitas species distinctis 
+          co<lb ed="#C" n="22" break="no"/>gnitionibus ita quodcuilibet cognoscibili 
+          cor<lb ed="#C" n="23" break="no"/>responderet distincta notitia: ergo habet 
+          in<lb ed="#C" n="24" break="no"/>finitum numerum notitiarum distinctarum. 
+        </p>
+        <p xml:id="jacs34-w14142-d1e1777">
+          <lb ed="#C" n="25"/>¶ Quantum ad istam propositionem: 
+          mul<lb ed="#C" n="26" break="no"/>ti cenent quod anima christi cognouit omnia 
+          <lb ed="#C" n="27"/>actualiter que verbum cognouit: sed ego 
+          <lb ed="#C" n="28"/>non credo verum: &amp; concedunt quod habuit 
+          <lb ed="#C" n="29"/>infinitum numerum notitiarum. Et 
+          com<lb ed="#C" n="30" break="no"/>muniter defensatur: quia deus potest facere 
+          <lb ed="#C" n="31"/>infinitum numerum. Sed videamus quid. Ex 
+          <lb ed="#C" n="32"/>hoc sequitur. Primo: sequitur quod habet 
+          infini<lb ed="#C" n="33" break="no"/>tas notitias etiam / iudicatiuas: &amp; non solum 
+          ap<lb ed="#C" n="34" break="no"/>prehensiuas.
+        </p>
+        <p xml:id="jacs34-w14142-d1e1801">
+          ¶ Item si hoc esset verum: 
+          vi<lb ed="#C" n="35" break="no"/>delicet quod cognouit omnia actualiter / quam 
+          co<lb ed="#C" n="36" break="no"/>gnouit verbum distictis notitiis: sequitur quod 
+          <lb ed="#C" n="37"/>Christus in quolibet instanti variat 
+          infini<lb ed="#C" n="38" break="no"/>tas notitias id est in quolibet instanti perdit in 
+          <lb ed="#C" n="39"/>finitas &amp; acquirit infinitas: si ita sit quod christus 
+          <lb ed="#C" n="40"/>secundum animam habeat assensum de quaeli 
+          <lb ed="#C" n="41"/>bet veritate. Bene sequitur: in hoc 
+          instanti<lb ed="#C" n="42" break="no"/>est aliqua veritas que non erat veritas ante 
+          <lb ed="#C" n="43"/>hoc instans: etiam quamuis non esset nisi ista: hoc 
+          <lb ed="#C" n="44"/>instans est: siue iste est senior quam vnquam fuit. in 
+          <lb ed="#C" n="45"/>quolibet instanti verum est dicere. lste est 
+          se<lb ed="#C" n="46" break="no"/>nior quam vnquam fuit: ergo christus in hoc instanti ha¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>bet hoc iudicium de nouo. hec propositio 
+          <lb ed="#C" n="48"/>est vera apud istam opinionem: quia cpius 
+          <lb ed="#C" n="49"/>non iudicabat quod hec sit vera: cum antea non 
+          <lb ed="#C" n="50"/>erat vera: &amp; non decipitur. Et vltra cpius 
+          ha<lb ed="#C" n="51" break="no"/>bet de nouo hoc iudicium. Hec propositio est 
+          <lb ed="#C" n="52"/>vera: ergo de nouo etiam iam verum est hoc 
+          <lb ed="#C" n="53"/>primum iudicium: quia non prius fuit 
+          ve<lb ed="#C" n="54" break="no"/>ra: &amp; primum iudicium iudicat de nouo 
+          per<lb ed="#C" n="55" break="no"/>secundum: &amp; secundum per tertium: &amp; sic 
+          <lb ed="#C" n="56"/>consequenter: ergo in hoc instanti habet 
+          in<lb ed="#C" n="57" break="no"/>finitas notitias. Eodem modo arguam 
+          de<lb ed="#C" n="58" break="no"/>quolibet instanti. Et quod perdat infinitas 
+          pa<lb ed="#C" n="59" break="no"/>tet puta hoc instans non est: ergo semper 
+          iu<lb ed="#C" n="60" break="no"/>dicat illud non esse. Et secundum / per terti 
+          <lb ed="#C" n="61"/>um iudicat non esse: &amp; sic in infinitum: 
+          er<lb ed="#C" n="62" break="no"/>go perdit tertium: &amp; sic consequenter 
+          ascen<lb ed="#C" n="63" break="no"/>dendo: ideo secundum hanc opinionem 
+          opor<lb ed="#C" n="64" break="no"/>tet fateri quod in quolibet instanti perdit &amp; 
+          ac<lb ed="#C" n="65" break="no"/>quirit infinitas notitias: &amp; quando hoc 
+          con<lb ed="#C" n="66" break="no"/>cederetur non esset magnum inconueniens 
+          <lb ed="#C" n="67"/>Omnes antiqui dixerunt quod non habet 
+          infi<lb ed="#C" n="68" break="no"/>nitam multitudinem notitiarum atque 
+          mihi<lb ed="#C" n="69" break="no"/>videtur probabilius immo non cognouit 
+          <lb ed="#C" n="70"/>omnia possibilia: immo nec distincte 
+          omnina<lb ed="#C" n="71" break="no"/>presentia.
+        </p>
+        <p xml:id="jacs34-w14142-d1e1886">
+          ¶ Tertia propositio: anima 
+          chri<lb ed="#C" n="72" break="no"/>sti cognouit aptitudinaliter omnia que 
+          co<lb ed="#C" n="73" break="no"/>gnouit verbum: Patet sicut dictum est: christus 
+          <lb ed="#C" n="74"/>est plenus gratia / &amp; scientia: sed non 
+          actua<lb ed="#C" n="75" break="no"/>liter: sicut dictum est in secunda 
+          propositi<lb ed="#C" n="76" break="no"/>one / ergo oportet concedere quod aptitudina 
+          <lb ed="#C" n="77"/>liter cognouit omnia secundum animam / 
+          <lb ed="#C" n="78"/>que cognouit verbum: &amp; ita tertia 
+          propo<lb ed="#C" n="79" break="no"/>sitio sequitur ex prima.
+        </p>
+        <p xml:id="jacs34-w14142-d1e1906">
+          ¶ Contra / ergo qui 
+          <lb ed="#C" n="80"/>libet beatus est eodem modo plenus verita 
+          <lb ed="#C" n="81"/>te sicut &amp; cpiuns: &amp; tamen hoc de solo 
+          chri<lb ed="#C" n="82" break="no"/>sto dicitur: quod in eo solo absconditi sunt 
+          the<lb ed="#C" n="83" break="no"/>sauri sapientie dei. Patet consequentia: sicut 
+          <lb ed="#C" n="84"/>cpiius potest cognoscere quodlibet 
+          cogno<lb ed="#C" n="85" break="no"/>scibile: quamuis non omnia simul: ita &amp; quilibet 
+          <lb ed="#C" n="86"/>beatus potest: &amp; cum propter hoc dicatur 
+          <lb ed="#C" n="87"/>cpirius plenus veritate: quia potest 
+          cognosce<lb ed="#C" n="88" break="no"/>re aptitudinaliter omnia / que verbum 
+          co<lb ed="#C" n="89" break="no"/>gnouit: &amp; omnisciens. Pariformiter videtur 
+          <lb ed="#C" n="90"/>dicendum de quolibet beato. Nego 
+          conse<lb ed="#C" n="91" break="no"/>quentiam: quia est possibile quod beati aliqua 
+          <lb ed="#C" n="92"/>velit videre in verbo / que verbum non osten 
+          <pb ed="#P" n="266"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>det eis: &amp; tamen non sequicur eos tristari / 
+          si<lb ed="#C" n="2" break="no"/>eut vellent beati nunquam peccasse: &amp; tamen 
+          pro<lb ed="#C" n="3" break="no"/>pater hoc non tristantur: quia excellens 
+          gau<lb ed="#C" n="4" break="no"/>dium tristiciam / que causaretur ex tali 
+          noli<lb ed="#C" n="5" break="no"/>tione impediret. Sed cpirtus quicquid vult 
+          vi<lb ed="#C" n="6" break="no"/>dere in verbo ipse videt secundum animam 
+          <lb ed="#C" n="7"/>&amp; sic magis aptitudinaliter videt quam quicumque 
+          <lb ed="#C" n="8"/>alius beatus. &amp; hoc satis probat ratio 
+          docto<lb ed="#C" n="9" break="no"/>ris. Meo iudicio christus videt in verbo 
+          om<lb ed="#C" n="10" break="no"/>nis beneficia / &amp; demerita: quia est iudex. &amp; 
+          <lb ed="#C" n="11"/>nullus illa videt: igitur.
+        </p>
+        <p xml:id="jacs34-w14142-d1e1965">
+          ¶ Vnde non dicitur 
+          <lb ed="#C" n="12"/>plenus veritate quia omnia cognoscat: quia 
+          <lb ed="#C" n="13"/>solus deus est plenus istomodo: sed dicitur 
+          <lb ed="#C" n="14"/>plenus quia habet tot notitias: quot potest 
+          <lb ed="#C" n="15"/>cognoscere: supposito quod tot potest 
+          cogno<lb ed="#C" n="16" break="no"/>scere quod non vltra: &amp; habet tot / quot potest 
+          ha<lb ed="#C" n="17" break="no"/>bere simul &amp; semel: ceteri autem non habent 
+          <lb ed="#C" n="18"/>hoc: ideo est differentia inter cpitumm / &amp; 
+          cete<lb ed="#C" n="19" break="no"/>ros.
+        </p>
+        <p xml:id="jacs34-w14142-d1e1986">
+          ¶ Secundus articulus. Vtrum 
+          cogno<lb ed="#C" n="20" break="no"/>uit omia in proprio genere: supposito quod no 
+          <lb ed="#C" n="21"/>titia in proprio genere alicuius rei est illa / 
+          <lb ed="#C" n="22"/>qua cognoscitur res in semetipsa non in 
+          ex<lb ed="#C" n="23" break="no"/>trinseco representatiuo eius: &amp; ita capitur 
+          pro<lb ed="#C" n="24" break="no"/>nunc notitia in proprio genere. Vnde 
+          bea<lb ed="#C" n="25" break="no"/>tus cognoscit nos / non in nobis: sed in deo 
+          <lb ed="#C" n="26"/>quia videt nos relucere in diuinitate: quem 
+          <lb ed="#C" n="27"/>admodum relucet res in speculo: &amp; illa 
+          dici<lb ed="#C" n="28" break="no"/>tur noticia rei in verbo. Hoc suposito 
+          sup<lb ed="#C" n="29" break="no"/>ponendum est etiam deum posse 
+          infunde<lb ed="#C" n="30" break="no"/>re eammet notitiam vel similem in specie 
+          quam<lb ed="#C" n="31" break="no"/>accipimus a rebus. vt sorte presente non 
+          con<lb ed="#C" n="32" break="no"/>currente cum potentia ad causandum 
+          noti<lb ed="#C" n="33" break="no"/>tiam intuitiuam eius: posset deus eandem no 
+          <lb ed="#C" n="34"/>titiam in potentia causare: quam sortes 
+          pa<lb ed="#C" n="35" break="no"/>riter causat: &amp; illa posset vocari in proprio 
+          <lb ed="#C" n="36"/>genere: quia cognoscitur per illam res in se 
+          <lb ed="#C" n="37"/>ipsa. Et sic noticia in propio genere in 
+          infu<lb ed="#C" n="38" break="no"/>sam / &amp; acquisitam diuidetur. Infusa / quam 
+          <lb ed="#C" n="39"/>deus se solo producit.
+        </p>
+        <p xml:id="jacs34-w14142-d1e2032">
+          ¶ Item noticiarum in 
+          <lb ed="#C" n="40"/>proprio genere / quedam habitualis / 
+          que<lb ed="#C" n="41" break="no"/>dam actualis. Item quedam intuitiua / 
+          que<lb ed="#C" n="42" break="no"/>dam abstractiua. intuitiua / que causatur ab 
+          <lb ed="#C" n="43"/>obiecto presente. abstractiua / que causatur 
+          <lb ed="#C" n="44"/>in absentia obiecti. Item quedam iudicatina 
+          <lb ed="#C" n="45"/>que causatur ex notitiis apprehensiuis intui 
+          <lb ed="#C" n="46"/>tiuis: si sint contingentes: &amp; non per se note. 
+          <cb ed="#P" n="b"/>
+        </p>
+        <p xml:id="jacs34-w14142-d1e2052">
+          <lb ed="#C" n="47"/>¶ Vnde differentia inter abstractiuam / &amp; in 
+          <lb ed="#C" n="48"/>tuitiuam: quia intuitiua sufficit causare 
+          iu<lb ed="#C" n="49" break="no"/>dicia contingentia de re intuita: puta quod 
+          <lb ed="#C" n="50"/>sit alba / calida / &amp;c. Sed abstractiua non 
+          po<lb ed="#C" n="51" break="no"/>test causare iudicia contingentia: neque certa. 
+          <lb ed="#C" n="52"/>Nam per notitiam abst ractiuam de patre/ 
+          <lb ed="#C" n="53"/>quam habeo: nescio an sit sedens: vel 
+          moue<lb ed="#C" n="54" break="no"/>atur &amp;c. &amp; sic vocatur abstractiua: quia non 
+          <lb ed="#C" n="55"/>potest causare iudicium contingens de re: 
+          <lb ed="#C" n="56"/>&amp; terminatur immediate ad rem ipsam. 
+        </p>
+        <p xml:id="jacs34-w14142-d1e2076">
+          <lb ed="#C" n="57"/>¶ Ad questionem ergo respondetur: &amp; sc 
+          <lb ed="#C" n="58"/>prima proposito. Anima christi non 
+          cogno<lb ed="#C" n="59" break="no"/>uit omnia actualiter / &amp; distincte noticia in 
+          <lb ed="#C" n="60"/>proprio genere: que cognouit verbum quia 
+          <lb ed="#C" n="61"/>infinita cognoscuntur a verbo: immo 
+          om<lb ed="#C" n="62" break="no"/>nia possibilia. Patet / non cognouit in 
+          ver<lb ed="#C" n="63" break="no"/>bo: ergo a fortiori nec in proprio genere. 
+        </p>
+        <p xml:id="jacs34-w14142-d1e2094">
+          <lb ed="#C" n="64"/>¶ Secunda propositio. anima ehristi cogno 
+          <lb ed="#C" n="65"/>uit omnia habitualiter / &amp; in confuso. 
+          Pa<lb ed="#C" n="66" break="no"/>tet habuit conceptum mediante quo 
+          pote<lb ed="#C" n="67" break="no"/>rat omnia cognoscere confuse: immo 
+          ego<lb ed="#C" n="68" break="no"/>met habeo puta habendo conceptum entis: 
+          <lb ed="#C" n="69"/>qui representat omnia confuse.
+        </p>
+        <p xml:id="jacs34-w14142-d1e2110">
+          ¶ Tertia 
+          pro<lb ed="#C" n="70" break="no"/>positio. anima christi notitia intuitiua 
+          inpe<lb ed="#C" n="71" break="no"/>prio genere tantum nouit sibi presentia: 
+          quan<lb ed="#C" n="72" break="no"/>uis anima christi non fuerit aggrauata 
+          cor<lb ed="#C" n="73" break="no"/>pore / &amp; alligata: sicut anime nostre que 
+          ni<lb ed="#C" n="74" break="no"/>chil possunt cognoscere nisi mediante 
+          sen<lb ed="#C" n="75" break="no"/>su. Vnde anima christi non poterat 
+          cogno<lb ed="#C" n="76" break="no"/>scere res in quantacumque distantia virtute 
+          pro<lb ed="#C" n="77" break="no"/>pria. Ratio est euidens / ad illam notitiam in 
+          <lb ed="#C" n="78"/>tuitiuam requiritur concursus obiecti. Et cum 
+          <lb ed="#C" n="79"/>illud sit creatum / &amp; agens limitatum non 
+          po<lb ed="#C" n="80" break="no"/>test agere in quancumque distantiam: sed sic est 
+          <lb ed="#C" n="81"/>quod non omnia erant equaliter presentia 
+          ipsi<lb ed="#C" n="82" break="no"/>anime christi: neque etiam nunc sunt. Nam a 
+          <lb ed="#C" n="83"/>nima christi nunc est solum in celo / &amp; in 
+          sa<lb ed="#C" n="84" break="no"/>cramento &amp; non est vbique. Hinc est quod 
+          din<lb ed="#C" n="85" break="no"/>citur in euangelio: quod christus proficiebat 
+          <lb ed="#C" n="86"/>notitiis scilicet acceptis a rebus quia noue res 
+          de<lb ed="#C" n="87" break="no"/>nouo approximabantur christo.
+        </p>
+        <p xml:id="jacs34-w14142-d1e2153">
+          ¶ Quarta 
+          <lb ed="#C" n="88"/>propositio quantum ad euidentem 
+          contin<lb ed="#C" n="89" break="no"/>gentium notitiam anima christi potuit 
+          profi<lb ed="#C" n="90" break="no"/>cere: nec est necessarium quod anima christi no 
+          <lb ed="#C" n="91"/>uerit omnia contingentia: etiam presentia 
+          <lb ed="#C" n="92"/>&amp; poterat approximari obiecto / de quo est 
+          <pb ed="#P" n="267"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>aliqua vcritas. Nam anima christi non 
+          co<lb ed="#C" n="2" break="no"/>gnouit dissincte: hic lapis est: &amp; potcrat 
+          il<lb ed="#C" n="3" break="no"/>li aprproximari: quo facto habuisset 
+          nocici<lb ed="#C" n="4" break="no"/>am lapidis: &amp; illa sufficiebat causare 
+          iudici<lb ed="#C" n="5" break="no"/>um contingens: &amp; consequenter poterat 
+          pro<lb ed="#C" n="6" break="no"/>ficere in noticiis adhesiuis veritatum 
+          con<lb ed="#C" n="7" break="no"/>tingende: que noticie adhesiue causabantur 
+          ex<lb ed="#C" n="8" break="no"/>nociciis intuitiuis / in quibus proficiebat. 
+        </p>
+        <p xml:id="jacs34-w14142-d1e2188">
+          <lb ed="#C" n="9"/>¶ Dubitatur primo. Vtrum in anima 
+          chri<lb ed="#C" n="10" break="no"/>sti simul fuerunt plures nocicie eiusdem 
+          ob<lb ed="#C" n="11" break="no"/>iecti: puta vna in verbo: alia in proprio 
+          ge<lb ed="#C" n="12" break="no"/>nere. Due sunt opiniones quare dicitur 
+          no<lb ed="#C" n="13" break="no"/>ticia in verbo: vna dicit quod dicitur notitia in 
+          <lb ed="#C" n="14"/>verbo eo quod illa terminetur ad verbum 
+          im<lb ed="#C" n="15" break="no"/>mediate &amp; ad rem vt representatam in 
+          ver<lb ed="#C" n="16" break="no"/>bo. Sed dicitur in proprio genere: quia est 
+          <lb ed="#C" n="17"/>rei in semetipsa non vt representata in alio 
+          <lb ed="#C" n="18"/>Alii dicunt quod vocatur in verbo illa / quam 
+          <lb ed="#C" n="19"/>deus infundit videndo verbum siue 
+          termi<lb ed="#C" n="20" break="no"/>netur ad verhum / siue ad rem. Sed primus 
+          <lb ed="#C" n="21"/>modus dicendi conformior videtur 
+          Augu<lb ed="#C" n="22" break="no"/>stino: qui ista nomina sic imposuit. Querit 
+          <lb ed="#C" n="23"/>ergo dubium. vtrum res cognoscatur ab anima 
+          <lb ed="#C" n="24"/>christi duabus cognitionibus: quarum 
+          vna<lb ed="#C" n="25" break="no"/>sit illius in verbo &amp; alia in proprio genere 
+          <lb ed="#C" n="26"/>Arguitur quod sic. Quando anima christi 
+          co<lb ed="#C" n="27" break="no"/>gnoscebat rem in verbo poterat eadem res 
+          <lb ed="#C" n="28"/>realiter sibi esse presens: tunc quando obie 
+          <lb ed="#C" n="29"/>ctum &amp; potentia sunt sibiinuicem presentia 
+          <lb ed="#C" n="30"/>sunt cause sufficientes naturaies: saltem 
+          intel<lb ed="#C" n="31" break="no"/>lectus ad producendum notitiam intuitiuam 
+          <lb ed="#C" n="32"/>illius obiecti: ergo illam ptoducunt: ergo 
+          <lb ed="#C" n="33"/>anima christi videbat rem in verbo: &amp; illa 
+          <lb ed="#C" n="34"/>erat sibi realiter presens: &amp; cognoscebat 
+          il<lb ed="#C" n="35" break="no"/>lam in proprio genere. ergo simul &amp; semel 
+          <lb ed="#C" n="36"/>habuit duas noticias eiusdem obiecti: vnam 
+          <lb ed="#C" n="37"/>in verbo / &amp; aliam in proprio genere. 
+          Re<lb ed="#C" n="38" break="no"/>spondetur per duas propositiones. Prima 
+          <lb ed="#C" n="39"/>cum notitia rei in verbo actuali stat notitia 
+          <lb ed="#C" n="40"/>habitualis eiusdem rei: &amp; secundum eandem 
+          <lb ed="#C" n="41"/>rationem: patet sic. Nullus habitus 
+          repu<lb ed="#C" n="42" break="no"/>gnat actui circa idem obiectum: quamuis 
+          habi<lb ed="#C" n="43" break="no"/>tus ille inclinet ad actum contrarium: vt 
+          ac<lb ed="#C" n="44" break="no"/>tus scientie non repugnat habitui fidei / nec 
+          <lb ed="#C" n="45"/>econtra: nec habitus intemperantie actui 
+          tem<lb ed="#C" n="46" break="no"/>perantie:ergo babitualis noticia alicuius 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>rei in proprio genere stat cum actualiin 
+          ver<lb ed="#C" n="48" break="no"/>bo &amp; econtra. ¶t Secunda propositio / in 
+          quae<lb ed="#C" n="49" break="no"/>est difficultas est ipsius Gabrielis qui non 
+          <lb ed="#C" n="50"/>bene insequitur Occham in ista parte. 
+          Non<lb ed="#C" n="51" break="no"/>potest naturaliter anima christi 
+          cognosce<lb ed="#C" n="52" break="no"/>re idem obiectum duabus notitiis sub eadem 
+          <lb ed="#C" n="53"/>ratione: vna in proprio genere: &amp; alia in 
+          ver<lb ed="#C" n="54" break="no"/>bo. Vnde argumentum eius: quod non est 
+          mul<lb ed="#C" n="55" break="no"/>tum efficax est. Detur oppositum videlicet 
+          <lb ed="#C" n="56"/>quod potest cognoscere eandem rem in verbo 
+          <lb ed="#C" n="57"/>&amp; in proprio genere sub eadem ratione: tunc 
+          <lb ed="#C" n="58"/>queritur. Vel ille due noticie sunt eque per 
+          <lb ed="#C" n="59"/>fecte / vel non. Si primum: ergo vna 
+          super<lb ed="#C" n="60" break="no"/>fluit. Item si sunt eque perfecte: ergo eiusdem 
+          <lb ed="#C" n="61"/>speciei: ergo se intendunt. Si secundum / 
+          er<lb ed="#C" n="62" break="no"/>go illis non cognoscitur obiectum 
+          secun<lb ed="#C" n="63" break="no"/>dum eandem rationem: talis enim doctor 
+          <lb ed="#C" n="64"/>contradicit Occham: &amp; sibimet meo 
+          iudi<lb ed="#C" n="65" break="no"/>cio: in prima questione prologi dicit ibidem 
+          <lb ed="#C" n="66"/>Occham / stat aliquem habere duas 
+          notici<lb ed="#C" n="67" break="no"/>as eiusdem obiecti synonimas vnam 
+          intui<lb ed="#C" n="68" break="no"/>tiuam: &amp; alteram abstractiuam. Et arguit 
+          <lb ed="#C" n="69"/>Occham contra se isto modo. llle sunt svno 
+          <lb ed="#C" n="70"/>nime: ergo sunt eiusdem speciei. Negat 
+          con<lb ed="#C" n="71" break="no"/>sequentiam.
+        </p>
+        <p xml:id="jacs34-w14142-d1e2329">
+          ¶ Sd argumentor contra eum 
+          <lb ed="#C" n="72"/>sic. Si sint synonine: ergo sunt adequate 
+          eius<lb ed="#C" n="73" break="no"/>dem obiecti. sequitur vltra: sunt synonime 
+          <lb ed="#C" n="74"/>ergo representant illud obiectum secundum 
+          <lb ed="#C" n="75"/>eandem rationem: quia termini 
+          synonimi<lb ed="#C" n="76" break="no"/>dicuntur qui idem adequate / &amp; eodemmo 
+          <lb ed="#C" n="77"/>do representant. Vlterius dicit occham / quando 
+          <lb ed="#C" n="78"/>cumque aliquis intuetur rem simul &amp; semel 
+          ha<lb ed="#C" n="79" break="no"/>bet abstractiuam eiusdenrei. Ratio huius est 
+          <lb ed="#C" n="80"/>quam facit. Intuitiua non causat habitum: 
+          <lb ed="#C" n="81"/>ratio est. in absentia obiecti habitus non in 
+          <lb ed="#C" n="82"/>clinat ad intuitionem: ergo non causatur ab in 
+          <lb ed="#C" n="83"/>tuitiua: ratio / quia habitus inclinat ad 
+          con<lb ed="#C" n="84" break="no"/>similes actus ex quibus est genitus: sed sic est 
+          <lb ed="#C" n="85"/>quod causatur in illo aliquis habitus: alias post 
+          <lb ed="#C" n="86"/>intuitionem rei non plus cognoscerem quam an 
+          <lb ed="#C" n="87"/>te: ergo oportet ponere necessario 
+          abstracti<lb ed="#C" n="88" break="no"/>uam concomitatiuam: que causet habitum 
+          <lb ed="#C" n="89"/>&amp; dicit quod ille sunt synonime. Dices / sit aliquis 
+          <lb ed="#C" n="90"/>beatus qui in verbo videt aliquod obiectum 
+          <lb ed="#C" n="91"/>si tale applicetur in debita approximatione 
+          <lb ed="#C" n="92"/>intellectui beati: an tunc causabit noticiam 
+          <pb ed="#P" n="268"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>Dico quod non est inconueniens quod beatus 
+          vi<lb ed="#C" n="2" break="no"/>dens rem in verbo absolute si approximetur 
+          <lb ed="#C" n="3"/>res quod ipsa cum potentia beati causabit 
+          noti<lb ed="#C" n="4" break="no"/>ciam distinctam. &amp; ille erunt synonime &amp; in 
+          <lb ed="#C" n="5"/>tuitiue &amp; vna erit alia perfectior &amp; non est 
+          <lb ed="#C" n="6"/>inconueniens. Vnde non sequitur: sunt 
+          vni<lb ed="#C" n="7" break="no"/>us obiecti secundum eandem rationem: 
+          er<lb ed="#C" n="8" break="no"/>go vna non est altera perfectior: quemadmodum 
+          <lb ed="#C" n="9"/>dicimus de intuitiua &amp; abstractiua. Videtur 
+          <lb ed="#C" n="10"/>ergo michi probabilius quod anima christi eam 
+          <lb ed="#C" n="11"/>dem rem potest cognoscere secundum 
+          ean<lb ed="#C" n="12" break="no"/>dem rationem duabus cognitionibus: 
+          <lb ed="#C" n="13"/>vna in verbo: altera in proprio genere. 
+        </p>
+        <p xml:id="jacs34-w14142-d1e2410">
+          <lb ed="#C" n="14"/>¶ Secundum dubinm. Vtrum anima 
+          chri<lb ed="#C" n="15" break="no"/>sti: vel quecunque alia anima beata videns 
+          <lb ed="#C" n="16"/>verbum cognoscat infinitatem verbi: &amp; in 
+          <lb ed="#C" n="17"/>hoc dubio gabrielvid etur contradicere 
+          si<lb ed="#C" n="18" break="no"/>bi respectu eorum que dicta sunt in solutio 
+          <lb ed="#C" n="19"/>ne primi dubii. Quantum ad hoc respoedetur 
+          <lb ed="#C" n="20"/>quod sic: nam nisi videret verbum sub ratione 
+          <lb ed="#C" n="21"/>infiniti non satiaretur nec illa visio esset 
+          be<lb ed="#C" n="22" break="no"/>atifica: ergooportet quod videat verbum sub 
+          <lb ed="#C" n="23"/>ratione infinitatis. Dico secundo quod aliud est 
+          <lb ed="#C" n="24"/>infinite cognoscere verbum &amp; cognoscere 
+          <lb ed="#C" n="25"/>sub ratione infiniti. Vnde nullus intellectus 
+          <lb ed="#C" n="26"/>creatus infinite videt vel cognoscit verbum 
+          <lb ed="#C" n="27"/>quia nullus est infinite intellectonis: sed 
+          be<lb ed="#C" n="28" break="no"/>ne videt sub ratione infiniti: sed non videt 
+          <lb ed="#C" n="29"/>infinite: videt enim illud obiectum vt 
+          infi<lb ed="#C" n="30" break="no"/>nitum.
+        </p>
+        <p xml:id="jacs34-w14142-d1e2449">
+          ¶ Infertur ex boc. quod intellectus creatus 
+          <lb ed="#C" n="31"/>cognoscit verbum secundum eandem 
+          rati<lb ed="#C" n="32" break="no"/>onem secundum quam verbum cognoscit 
+          <lb ed="#C" n="33"/>se. Ratio huius est / cognoscit verbum 
+          secun<lb ed="#C" n="34" break="no"/>dum rationem infiniti: &amp; verbum 
+          cogno<lb ed="#C" n="35" break="no"/>scit etiam se secundum rationem infiniti: 
+          er<lb ed="#C" n="36" break="no"/>go. vnde ista consequentia non valet: iste due 
+          <lb ed="#C" n="37"/>noticie sic se habent quod vna est altera 
+          perfe<lb ed="#C" n="38" break="no"/>ctior: ergo non sunt eiusdem obiecti. notitia 
+          <lb ed="#C" n="39"/>qua verbum cognoscit se est perfectior illa 
+          <lb ed="#C" n="40"/>qua anima christi cognoscit verbum: &amp; 
+          ta<lb ed="#C" n="41" break="no"/>men ille noticie sunt verbi secundum 
+          ean<lb ed="#C" n="42" break="no"/>dem rationem. Ideo non sequitur vna est per 
+          <lb ed="#C" n="43"/>fectior: &amp; alia minus perfecta: ergo non sunt 
+          eius<lb ed="#C" n="44" break="no"/>dem obiecti secundum eandem rationem. 
+        </p>
+        <p xml:id="jacs34-w14142-d1e2482">
+          <lb ed="#C" n="45"/>¶ Dices si anima christi / anime beate &amp; 
+          an<lb ed="#C" n="46" break="no"/>geli cognoscunt verbum sub ratione infi¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>niti quomodo potest saluari quod non 
+          compre<lb ed="#C" n="48" break="no"/>hendunt verbum. Comprehendere enim est 
+          <lb ed="#C" n="49"/>tantum cognoscere quantum res cognoscibilis 
+          <lb ed="#C" n="50"/>est: ergo videtur quod comprehendunt. Pro hoc 
+          <lb ed="#C" n="51"/>ponuntur quatuor modi 
+          comprehenden<lb ed="#C" n="52" break="no"/>di. Primo comprehendere aliquid est illo 
+          <lb ed="#C" n="53"/>cognoscere taliter quod nulla pars eius lateat 
+          <lb ed="#C" n="54"/>&amp; sic implicat cognoscere deum distinde 
+          <lb ed="#C" n="55"/>quin comprehendatur: quia non habet 
+          pa<lb ed="#C" n="56" break="no"/>tes: &amp; si habeatur notitia distincta eius 
+          ter<lb ed="#C" n="57" break="no"/>minatur ad deum &amp; ad quodcumque quod est 
+          <lb ed="#C" n="58"/>dei. Secundo modo comprehendere est rem 
+          <lb ed="#C" n="59"/>cognoscere &amp; inter partes eius discernere: 
+          <lb ed="#C" n="60"/>vt quando discerno hanc partem ab illa: &amp; 
+          <lb ed="#C" n="61"/>isto modo deus non comprehenditur: 
+          <lb ed="#C" n="62"/>quia non habet partes. Tertio modo 
+          con<lb ed="#C" n="63" break="no"/>prehendere est rem taliter cognoscere quod 
+          <lb ed="#C" n="64"/>cognoscuntur omnia predicata de illa 
+          ve<lb ed="#C" n="65" break="no"/>rificabilia: certum est quod de deo verificantur in 
+          <lb ed="#C" n="66"/>finita predicata: quia infinita sunt 
+          predica<lb ed="#C" n="67" break="no"/>ta: &amp; quodlibet verificatur de deo vel suun 
+          <lb ed="#C" n="68"/>contradictorium: ergo implicat aliquam 
+          rem<lb ed="#C" n="69" break="no"/>esse quin infinita predicata verificentur de 
+          <lb ed="#C" n="70"/>ea: quia quodlibet predicatum dicitur de 
+          il<lb ed="#C" n="71" break="no"/>la re vel illius contradictorium: immo apud 
+          <lb ed="#C" n="72"/>communiorem opinionem in 
+          posteriori<lb ed="#C" n="73" break="no"/>bus implicat aliquam rem esse: quin dicantur 
+          <lb ed="#C" n="74"/>de illa infinita predicata essentialia: vt inter 
+          <lb ed="#C" n="75"/>corpus &amp; substantiam sunt infinita 
+          predi<lb ed="#C" n="76" break="no"/>cata essentialia quamuis non sint eis nomnina 
+          im<lb ed="#C" n="77" break="no"/>posita. Si sit smpitus inter spiritum &amp; substantin 
+          <lb ed="#C" n="78"/>am corpoream infinita predicata essentialia 
+          <lb ed="#C" n="79"/>possibilia. inter albedinem &amp; substantiam 
+          <lb ed="#C" n="80"/>similiter sunt infinita. non est possibilis 
+          er<lb ed="#C" n="81" break="no"/>go aliquam res quin de illa sint infinita 
+          predica<lb ed="#C" n="82" break="no"/>ta dicibilia: ergo non est possibile intellectui 
+          <lb ed="#C" n="83"/>creato comprehendere rem: quia non potest 
+          <lb ed="#C" n="84"/>habere notitiam omnium predicatorum quam 
+          <lb ed="#C" n="85"/>de re dicuntur: &amp; sic non potest comprehen 
+          <lb ed="#C" n="86"/>dere muscam.
+        </p>
+        <p xml:id="jacs34-w14142-d1e2579">
+          ¶ Quarto modo comprehen 
+          <lb ed="#C" n="87"/>dere est cognoscere rem per cognitionem quam 
+          <lb ed="#C" n="88"/>in eadem proportione se habeat ad notitias 
+          <lb ed="#C" n="89"/>aliorum obiectorum sicut obiecte se excedunt 
+          <lb ed="#C" n="90"/>id est cognoscere rem per notitiam causatam 
+          <lb ed="#C" n="91"/>in esse notitie quanta res est in se 
+          cognoscibili<lb ed="#C" n="92" break="no"/>tatis / sicut deducit occham in quolibetis 
+          <pb ed="#P" n="269"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>quamuis deus quodlibet obiectum infinite 
+          <lb ed="#C" n="2"/>excedat: &amp; quamlibet creaturam sum pta 
+          ta<lb ed="#C" n="3" break="no"/>men cognitione dei distincta non est 
+          infini<lb ed="#C" n="4" break="no"/>te per fecti or quam noticia quam habeo de 
+          pla<lb ed="#C" n="5" break="no"/>tone: quiaa quelibet illarum est creatura: 
+          er<lb ed="#C" n="6" break="no"/>uo finite perfecta. Preterea concludit ocham 
+          <lb ed="#C" n="7"/>quis attendatur perfectio notitie penes 
+          per<lb ed="#C" n="8" break="no"/>fectionem obiecti: tamen non oportet quod in 
+          <lb ed="#C" n="9"/>eadem proportione sit perfectiot noticia in 
+          <lb ed="#C" n="10"/>qua proportione obiectum est perfectius. 
+          <lb ed="#C" n="11"/>certum est quod deus est infinite perfectus: ergo 
+          <lb ed="#C" n="12"/>infinite cognoscibilis. Vnde aristoteles in 
+          <lb ed="#C" n="13"/>Metha. dicit quanto res perfectior tanto 
+          co<lb ed="#C" n="14" break="no"/>gnoscibilior. hinc est: quod qamuis non 
+          cogno<lb ed="#C" n="15" break="no"/>scamus plus substantias separatas quam 
+          corpore<lb ed="#C" n="16" break="no"/>as / sunt tamen in se plus cognoscibiles. nam 
+          <lb ed="#C" n="17"/>implicat dare vnam notitiam que excedat 
+          ce<lb ed="#C" n="18" break="no"/>teras notitias aliorum obiectorum in eadem 
+          <lb ed="#C" n="19"/>proportione in qua deus excedit alia 
+          obie<lb ed="#C" n="20" break="no"/>cta. implicat ergo quod deus comprehendatur 
+          <lb ed="#C" n="21"/>capiendo comprehendere quarto modo: 
+          <lb ed="#C" n="22"/>cum enim deus sit infinite cognoscibilis non 
+          <lb ed="#C" n="23"/>cognoscitur infinite nisi a seipso. &amp; de istis 
+          <lb ed="#C" n="24"/>duabus acceptonibus vltimis magis est ad 
+          <lb ed="#C" n="25"/>propositum: quia sunt magis proprie. 
+        </p>
+        <p xml:id="jacs34-w14142-d1e2653">
+          <lb ed="#C" n="26"/>¶ Sed differentia est inter comprehendere 
+          <lb ed="#C" n="27"/>tertio modo &amp; quarto modo: quia 
+          tertio<lb ed="#C" n="28" break="no"/>modo importat collectionem plurium no 
+          <lb ed="#C" n="29"/>titiarum simul: quia cognitionem omnium 
+          <lb ed="#C" n="30"/>predicatorum que dicuntur de re: sed coprehen 
+          <lb ed="#C" n="31"/>dere quarto modo importat simpliciter no 
+          <lb ed="#C" n="32"/>ticiam intuitiuam &amp; apprehensiuam. Angelus 
+          <lb ed="#C" n="33"/>est finite cognoscibilitatis: &amp; si cognoscatur 
+          <lb ed="#C" n="34"/>a me noticia intuitiua quantum 
+          cognosci<lb ed="#C" n="35" break="no"/>bilis est comprehendetur a me: quamuis 
+          nonha<lb ed="#C" n="36" break="no"/>beam noticiam omnium predicatorum quam 
+          di<lb ed="#C" n="37" break="no"/>cuntur de deo. Od angelus sit finite 
+          cogno<lb ed="#C" n="38" break="no"/>scibilitatis deducit hoc de Alyaco in primo 
+          <lb ed="#C" n="39"/>immo quod deus cognoscit angelum finite: quam 
+          <lb ed="#C" n="40"/>uis per noticiam infinitam. videmus ergo in 
+          <lb ed="#C" n="41"/>quibus acceptionibus anima christi 
+          compso<lb ed="#C" n="42" break="no"/>hendit verbum.
+        </p>
+        <p xml:id="jacs34-w14142-d1e2692">
+          ¶ Tertio dubitatur: vtrum 
+          <lb ed="#C" n="43"/>possit anime christi commuincari 
+          omnipo<lb ed="#C" n="44" break="no"/>tentia videlicet quod sit omnipotens. Dico quod 
+          <lb ed="#C" n="45"/>non: primo implicat creaturam esse 
+          omni<lb ed="#C" n="46" break="no"/>potentem: quia implicat aliquid esse omni¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>potens: &amp; posse ab altero corrumpi. 
+          Secun<lb ed="#C" n="48" break="no"/>do implicat creaturam posse omne 
+          factibi<lb ed="#C" n="49" break="no"/>le producere: vnde aliquid dicitur 
+          omimpo<lb ed="#C" n="50" break="no"/>tens quia potest omne producibile: vel 
+          fa<lb ed="#C" n="51" break="no"/>ctibile producere. deus non est 
+          producibi<lb ed="#C" n="52" break="no"/>lis: creatura vero est producibilis &amp; 
+          impeli<lb ed="#C" n="53" break="no"/>cat creaturam seipsam producere: quia esset 
+          <lb ed="#C" n="54"/>seipsa prior: ergo implicat animam 
+          Christt<lb ed="#C" n="55" break="no"/>&amp; quancumque aliam creaturam esse omnipotam 
+          <lb ed="#C" n="56"/>tem: ergo ei non potest communicari 
+          om<lb ed="#C" n="57" break="no"/>nipotentia. an possit ei communicari 
+          po<lb ed="#C" n="58" break="no"/>tentia creandi difficultas est inter doctores 
+          <lb ed="#C" n="59"/>probleumatica. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

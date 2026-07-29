@@ -1,0 +1,1757 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="555"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w79104"><!-- sent-l4d18q1 -->
+        <head xml:id="jacs34-w79104-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w79104-Hd1e103" type="question-title">
+          Utrum potestas clauium 
+          se extendat ad poenam vel
+          se extendat ad culpam
+        </head>
+        <p xml:id="jacs34-w79104-d1e106">
+          <lb ed="#C" n="32"/>¶ Distinctionis. xviii. 
+          <lb ed="#C" n="33"/>Questio prima.
+        </p>
+        <p xml:id="jacs34-w79104-d1e113">
+          <lb ed="#C" n="34"/>QVERIT DOCTOR 
+          <lb ed="#C" n="35"/>vtrum potestas clauium 
+          <lb ed="#C" n="36"/>se extendat ad penam vel
+          <lb ed="#C" n="37"/>se extendat ad culpam.
+        </p>
+        <p xml:id="jacs34-w79104-d1e124">
+          Quod 
+          <lb ed="#C" n="38"/>non ad penam patet: quia 
+          <lb ed="#C" n="39"/>vel ad penam 
+          imponen<lb ed="#C" n="40" break="no"/>dam vel remittendam. Si 
+          <lb ed="#C" n="41"/>remittendam: ergo perfrequentes 
+          absolutio<lb ed="#C" n="42" break="no"/>nes sacerdos omnem remitteret penam. &amp; 
+          <lb ed="#C" n="43"/>sic apud quenlibet sacerdotem esset potestas 
+          <lb ed="#C" n="44"/>remittendi quamlibet penam peccato debi¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="45"/>tam &amp; totaliter. Si ad penam imponendam: 
+          <lb ed="#C" n="46"/>ergo tenebitur qui confitetur quamlibet penam 
+          <lb ed="#C" n="47"/>impositam a sacerdote recipere. Consequens 
+          <lb ed="#C" n="48"/>est falsum. ergo &amp; antecedens. Et quia 
+          so<lb ed="#C" n="49" break="no"/>lutio huius questionis dependet ex questio 
+          <lb ed="#C" n="50"/>ne sequenti. Vtrum in ecclesia sint claues. &amp; 
+          <lb ed="#C" n="51"/>hoc penes sacerdotem/ ideo primo tractat 
+          <lb ed="#C" n="52"/>doctor illam questionem circa distinctionem 
+          <lb ed="#C" n="53"/>xix. postea soluet questionem motam 
+          circa<lb ed="#C" n="54" break="no"/>distinctionem. xviii. querit ergo vtrum in 
+          ec<lb ed="#C" n="55" break="no"/>clesia sint claues: Pro solutione doc. 
+          quin<lb ed="#C" n="56" break="no"/>que dicit. primo / quod in sacerdote est vna 
+          cla<lb ed="#C" n="57" break="no"/>uis que est potestas iudicandi. Secundo / alte 
+          <lb ed="#C" n="58"/>ra est que est potestas cognoscendi. &amp; 
+          ter<lb ed="#C" n="59" break="no"/>tio inquirit de distinctione istarum clauium: 
+          <lb ed="#C" n="60"/>vtrum clauis cognoscendi sit eadem cum 
+          claue<lb ed="#C" n="61" break="no"/>iudicandi quam vocatur clauis potestatis altera 
+          dla<lb ed="#C" n="62" break="no"/>uis scientie. Et quarto inqurit de actibus ista 
+          <lb ed="#C" n="63"/>rum / quomodo potest vti sacerdos istis 
+          claui<lb ed="#C" n="64" break="no"/>bus. vtrum quilibet sacerdos in quemlibet 
+          pos<lb ed="#C" n="65" break="no"/>set vti claue. Quinto / an preter istas duas 
+          <lb ed="#C" n="66"/>sit altera clauis in ecclesia que vocatur 
+          iuris<lb ed="#C" n="67" break="no"/>ditionis: ¶In isto primo articulo nititur 
+          pro<lb ed="#C" n="68" break="no"/>bare &amp; ostendere quod in ecclesia &amp; penes 
+          sa<lb ed="#C" n="69" break="no"/>cerdotem sit clauis potestatis id est potestatis 
+          <lb ed="#C" n="70"/>sententiandi.
+        </p>
+        <p xml:id="jacs34-w79104-d1e201">
+          ¶ Pro quo supponit primo quod 
+          <lb ed="#C" n="71"/>omnes transferentes secundum aliquam 
+          si<lb ed="#C" n="72" break="no"/>militudinem se transferunt / proprie illa 
+          po<lb ed="#C" n="73" break="no"/>testas non dicitur clauis: sed similitudinarie 
+          <lb ed="#C" n="74"/>secundum aliquam similitudinem quam 
+          ha<lb ed="#C" n="75" break="no"/>bet cum claue materiali. Vnde clauis mate 
+          <lb ed="#C" n="76"/>rialis non est apertio hostii nec aperiens: sed 
+          <lb ed="#C" n="77"/>est instrumentum proximum &amp; immediatum 
+          ape<lb ed="#C" n="78" break="no"/>riendi. Etiam transferendo ad spiritualia 
+          vo<lb ed="#C" n="79" break="no"/>catur clauis instrumentum quo potest quis 
+          <lb ed="#C" n="80"/>aperire alicui ianuam regni celestis vel 
+          ia<lb ed="#C" n="81" break="no"/>nuam ecclesie militantis cui est clausa. Nam 
+          <lb ed="#C" n="82"/>notum est quod cuilibet in mortali existenti est 
+          <lb ed="#C" n="83"/>clausa ianua ecclesie triumphantis. &amp; 
+          dici<lb ed="#C" n="84" break="no"/>tur ei clausa ianua / quia in tali statu est 
+          im<lb ed="#C" n="85" break="no"/>posibilitatus de lege ad ingrediendum. ideo 
+          <lb ed="#C" n="86"/>clausio ianue est impossibilitatio ad 
+          ingre<lb ed="#C" n="87" break="no"/>diendum de lege. Vnde aliquibus relicta 
+          <lb ed="#C" n="88"/>est potestas a Christo reddendi istum in 
+          <lb ed="#C" n="89"/>aliquo statu in quo possit mereri 
+          ingres<lb ed="#C" n="90" break="no"/>sum regni: talis potestas vocatur cauis / 
+          <pb ed="#P" n="556"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>quia est instrumentum proximum median 
+          <lb ed="#C" n="2"/>te quo habens potestatem potest 
+          aperi<lb ed="#C" n="3" break="no"/>re ianuam. Secundo supponitur quod triplex 
+          <lb ed="#C" n="4"/>est potestas remittendi peccatum. Vna 
+          <lb ed="#C" n="5"/>principalis &amp; illa sola est in deo: quia 
+          ne<lb ed="#C" n="6" break="no"/>mo potest remittere peccatum preter 
+          de<lb ed="#C" n="7" break="no"/>um: &amp; hoc principaliter. &amp; hoc notum est 
+          <lb ed="#C" n="8"/>satis ex termino remissionis peccati / quia 
+          <lb ed="#C" n="9"/>temittere peccatum est peccatum non amplius 
+          <lb ed="#C" n="10"/>imputari ad penam eternam: sed nullus habet 
+          <lb ed="#C" n="11"/>principaliter potestatem quod peccatum non 
+          am<lb ed="#C" n="12" break="no"/>plius imputetur a deo ad penam nisi ipse 
+          de<lb ed="#C" n="13" break="no"/>us. ergo in nullo pretequam in deo est potestas 
+          <lb ed="#C" n="14"/>remittendi peccatum. Secunda potestas non 
+          <lb ed="#C" n="15"/>principalis sed tamen excellentie inter minus 
+          <lb ed="#C" n="16"/>principales est in solo Christo. Ratio est / 
+          <lb ed="#C" n="17"/>solus Christus est qui habet certitudinem 
+          de<lb ed="#C" n="18" break="no"/>omnibus meritis &amp; demeritis quaruncunque 
+          <lb ed="#C" n="19"/>personarum rationalium. Item solus Christus 
+          <lb ed="#C" n="20"/>est secundum humanitatem inter creaturas 
+          cu<lb ed="#C" n="21" break="no"/>ius iudicium inseparatum est semper conforme 
+          iu<lb ed="#C" n="22" break="no"/>ditio diuino: Christus secundum humanitatem 
+          <lb ed="#C" n="23"/>habet noticiam meritorum certam &amp; euidentem 
+          <lb ed="#C" n="24"/>&amp; etiam de demeritis / &amp; excellenter potest 
+          di<lb ed="#C" n="25" break="no"/>scernere de dignitate &amp; indignitate 
+          cuius<lb ed="#C" n="26" break="no"/>cunque quantum ad ingressum. &amp; solus Christus 
+          <lb ed="#C" n="27"/>est cuius sententia ita conformatur sententie 
+          <lb ed="#C" n="28"/>prime &amp; infallibili quod non potest deuiare ab 
+          <lb ed="#C" n="29"/>illa conformitate: ergo inter creaturas in 
+          so<lb ed="#C" n="30" break="no"/>lo christo &amp; hoc quo ad humanitatem est 
+          pote<lb ed="#C" n="31" break="no"/>stas illa excellentie. Iam dicit doctor vltra 
+          <lb ed="#C" n="32"/>quantum ad tertiam potestatem puta que non est 
+          <lb ed="#C" n="33"/>principalis nec excellentie: sed precise 
+          mini<lb ed="#C" n="34" break="no"/>sterialis est in ecclesia remittendi peccata / quod 
+          <lb ed="#C" n="35"/>sit in ecclesia tenemur credere Ioam. xx. ratio 
+          <lb ed="#C" n="36"/>quod debeat esse in ecclesia. nam data est omnis 
+          pote<lb ed="#C" n="37" break="no"/>stas Christo secundum humanitatem in celo &amp; 
+          <lb ed="#C" n="38"/>in terra. data est ei potestas super 
+          remissio<lb ed="#C" n="39" break="no"/>ne peccatorum. ergo cum Christus post 
+          resur<lb ed="#C" n="40" break="no"/>rectionem non sit futurus semper presens 
+          <lb ed="#C" n="41"/>ecclesie super quam accepit potestatem 
+          discer<lb ed="#C" n="42" break="no"/>nendi &amp; iudicandi de peccatis fuit congruum / 
+          <lb ed="#C" n="43"/>quod relinqueret vicarium ab ipso commissum qui 
+          <lb ed="#C" n="44"/>haberet iudicare auctoritate sibi delegata 
+          <lb ed="#C" n="45"/>data ab ipso Christo de dignitate &amp; in 
+          di<lb ed="#C" n="46" break="no"/>gnitate merentium. ergo quando erat auffe. 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>rendus ab ecclesia de necessitate congruitatis 
+          <lb ed="#C" n="48"/>debuit illam alicui delegare &amp; illam 
+          delega<lb ed="#C" n="49" break="no"/>uit solis sacerdotibus. &amp; in solis 
+          sacerdoti<lb ed="#C" n="50" break="no"/>bus est derelicta &amp; non in quibuscumque iustis 
+          <lb ed="#C" n="51"/>vt voluerunt dicere aliqui heretici. Ratio 
+          <lb ed="#C" n="52"/>est / soli sacerdotes in cena consecrati fuerunt 
+          <lb ed="#C" n="53"/>quibus dictum est quorum remiseritis &amp;c. so 
+          <lb ed="#C" n="54"/>lis ergo sacerdotibus est relicta hed potestas 
+          <lb ed="#C" n="55"/>etiam ministerialis. Habemus ergo de 
+          pri<lb ed="#C" n="56" break="no"/>ma potestate scilicet de potestate iudicandi. 
+        </p>
+        <p xml:id="jacs34-w79104-d1e375">
+          <lb ed="#C" n="57"/>¶ Preter hanc potestatem est adhuc relicta 
+          <lb ed="#C" n="58"/>alia potestas scilicet cognoscendi. Ratio est: 
+          <lb ed="#C" n="59"/>nullus potest recte iudicare &amp; bene rem 
+          co<lb ed="#C" n="60" break="no"/>gnoscere &amp; de merito &amp; dedemerito 
+          perso<lb ed="#C" n="61" break="no"/>ne iudicare nisi cognoscat. ergo cum sit 
+          re<lb ed="#C" n="62" break="no"/>licta potestassacerdotibus iudicandi est eis 
+          <lb ed="#C" n="63"/>necessario data potestas discernendi de 
+          me<lb ed="#C" n="64" break="no"/>ritis &amp; de demeritis / que discretio &amp; 
+          cogni<lb ed="#C" n="65" break="no"/>tio necessaria est ad illud iudicium / &amp; talis 
+          po<lb ed="#C" n="66" break="no"/>testas vocatur clauis scientie. Vnde clauis scientie 
+          <lb ed="#C" n="67"/>non est actus vr habitus scientie quo possumus 
+          <lb ed="#C" n="68"/>exercere actum cognoscendi de grauitate aut 
+          <lb ed="#C" n="69"/>tenuitate peccati / de dignitate peccantis &amp; 
+          <lb ed="#C" n="70"/>de indignate non est ille habitus: quia talis 
+          <lb ed="#C" n="71"/>potest esse in viris sapientibus non 
+          sacerdo<lb ed="#C" n="72" break="no"/>tibus qui habent noticiam de grauitate &amp; 
+          le<lb ed="#C" n="73" break="no"/>uitate peccati: &amp; per quem habitum possunt 
+          <lb ed="#C" n="74"/>cognoscere dignos &amp; indignos. Sed clauis 
+          <lb ed="#C" n="75"/>scientie est potestas discernendi. Datur 
+          simi<lb ed="#C" n="76" break="no"/>le / sunt multi habentes habitum legum 
+          ci<lb ed="#C" n="77" break="no"/>uilium / &amp; tamen non habent potestatem 
+          <lb ed="#C" n="78"/>discernendi nec examinandi in causis 
+          ciuili<lb ed="#C" n="79" break="no"/>bus quamuis habeant noticiam aut habitum 
+          om<lb ed="#C" n="80" break="no"/>nium legum ciuilium. Similiter multi 
+          ha<lb ed="#C" n="81" break="no"/>berit noticiam iuris canonici: tamen non 
+          ha<lb ed="#C" n="82" break="no"/>bent auctoritatem nec inquirendi nec 
+          inue<lb ed="#C" n="83" break="no"/>stigandi. Similiter dico in materia peccato 
+          <lb ed="#C" n="84"/>rum in foro penitentiali aliqui possunt 
+          co<lb ed="#C" n="85" break="no"/>gnoscere grauitatem aut leuitatem siue 
+          parui<lb ed="#C" n="86" break="no"/>tatem peccatorum: sed non habent potesta 
+          <lb ed="#C" n="87"/>tem inquirendi. Talis potestas vocatur 
+          cla<lb ed="#C" n="88" break="no"/>uis scientie. Magister sententiarmm voluit 
+          <lb ed="#C" n="89"/>dicere quod erat habitus scientie: sed doctores 
+          <lb ed="#C" n="90"/>fere omnes tenent oppositum scilicet quod 
+          dla<lb ed="#C" n="91" break="no"/>uis scientie est potestas discernendi. &amp; 
+          al<lb ed="#C" n="92" break="no"/>tera est potestas iudicandi. Actus clauis 
+          <pb ed="#P" n="557"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>scientie. id est discretio siue cognitio necessa 
+          <lb ed="#C" n="2"/>rio requiritur ad actum clauis potentie / &amp; actus 
+          <lb ed="#C" n="3"/>dlauis pcotentie est actus principalis scilicet 
+          <lb ed="#C" n="4"/>absoluere / alter autem minus principalis. 
+          <lb ed="#C" n="5"/>Dicunt doctores &amp; bene / regulariter ille quod 
+          <lb ed="#C" n="6"/>non habet scientiam per quam possit 
+          discer<lb ed="#C" n="7" break="no"/>nere de grauitate peccatoris peccat vtendo 
+          <lb ed="#C" n="8"/>claue scientie. &amp; peccat vtendo daue potesta 
+          <lb ed="#C" n="9"/>tis nisi in casu necessitatis: quia non potest 
+          <lb ed="#C" n="10"/>bene vti claue potestatis nisi bene sciat 
+          vti<lb ed="#C" n="11" break="no"/>claue scientie nihilominus habet vtramque 
+          cla<lb ed="#C" n="12" break="no"/>uem id est potestatem vtramque &amp; discernendi &amp; 
+          <lb ed="#C" n="13"/>post discretionem sententiandi. Difficultas est 
+          <lb ed="#C" n="14"/>inter doctores de distinctione istarum 
+          cla<lb ed="#C" n="15" break="no"/>uium. Vnde est duplex difficultas in ista 
+          ma<lb ed="#C" n="16" break="no"/>teria. prima est de distinctione istarum clauium 
+          <lb ed="#C" n="17"/>a charactere sacerdotali / qui caracter nichil 
+          <lb ed="#C" n="18"/>aliud est quam potestas conficiendi corpus &amp; san 
+          <lb ed="#C" n="19"/>guine m id est potestas super corpus Christi 
+          ve<lb ed="#C" n="20" break="no"/>rum. Secunda difficultas est de distinctione 
+          da<lb ed="#C" n="21" break="no"/>uis prime a secunda. Quantum ad primam dicit 
+          <lb ed="#C" n="22"/>Tho. quod vtraque istarum potestatum eadem 
+          <lb ed="#C" n="23"/>est cum caractere sacerdotali: sed secundum 
+          <lb ed="#C" n="24"/>diuersas operationes. Quantum ad 
+          secun<lb ed="#C" n="25" break="no"/>dam dicit doctor / quod claues distinguntur 
+          a<lb ed="#C" n="26" break="no"/>caractere sacerdotali: hoc est iste due potesta 
+          <lb ed="#C" n="27"/>tes distinguntur a potestate conficiendi corpus 
+          <lb ed="#C" n="28"/>&amp; sanguinem. Item vna distinguitur ab alia 
+          <lb ed="#C" n="29"/>ita quod pertantes sententiandi distinguuntur a perstante 
+          <lb ed="#C" n="30"/>discernendi.
+        </p>
+        <p xml:id="jacs34-w79104-d1e525">
+          ¶ Qtum ad primum quod distinguitur 
+          <lb ed="#C" n="31"/>a pecrtante conficiendi siue a charactere. Patet / ille 
+          <lb ed="#C" n="32"/>potestates quam sic se habent quod vna est alia 
+          prior<lb ed="#C" n="33" break="no"/>tempore distinguuntur ab inuicem: sed iste 
+          <lb ed="#C" n="34"/>sunt hmodoni / ergo. maior est nota: &amp; non est 
+          <lb ed="#C" n="35"/>difficultas. Patet minor / &amp; quantum ad 
+          institu<lb ed="#C" n="36" break="no"/>tionem &amp; quantum ad collationem de nouo. nam quantum 
+          <lb ed="#C" n="37"/>ad institutionem prima potestas conficiendi 
+          cor<lb ed="#C" n="38" break="no"/>pus Christi siue caracter sacerdotii fuit 
+          insti<lb ed="#C" n="39" break="no"/>tuta post cenam ante passionem cum Christus 
+          di<lb ed="#C" n="40" break="no"/>cebat apostolis / quotienscum que feceritis in 
+          mei<lb ed="#C" n="41" break="no"/>memoriam facietis. vbi fuit instituta &amp; colla 
+          <lb ed="#C" n="42"/>ta potestas apostolis consecrandi corpus &amp; 
+          san<lb ed="#C" n="43" break="no"/>guinem: sed non alia scilicet potestas clauium id est 
+          <lb ed="#C" n="44"/>potestas &amp; discernendi &amp; absoluendi fuit 
+          pre<lb ed="#C" n="45" break="no"/>cise instituta post resurrectionem. lo. xx. 
+          dicen<lb ed="#C" n="46" break="no"/>te Christo quorum remiseritis peccata. ergo 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>iste due pecrtantes sic se hbnent quod vna est altera 
+          pri<lb ed="#C" n="48" break="no"/>or quantum ad institutionem. Similiter quantum ad 
+          col<lb ed="#C" n="49" break="no"/>lationem: quia quando efficiuntur sacerdotes aliis 
+          ver<lb ed="#C" n="50" break="no"/>bis vtitur episcopus &amp; alia materia quam quando dat 
+          <lb ed="#C" n="51"/>pctantem conficiendi dicens: accipite petantem 
+          celebrandi<lb ed="#C" n="52" break="no"/>&amp; conficiendi missam tam pro viuis quam pro defunctis 
+          <lb ed="#C" n="53"/>dans eis calicem. &amp; postea qubusdam interpositis 
+          <lb ed="#C" n="54"/>ponens manum super caput vtitur alia materia &amp; 
+          <lb ed="#C" n="55"/>forma dans eis peatantem remitrendi &amp; 
+          absoluen<lb ed="#C" n="56" break="no"/>di dicens / accipitescilicicet quorum remiseritis &amp;c. 
+          <lb ed="#C" n="57"/>ergo in consecratione sacerdotis prius tempore &amp; 
+          <lb ed="#C" n="58"/>aliis verbis dat prortatem consecrandi corpus 
+          Chri<lb ed="#C" n="59" break="no"/>sti quam det porstantem discernendi de peccatis &amp; 
+          ab<lb ed="#C" n="60" break="no"/>soluendi. &amp; regulariter tenetur ista opinio 
+          <lb ed="#C" n="61"/>quod Christus diuersis temporibus instituit illas 
+          po<lb ed="#C" n="62" break="no"/>testates. nam realiter est sacerdos quantum ad 
+          pri<lb ed="#C" n="63" break="no"/>mam perstantem: &amp; non habet adhuc petantem absoluen 
+          <lb ed="#C" n="64"/>di a peccatis. nam si episcopus ante secundumactum 
+          <lb ed="#C" n="65"/>moreretur quamuis tali sacerdoti praesentaretur aliquis 
+          <lb ed="#C" n="66"/>in extrema necessitate non posset eum absolue 
+          <lb ed="#C" n="67"/>re a peccatis: quia nondum habet pertantem super 
+          cor<lb ed="#C" n="68" break="no"/>pus Christi mysticum: sed verum tantmmodo in illo 
+          <lb ed="#C" n="69"/>casu. ideo ille pertates distinguuntur.
+        </p>
+        <p xml:id="jacs34-w79104-d1e614">
+          ¶ Alia 
+          ra<lb ed="#C" n="70" break="no"/>tio doctoris / isti caracteres non possunt esse 
+          <lb ed="#C" n="71"/>nisi relationes que singule distinguuntur 
+          pe<lb ed="#C" n="72" break="no"/>nes fundamenta &amp; terminos: quia vna ad 
+          cor<lb ed="#C" n="73" break="no"/>pus Christi verum: altera ad corpus Christi 
+          <lb ed="#C" n="74"/>mysticum refertur. ido oportet de necessitate inter 
+          <lb ed="#C" n="75"/>illas ponere distinctionem. &amp; sic dico quod 
+          sim<lb ed="#C" n="76" break="no"/>pliciter sunt due claues id est due perstantes vt dictum 
+          <lb ed="#C" n="77"/>est: ita quod absolute verum est illud verbum 
+          Chri<lb ed="#C" n="78" break="no"/>sti Tibi dabo claues. &amp; ille distinguuntur 
+          a<lb ed="#C" n="79" break="no"/>caractere siue peastante conficiendi. Sed est 
+          difficul<lb ed="#C" n="80" break="no"/>tas cum tales collationes distinguantur &amp; 
+          col<lb ed="#C" n="81" break="no"/>latio prime est vnum sacramentum. vtrum etiam 
+          <lb ed="#C" n="82"/>collatio secunde sit vnum sacramentum distinctum 
+          <lb ed="#C" n="83"/>a collatione prime: &amp; vtrum si episcopus 
+          profer<lb ed="#C" n="84" break="no"/>ret verba quibus conferret secundam potestate m super non 
+          <lb ed="#C" n="85"/>sacerdotem conferret illam. videtur quodsic: quia potest non 
+          <lb ed="#C" n="86"/>dyaconum in sacerdotem ordinare &amp; per saltum 
+          or<lb ed="#C" n="87" break="no"/>dinare. ergo videtur quod siattentet conferre claues 
+          <lb ed="#C" n="88"/>istas non hbenti perstantem supe corpus Christi verum 
+          <lb ed="#C" n="89"/>quod realiter eas conferet. Dico quod non: &amp; ita tenent 
+          <lb ed="#C" n="90"/>omnes. implicat quod non sacerdos henat peatantem 
+          ab<lb ed="#C" n="91" break="no"/>soluendi &amp; ligandi in foro penitentiali de lege 
+          <lb ed="#C" n="92"/>posita: &amp; non est sile. nam quando sortes non dyaco 
+          <pb ed="#P" n="558"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>nus consecratur in presbyterum realiter suscipit 
+          <lb ed="#C" n="2"/>potestatem consecrandi corpus Christi &amp; cum 
+          infer<lb ed="#C" n="3" break="no"/>tur. ergo etiam cum sortes non presbyter 
+          cir<lb ed="#C" n="4" break="no"/>ca quem episcopus attentat conferre claues 
+          <lb ed="#C" n="5"/>realiter suscipit potestatem absoluendi. 
+          ne<lb ed="#C" n="6" break="no"/>go illam. quia Christus instituit quod nullus 
+          <lb ed="#C" n="7"/>habeat potestatem super corpus Christi 
+          my<lb ed="#C" n="8" break="no"/>sticum nisi prius habeat super verum. Nullum 
+          <lb ed="#C" n="9"/>simplex sacramentum dependet ab altero 
+          <lb ed="#C" n="10"/>nisi a baptismate. Et nullus ordo depen det 
+          <lb ed="#C" n="11"/>ab altero nisi de necessitate vitandi peccatum 
+          <lb ed="#C" n="12"/>sed potestas absoluendi de necessitate 
+          pre<lb ed="#C" n="13" break="no"/>supponit ordinem presbyteratus qui non 
+          <lb ed="#C" n="14"/>est aliud quam potestas consecrandi corpus &amp; 
+          <lb ed="#C" n="15"/>sanguinem. Vtrum distinguantur ille 
+          due<lb ed="#C" n="16" break="no"/>claues ab inuicem. Dicit doctor quod sic. patet 
+          <lb ed="#C" n="17"/>quandocunque sunt duo quorum vnum est 
+          se<lb ed="#C" n="18" break="no"/>parabile ab altero distinguntur ab inuicecm 
+          <lb ed="#C" n="19"/>sed iste claues sunt huiusmodi. patet minor / 
+          <lb ed="#C" n="20"/>potest alicui committi potestas 
+          cognoscen<lb ed="#C" n="21" break="no"/>di de causa absque potestate iudicandi &amp; 
+          sen<lb ed="#C" n="22" break="no"/>tentiandi reseruata potestate 
+          sententiandi<lb ed="#C" n="23" break="no"/>de tali causa. ergo eodem modo non 
+          impli<lb ed="#C" n="24" break="no"/>cat quin potestas in materia peccatorum 
+          exa<lb ed="#C" n="25" break="no"/>minandorum &amp; cognoscendorum alicui 
+          con<lb ed="#C" n="26" break="no"/>mittatur sine potestate sententiandi sed non 
+          <lb ed="#C" n="27"/>contra. nam potestas sententiandi non potest 
+          <lb ed="#C" n="28"/>alicui committi sine potestate cognoscendi in 
+          <lb ed="#C" n="29"/>causa: sed potestas examinandi potest 
+          commi<lb ed="#C" n="30" break="no"/>ti sine potestate iudicandi &amp; setentiandi. 
+          Re<lb ed="#C" n="31" break="no"/>solutorie tenet doctor / quod in presbytero sunt 
+          <lb ed="#C" n="32"/>tria realiter distincta: tamen sese 
+          presuppo<lb ed="#C" n="33" break="no"/>nentia. primum potestas conficiendi corpus 
+          <lb ed="#C" n="34"/>&amp; sanguinem. Secundum potestas 
+          cogno<lb ed="#C" n="35" break="no"/>scendi &amp; discernendi de peccatis. Tertium 
+          <lb ed="#C" n="36"/>potestas sententiandi in materia peccatorum 
+          <lb ed="#C" n="37"/>id est absoluendi aut ligandi. &amp; ista tertia 
+          <lb ed="#C" n="38"/>potestas de necessitate presupponit primam 
+          <lb ed="#C" n="39"/>&amp; secundam. &amp; secunda primam. &amp; prima 
+          nul<lb ed="#C" n="40" break="no"/>lam presupponit: ita quod potest esse sola sine 
+          <lb ed="#C" n="41"/>aliis duabus. Ex dictis sequitur quod in antiquio 
+          <lb ed="#C" n="42"/>testamento non fuerunt tales claues: fuit 
+          be<lb ed="#C" n="43" break="no"/>ne potestas recipiendi &amp; offerendi sacrificia 
+          <lb ed="#C" n="44"/>&amp; absoluendi ab illis irregularitatibus &amp; 
+          <lb ed="#C" n="45"/>immunditiis: sed in ipsis non erat potestas 
+          re<lb ed="#C" n="46" break="no"/>mittendi peccatum nec potestas conficiendi cor¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>pus Christi nec administrandi sacramenta: 
+          <lb ed="#C" n="48"/>sed potestates quas habuerunt fuerunt 
+          tantu<lb ed="#C" n="49" break="no"/>modo figure istarum petatum huius noue legis. 
+          <lb ed="#C" n="50"/>&amp; sic patet quid sit dauis &amp; quot sunt claues. 
+        </p>
+        <p xml:id="jacs34-w79104-d1e781">
+          <lb ed="#C" n="51"/>¶ De quarto articulo. 
+        </p>
+        <p xml:id="jacs34-w79104-d1e786">
+          <lb ed="#C" n="52"/>¶ NN Ts To o VAR To AR T¶C V 
+          o<lb ed="#C" n="53" break="no"/>Inquirit vtrum qulibet sacerdos in quemlibet 
+          <lb ed="#C" n="54"/>alterum possit vti istis clauibus / hoc est vtrum 
+          <lb ed="#C" n="55"/>quilibet sacerdos indifferenter si attentet 
+          <lb ed="#C" n="56"/>quencunque peccatorem sibi confessum absoluere 
+          <lb ed="#C" n="57"/>de facto absoluat: ita quod absolutio illa sit 
+          sa<lb ed="#C" n="58" break="no"/>cramentum eo modo sicut si quicunque sacerdos 
+          <lb ed="#C" n="59"/>quencumque panem triticeum attentet consecrare etiam 
+          <lb ed="#C" n="60"/>fermentatum realiter consecraret quamuis peccet 
+          si<lb ed="#C" n="61" break="no"/>cut quencumque non baptisatum attentaret 
+          baptisa<lb ed="#C" n="62" break="no"/>re baptisat: &amp; vtrum etiam episcopus consecret 
+          <lb ed="#C" n="63"/>quecumque quem intendit &amp; attentat consecrare 
+          <lb ed="#C" n="64"/>etiam non subditum: Eodem modo queritur an qui 
+          <lb ed="#C" n="65"/>libet sacerdos attentans absoluere absoluat 
+          <lb ed="#C" n="66"/>qmuis peccet faciendo contra prhibitionem 
+          eccle<lb ed="#C" n="67" break="no"/>sie: Be ista questione est duplex modus 
+          di<lb ed="#C" n="68" break="no"/>cendi probabilis. Primus modus quem tenent 
+          <lb ed="#C" n="69"/>plerique doct. vt Armachanus in nono libro 
+          <lb ed="#C" n="70"/>Marcilius in secundo &amp; etiam Durandus: est 
+          <lb ed="#C" n="71"/>quod quilibet sacerdos in quemlibet peccatorem 
+          <lb ed="#C" n="72"/>ex institutione Christi absoluere potest id est 
+          <lb ed="#C" n="73"/>quencunque attritum vel contritum &amp; confessum. 
+          <lb ed="#C" n="74"/>Patet rationibus apparentibus: concurrentibus 
+          <lb ed="#C" n="75"/>omnibus que sunt de necessitate sacramenti 
+          <lb ed="#C" n="76"/>secundum institutionem Christi est verum 
+          sacra<lb ed="#C" n="77" break="no"/>mentum: sed in sacramento penitentie si 
+          pecca<lb ed="#C" n="78" break="no"/>tor fuerit sufficienter dispositus per 
+          attritio<lb ed="#C" n="79" break="no"/>nem vel contritionem &amp; confessus sacerdoti 
+          in<lb ed="#C" n="80" break="no"/>tendenti eum absoluere concurrunt omnia que de 
+          ne<lb ed="#C" n="81" break="no"/>cessitate requiruntur ad sacramentum penitentie 
+          <lb ed="#C" n="82"/>siue ad absolutionem sacramentalem. igitur 
+          sacer<lb ed="#C" n="83" break="no"/>dos illum absoluere potest. Vnde quilibet 
+          pecca<lb ed="#C" n="84" break="no"/>tor contritus vel saltem attritus &amp; confessus est 
+          ma<lb ed="#C" n="85" break="no"/>teria sufficiens sacramenti &amp; forma est vox 
+          ip<lb ed="#C" n="86" break="no"/>sa sacerdotis &amp; ipse est minister. quia efficitur 
+          <lb ed="#C" n="87"/>minister per ista verba quodcumque ligaueritis 
+          super<lb ed="#C" n="88" break="no"/>terram &amp;c. &amp; quodcunque solueritis. ergo 
+          sacer<lb ed="#C" n="89" break="no"/>dos quicumque quencumque peccatorem sufficienter 
+          dis<lb ed="#C" n="90" break="no"/>positum attritum ad minus &amp; confessum 
+          applican<lb ed="#C" n="91" break="no"/>do illa verba sacramentalia absoluet. Patet / 
+          <lb ed="#C" n="92"/>cum ibi sint omnia requisita ad essentiam 
+          <pb ed="#P" n="559"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>sacramenti: &amp; est prima ratio Durandi. 
+          Quan<lb ed="#C" n="2" break="no"/>do ponuntur ea que sunt de necessitate 
+          sacra<lb ed="#C" n="3" break="no"/>menti iam ponitur sacramentum &amp; si ille quam suscipit 
+          <lb ed="#C" n="4"/>sit sufficienter dispositus non solum suscipit 
+          <lb ed="#C" n="5"/>sacramentum sed etiam effectum 
+          sacramen<lb ed="#C" n="6" break="no"/>ti. ergo istis omnibus positis est 
+          sacramen<lb ed="#C" n="7" break="no"/>tum &amp; effectus sacramenti. Dices &amp; ibi 
+          ia<lb ed="#C" n="8" break="no"/>cet totus nodus quod quilibet non est minister 
+          <lb ed="#C" n="9"/>ex institutione diuina: sed quilibet sacerdos 
+          <lb ed="#C" n="10"/>iurisditionem habens. Secundo non quilibet 
+          <lb ed="#C" n="11"/>peccator est materia respectu cuiuslibet 
+          sacer<lb ed="#C" n="12" break="no"/>dotis sed iuriditionem habentis. &amp; iste sunt 
+          <lb ed="#C" n="13"/>replice difficiles. Sed contra arguitur: 
+          sequi<lb ed="#C" n="14" break="no"/>tur quod papa nunquam posset absolui sacramenta 
+          <lb ed="#C" n="15"/>liter si ita sit quod quilibet sacerdos ex 
+          institu<lb ed="#C" n="16" break="no"/>tione diuina sit minister huius 
+          sacramenti<lb ed="#C" n="17" break="no"/>sed solum iurisditionem habens &amp; in 
+          ordi<lb ed="#C" n="18" break="no"/>ne ad eum ad quem habet iurisditionem / 
+          con<lb ed="#C" n="19" break="no"/>sequenta patet / quia nullus potest in papan 
+          <lb ed="#C" n="20"/>habere iurisditionem nisi per voluntariam 
+          <lb ed="#C" n="21"/>subiectionem. ergo respectu pape non 
+          po<lb ed="#C" n="22" break="no"/>test esse minister nuius sacramenti. quia 
+          re<lb ed="#C" n="23" break="no"/>quiritur duplex subiectio / scilicet 
+          sponta<lb ed="#C" n="24" break="no"/>nea &amp; iuridica. igitur. Infero secundo / quod quando 
+          <lb ed="#C" n="25"/>est aliqua cura que est litigiosa: ille forte quod 
+          <lb ed="#C" n="26"/>non habet ius ad curam est possessor &amp; 
+          tan<lb ed="#C" n="27" break="no"/>dem in fine declaratur nihil iuris habuisse / 
+          <lb ed="#C" n="28"/>sequitur tunc quod illi qui confessi sunt ei tene 
+          <lb ed="#C" n="29"/>rentur iterum confiteri &amp; quod non essent 
+          abso<lb ed="#C" n="30" break="no"/>luti cum nichil iuriditionis in eos habuit. 
+          <lb ed="#C" n="31"/>patet: ex institutione diuina per aduersarios 
+          <lb ed="#C" n="32"/>est quod confiteatur iurisditionem habenti in 
+          <lb ed="#C" n="33"/>ordine ad eum quem absoluit. igitur 
+          tene<lb ed="#C" n="34" break="no"/>retur confiteri eadem peccata: sed hoc non 
+          <lb ed="#C" n="35"/>practicatur. lgitur. Tertio infero quod quando 
+          <lb ed="#C" n="36"/>aliquis est in extrema necessitate: &amp; non 
+          ha<lb ed="#C" n="37" break="no"/>bet copiam curati sed solum sacerdotis 
+          sim<lb ed="#C" n="38" break="no"/>plicis quod ille non posset absolui sacramenta 
+          <lb ed="#C" n="39"/>liter. Patet: non habet ille sacerdos simplex 
+          <lb ed="#C" n="40"/>iurisditionem in ordine ad istum: &amp; illa 
+          re<lb ed="#C" n="41" break="no"/>quiritur iure diuino. ergo non potest absol 
+          <lb ed="#C" n="42"/>ui sacramentaliter. Dices / habet 
+          iurisditio<lb ed="#C" n="43" break="no"/>nem commissariam puta ab ecclesia &amp; a papa 
+          <lb ed="#C" n="44"/>committitur vt absoluatur in extrema necessita 
+          <lb ed="#C" n="45"/>te. lInfero ergo quod stando precise in iure 
+          diui<lb ed="#C" n="46" break="no"/>no seclusa quacumque commissione facta super 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>casum necessitatis / quod in necessitate non 
+          pos<lb ed="#C" n="48" break="no"/>set absolui sacramentaliter / hoc est absurdum 
+          <lb ed="#C" n="49"/>ergo &amp; illud ex quo sequitur. Addo 
+          ratio<lb ed="#C" n="50" break="no"/>nem contra doctores partis opposite ex 
+          di<lb ed="#C" n="51" break="no"/>ctis eorum que videtur apparens. dicunt 
+          illi<lb ed="#C" n="52" break="no"/>quod antequam dictum fuerit petro pasce oues meas 
+          <lb ed="#C" n="53"/>fuit ordinatus sacerdos / &amp; postea factus est 
+          <lb ed="#C" n="54"/>ordinarius: &amp; Christus contulit iurisditio 
+          <lb ed="#C" n="55"/>nem petro &amp; cunctos christianos signatos 
+          <lb ed="#C" n="56"/>charactere baptismali fecit subiectos petro 
+          <lb ed="#C" n="57"/>subiectione iuridica. immo dicunt quod nullus 
+          <lb ed="#C" n="58"/>fuit curatus a christo institutus nisi petrus 
+          <lb ed="#C" n="59"/>&amp; alii facti sunt episcopi &amp; curati a petro. 
+          <lb ed="#C" n="60"/>Contra / antequam diceretur petro pasce oues 
+          <lb ed="#C" n="61"/>meas: datum erat preceptum de 
+          confessio<lb ed="#C" n="62" break="no"/>ne. ergo erat aliquis qui posset absoluere. 
+          <lb ed="#C" n="63"/>Patet antecedens / fuit datum preceptum 
+          <lb ed="#C" n="64"/>loamnnis. xx. antequam diceretur petro pasce &amp;c. 
+          <lb ed="#C" n="65"/>ergo antequam efficeretur curatus erat datum 
+          <lb ed="#C" n="66"/>preceptum de confessione. omnes 
+          mendican<lb ed="#C" n="67" break="no"/>tes sunt eiusdem opinionis scilicet quod 
+          nul<lb ed="#C" n="68" break="no"/>lus potest absoluere nisi commissus a papa 
+          re<lb ed="#C" n="69" break="no"/>gulariter. &amp; non apparet quod fuerit datum 
+          <lb ed="#C" n="70"/>preceptum de confessione antequam fuerit 
+          ali<lb ed="#C" n="71" break="no"/>quis minister illius quia obligaretur aliquis 
+          <lb ed="#C" n="72"/>ad impossibile. Ex prima opinioue 
+          labe<lb ed="#C" n="73" break="no"/>mus quod ex institutione Christi quilibet 
+          sacer<lb ed="#C" n="74" break="no"/>dos claue potest vti in quemlibet sibi 
+          subie<lb ed="#C" n="75" break="no"/>ctum subiectione volutaria libera &amp; 
+          secre<lb ed="#C" n="76" break="no"/>ta. Dicit secundo ista opinio / quod ecclesa 
+          po<lb ed="#C" n="77" break="no"/>tuit rationabiliter facere quod non quilibet 
+          si<lb ed="#C" n="78" break="no"/>attentaret quemlibet peccatorem absolueret 
+          <lb ed="#C" n="79"/>Ratio est / nullus potest absolui a suis 
+          pec<lb ed="#C" n="80" break="no"/>catis preteritis dum actualiter comitit aliud 
+          <lb ed="#C" n="81"/>peccatum saltem mortale: sed sic est quod 
+          quan<lb ed="#C" n="82" break="no"/>do non subiectus ordinaria subiectione 
+          con<lb ed="#C" n="83" break="no"/>fitetur sacerdoti cui non est subiectus 
+          ordi<lb ed="#C" n="84" break="no"/>naria subiectione: nec commissus ab 
+          ordi<lb ed="#C" n="85" break="no"/>nario actualiter peccat: quia facit contra 
+          pro<lb ed="#C" n="86" break="no"/>hibitionem ecclesie. ergo de facto non 
+          ab<lb ed="#C" n="87" break="no"/>soluitur. Dices / pono quod aliquis 
+          confitea<lb ed="#C" n="88" break="no"/>tur ex ignorantia. vt sortes confitetur non 
+          <lb ed="#C" n="89"/>curato suo nec commisso a curato: tamen 
+          cre<lb ed="#C" n="90" break="no"/>dit eum ordinarium. vel ponatur quod credat 
+          <lb ed="#C" n="91"/>non esse peccatum confiteri non suo 
+          cu<lb ed="#C" n="92" break="no"/>rato / an sortes sit realiter absolutus. 
+          <pb ed="#P" n="560"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>videtur quod sic: quia non peccat &amp; quod ignoram 
+          <lb ed="#C" n="2"/>tia eum excuset. nam si cognosceret 
+          consti<lb ed="#C" n="3" break="no"/>tutionem ecclesie &amp; prohibitionem non ab 
+          <lb ed="#C" n="4"/>solueretur / quia poneret obicem faciendo 
+          <lb ed="#C" n="5"/>contra prohibitionem ecclesie de non 
+          ab<lb ed="#C" n="6" break="no"/>solui ab alieno: si tamen ignoret 
+          inuincibi<lb ed="#C" n="7" break="no"/>liter absoluitur. &amp; quamuis sententia a non suo 
+          <lb ed="#C" n="8"/>iudicelata nulla sit: in hoc tamen casunon 
+          <lb ed="#C" n="9"/>fertur a non suo. sufficit enim quod sit iudex 
+          ar<lb ed="#C" n="10" break="no"/>bitrarius per liberam subiectionem. 
+          opor<lb ed="#C" n="11" break="no"/>tet igitur necessario fateri quod in hoc casu 
+          rea<lb ed="#C" n="12" break="no"/>liter absoluitur. Dicit tertio ista opinio quod 
+          <lb ed="#C" n="13"/>per hanc institutionem ecclesie quod non qui 
+          <lb ed="#C" n="14"/>libet a quolibet absoluitur nulla fuit muta 
+          <lb ed="#C" n="15"/>tio circa essentiam sacramenti / per hoc quod 
+          <lb ed="#C" n="16"/>ecclesia prohibet latinis ne conficiant in 
+          fer<lb ed="#C" n="17" break="no"/>mentato non mutatur sacramentum. 
+          Simi<lb ed="#C" n="18" break="no"/>liter per hoc quod ecclesia prohibet quencunque 
+          <lb ed="#C" n="19"/>suscspere ordines a non suo diocesano 
+          ec<lb ed="#C" n="20" break="no"/>clesia nihil immutat circa sacramentum ordinis 
+          <lb ed="#C" n="21"/>eodem modo hic: sed tamen est differentia 
+          <lb ed="#C" n="22"/>inter sacramentum penitentie &amp; cetera 
+          sa<lb ed="#C" n="23" break="no"/>cramenta quamuis aliquis contra prohibitionem 
+          <lb ed="#C" n="24"/>ecclesie attentaret consecrare vel ordinare 
+          <lb ed="#C" n="25"/>non subditum ordinaret &amp; alius conficeret: 
+          <lb ed="#C" n="26"/>sed si contra prohibitionem ecclesie 
+          atten<lb ed="#C" n="27" break="no"/>taret absoluere non subditum non 
+          absolue<lb ed="#C" n="28" break="no"/>ret nisi ignorantia inuincibilis excusaret. 
+          <lb ed="#C" n="29"/>vnde masicia suscipientis ordines non 
+          im<lb ed="#C" n="30" break="no"/>pedit quin suscipiat illos ordines. sed 
+          mali<lb ed="#C" n="31" break="no"/>cia suscipientis sacramentum penitentie 
+          im<lb ed="#C" n="32" break="no"/>pedit effectum sacramenti &amp; sic est 
+          differen<lb ed="#C" n="33" break="no"/>tia. ista opinio consistit in tribus &amp; 
+          diffici<lb ed="#C" n="34" break="no"/>lime impugnatur. Dicit ergo quod quilibet 
+          sa<lb ed="#C" n="35" break="no"/>cerdos habet potestatem absoluendi 
+          quen<lb ed="#C" n="36" break="no"/>cunque ex institutione Christi. Secundo 
+          eccle<lb ed="#C" n="37" break="no"/>sia potuit limitare illam potestatem. Tertio 
+          <lb ed="#C" n="38"/>quod per hanc ecclesie institutionem nulla fuit 
+          <lb ed="#C" n="39"/>mutatio circa essentiam sacramenti. &amp; 
+          cre<lb ed="#C" n="40" break="no"/>do istam opinioem veriorem quam alteram. Alia 
+          <lb ed="#C" n="41"/>est opinio quam tenet doctor &amp; doctores 
+          <lb ed="#C" n="42"/>pro maiori parte consentiunt quod non 
+          quili<lb ed="#C" n="43" break="no"/>bet potest quenlibet absoluere: etiam seclusa 
+          <lb ed="#C" n="44"/>quacunque prohibitione ecclesie: sed solum 
+          <lb ed="#C" n="45"/>ordinarius vel commissus ab ordinario. Ista 
+          <lb ed="#C" n="46"/>opinio potest suaderi magis auctoritatibus 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>quam rationibus. habetur quod sententia a non 
+          <lb ed="#C" n="48"/>suo iudice lata nulla est: sed ista est parue 
+          <lb ed="#C" n="49"/>efficacie. Pro ista opinione est capitulum 
+          <lb ed="#C" n="50"/>omnis vtriusque sexus / vbi dicitur si aliquis 
+          <lb ed="#C" n="51"/>velit alieno confiteri petat &amp; obtineat licem 
+          <lb ed="#C" n="52"/>tiam a proprio: alias sciat illum alienum non 
+          <lb ed="#C" n="53"/>posse absoluere aut ligare. &amp; vltra / alienus 
+          <lb ed="#C" n="54"/>non potest absoluere aut ligare: ergo non 
+          <lb ed="#C" n="55"/>quilibet potest in quemlibet. Dices ex 
+          insti<lb ed="#C" n="56" break="no"/>tutione humana hoc est &amp; sic faciendo 
+          po<lb ed="#C" n="57" break="no"/>nit obicem. Contra / bene sequitur hoc est 
+          <lb ed="#C" n="58"/>ex institutione humana &amp; precepto 
+          positi<lb ed="#C" n="59" break="no"/>uo. ergo illud potest consuetudine abroga 
+          <lb ed="#C" n="60"/>ri. quia quelibet lex humana positiua 
+          que<lb ed="#C" n="61" break="no"/>cunque fuerit illa siue cesarea siue pontificia 
+          <lb ed="#C" n="62"/>potest consuetudine opposita abrogari: sed 
+          <lb ed="#C" n="63"/>nulla consuetudine fieri potest vt quilibet 
+          <lb ed="#C" n="64"/>sacerdotem quem voluerit eligere possit 
+          si<lb ed="#C" n="65" break="no"/>ne voluntate superioris vt in ea. si 
+          episco<lb ed="#C" n="66" break="no"/>pus libro sexto. ergo non est solum de lege 
+          <lb ed="#C" n="67"/>humana sed diuina. Et est apparentia in hac 
+          <lb ed="#C" n="68"/>auctoritate quod si esset solum de iure humano 
+          <lb ed="#C" n="69"/>posset consuetudine abrogari: sed non 
+          po<lb ed="#C" n="70" break="no"/>test fieri quod posset aliquis per suam liberam 
+          <lb ed="#C" n="71"/>subiectionem ab alio absolui. &amp; ista est 
+          ra<lb ed="#C" n="72" break="no"/>tio apparentior que possit induci pro ista 
+          <lb ed="#C" n="73"/>opinione. Dicunt consequenter quod est ex 
+          in<lb ed="#C" n="74" break="no"/>stitutione diuina quod solus habens talem 
+          iu<lb ed="#C" n="75" break="no"/>risditionem vel ordinariam vel delegatam 
+          pos<lb ed="#C" n="76" break="no"/>sit absoluere: ita quod sialienus tentet nihil 
+          con<lb ed="#C" n="77" break="no"/>fert quis etiam non ponatur obex ex parte 
+          <lb ed="#C" n="78"/>suscipientis. Dicunt vltra quod a Christo 
+          nul<lb ed="#C" n="79" break="no"/>lus est factus ordinarius preter petrum &amp; 
+          <lb ed="#C" n="80"/>petrus immediate factus est ordinarius a 
+          Chri<lb ed="#C" n="81" break="no"/>sto dicente pasce oues meas. Vltra dicunt quod 
+          <lb ed="#C" n="82"/>alii factisunt ordinariia petro. Hinc est quod 
+          <lb ed="#C" n="83"/>petrus potest ab odinariis aliquam 
+          materi<lb ed="#C" n="84" break="no"/>amauferre: quia potest diuidere vnam 
+          cu<lb ed="#C" n="85" break="no"/>ram in duas &amp; vnum episcopatum in duos 
+          <lb ed="#C" n="86"/>sed nullus potest facere quod subiectus petro 
+          <lb ed="#C" n="87"/>non sit amplius subiectus. Vnde non 
+          po<lb ed="#C" n="88" break="no"/>test consilium facere quin quilibet 
+          Christi<lb ed="#C" n="89" break="no"/>anus sit petro ordinarie subiectus. Dicit 
+          vl<lb ed="#C" n="90" break="no"/>tra ista opinio quod nulli preterquam petro 
+          de<lb ed="#C" n="91" break="no"/>dit immediate christus potestatem absoluendi siue 
+          <lb ed="#C" n="92"/>ligandi. &amp; est in eo potestas propinquam cui actui 
+          <pb ed="#P" n="561"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>in rerum natura correspondet materia que non 
+          <lb ed="#C" n="2"/>est impedibilis ab alia potentia actiua quin 
+          <lb ed="#C" n="3"/>agat in illam materiam. nam nono 
+          metha<lb ed="#C" n="4" break="no"/>physice habetur quod actiuum &amp; passiuum 
+          ha<lb ed="#C" n="5" break="no"/>bentia complete potentiam actiuam &amp; 
+          pas<lb ed="#C" n="6" break="no"/>siuam statim agunt. Sed sic est quod ex 
+          institu<lb ed="#C" n="7" break="no"/>tione Christi potentie petri absoluendi 
+          cor<lb ed="#C" n="8" break="no"/>respondet potentia positiua siue materia / 
+          <lb ed="#C" n="9"/>quia quilibet peccator / &amp; illa potentia 
+          pe<lb ed="#C" n="10" break="no"/>tri actiua non est impedibilis. quia 
+          rema<lb ed="#C" n="11" break="no"/>nente petro &amp; pontifice non potest 
+          suspen<lb ed="#C" n="12" break="no"/>di sicut curatus ipso sic manente non potest 
+          <lb ed="#C" n="13"/>suspendi. ergo in solo petro est potentia ab 
+          <lb ed="#C" n="14"/>solutions immediata actina quam ex institutione 
+          chri<lb ed="#C" n="15" break="no"/>sti solum modo petro data est. ergo ex 
+          insti<lb ed="#C" n="16" break="no"/>tutione Christi in solo petro fuit propinquam 
+          <lb ed="#C" n="17"/>&amp; immediata: &amp; in aliis apostolis talis 
+          po<lb ed="#C" n="18" break="no"/>testas ligandi &amp; soluendi fuit remota. Quantum 
+          <lb ed="#C" n="19"/>ad vltimum dictum non essem huius 
+          opi<lb ed="#C" n="20" break="no"/>nionis: sed bene quod requiritur iurisdictio 
+          or<lb ed="#C" n="21" break="no"/>dinaria vel delegata ab ordinario. vnde ad 
+          <lb ed="#C" n="22"/>susceptionem huius sacramenti due 
+          requi<lb ed="#C" n="23" break="no"/>runtur subiectiones. vna ordinaria: alia 
+          ex<lb ed="#C" n="24" break="no"/>libera subiectione. dicerem quod Christus 
+          indif<lb ed="#C" n="25" break="no"/>ferenter quando omnes apostolos 
+          conse<lb ed="#C" n="26" break="no"/>crauit in episcopos ordinariam super quemli 
+          <lb ed="#C" n="27"/>bet christianum dedit &amp; tunc ex apostolis 
+          <lb ed="#C" n="28"/>quilibet quemlibet christianum potuit 
+          ab<lb ed="#C" n="29" break="no"/>soluere. Et ad argumenta alterius 
+          opinio<lb ed="#C" n="30" break="no"/>nis quantum ad primum positis illis que de 
+          ne<lb ed="#C" n="31" break="no"/>cessitate sunt sacramenti realiter sequitur 
+          sa<lb ed="#C" n="32" break="no"/>cramentum: sed posita displicentia in 
+          pecca<lb ed="#C" n="33" break="no"/>tore quiest materia &amp; dispositio / vt atrritio 
+          <lb ed="#C" n="34"/>&amp; forma scilicet absoluo te &amp;c. &amp; minister 
+          <lb ed="#C" n="35"/>scilicet ipse sacerdos applicans illa sequitur 
+          <lb ed="#C" n="36"/>de neccessitate effectus sacramenti. Nego quod 
+          <lb ed="#C" n="37"/>quilibet sacerdos sit minister sed sacerdos 
+          <lb ed="#C" n="38"/>iurisdictionem habens ordinariam vel 
+          de<lb ed="#C" n="39" break="no"/>legatam.
+        </p>
+        <p xml:id="jacs34-w79104-d1e1379">
+          ¶ Ad replicam: ergo papa non 
+          po<lb ed="#C" n="40" break="no"/>test absolui sacramentaliter quia nullus in 
+          <lb ed="#C" n="41"/>eum habet talem potestatem iurisdictionis 
+          <lb ed="#C" n="42"/>nisi per voluntariam subiectionem. 
+          Duran<lb ed="#C" n="43" break="no"/>dus &amp; de Palude dicunt quod ex institutione 
+          <lb ed="#C" n="44"/>Christi inn eo sufficit voluntaria subiectio: 
+          <lb ed="#C" n="45"/>&amp; oportet de necessitate hoc dicere / vel 
+          di<lb ed="#C" n="46" break="no"/>cere cum Panormitano quod papa non obligatur 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>confiteri quod reputarem hereticum. 
+          Sequi<lb ed="#C" n="48" break="no"/>tur vlterius quod sortes in extremis &amp; non 
+          ha<lb ed="#C" n="49" break="no"/>bens copiam alicuius sacerdotis preterquam 
+          si<lb ed="#C" n="50" break="no"/>plicis qui non est delegatus non posset ab 
+          <lb ed="#C" n="51"/>illo absolui. Ad hoc dico / quod potest eum 
+          ab<lb ed="#C" n="52" break="no"/>soluere / quia est vsus ecclesie que dat 
+          omni<lb ed="#C" n="53" break="no"/>bus potesfatem delegatam in extrema 
+          ne<lb ed="#C" n="54" break="no"/>cessitate. Sed queritur an seclusa quacunque 
+          <lb ed="#C" n="55"/>delegatione ecclesie posset eum absoluere / 
+          <lb ed="#C" n="56"/>&amp; apparet quod non quia ex institutione 
+          Chri<lb ed="#C" n="57" break="no"/>sti oportet quod sit ordinarius vel delegatus 
+          <lb ed="#C" n="58"/>abordinario. De palude / vigesia distinctio 
+          <lb ed="#C" n="59"/>ne dicit: quod est de iure diuino. &amp; hoc videtur 
+          <lb ed="#C" n="60"/>dicere Durandus. si sit de iure diuino 
+          diffi<lb ed="#C" n="61" break="no"/>cile est saluare quin quilibet possit 
+          quemli<lb ed="#C" n="62" break="no"/>bet absoluere. quia Christus nunquam 
+          specifi<lb ed="#C" n="63" break="no"/>cauit causam extreme necessitatis / &amp; si non requi 
+          <lb ed="#C" n="64"/>ritur ordinatio nec iurisdictio in extrema 
+          <lb ed="#C" n="65"/>necessitate / ergo nec in aliis. Ad aliud de 
+          pos<lb ed="#C" n="66" break="no"/>sessore alicuius parrochie postquam declaratum 
+          <lb ed="#C" n="67"/>est nichil iuris habuisse in beneficio &amp;c. 
+          <lb ed="#C" n="68"/>Dico quod ecclesia quemlibet possessorem 
+          de<lb ed="#C" n="69" break="no"/>legat siue habeat ius siue non. ista argumen 
+          <lb ed="#C" n="70"/>ta de papa &amp; de illo qui est in extrema 
+          ne<lb ed="#C" n="71" break="no"/>cessitate faciunt michi fidem prime opinio 
+          <lb ed="#C" n="72"/>nis &amp; est multum difficile soluere 
+          argumen<lb ed="#C" n="73" break="no"/>ta illa cum vltimo de institutione 
+          confessi<lb ed="#C" n="74" break="no"/>onis. Ad auctoritatem que habetur in cap. 
+          <lb ed="#C" n="75"/>omnis vtriusque sexus solutum satis est cum 
+          <lb ed="#C" n="76"/>talis ponat obicem cum faciat contra 
+          pro<lb ed="#C" n="77" break="no"/>hibitionem ecclesie / ergo potest 
+          consuetu<lb ed="#C" n="78" break="no"/>dine abrogari / concedo / hinc est quod 
+          simpli<lb ed="#C" n="79" break="no"/>ces sacerdotes ab commibus aliis simplicibus 
+          <lb ed="#C" n="80"/>sacerdotibus absoluuntur qui non sunt 
+          or<lb ed="#C" n="81" break="no"/>dinarii / &amp; est solum consuetudo quod quilibet 
+          <lb ed="#C" n="82"/>simplex possit quemlibet sacerdotem 
+          absol<lb ed="#C" n="83" break="no"/>uere &amp; ad ca. episcopus / vbi dicitur preter 
+          <lb ed="#C" n="84"/>voluntatem &amp;c. Dico quod preter capitur vt 
+          <lb ed="#C" n="85"/>valet tantum sicut contra / nam si resisteret 
+          <lb ed="#C" n="86"/>prelatus simplicibus sacerdotibus &amp; 
+          semper<lb ed="#C" n="87" break="no"/>restitisset a principio peccarent alter alterum 
+          <lb ed="#C" n="88"/>absoluendo sed non faciunt contra / potest 
+          <lb ed="#C" n="89"/>abrogari. Et sic patet de clauibus seu 
+          pote<lb ed="#C" n="90" break="no"/>statibus que respiciunt forum secretum. id 
+          <lb ed="#C" n="91"/>est penitentiale &amp; visum est postremo vtrum 
+          <lb ed="#C" n="92"/>quilipet sacedos indiftereater in qremlibet 
+          <pb ed="#P" n="562"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>peccatorem possit vti istis clauibus quia 
+          so<lb ed="#C" n="2" break="no"/>lus sace rdos illas claues habet / patet ex 
+          di<lb ed="#C" n="3" break="no"/>ctis quid dicendum. 
+        </p>
+        <p xml:id="jacs34-w79104-d1e1509">
+          <lb ed="#C" n="4"/>¶ VlS VM Es T DE Botestatibus seu 
+          cla<lb ed="#C" n="5" break="no"/>uibus que respiciunt forum secretum id est 
+          pe<lb ed="#C" n="6" break="no"/>nitentialem. &amp; visum est postremo / vtruni quo 
+          <lb ed="#C" n="7"/>libet sacerdos indifferenter in quemlibet 
+          pec<lb ed="#C" n="8" break="no"/>catorem possit vti illis clauibus:? quia solus 
+          <lb ed="#C" n="9"/>sacerdos habet illas claues.
+        </p>
+        <p xml:id="jacs34-w79104-d1e1525">
+          ¶ Iam querit in 
+          <lb ed="#C" n="10"/>istoquinto articulo / vtrum preter illas claues 
+          <lb ed="#C" n="11"/>sint aliquam alie claues in ecclesia: &amp; notat doct. 
+          <lb ed="#C" n="12"/>quod in ecclesia est duplex forus.
+        </p>
+        <p xml:id="jacs34-w79104-d1e1534">
+          ¶ Est quidam 
+          <lb ed="#C" n="13"/>secretus in quo idem est reus &amp; accusator&amp; 
+          <lb ed="#C" n="14"/>cestis &amp; in illo foro solum debent esse iudex 
+          <lb ed="#C" n="15"/>&amp; reus id est sacerdos &amp; confitens. reus enim 
+          <lb ed="#C" n="16"/>debet se accusare tam de secretis quam de 
+          publi<lb ed="#C" n="17" break="no"/>cis. Est alius forus publicus in quo 
+          distin<lb ed="#C" n="18" break="no"/>guntur reus &amp; accusator. &amp; sicut ad forum 
+          <lb ed="#C" n="19"/>secretum exercendum contulit Christus 
+          iu<lb ed="#C" n="20" break="no"/>dicibus in illo foro duplicem potestatem / 
+          <lb ed="#C" n="21"/>scilicet cognoscendi &amp; sententiandi ita ad 
+          <lb ed="#C" n="22"/>sententiandum in foro publico contulit 
+          Chri<lb ed="#C" n="23" break="no"/>stus duplicem potestatem ecclesie scilicet 
+          co<lb ed="#C" n="24" break="no"/>gnoscendi de crimine &amp; sententiandi. &amp; iste 
+          <lb ed="#C" n="25"/>potestates sunt collate ecclesie. mathei. 
+          xviii<lb ed="#C" n="26" break="no"/>vbi Christus dixit Petro / si peccauerit in 
+          te<lb ed="#C" n="27" break="no"/>frater tuus id est si quilibet fidelis peccauerit in 
+          <lb ed="#C" n="28"/>te id est te sciente corripe eum supple 
+          admoni<lb ed="#C" n="29" break="no"/>tione charitatiua vt desistat a peccato. Si 
+          <lb ed="#C" n="30"/>te audierit lucratus es fratrem tuum. Si te non 
+          <lb ed="#C" n="31"/>audierit / adhibe duos vel tres testes. quia in 
+          <lb ed="#C" n="32"/>ore duorum vel trium testium stat omne 
+          ver<lb ed="#C" n="33" break="no"/>bum.
+        </p>
+        <p xml:id="jacs34-w79104-d1e1582">
+          ¶ Ttem si hos non audierit: dic 
+          eccle<lb ed="#C" n="34" break="no"/>sie. Vnde secundum Gerson de potestate 
+          ec<lb ed="#C" n="35" break="no"/>clesie in isto verbo. dic ecclesie / data est 
+          ec<lb ed="#C" n="36" break="no"/>clesie pr ima potestas / scilicet 
+          cognoscendi<lb ed="#C" n="37" break="no"/>de crimine in foro publico.
+        </p>
+        <p xml:id="jacs34-w79104-d1e1593">
+          ¶ Si autem 
+          ec<lb ed="#C" n="38" break="no"/>clesiam non audierit sit:ibi sicut Ethnicus 
+          <lb ed="#C" n="39"/>&amp; publicanus. &amp; subiungitur ibi potestas 
+          <lb ed="#C" n="40"/>sententiandi / quancunque alligaueritis super 
+          cer<lb ed="#C" n="41" break="no"/>ram erunt ligata &amp; in celo. &amp; quecumque 
+          sol<lb ed="#C" n="42" break="no"/>ueritis super terram erunt soluta &amp; in celo. 
+        </p>
+        <p xml:id="jacs34-w79104-d1e1607">
+          <lb ed="#C" n="43"/>¶ lbidem datur multiplex potestas ecclesie 
+          <lb ed="#C" n="44"/>secundum Gerson. primo potestas 
+          cogno<lb ed="#C" n="45" break="no"/>scendi in vero dic ecclesie. Secundo potestas 
+          <lb ed="#C" n="46"/>post cognitionem criminis sententiandi. 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>Terio datur potestas contra non 
+          obedien<lb ed="#C" n="48" break="no"/>tes sententie penam infligendi ibi / sit 
+          tibi<lb ed="#C" n="49" break="no"/>sicut ethnicus &amp; publicanus id est 
+          excommuni<lb ed="#C" n="50" break="no"/>cetur &amp; separetur a communione fidelium 
+          <lb ed="#C" n="51"/>Ex quo patet quod deus approbat solutionem 
+          <lb ed="#C" n="52"/>&amp; ligationem ecclesie factam in foro 
+          publi<lb ed="#C" n="53" break="no"/>co quam qui contemnit habendus est sicut 
+          <lb ed="#C" n="54"/>ethnicus &amp; publicanus. Quarto datur 
+          po<lb ed="#C" n="55" break="no"/>testas etiam instituendi certa statuta &amp; 
+          cer<lb ed="#C" n="56" break="no"/>tos canones. Habemus ergo duplicem 
+          po<lb ed="#C" n="57" break="no"/>testatem in foro publico correspondentem 
+          <lb ed="#C" n="58"/>illi duplici potestati in foro secreto &amp; sicut 
+          <lb ed="#C" n="59"/>ille due potestates in foro secreto vocantur 
+          <lb ed="#C" n="60"/>claues ita ille potestates due in foro 
+          publi<lb ed="#C" n="61" break="no"/>co vocantur claues. &amp; quod tales distinguntura 
+          pri<lb ed="#C" n="62" break="no"/>oribus patet quia reperiuntur precedentes 
+          <lb ed="#C" n="63"/>sine istis &amp; iste sine precedendibus. Nam 
+          sim<lb ed="#C" n="64" break="no"/>plex sacerdos non habet claues in foro 
+          pu<lb ed="#C" n="65" break="no"/>blico. Vnde non reperio actum iurisdictio 
+          <lb ed="#C" n="66"/>nis fori exterioris preter vnum qui possit 
+          <lb ed="#C" n="67"/>conueinre simplici sacerdoti curato. 
+          scili<lb ed="#C" n="68" break="no"/>cet refellere publicum peccatorem a 
+          percemp<lb ed="#C" n="69" break="no"/>tione sacramenti. &amp; illam habet potestatem 
+          <lb ed="#C" n="70"/>ex euangelio. Nolite dare sanctum canibus 
+          <lb ed="#C" n="71"/>sed non reporitur quod simplex sacerdos curatus 
+          <lb ed="#C" n="72"/>habeat istas claues scilicet potestatem 
+          excomni<lb ed="#C" n="73" break="no"/>candi / suspendendi / interdicendi / &amp; absoluendi 
+          <lb ed="#C" n="74"/>ergo prine reporiuntur sine istis &amp; iste sine aliis. 
+          <lb ed="#C" n="75"/>puta in archidiaconis. Simicir simplex clericus 
+          <lb ed="#C" n="76"/>electus in summum pontificem habet omnene 
+          <lb ed="#C" n="77"/>potestatem iurisdictionins. Vnde iste claues 
+          <lb ed="#C" n="78"/>que respiciunt forum publicum possunt lai 
+          <lb ed="#C" n="79"/>co &amp; mulieri committi ab ipso summo 
+          pote<lb ed="#C" n="80" break="no"/>tifice. Pro declaratione huius materie aliquam 
+          <lb ed="#C" n="81"/>sunt videnda per ordinem.
+        </p>
+        <p xml:id="jacs34-w79104-d1e1696">
+          ¶ Primo / quid 
+          <lb ed="#C" n="82"/>est excommunicatio. Secundo pro 
+          quolcri<lb ed="#C" n="83" break="no"/>mine debet ferri excommuincatio. Et tertio 
+          <lb ed="#C" n="84"/>a quo potest ferri. Et quarto vtrum teneamur 
+          <lb ed="#C" n="85"/>vitare excomnicatum sub pena peccati? &amp; si sic 
+          <lb ed="#C" n="86"/>vtrum sub pena peccati mortalis vel venia 
+          <lb ed="#C" n="87"/>lis: Quinto super quos extenditur vel ad 
+          <lb ed="#C" n="88"/>solos fideles vel ctiam ad infideles vel ad 
+          vi<lb ed="#C" n="89" break="no"/>uos &amp; non ad mortuos. Vnde 
+          excommu<lb ed="#C" n="90" break="no"/>nicatio a toto genere est separatio a 
+          comi<lb ed="#C" n="91" break="no"/>municatione in actibus legitimis cum fide 
+          <lb ed="#C" n="92"/>libus &amp; in sacramentis vel in sacramentis tantm. 
+          <pb ed="#P" n="563"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>Et duplex est excommunicatio: scilicet maior 
+          <lb ed="#C" n="2"/>&amp; minor. vnde excommunicatio maior / est 
+          <lb ed="#C" n="3"/>separatio a communione cum fidelibus in 
+          <lb ed="#C" n="4"/>quibuscumque actibus legitimis &amp; in 
+          sacramen<lb ed="#C" n="5" break="no"/>tis simul. Alia est minor: &amp; est separatio a 
+          <lb ed="#C" n="6"/>sacramentis. vnde aliquem 
+          excommunica<lb ed="#C" n="7" break="no"/>ri est ei precipere vt non communicet cum 
+          <lb ed="#C" n="8"/>fidelibus &amp; non percipiat sacramenta &amp; cum 
+          <lb ed="#C" n="9"/>ctis fidelibus ne communicent cum eo in 
+          ac<lb ed="#C" n="10" break="no"/>tibus legitimis vt in loquela in orationibus 
+          <lb ed="#C" n="11"/>&amp;c. Ex quo sequitur quod excommunicatus non 
+          <lb ed="#C" n="12"/>tenetur vitari ab infidelibus. quia 
+          excom<lb ed="#C" n="13" break="no"/>municati excluduntur solum a communio 
+          <lb ed="#C" n="14"/>ne fidelium / ergo. Secundo sequitur / quod 
+          in<lb ed="#C" n="15" break="no"/>fidelis non tenetur vitare excommunicatum 
+          <lb ed="#C" n="16"/>cum excommunicatio solum separat a 
+          commu<lb ed="#C" n="17" break="no"/>nione fidelium. Preterea / ecclesia non habet 
+          <lb ed="#C" n="18"/>potestatem super infideles. Ideo non potest 
+          <lb ed="#C" n="19"/>eis precipere vitare excommunicatum. 
+          <lb ed="#C" n="20"/>Tertio sequitur quod vitare excommunicatum 
+          <lb ed="#C" n="21"/>non est immediatum ius diuinum: quia 
+          obli<lb ed="#C" n="22" break="no"/>garet indifferenter singulos quia ius diuinum 
+          <lb ed="#C" n="23"/>obligat omnes cum deus habeat potestatem 
+          <lb ed="#C" n="24"/>super fideles &amp; infideles / si ergo sit ita quod in 
+          <lb ed="#C" n="25"/>fidelis non tenetur vitare excommunicatum 
+          <lb ed="#C" n="26"/>non est nisi preceptum ecclesie. Quarto 
+          se<lb ed="#C" n="27" break="no"/>quitur quod excommunicationis multiplex est 
+          <lb ed="#C" n="28"/>actus siue effectus. Primus effectus est 
+          prohi<lb ed="#C" n="29" break="no"/>bitio quam prohibetur ipse excommunicatus 
+          <lb ed="#C" n="30"/>participare in actibus legitimis aut in 
+          sacra<lb ed="#C" n="31" break="no"/>mentis suscipiendis cum ceteris fidelibus. 
+          <lb ed="#C" n="32"/>&amp; loquor de maiori excommunicatione. 
+          <lb ed="#C" n="33"/>nam excommunicatus salutando aut loquem 
+          <lb ed="#C" n="34"/>do cum aliquo peccat &amp; est primus effectus 
+          <lb ed="#C" n="35"/>Secundus effectus est / non participare in 
+          suf<lb ed="#C" n="36" break="no"/>fragiis escclesie. Priuatur enim participatio 
+          <lb ed="#C" n="37"/>ne qua participant cuncti fideles in 
+          oratio<lb ed="#C" n="38" break="no"/>nibus ecclesiasticis &amp; aliis suffragiis. Quan 
+          <lb ed="#C" n="39"/>tum ad istum effectum / notandum quod aliquis 
+          <lb ed="#C" n="40"/>participat in beneficiis vel aliis suffragiis 
+          <lb ed="#C" n="41"/>multipliciter. Vno modo ratione 
+          chari<lb ed="#C" n="42" break="no"/>tatis qua connectuntur singuli adinuicem 
+          <lb ed="#C" n="43"/>&amp; singuli qui sunt in charitate omnium 
+          be<lb ed="#C" n="44" break="no"/>nefactorum ab ipsis mutuo participant. 
+          di<lb ed="#C" n="45" break="no"/>cebat enim Christus loquens de ista 
+          vnita<lb ed="#C" n="46" break="no"/>te. Oro / vt vnum sint quemadmodum vnum su¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>mus. &amp; hanc participationem non potest 
+          <lb ed="#C" n="48"/>auf ferre excommunicatio. quia cum 
+          excon<lb ed="#C" n="49" break="no"/>municatio sit solum pena non fertur nisi 
+          pro<lb ed="#C" n="50" break="no"/>mortali: &amp; cum sit solum pena non potest 
+          <lb ed="#C" n="51"/>auferre charitatem. Immo illam ablatam per 
+          <lb ed="#C" n="52"/>mortale presupponit. &amp; ideo 
+          excommuni<lb ed="#C" n="53" break="no"/>catio quantum ad illam vnionem siue 
+          partici<lb ed="#C" n="54" break="no"/>pationem ratione vnionis omnium 
+          suffra<lb ed="#C" n="55" break="no"/>giorum &amp; benefactorum ab ipsis non 
+          ex<lb ed="#C" n="56" break="no"/>cludit talem charitatem: sed presupponit 
+          <lb ed="#C" n="57"/>eam esse exclusam vt dictum est. Questio est 
+          <lb ed="#C" n="58"/>an talis participatio sit acquisitio noui 
+          gra<lb ed="#C" n="59" break="no"/>dus glorie vel remissio certe pene in purga 
+          <lb ed="#C" n="60"/>torio vel aliquod gaudium accidentale: &amp; 
+          vi<lb ed="#C" n="61" break="no"/>detur michi quod non est nisi acquisitio 
+          gau<lb ed="#C" n="62" break="no"/>dii. Sit sortes excommunicatus post 
+          excon<lb ed="#C" n="63" break="no"/>municationem acquirit gratiam per 
+          contri<lb ed="#C" n="64" break="no"/>tionem dato quod nundum sit absolutus ab 
+          ex<lb ed="#C" n="65" break="no"/>communicatione est particeps 
+          suffragio<lb ed="#C" n="66" break="no"/>rum omnium que sunt in charitate nec 
+          po<lb ed="#C" n="67" break="no"/>test excludi. Alia est participatio que fit 
+          per<lb ed="#C" n="68" break="no"/>applicationem: &amp; est duplex quedam quam fit 
+          <lb ed="#C" n="69"/>a tota ecclesia. alia que fit per singularem 
+          <lb ed="#C" n="70"/>personam. vnde quantum ad applicationem 
+          suf<lb ed="#C" n="71" break="no"/>fragiorum totius ecclesie iuste 
+          excommu<lb ed="#C" n="72" break="no"/>nicatus est frustratus illa participatione 
+          si<lb ed="#C" n="73" break="no"/>ue recuperauerit gratiam per contritionem 
+          si<lb ed="#C" n="74" break="no"/>ue non. Dico vlterius potest esse particeps 
+          <lb ed="#C" n="75"/>alicuius suffragii ratione applicationis 
+          cer<lb ed="#C" n="76" break="no"/>te persone. Nam certa persona potest 
+          ora<lb ed="#C" n="77" break="no"/>re pro excommunicato: vt deus conuertat 
+          <lb ed="#C" n="78"/>eum &amp; si conteratur de peccatis pro quibus 
+          <lb ed="#C" n="79"/>est excommunicatus habet fructum illius 
+          suf<lb ed="#C" n="80" break="no"/>fragii. &amp; valet ei ad remissionem pene 
+          pur<lb ed="#C" n="81" break="no"/>gatorii. Habemus ergo quod secundus 
+          ef<lb ed="#C" n="82" break="no"/>fectus excommunicationis est esse priuatum 
+          <lb ed="#C" n="83"/>fuffragiis communibus ecclesie quantum ad 
+          va<lb ed="#C" n="84" break="no"/>lorem prouenientem ratione 
+          applicatio<lb ed="#C" n="85" break="no"/>nis vniuersalis ecclesie vel ipsorum ministro 
+          <lb ed="#C" n="86"/>rum generalium. &amp; sic excommunicatio est 
+          <lb ed="#C" n="87"/>separatio &amp; eius effectus non participare &amp; 
+          <lb ed="#C" n="88"/>esse priuatum suffragiis &amp; hoc quantum ad 
+          va<lb ed="#C" n="89" break="no"/>lorem prouenientem ex vniuersali 
+          applica<lb ed="#C" n="90" break="no"/>tione omnium fidelium.
+        </p>
+        <p xml:id="jacs34-w79104-d1e1924">
+          ¶ Consequenter 
+          <lb ed="#C" n="91"/>videndum est pro quibus causis debeat quod 
+          <lb ed="#C" n="92"/>excommunicari. Vnde nullus debet excon¬ 
+          <pb ed="#P" n="564"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>municari nisi pro peccato &amp; non pro quo 
+          <lb ed="#C" n="2"/>libet peccato mortali / sed pro illo cui 
+          iun<lb ed="#C" n="3" break="no"/>cta est contumatia. &amp; loquimur de 
+          excommu<lb ed="#C" n="4" break="no"/>nicatione maiori &amp; lata ab homine. pro 
+          cu<lb ed="#C" n="5" break="no"/>ius declarat ione. notandum quod 
+          multipli<lb ed="#C" n="6" break="no"/>cia sunt mortalia. quedam sunt que 
+          consi<lb ed="#C" n="7" break="no"/>stunt in solo actu intetiori. Alia sunt que 
+          <lb ed="#C" n="8"/>non solum consistunt in actu interiori: sed 
+          <lb ed="#C" n="9"/>etiam procedunt in opus &amp; operationem 
+          ex<lb ed="#C" n="10" break="no"/>teriorem. Secundo peccata que prodeunt 
+          vs<lb ed="#C" n="11" break="no"/>que ad operationem exteriorem sunt 
+          multipli<lb ed="#C" n="12" break="no"/>cia. Quedam sunt que ex operatione 
+          exte<lb ed="#C" n="13" break="no"/>riori ad quam exeunt non possunt 
+          cogno<lb ed="#C" n="14" break="no"/>sci esse peccata propterea quod illa operatio est 
+          <lb ed="#C" n="15"/>solum peccatum propter relationem in 
+          <lb ed="#C" n="16"/>m alum finem. Vel quia imperatur a 
+          voliti<lb ed="#C" n="17" break="no"/>one mala vt sortes dat elemosvnam non 
+          pro<lb ed="#C" n="18" break="no"/>pter deum sed ptopter vanam gloriam: 
+          ta<lb ed="#C" n="19" break="no"/>lis operatio exterior imperatur avolitione 
+          <lb ed="#C" n="20"/>qua appetit vanam gloriam. &amp; illa non 
+          po<lb ed="#C" n="21" break="no"/>test cognosci esse peccatum quia talis non 
+          <lb ed="#C" n="22"/>est prohibita. Immo frequenter cadit sub 
+          <lb ed="#C" n="23"/>precepto &amp; ad cognoscendam illam esse 
+          pec<lb ed="#C" n="24" break="no"/>catum oporteret de necessitate 
+          cognosceren<lb ed="#C" n="25" break="no"/>interiorem volitionem. Alia sunt 
+          pecca<lb ed="#C" n="26" break="no"/>ta quam possunt exterius cognosci esse peccata 
+          <lb ed="#C" n="27"/>vt occidere / adulterari / furari. Secundo 
+          sup<lb ed="#C" n="28" break="no"/>ponitur quod istorum peccatorum quedam sunt 
+          <lb ed="#C" n="29"/>publica que ideo publica vocantur non quia 
+          <lb ed="#C" n="30"/>omnes sciunt &amp; cognoscant illa: sed quia iuri 
+          <lb ed="#C" n="31"/>dice probari possunt vt per duos aut tres 
+          te<lb ed="#C" n="32" break="no"/>stes. Alia sunt publica que non possunt 
+          pu<lb ed="#C" n="33" break="no"/>blice probari. Dico primo: quod ecclesia non 
+          <lb ed="#C" n="34"/>potest excommunicare pro peccato solo in 
+          <lb ed="#C" n="35"/>teriori / quia cogitationis penam nemo 
+          me<lb ed="#C" n="36" break="no"/>retur quod peccatum in terius non 
+          proces<lb ed="#C" n="37" break="no"/>sit exterius non propter deffectum 
+          cogniti<lb ed="#C" n="38" break="no"/>onis sed propter deffectum iurisdictionis / 
+          <lb ed="#C" n="39"/>seu potestatis vt dicit Durandus. quia 
+          de<lb ed="#C" n="40" break="no"/>us reseruauit sibi iudicium de interioribus 
+          <lb ed="#C" n="41"/>vt patet per multa capitula in titulo de 
+          sy<lb ed="#C" n="42" break="no"/>monia tua nos. xxxii. distincti. capi. erube 
+          <lb ed="#C" n="43"/>scant.
+        </p>
+        <p xml:id="jacs34-w79104-d1e2028">
+          ¶ Similiter quantum ad aliud peccatum 
+          <lb ed="#C" n="44"/>quod procedit ad actum exteriorem quamuis 
+          ex<lb ed="#C" n="45" break="no"/>terior cognoscatur adhuc non potest 
+          co<lb ed="#C" n="46" break="no"/>gnosci esse peccatum / &amp; est idem iudicium de¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>istis duobus primis. Sed est solum 
+          diffi<lb ed="#C" n="48" break="no"/>cultas de aliis duohus generibus vltimis: 
+          <lb ed="#C" n="49"/>vt sit sortes qui exiuit in opus quod est 
+          na<lb ed="#C" n="50" break="no"/>lum de se &amp; non solum quia male relatum 
+          <lb ed="#C" n="51"/>si non possit illud opus probari ecclesia non 
+          <lb ed="#C" n="52"/>potest excommunicare sortem pro tali 
+          ope<lb ed="#C" n="53" break="no"/>re. Et loquitur de sententia lata ab homine 
+          <lb ed="#C" n="54"/>saltem nominatim / &amp; hoc non est propter 
+          <lb ed="#C" n="55"/>deffectum potestatis quia habet potestatem 
+          <lb ed="#C" n="56"/>super illa crimina sed propter deffectum 
+          co<lb ed="#C" n="57" break="no"/>gnitionis. quia non potest iuridice illud 
+          <lb ed="#C" n="58"/>ecclesia cognoscere ieo modo quo habet 
+          <lb ed="#C" n="59"/>potestatem in tali foro publico sed solum 
+          <lb ed="#C" n="60"/>pr exterioribus publicis &amp; notoriis id est que 
+          <lb ed="#C" n="61"/>possunt iuridice probari. Nam ista clauis 
+          <lb ed="#C" n="62"/>solum se ext endit ad operationes que 
+          con<lb ed="#C" n="63" break="no"/>sistunt in opere exteriori &amp; publico que 
+          pos<lb ed="#C" n="64" break="no"/>sunt iuridice probari &amp; quibus annexa est 
+          <lb ed="#C" n="65"/>contumacia vt sortes commisit fornicatio 
+          <lb ed="#C" n="66"/>nem &amp; notum est ecclesie / tunc ecclesia 
+          de<lb ed="#C" n="67" break="no"/>bet vocare sortem &amp; vocatus compareat 
+          <lb ed="#C" n="68"/>&amp; non discedat a iuditio ante licentiam &amp; 
+          <lb ed="#C" n="69"/>sententie late aiudice obtemperet non est 
+          con<lb ed="#C" n="70" break="no"/>tumax &amp; non debet excommunicari. Nanm 
+          <lb ed="#C" n="71"/>non potest excommunicari nisi propter 
+          al<lb ed="#C" n="72" break="no"/>teram istarum causarum. vel quia vocatus 
+          <lb ed="#C" n="73"/>non comparet. vel si compareat discedit ante 
+          <lb ed="#C" n="74"/>vel si non discedat precipitur ei abstinere &amp; 
+          <lb ed="#C" n="75"/>non abstinet. tunc licite potest 
+          excommu<lb ed="#C" n="76" break="no"/>nicari. &amp; resolutio doct. theologorum est 
+          <lb ed="#C" n="77"/>Nunquam debet excommnnicari nisi pro 
+          mor<lb ed="#C" n="78" break="no"/>tali exteriori iuridice probato cui annexa est 
+          <lb ed="#C" n="79"/>contumacia. vel quia non comparet vel 
+          di<lb ed="#C" n="80" break="no"/>scedit a iudicio vel non abstinet.
+        </p>
+        <p xml:id="jacs34-w79104-d1e2113">
+          ¶ Tertio 
+          <lb ed="#C" n="81"/>videndum est / qui habent potestatem 
+          excon<lb ed="#C" n="82" break="no"/>municandi. Doct. est huius opinionis quod 
+          <lb ed="#C" n="83"/>nullus potest excommunicare maiori 
+          ex<lb ed="#C" n="84" break="no"/>communicatione auctoritate sua propria 
+          <lb ed="#C" n="85"/>preterquam summus pontifex. Ratio est / 
+          nul<lb ed="#C" n="86" break="no"/>lus potest prohibere cunctis fidelibus vt 
+          vi<lb ed="#C" n="87" break="no"/>tent hanc certam personam nisi summus 
+          pote<lb ed="#C" n="88" break="no"/>tifex sed excommunicare est precipere 
+          cun<lb ed="#C" n="89" break="no"/>ctis fidelibns vitare hanc personam &amp; huic 
+          per<lb ed="#C" n="90" break="no"/>sone vt cuncttos fideles vitet. Minor est 
+          no<lb ed="#C" n="91" break="no"/>ta &amp; patet maior. Nullus potest aliquem 
+          <lb ed="#C" n="92"/>obligare nisi sit eo superior &amp; habeat in il¬ 
+          <pb ed="#P" n="565"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>lumiurisdictionem sed nullus habet 
+          iuris<lb ed="#C" n="2" break="no"/>dictionem super omnes fideles nisi summus 
+          <lb ed="#C" n="3"/>pontifex. Vnde episcopus parrhisiensis 
+          <lb ed="#C" n="4"/>non potest obligare dyocesanum 
+          carnothemn<lb ed="#C" n="5" break="no"/>sem. vt vitet suum dyocesanum. Et 
+          regu<lb ed="#C" n="6" break="no"/>lariter omnes mendicantes &amp; qui adulantur 
+          <lb ed="#C" n="7"/>&amp; fauent summo pontifici propter sua 
+          pri<lb ed="#C" n="8" break="no"/>uilegia sunt huius opinionis videlicet quod 
+          nul<lb ed="#C" n="9" break="no"/>sus auctoritate propria potest maiori 
+          excon<lb ed="#C" n="10" break="no"/>municatione excommunicare nisi solus 
+          pon<lb ed="#C" n="11" break="no"/>tifex. Sed quod episcopi hoc faciant hoc non est 
+          <lb ed="#C" n="12"/>aucttoritate propria sed delegata ab ipso 
+          <lb ed="#C" n="13"/>summo pontifice vt possint suos 
+          dyocesa<lb ed="#C" n="14" break="no"/>nos excommunicare maiori 
+          excommunica<lb ed="#C" n="15" break="no"/>tione &amp; obligare cunctos fideles ad 
+          vitan<lb ed="#C" n="16" break="no"/>dum excommunicatum.
+        </p>
+        <p xml:id="jacs34-w79104-d1e2181">
+          ¶ Quantum ad istam 
+          <lb ed="#C" n="17"/>materiam est opinio opposita que videtur 
+          <lb ed="#C" n="18"/>probabilior. Et apparet michi quod in 
+          eccle<lb ed="#C" n="19" break="no"/>sia fuit auctoritas excommunicandi antequam 
+          <lb ed="#C" n="20"/>aliquis fuisset summus pontifex. Immo 
+          isti<lb ed="#C" n="21" break="no"/>de opinione opposita habent hoc 
+          conce<lb ed="#C" n="22" break="no"/>dere. Patet nunquam fuit aliquis summus 
+          pon<lb ed="#C" n="23" break="no"/>tifex nisi post resurrectionem. quando 
+          di<lb ed="#C" n="24" break="no"/>ctum fuit petro / pasce oues vt omnes faten 
+          <lb ed="#C" n="25"/>tur / sed ante passionem fuit potestas 
+          excon<lb ed="#C" n="26" break="no"/>municandi ecclesie que data est in isto 
+          ver<lb ed="#C" n="27" break="no"/>bo: dic ecclesie. &amp; data est talis per verba 
+          de<lb ed="#C" n="28" break="no"/>presenti ante passionem. ergo iste claues quae 
+          <lb ed="#C" n="29"/>respiciunt forum publicum &amp; exteriorem 
+          <lb ed="#C" n="30"/>fuerunt collate ante passionem. &amp; electus in 
+          <lb ed="#C" n="31"/>summum pontificem etiam antequam sit 
+          sacer<lb ed="#C" n="32" break="no"/>dos habet istas claues &amp; videtur michi cum 
+          <lb ed="#C" n="33"/>Christus illam auctoritatem contulit 
+          ante<lb ed="#C" n="34" break="no"/>quam aliquis esset summus pontifex. Sed 
+          qui<lb ed="#C" n="35" break="no"/>bus: dico quod omnibus apostolis per illa 
+          ver<lb ed="#C" n="36" break="no"/>ba quodcumque alligaueritis &amp;c. Vnde 
+          quan<lb ed="#C" n="37" break="no"/>do dixit petro tibi dabo / promittebat neque 
+          <lb ed="#C" n="38"/>adhuc dederat. Preterea ea que sunt data 
+          a<lb ed="#C" n="39" break="no"/>postolis non sunt eis solis data / sed successo 
+          <lb ed="#C" n="40"/>ribus etiam. quascunque potestates contulit 
+          <lb ed="#C" n="41"/>apostolis non solum pro ipsis / sed pro 
+          ip<lb ed="#C" n="42" break="no"/>sis &amp; successoribus / sed omnes episcopi suc 
+          <lb ed="#C" n="43"/>cedunt apostolis / ergo data est eis talis 
+          po<lb ed="#C" n="44" break="no"/>testas. Et est resolutio quam credo veram 
+          <lb ed="#C" n="45"/>quod non solus papa potest excommunicare 
+          <lb ed="#C" n="46"/>auctoritate ordinaria / sed etiam quilibet epi¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>scopus. sed curati &amp; archidiaconi non 
+          pos<lb ed="#C" n="48" break="no"/>sunt neque abbates nisi ex consuetudine. 
+          <lb ed="#C" n="49"/>Et ratio mea est &amp; non habeo aliam. Date 
+          <lb ed="#C" n="50"/>sunt claues antequam esset aliquis papa &amp; date 
+          <lb ed="#C" n="51"/>sunt singulis apostolis per ista verba / que 
+          <lb ed="#C" n="52"/>cunque ligaueritis / &amp; quecunque data sunt 
+          a<lb ed="#C" n="53" break="no"/>postolis hoc fuit pro se &amp; eius successoribus 
+          <lb ed="#C" n="54"/>ergo omnes apostoli &amp; singuli habent 
+          ordi<lb ed="#C" n="55" break="no"/>nariam potestatem ccommunicandi. 
+        </p>
+        <p xml:id="jacs34-w79104-d1e2271">
+          <lb ed="#C" n="56"/>¶ Ad argumentum doct. aliquem 
+          excom<lb ed="#C" n="57" break="no"/>municare nichil aliquid est quam cunctos fideles 
+          <lb ed="#C" n="58"/>obligare ad vitandum illum (transeat) sed 
+          <lb ed="#C" n="59"/>sic est quod non habet aliquis episcopus 
+          pote<lb ed="#C" n="60" break="no"/>statem super cunctos fideles. Dico quod non 
+          di<lb ed="#C" n="61" break="no"/>rectam sed bene indirectam &amp; de per accidens 
+          <lb ed="#C" n="62"/>nam potest directe excommunicare suum 
+          <lb ed="#C" n="63"/>dyocesanum &amp; sic directe eum 
+          excommuni<lb ed="#C" n="64" break="no"/>cando indirecte obligat omnes fideles alia 
+          <lb ed="#C" n="65"/>rum dyocesum ad vitandum eum &amp; hoc 
+          po<lb ed="#C" n="66" break="no"/>cestate quam habet vt verus apostolorum 
+          <lb ed="#C" n="67"/>successor a Christo ipsis apostolis data. Ex 
+          <lb ed="#C" n="68"/>dictis patet / quid sit excommunicatio &amp; 
+          <lb ed="#C" n="69"/>quottuplex est excommunicatio. &amp; quid 
+          <lb ed="#C" n="70"/>sit effectus excommunicationes &amp; pro qua 
+          <lb ed="#C" n="71"/>causa debet ferri scilicet pro quolibet 
+          mortali<lb ed="#C" n="72" break="no"/>cui annexa ex contumacia: ex illo passusi 
+          pec<lb ed="#C" n="73" break="no"/>cauerit in te frater tuus loquitur de 
+          mortali<lb ed="#C" n="74" break="no"/>vt notum est: quia statim subdit si audierit 
+          <lb ed="#C" n="75"/>te lucratus es animam eius. &amp; si non esset in 
+          <lb ed="#C" n="76"/>mortali non lucraretur eius anima: quia non 
+          <lb ed="#C" n="77"/>perditur nisi per mortale. Ideo intelligitur 
+          <lb ed="#C" n="78"/>ibi de mortali &amp; de illo cui est iuncta 
+          contu<lb ed="#C" n="79" break="no"/>macia. Et tertio visum est quis possit 
+          excon<lb ed="#C" n="80" break="no"/>municare. Et dicit doct. quod potestate 
+          ordi<lb ed="#C" n="81" break="no"/>naria a Christo habita nullus potest 
+          excon<lb ed="#C" n="82" break="no"/>municare maiori excommunicatione 
+          pre<lb ed="#C" n="83" break="no"/>ter papam / &amp; visa est sua ratio qua mouetur 
+          <lb ed="#C" n="84"/>ad hoc dicendum / tamen diximus quod 
+          proba<lb ed="#C" n="85" break="no"/>bilius est quod episcopi etiam possint &amp;ccm. 
+        </p>
+        <p xml:id="jacs34-w79104-d1e2339">
+          <lb ed="#C" n="86"/>¶ Iam vtdendum est de duobus punctis. primum 
+          <lb ed="#C" n="87"/>ad quos se extendit ista potestas 
+          excommu<lb ed="#C" n="88" break="no"/>nicandi. vtrum ad viuentes solum?
+        </p>
+        <p xml:id="jacs34-w79104-d1e2348">
+          ¶ 
+          Secun<lb ed="#C" n="89" break="no"/>do sub qua pena tenetur quis vitare excom 
+          <lb ed="#C" n="90"/>municatum. Quantum ad primum dictum est 
+          <lb ed="#C" n="91"/>iam quod ista potestas non se extendit ad 
+          infi<lb ed="#C" n="92" break="no"/>deles sicut nec aliqua alia potestas ecclesia¬ 
+          <pb ed="#P" n="566"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>stica. Vnde paulus ait non est michi cure de 
+          <lb ed="#C" n="2"/>his que foris sunt id est extra ecclesiam. Aliqui 
+          <lb ed="#C" n="3"/>dicunt quod potestas ecclesiastica se extendit ad 
+          <lb ed="#C" n="4"/>ifideles quantum ad aliquos actus &amp; quod potest 
+          <lb ed="#C" n="5"/>excommunicare illos propter peccata que 
+          <lb ed="#C" n="6"/>sunt contra legem nature / &amp; est opinio 
+          Pa<lb ed="#C" n="7" break="no"/>normi. in capi. nouit. de iudicis. sed 
+          commu<lb ed="#C" n="8" break="no"/>niter non tenetur. Dico ergo quod solum se 
+          ex<lb ed="#C" n="9" break="no"/>tendit hec potestas ad viuentes &amp; nullo 
+          mo<lb ed="#C" n="10" break="no"/>do ad mortuos. &amp; hanc opinionem 
+          dedu<lb ed="#C" n="11" break="no"/>cit optime Carlerius.
+        </p>
+        <p xml:id="jacs34-w79104-d1e2387">
+          ¶ Ratio est / quando 
+          <lb ed="#C" n="12"/>data est hec potestas ecclesie &amp; apostolis quo 
+          <lb ed="#C" n="13"/>representabant tunc ecclesiam Dictum est eis 
+          <lb ed="#C" n="14"/>quecumque alligaueritis super terram. per illa 
+          <lb ed="#C" n="15"/>verba data est eis solum potestas ad eos quam 
+          <lb ed="#C" n="16"/>sunt super terram id est ad viuentes &amp; non 
+          su<lb ed="#C" n="17" break="no"/>per eos qui sunt in purgatorio vel in inferno 
+          <lb ed="#C" n="18"/>vel in paradiso. ergo hec clauis id est hec pote 
+          <lb ed="#C" n="19"/>stas solum se extendit ad viuentes &amp; nullo 
+          <lb ed="#C" n="20"/>modo ad mortuos. Et est ratio illius 
+          docto<lb ed="#C" n="21" break="no"/>ris que videtur satis manifesta. quia talis 
+          po<lb ed="#C" n="22" break="no"/>testas non potest se extendere nisi secundum 
+          <lb ed="#C" n="23"/>tenorem illius auctoritatis. Ideo notanter 
+          <lb ed="#C" n="24"/>dicitur super terram. ergo nullo modo 
+          se<lb ed="#C" n="25" break="no"/>extendit ad mortuos. &amp; per consequens nec 
+          <lb ed="#C" n="26"/>potestas dandi indul gentias mortuis datur 
+          <lb ed="#C" n="27"/>ex illo passu. nam dicunt quicunque dabit 
+          ta<lb ed="#C" n="28" break="no"/>lem pecuniam liberabit vnam animam 
+          a<lb ed="#C" n="29" break="no"/>purgatorio. dico quod est abusus. quia indul 
+          <lb ed="#C" n="30"/>gentie nunquam valent deffunctis nisi per 
+          mo<lb ed="#C" n="31" break="no"/>dum suffragii. Contra hoc arguitur / pote 
+          <lb ed="#C" n="32"/>stas absoluendi ab excommunicatione 
+          ex<lb ed="#C" n="33" break="no"/>tenditur ad mortuos &amp; est eadem 
+          potesta<lb ed="#C" n="34" break="no"/>ligandi &amp; soluendi &amp; simul data 
+          resprici<lb ed="#C" n="35" break="no"/>ens eundem forum. Quod 
+          excommunica<lb ed="#C" n="36" break="no"/>tus possit ab ecclesia absolui. Patet in capi. 
+          <lb ed="#C" n="37"/>tua nos de sententia excommunicationis. 
+          <lb ed="#C" n="38"/>loquitur ibidem de illo qui petebat 
+          absol<lb ed="#C" n="39" break="no"/>ui &amp; non habuit copiam absoluentis. 
+          Dici<lb ed="#C" n="40" break="no"/>tur quod putandus est absolutus quo ad deum 
+          <lb ed="#C" n="41"/>sed debet absolui quo ad ecclesiam. ergo. 
+          <lb ed="#C" n="42"/>Dico quod potestas qua absoluitur mortuus 
+          <lb ed="#C" n="43"/>nichil agit in mortuum: sed agit solum in 
+          vi<lb ed="#C" n="44" break="no"/>uentes quia erat viuentibus prohibitum ora 
+          <lb ed="#C" n="45"/>re pro isto publicis orationibus &amp; 
+          suffra<lb ed="#C" n="46" break="no"/>giis generalibus ecclesie. Ideo absoluendo 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>illum quauis nichil agat in eum. quia siuesit 
+          <lb ed="#C" n="48"/>damnatus siue saluatus siue in purgatorio 
+          <lb ed="#C" n="49"/>non est amplius de suo foro / sed dat viuen 
+          <lb ed="#C" n="50"/>tibus potestatem orare pro illo. &amp; iste 
+          mo<lb ed="#C" n="51" break="no"/>dus videtur probabilior.
+        </p>
+        <p xml:id="jacs34-w79104-d1e2478">
+          ¶ De altero 
+          <lb ed="#C" n="52"/>videlicet quo peccato peccat qui 
+          partici<lb ed="#C" n="53" break="no"/>pat cum excommunicato maiori 
+          excommu<lb ed="#C" n="54" break="no"/>nicatione in actibus legitimis. vel sub qua 
+          <lb ed="#C" n="55"/>pena est ei prohibitum participare cum 
+          ex<lb ed="#C" n="56" break="no"/>communicato maiori excommunicatione 
+          <lb ed="#C" n="57"/>que regulariter fertur ab homine &amp; aliquam 
+          <lb ed="#C" n="58"/>do a iure.
+        </p>
+        <p xml:id="jacs34-w79104-d1e2496">
+          ¶ Respondetur quod participare cum 
+          <lb ed="#C" n="59"/>excommunicato in sacramentis est peccatum 
+          <lb ed="#C" n="60"/>mortale. &amp; ratio quam dat Durandus 
+          ta<lb ed="#C" n="61" break="no"/>lis est / qui participat cum excommunicato in 
+          <lb ed="#C" n="62"/>sacramentis directe facit contra preceptum 
+          <lb ed="#C" n="63"/>ecclesie. quia participare cum illo in 
+          sacra<lb ed="#C" n="64" break="no"/>mentis est participare cum eo put homines 
+          <lb ed="#C" n="65"/>sunt fideles. quia participatio in sacramen 
+          <lb ed="#C" n="66"/>tis est participatio fidelium adinuicem inquam 
+          <lb ed="#C" n="67"/>tum sunt fideles. sed participare cum eo in 
+          <lb ed="#C" n="68"/>aliis actibus non est inquantum sunt fideles: sed 
+          <lb ed="#C" n="69"/>inquantum sunt ciues. &amp; quia prohibetur par 
+          <lb ed="#C" n="70"/>ticipatio fidelibus cum excommunicato. 
+          <lb ed="#C" n="71"/>Ideo qui participat directe facit contra 
+          pro<lb ed="#C" n="72" break="no"/>hibitionem ecclesie. Ideo dicunt 
+          regulari<lb ed="#C" n="73" break="no"/>ter doctores / quod participare in sacramentis 
+          <lb ed="#C" n="74"/>cum excommunicato est peccatum 
+          morta<lb ed="#C" n="75" break="no"/>le / vt participare in missa / celebrare coram 
+          ex<lb ed="#C" n="76" break="no"/>communicato / recipere simul eucharistiam. 
+        </p>
+        <p xml:id="jacs34-w79104-d1e2539">
+          <lb ed="#C" n="77"/>¶ Sed queritur an participare in actibus 
+          ci<lb ed="#C" n="78" break="no"/>uilibus sit mortale: Distingunt vel partici 
+          <lb ed="#C" n="79"/>pat effrenate id est equaliter sine verecundia 
+          ac<lb ed="#C" n="80" break="no"/>si talis non esset excommunicatus &amp; sicut 
+          <lb ed="#C" n="81"/>participaret cum non excommunicato 
+          ta<lb ed="#C" n="82" break="no"/>lis contempnit claues ecclesie. qui ita 
+          par<lb ed="#C" n="83" break="no"/>ticipat peccat mortaliter. quia omnis 
+          con<lb ed="#C" n="84" break="no"/>temptus deliberatus clauium ecclesie est 
+          mor<lb ed="#C" n="85" break="no"/>tale peccatum. vel participat non effrenate 
+          <lb ed="#C" n="86"/>cum excommunicato. quia 
+          excommunica<lb ed="#C" n="87" break="no"/>tus fortasse salutat eum. &amp; ex verecundia 
+          <lb ed="#C" n="88"/>alter resalutat eum vel ex timore forte ne 
+          vi<lb ed="#C" n="89" break="no"/>deatur alteri quod dedignetur eum vel irascatur 
+          <lb ed="#C" n="90"/>ei alloquitur illum quamuis displiceat. Regula 
+          <lb ed="#C" n="91"/>riter dicunt doctores quod ita participare est 
+          so<lb ed="#C" n="92" break="no"/>lum veniale. Dicunt tertio doct. ex qualibet 
+          <pb ed="#P" n="567"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>tali participatione etiam ciuili qamuis peccet 
+          <lb ed="#C" n="2"/>venialiter. incurrit tamen censuras ecclesie 
+          <lb ed="#C" n="3"/>scilicet minorem excommunicationem &amp; 
+          <lb ed="#C" n="4"/>incurrit illam a iure. nam prohibetur eis 
+          ac<lb ed="#C" n="5" break="no"/>cessus ad sacramenta. sed non prohibetur 
+          <lb ed="#C" n="6"/>participatio cum aliis fidelibus in actibus 
+          <lb ed="#C" n="7"/>licitis sed non potest communicare neque 
+          re<lb ed="#C" n="8" break="no"/>cipere corpus dominicum / neque etiam ducere 
+          <lb ed="#C" n="9"/>vxorem secundum multos / potest 
+          tamen<lb ed="#C" n="10" break="no"/>audire missam quamuis oppositum dicat De 
+          pa<lb ed="#C" n="11" break="no"/>lude.
+        </p>
+        <p xml:id="jacs34-w79104-d1e2604">
+          ¶ Resolutio ergo est: participare cum 
+          <lb ed="#C" n="12"/>excommunicato in crimine vel in 
+          sacramen<lb ed="#C" n="13" break="no"/>tis incurritur excommunicatio maior &amp; est 
+          <lb ed="#C" n="14"/>mortale. sed participare in actibus legitimis 
+          <lb ed="#C" n="15"/>non effrenate quamuis sit solum veniale nihilo 
+          <lb ed="#C" n="16"/>minus incurrit censuras 
+          excommunicatio<lb ed="#C" n="17" break="no"/>nis minoris nisi in casibus permissis a iure. 
+          <lb ed="#C" n="18"/>Ex dictis sequuntur duo correlaria que 
+          po<lb ed="#C" n="19" break="no"/>nit Panormitanus de sententia excomuni. 
+          <lb ed="#C" n="20"/>in capi. nulli. &amp; in capi. cum desideres. 
+          pri<lb ed="#C" n="21" break="no"/>mum: episcopus participans cum 
+          excom<lb ed="#C" n="22" break="no"/>municato ab ipso peccat &amp; incurrit 
+          censu<lb ed="#C" n="23" break="no"/>ram excommunicationis minoris 
+          partici<lb ed="#C" n="24" break="no"/>pando in actibus legitimis cum eo. Patet 
+          <lb ed="#C" n="25"/>quia participare cum excommunicato non 
+          <lb ed="#C" n="26"/>est prohibitum solum ab episcopo quia cum 
+          <lb ed="#C" n="27"/>episcopus non subdatur iuri suo sed sit 
+          su<lb ed="#C" n="28" break="no"/>pra suum ius non peccaret nec incurreret 
+          sen<lb ed="#C" n="29" break="no"/>tentiam / sed participare cum 
+          excommuni<lb ed="#C" n="30" break="no"/>cato est prohibitumiure canonico cui 
+          subli<lb ed="#C" n="31" break="no"/>citur episcopus. ergo episcopus 
+          contradi<lb ed="#C" n="32" break="no"/>cendo tali iuri incurrit censuram &amp; penam 
+          <lb ed="#C" n="33"/>impositam atali iure. Secundum 
+          correlari<lb ed="#C" n="34" break="no"/>um / papa participars cum 
+          excommunica<lb ed="#C" n="35" break="no"/>to ab ipso peccat: sed non incurrit censuran 
+          <lb ed="#C" n="36"/>excommunicationis siue illa 
+          excommuni<lb ed="#C" n="37" break="no"/>catio sit lata a iure siue ab homine. Istud 
+          vo<lb ed="#C" n="38" break="no"/>luit dominus abbas in capi. cum desideres 
+          <lb ed="#C" n="39"/>de senten. excommuni. in An. quia censura 
+          <lb ed="#C" n="40"/>excommunicationis incurritur solum pro ius 
+          <lb ed="#C" n="41"/>positiuum. quia non habetur de iure 
+          diui<lb ed="#C" n="42" break="no"/>no: quod participans cum excommunicato 
+          <lb ed="#C" n="43"/>sit excommunicatus. Habetur bene quod est 
+          vi<lb ed="#C" n="44" break="no"/>tandus sed non sub pena excommunicatio 
+          <lb ed="#C" n="45"/>nis. Habetur bene quod contumax 
+          excommu<lb ed="#C" n="46" break="no"/>nicetur ex iure diuino &amp; quod participans cum 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>eo peccat sed ex iure diuino non habetur 
+          <lb ed="#C" n="48"/>
+          <lb ed="#C" n="49"/>quod participans excommunicetur. Ideo 
+          sum<lb ed="#C" n="50" break="no"/>mus pontifex non incurrit talem censuram 
+          <lb ed="#C" n="51"/>&amp; non est difficultas quantum ad hoc. tamen 
+          <lb ed="#C" n="52"/>Panormitanus in capitulo cum consideres 
+          <lb ed="#C" n="53"/>&amp; allegat glo. in ca. nulli de setentia 
+          excon<lb ed="#C" n="54" break="no"/>municationis dicit quod peccat / nam iure diuino 
+          <lb ed="#C" n="55"/>explicite posito quando quis est 
+          excommu<lb ed="#C" n="56" break="no"/>nicatus debet haberi sicut ethnicus &amp; 
+          pu<lb ed="#C" n="57" break="no"/>blicanus: sed summus pontifex 
+          communican<lb ed="#C" n="58" break="no"/>docum excommunicato in actibus 
+          ciuili<lb ed="#C" n="59" break="no"/>bus non habet eum sicut ethnicum &amp; 
+          pu<lb ed="#C" n="60" break="no"/>blicanum. ergo papa sic communicando 
+          <lb ed="#C" n="61"/>rum eo contrauenitiuri diuino. ergo peccat. 
+          <lb ed="#C" n="62"/>Vnde habere eum sicut ethnicum &amp; 
+          publi<lb ed="#C" n="63" break="no"/>ranum est non participare cum eo. ergo 
+          sum<lb ed="#C" n="64" break="no"/>mus pontifex in ita participando contrauenit 
+          <lb ed="#C" n="65"/>iuri diuino cui est subiectus / &amp; ex eo ipso 
+          <lb ed="#C" n="66"/>quod participat cum eo non debet censeri 
+          ab<lb ed="#C" n="67" break="no"/>soluere talem excommunicatum nisi hoc 
+          <lb ed="#C" n="68"/>manifestauerit. Aliquis statim 
+          impugna<lb ed="#C" n="69" break="no"/>ret quod dictum est scilicet quod participans 
+          <lb ed="#C" n="70"/>cum excommunicato non effrenate peccat 
+          <lb ed="#C" n="71"/>venialiter solum nihilominus incurrit 
+          sen<lb ed="#C" n="72" break="no"/>tentiam excomunicationis minoris. 
+          Con<lb ed="#C" n="73" break="no"/>tra nullus est repellendus a comunione 
+          sa<lb ed="#C" n="74" break="no"/>cramentorum nisi propter mortale. ergo 
+          si<lb ed="#C" n="75" break="no"/>peccet solum venialiter non est separandus 
+          <lb ed="#C" n="76"/>Nego illam. quia iste non separatur a 
+          commu<lb ed="#C" n="77" break="no"/>munione sacramentorum ratione venialis 
+          <lb ed="#C" n="78"/>quia nullum veniale separat sed separatur 
+          <lb ed="#C" n="79"/>ratione alicuius quod non est peccatum. sed 
+          <lb ed="#C" n="80"/>solum pena peccatiscilicet ratione 
+          excom<lb ed="#C" n="81" break="no"/>municationis. nam siesset preceptum 
+          vita<lb ed="#C" n="82" break="no"/>re excommunicatum sub pena venialis &amp; 
+          <lb ed="#C" n="83"/>non sub pena excommunicationis post 
+          con<lb ed="#C" n="84" break="no"/>municationem cum illo posset recipere 
+          sa<lb ed="#C" n="85" break="no"/>cramenta. sed excommunicatio minor quam 
+          <lb ed="#C" n="86"/>incurrit est pena que separat a 
+          eommunio<lb ed="#C" n="87" break="no"/>ne sacramentorum. Ideo ratione pene que 
+          <lb ed="#C" n="88"/>nullo modo est peccatum licet contrahatur 
+          <lb ed="#C" n="89"/>ab actu qum est solum veniale separat illum. 
+          <lb ed="#C" n="90"/>Contra / dicis quod non separatur ratione 
+          pec<lb ed="#C" n="91" break="no"/>cati a participatione sacramentorum sed 
+          ra<lb ed="#C" n="92" break="no"/>tione pene que contrahitur ex veniali. 
+          Con<lb ed="#C" n="93" break="no"/>tra arguitur / ergo ecclesia plus punit in suo 
+          <pb ed="#P" n="568"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>foro peccatum veniale quam puniat deus in suo 
+          <lb ed="#C" n="2"/>foro scilicet in purgatorio. &amp; sic ecclesia 
+          cru<lb ed="#C" n="3" break="no"/>delius agit. Patet sequela / censura minoris 
+          <lb ed="#C" n="4"/>excommunicationis est maior pena quam pena 
+          <lb ed="#C" n="5"/>purgatorii que infligitur ratione 
+          commis<lb ed="#C" n="6" break="no"/>si in hoc mundo. sed separari a 
+          participati<lb ed="#C" n="7" break="no"/>one sacramentorum in hoc mundo est 
+          pe<lb ed="#C" n="8" break="no"/>ius quam puniri pro veniali in purgatorio. 
+          <lb ed="#C" n="9"/>Et est argumentum ad probandum quod 
+          ex<lb ed="#C" n="10" break="no"/>communicatio minor sit maior pena quam 
+          pe<lb ed="#C" n="11" break="no"/>na purgatorii. Patet ratione 
+          excommuni<lb ed="#C" n="12" break="no"/>cationis minoris excluditur a 
+          perceptio<lb ed="#C" n="13" break="no"/>ne eucharistie &amp; ratione perceptionis 
+          eucha<lb ed="#C" n="14" break="no"/>ristie ex vi operis operati acquisiuisset gradum 
+          <lb ed="#C" n="15"/>gratie vltra gradum qui debetur ratione 
+          <lb ed="#C" n="16"/>boni motus interioris &amp; illi gradui gratie 
+          <lb ed="#C" n="17"/>correspondisset gradus glorie perpetuo in 
+          <lb ed="#C" n="18"/>eterna beatitudine &amp; illa priuatio perpetua 
+          <lb ed="#C" n="19"/>illius gradus glorie est sibi maius damnum 
+          <lb ed="#C" n="20"/>quam bonum esset visio beatifica quantumcumque 
+          in<lb ed="#C" n="21" break="no"/>tensa durans solum pertempus. ergo 
+          incur<lb ed="#C" n="22" break="no"/>rit maiorem penam ratione excommunica 
+          <lb ed="#C" n="23"/>tionis minoris quam sit quecunque pena 
+          purga<lb ed="#C" n="24" break="no"/>torii que est solum temporalis / vnde 
+          gra<lb ed="#C" n="25" break="no"/>dus glorie quem habuisset ratione 
+          percep<lb ed="#C" n="26" break="no"/>tionis sacramentorum ex vi operis 
+          operati<lb ed="#C" n="27" break="no"/>fuisset peropetuus. Ideo excederet omne bonum 
+          <lb ed="#C" n="28"/>temporale. ergo incurrit maius damnum quam 
+          <lb ed="#C" n="29"/>sit quecunque pena purgatorii que est solum 
+          <lb ed="#C" n="30"/>temporalis. ergo ecclesia in suo foro 
+          seue<lb ed="#C" n="31" break="no"/>rius punit quam puniat deus in alio mundo. 
+        </p>
+        <p xml:id="jacs34-w79104-d1e2858">
+          <lb ed="#C" n="32"/>¶ Quantum ad hoc ecclesia separat a parceptio 
+          <lb ed="#C" n="33"/>ne sacramentorum per tempus ratione 
+          ex<lb ed="#C" n="34" break="no"/>communicationis &amp; deus separat ratione 
+          <lb ed="#C" n="35"/>venialis animam ipsius a perceptione 
+          be<lb ed="#C" n="36" break="no"/>atitudinis per tempus &amp; cum hoc afficitur in 
+          <lb ed="#C" n="37"/>purgatorio. vtrum ista separatio ad tempus 
+          <lb ed="#C" n="38"/>sit peior alia? Credo quod separatio a 
+          beati<lb ed="#C" n="39" break="no"/>tudine per tempus sit peior. quia deus 
+          rati<lb ed="#C" n="40" break="no"/>one venialis separat a beatitudine per 
+          tem<lb ed="#C" n="41" break="no"/>pus. Ad argumentum cum arguitur sortes in 
+          <lb ed="#C" n="42"/>currens excommunicationem minorem per 
+          <lb ed="#C" n="43"/>veniale non potest licite percipere sacramen 
+          <lb ed="#C" n="44"/>ta. Immo peccaret mortaliter percipiendo 
+          <lb ed="#C" n="45"/>ergo ratiore excommunicationis priuatur 
+          <lb ed="#C" n="46"/>gradu glorie. DPico quod est ratione quia non 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>percipit: &amp; non posse percipere protaliten 
+          <lb ed="#C" n="48"/>pore non est tanta pena sicut non habere 
+          be<lb ed="#C" n="49" break="no"/>atitudinem. Item non est impossibilitatus 
+          <lb ed="#C" n="50"/>ad perceptionem nam non potest 
+          percipereni<lb ed="#C" n="51" break="no"/>si a sacerdote qui potest ene absoluere 
+          abex<lb ed="#C" n="52" break="no"/>communicatione minore. nam quilibet 
+          cu<lb ed="#C" n="53" break="no"/>ratus indifferenter absoluit ab illa. Immo 
+          <lb ed="#C" n="54"/>non potest absoluere a peccato / nisi 
+          absol<lb ed="#C" n="55" break="no"/>uat ab excommunicatione minori quia non 
+          <lb ed="#C" n="56"/>est capax absolutionis a peccati nisi sit 
+          ab<lb ed="#C" n="57" break="no"/>solutus a minori. nam sacerdotes antequam 
+          di<lb ed="#C" n="58" break="no"/>cant &amp; proferant formam sacramentalem ab 
+          <lb ed="#C" n="59"/>solutionis dicunt. Absoluo te a minori 
+          ex<lb ed="#C" n="60" break="no"/>communicatione si indigeas. Habemus 
+          er<lb ed="#C" n="61" break="no"/>go in toto quomodo debet vitari 
+          excom<lb ed="#C" n="62" break="no"/>municatus &amp; sub qua pena &amp; sub quo 
+          pec<lb ed="#C" n="63" break="no"/>cato.
+        </p>
+        <p xml:id="jacs34-w79104-d1e2932">
+          ¶ Consequenter dicit doct. quod talis 
+          gla<lb ed="#C" n="64" break="no"/>dius spiritualis non est sepe vibrandus. &amp; 
+          <lb ed="#C" n="65"/>quod fatuissime faciunt qui pro leuibus rebus 
+          <lb ed="#C" n="66"/>ferunt illam. Immo paulus non 
+          excommu<lb ed="#C" n="67" break="no"/>nicauit nisi trina vice scilicet quendam 
+          for<lb ed="#C" n="68" break="no"/>nicatorem habentem vxorem patris / &amp; 
+          <lb ed="#C" n="69"/>hereticum post trinam monitionem &amp; 
+          Hy<lb ed="#C" n="70" break="no"/>meneum &amp; Alexandrum qui recesserunc 
+          <lb ed="#C" n="71"/>a fide / cum apostoli habuerunt 
+          immedia<lb ed="#C" n="72" break="no"/>te a Chisto potestatem 
+          excommunicandi<lb ed="#C" n="73" break="no"/>&amp; tamen remisse leguntur 
+          excommunicas<lb ed="#C" n="74" break="no"/>se / depaulo terna vice. Et videtur quod a 
+          iu<lb ed="#C" n="75" break="no"/>re ab apostolis confecto hereticus sit 
+          ex<lb ed="#C" n="76" break="no"/>communicatus &amp; non solum iure positiuo. 
+          <lb ed="#C" n="77"/>Et hoc tenet Occam. &amp; sic iure diuino hercti 
+          <lb ed="#C" n="78"/>ci possunt dici excommunicati. Ideo iure 
+          <lb ed="#C" n="79"/>diuino &amp; non solum humano sunt priuati 
+          ti<lb ed="#C" n="80" break="no"/>tulo beneficii. Dicitur etiam ad Galid it Si 
+          <lb ed="#C" n="81"/>quis vobis euangelisauerit preter illud quod 
+          <lb ed="#C" n="82"/>accepistis anathema sit. &amp; sic videtur 
+          ca<lb ed="#C" n="83" break="no"/>non sententie late ab ipsis apostolis &amp; non 
+          <lb ed="#C" n="84"/>solum ab ecclesia. Argumenta solutasunt 
+          <lb ed="#C" n="85"/>ex supradictis. 
+        </p>
+        <!-- sub question still part of d. 18 q. 1 -->
+        <p xml:id="jacs34-w79104-d1e2984">
+          <lb ed="#C" n="86"/>¶ Ad questionem motam 
+          circa<lb ed="#C" n="87" break="no"/>distinctionem. xviii. deueniendum
+        </p>
+        <p xml:id="jacs34-w79104-d1e2992">
+          <lb ed="#C" n="88"/>VTRVM POTESTAS clauium 
+          <lb ed="#C" n="89"/>solum modo se extendat ad penam 
+          tem<lb ed="#C" n="90" break="no"/>poralem. De hac questione sunt 
+          <lb ed="#C" n="91"/>due opiniones. Vna est 
+          magistri<lb ed="#C" n="92" break="no"/>que consistit in duobus dictis. Primum / 
+          <pb ed="#P" n="569"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>sacerdos euangelicus virtute clauium numquam 
+          <lb ed="#C" n="2"/>remittit culpam. Patet ex euangelio de 
+          lepro<lb ed="#C" n="3" break="no"/>so. Christus sanauit eos: &amp; postea iniunxit 
+          <lb ed="#C" n="4"/>eis dicens lte ostendite vos sacerdotibus. &amp; 
+          per<lb ed="#C" n="5" break="no"/>hoc significabaturemissio culpe. Nam prius 
+          <lb ed="#C" n="6"/>inpctore remittitur culpa / postea ostendit 
+          se<lb ed="#C" n="7" break="no"/>sacerdoti qui nichil aliud facit quam ostendere 
+          <lb ed="#C" n="8"/>eum esse absolutum a culpa &amp; auctoritate 
+          cla<lb ed="#C" n="9" break="no"/>uium reconsiliat eum ecclesie. Alia est 
+          aucto<lb ed="#C" n="10" break="no"/>ritas de lasaro resuscitato. Christus prius 
+          <lb ed="#C" n="11"/>eum resuscitauit / &amp; eo resuscitato iussit 
+          apo<lb ed="#C" n="12" break="no"/>stolis vt eum soluerent / &amp; per 
+          resurrectio<lb ed="#C" n="13" break="no"/>nem lasari significatur resuscitatio anime 
+          pergra<lb ed="#C" n="14" break="no"/>tiam. ergo deus prius resuscitat animam quam 
+          <lb ed="#C" n="15"/>a sacerdote qui gerit vices apostolorum &amp; 
+          di<lb ed="#C" n="16" break="no"/>scipulorum reconsilietur ecclesie. ergo culpam 
+          <lb ed="#C" n="17"/>remissam ostendit. Item habetur auctoritas 
+          <lb ed="#C" n="18"/>Hyeronimi super Leuiticum. Nam per 
+          sacerdo<lb ed="#C" n="19" break="no"/>tes veteris legis significabantur sacerdotes 
+          <lb ed="#C" n="20"/>noue legis. &amp; illis erat data potestas cogno 
+          <lb ed="#C" n="21"/>scendi de lepra: puta quisnam esset leprosus: 
+          <lb ed="#C" n="22"/>&amp; quis non. Tunc arguitur sic. nunquam 
+          sacer<lb ed="#C" n="23" break="no"/>dos leuiticus sanabat a lepra: sed solum 
+          ha<lb ed="#C" n="24" break="no"/>bebat auctoritatem declarandi quod alter erat 
+          sa<lb ed="#C" n="25" break="no"/>natus a lepra. ergo similiter sacerdos 
+          euan<lb ed="#C" n="26" break="no"/>gelicus non absoluit a peccato: sed ostendit 
+          <lb ed="#C" n="27"/>illum peccatorem esse absolutum. &amp; 
+          ecce<lb ed="#C" n="28" break="no"/>opinio magistri quantum ad primum dictum. 
+        </p>
+        <p xml:id="jacs34-w79104-d1e3070">
+          <lb ed="#C" n="29"/>¶ Secundum dictum eius est / claues iste 
+          du<lb ed="#C" n="30" break="no"/>plici modo se extendunt ad penam. Primo 
+          <lb ed="#C" n="31"/>ad penam relaxandam. Secundo ad penam 
+          <lb ed="#C" n="32"/>iniungendam &amp; nunquam ad culpam vt dictum 
+          <lb ed="#C" n="33"/>est in primo dicto. nam postquam culpa est 
+          re<lb ed="#C" n="34" break="no"/>missa per contritionem / restat pena soluen 
+          <lb ed="#C" n="35"/>da in purgatorio. &amp; sit ita quod illa pena 
+          sol<lb ed="#C" n="36" break="no"/>uenda sit vnius anni virtute absolutionis 
+          <lb ed="#C" n="37"/>sacramentalis de debito illius pene aliquid 
+          <lb ed="#C" n="38"/>auffertur. &amp; hoc ex opere operato virtute 
+          <lb ed="#C" n="39"/>absolutionis sacramentalis. Dicit vltra / 
+          se<lb ed="#C" n="40" break="no"/>extendunt ad penam infligendam virtute 
+          <lb ed="#C" n="41"/>clauis. Nam sacerdos potest confesso 
+          impo<lb ed="#C" n="42" break="no"/>nere aliquod opus satisfactorium / puta 
+          ie<lb ed="#C" n="43" break="no"/>iunium / orationem / vel elemosinam / vel 
+          <lb ed="#C" n="44"/>aliquod afflictiuum. Vltra dicit magister: 
+          si<lb ed="#C" n="45" break="no"/>talis iniunctio pene non sit conformis 
+          iudi<lb ed="#C" n="46" break="no"/>cio diuino non approbatur in celis. Vnde 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>non conformatur iudicio diuino / vel quia 
+          <lb ed="#C" n="48"/>imponitur minor quam imponenda sit secundum 
+          <lb ed="#C" n="49"/>exigentiam culpe. vel imponitur maior quam 
+          <lb ed="#C" n="50"/>mereatur pati: non conformatur iudicio 
+          di<lb ed="#C" n="51" break="no"/>uino quod iudicat non tantam imponendam 
+          <lb ed="#C" n="52"/>ergo iniuste iniungitur si maior aut minor 
+          <lb ed="#C" n="53"/>quam oporteat imponatur. Ecce dicta magistri / 
+          <lb ed="#C" n="54"/>quibus se conf ormant multi antiquorum: 
+          <lb ed="#C" n="55"/>&amp; ipse Gabriel.
+        </p>
+        <p xml:id="jacs34-w79104-d1e3133">
+          ¶ Doctor quantum ad primum 
+          <lb ed="#C" n="56"/>est omnino opinionis opposite: &amp; non est 
+          <lb ed="#C" n="57"/>omnino conformis quantum ad secundum 
+          <lb ed="#C" n="58"/>dictum. Et ponit talem propo. Claues se 
+          exten<lb ed="#C" n="59" break="no"/>dunt ad remissionem culpe id est sacerdos 
+          vir<lb ed="#C" n="60" break="no"/>tute clauium absoluendo sacramentaliter 
+          <lb ed="#C" n="61"/>aliquando remittit culpam si sit 
+          remissibi<lb ed="#C" n="62" break="no"/>lis &amp; non ponatur obex. nam sicut ex 
+          pre<lb ed="#C" n="63" break="no"/>sentia sacramenti baptismi in paruulo remit 
+          <lb ed="#C" n="64"/>titur originale: eodem modo ex presentia ab 
+          <lb ed="#C" n="65"/>solutionis sacramentalis requiritur culpa. 
+          <lb ed="#C" n="66"/>Patet / nisi sic sequeretur quod penitentia non 
+          <lb ed="#C" n="67"/>esset sacramentum noue legis nisi ex vi oparis 
+          <lb ed="#C" n="68"/>operati remitteret culpam. Patet / sacramenta 
+          <lb ed="#C" n="69"/>noue legis significant gratiam. &amp; non sufficit 
+          <lb ed="#C" n="70"/>quod siginificent: sed oportet quod eam causent id est quod 
+          <lb ed="#C" n="71"/>ad presentiam eorum causetur gratia de 
+          no<lb ed="#C" n="72" break="no"/>uo. &amp; hoc est efficaciter significare / sed sie 
+          <lb ed="#C" n="73"/>est tenendo partem oppositam sacramentum 
+          pe<lb ed="#C" n="74" break="no"/>nitentie nunquam efficit gratiam immo 
+          presuppo<lb ed="#C" n="75" break="no"/>nit eam. Sed ista ratio non est multum efficax. Nam 
+          <lb ed="#C" n="76"/>non oportet quod sacramenta noue legis 
+          signifi<lb ed="#C" n="77" break="no"/>cent primam gratiam: sed bene efficaciter 
+          signi<lb ed="#C" n="78" break="no"/>ficant primam / aut augmentent primam. Vnde 
+          <lb ed="#C" n="79"/>multi doc. dicunt &amp; est opinio 
+          probabilior<lb ed="#C" n="80" break="no"/>quod in susceptione eucharistie prima gratia 
+          <lb ed="#C" n="81"/>non acquiritur sed augmentatur 
+          prerequi<lb ed="#C" n="82" break="no"/>sita. ideo non oportet quod ad susceptionem 
+          <lb ed="#C" n="83"/>sacramenti noue legis acquratur prima 
+          gra<lb ed="#C" n="84" break="no"/>tia.
+        </p>
+        <p xml:id="jacs34-w79104-d1e3198">
+          ¶ Sed doctor arguit: omne sacramentum 
+          <lb ed="#C" n="85"/>noue legis quod est institutum contra 
+          pecca<lb ed="#C" n="86" break="no"/>catum expellens gratiam habet virtutem 
+          <lb ed="#C" n="87"/>operandi primam gratiam alias frustra 
+          <lb ed="#C" n="88"/>institueretur contra tale peccatum nisi 
+          <lb ed="#C" n="89"/>data esset ei efficatia remittendi tale 
+          pec<lb ed="#C" n="90" break="no"/>catum sed penitentia est sacramentum 
+          no<lb ed="#C" n="91" break="no"/>ue legis institutum contra peccatum 
+          mor<lb ed="#C" n="92" break="no"/>tittur grsluder: gratam sicut yerrtinus 
+          <pb ed="#P" n="570"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>instituitur contra originale. ergo virtute 
+          <lb ed="#C" n="2"/>sacramenti penitentie potest conferri prima 
+          <lb ed="#C" n="3"/>gratia: &amp; est resolutio doctoris / &amp; 
+          maior<lb ed="#C" n="4" break="no"/>pars doctorum est huius sententie. Dicit si 
+          pe<lb ed="#C" n="5" break="no"/>nitens non sit sufficienter contritus: ita quod 
+          dis<lb ed="#C" n="6" break="no"/>plicentia non sit satis magna &amp; satis 
+          continua<lb ed="#C" n="7" break="no"/>ta: tunc virtute absolutionis sacramentalis 
+          <lb ed="#C" n="8"/>remittitur peccatum quod non remitteretur 
+          vir<lb ed="#C" n="9" break="no"/>tute illius displicentie. ergo sacramentum 
+          pe<lb ed="#C" n="10" break="no"/>nitentie habet efficatiam respectu prime 
+          gra<lb ed="#C" n="11" break="no"/>tie. Sed apparentia est pro opposita parte &amp; 
+          <lb ed="#C" n="12"/>contra doctorem. Sacramentum penitentie est 
+          sa<lb ed="#C" n="13" break="no"/>cramentum quod solum debet suscipi ab adulto 
+          <lb ed="#C" n="14"/>vtente ratione. ergo vt aliquis possit hoc 
+          sa<lb ed="#C" n="15" break="no"/>cramentum suscipe: requritur prima dispositio 
+          <lb ed="#C" n="16"/>ex parte suscipientis. Nam sacramenta quam non 
+          pos<lb ed="#C" n="17" break="no"/>sunt ministrari nisi adultis prerequirunt 
+          dis<lb ed="#C" n="18" break="no"/>positionem in suscipiente &amp; non disponens se / 
+          <lb ed="#C" n="19"/>&amp; suscipiens peccat actualiter &amp; ponit obicem 
+          <lb ed="#C" n="20"/>ergo ex precepto diuino requiritur dispositio 
+          <lb ed="#C" n="21"/>preuia: sed talis dispositio est sufficiens ad 
+          re<lb ed="#C" n="22" break="no"/>mittendum culpam apud opinionem 
+          probabilio<lb ed="#C" n="23" break="no"/>rem. ergo nunquam virtute sacramenti remittitur 
+          <lb ed="#C" n="24"/>peccatum. Patet minor: vel suscipiens 
+          sacramen<lb ed="#C" n="25" break="no"/>tum fecit sufficientem diligentiam ad 
+          recogni<lb ed="#C" n="26" break="no"/>tionem peccatorum / vel non adhibuit / si non / 
+          er<lb ed="#C" n="27" break="no"/>go peccat mortaliter suscipiendo: quia posuit 
+          <lb ed="#C" n="28"/>obicem. Si adhibuit tantam quantam tene 
+          <lb ed="#C" n="29"/>batur. Vel fuit bene circunstantionata vel non 
+          <lb ed="#C" n="30"/>Si non: ergo peccat actualiter. ergo non 
+          susci<lb ed="#C" n="31" break="no"/>pit gratiam. Si dicas quod habet vtrumque / scilicet 
+          <lb ed="#C" n="32"/>sufficientem recognitionem ex sufficienti 
+          dili<lb ed="#C" n="33" break="no"/>gentia. &amp; cum hoc displicentiam bene 
+          circunstan<lb ed="#C" n="34" break="no"/>tionatam. ergo apud eos qui dicunt quod non requi 
+          <lb ed="#C" n="35"/>ritur displicentia in certo gradu / nec per 
+          cer<lb ed="#C" n="36" break="no"/>tum tempus continuata: sed sufficit 
+          displicen<lb ed="#C" n="37" break="no"/>tia bene circunstantionata &amp; precipue circum 
+          <lb ed="#C" n="38"/>stantia finis / nunquam virtute sacramenti 
+          remit<lb ed="#C" n="39" break="no"/>tur peccatum. Et ita oportet necessario fateri: 
+          <lb ed="#C" n="40"/>&amp; hoc idem dicit Gabriel in hac distinctio 
+          <lb ed="#C" n="41"/>ne. Sed doc. tenet oppostum in. xiiii. 
+          distin<lb ed="#C" n="42" break="no"/>ctione / puta quod requiritur ad contritionem 
+          suffici<lb ed="#C" n="43" break="no"/>entem certa intentio &amp; certa temporis continuatio 
+          <lb ed="#C" n="44"/>Propterea consequenter loquendo dicit quod 
+          ali<lb ed="#C" n="45" break="no"/>quando virtute sacramenti penitentie remittitur 
+          <lb ed="#C" n="46"/>peccatum sufficienter disposito &amp; confertur 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>prima gratia / &amp; est resolutio doctoris 
+          <lb ed="#C" n="48"/>coi TM Ab SEC VNDVM 
+          guo<lb ed="#C" n="49" break="no"/>modo se extendunt claues ad penam. Dicunt 
+          <lb ed="#C" n="50"/>si peccatum sit remissum per contrionem se 
+          ex<lb ed="#C" n="51" break="no"/>tendunt ad penam: quia recipiendo sacramen 
+          <lb ed="#C" n="52"/>tum ex vi operis operati remittitur aliqua 
+          <lb ed="#C" n="53"/>portio pene vltra illam que remittebatur 
+          vir<lb ed="#C" n="54" break="no"/>tute erubescentie. sed quantum ad penam 
+          ta<lb ed="#C" n="55" break="no"/>xandam seu iniungendam facit doctor 
+          dif<lb ed="#C" n="56" break="no"/>ficultatem / &amp; dicit quod sacerdos virtute clauium 
+          <lb ed="#C" n="57"/>confesso sibi: &amp; absoluto a se non potest 
+          il<lb ed="#C" n="58" break="no"/>lum ad penam aliquam obligare nisi 
+          volun<lb ed="#C" n="59" break="no"/>tarie confessus se subiiciat illi pene. Dicit 
+          <lb ed="#C" n="60"/>ergo contra magistrum: &amp; contra 
+          communi<lb ed="#C" n="61" break="no"/>ter alios doctores / &amp; contra Thomam / quod 
+          <lb ed="#C" n="62"/>virtute clauium sacerdos non potest 
+          pecca<lb ed="#C" n="63" break="no"/>torem ad penam temporalem obligare / 
+          ni<lb ed="#C" n="64" break="no"/>si se submiserit illi pene per voluntariam 
+          acce<lb ed="#C" n="65" break="no"/>ptationem.
+        </p>
+        <p xml:id="jacs34-w79104-d1e3365">
+          ¶ Sed oppofita opinio semper 
+          mi<lb ed="#C" n="66" break="no"/>chi visa est probabilior. Et arguitur sic. quamn 
+          <lb ed="#C" n="67"/>do data est a sacerdotibus potestas vt essent 
+          <lb ed="#C" n="68"/>iudices in isto foro. dictum est quecumque 
+          sol<lb ed="#C" n="69" break="no"/>ueritis &amp;c. &amp; hoc claue non errante. Eodem 
+          <lb ed="#C" n="70"/>modo dictum est: quecunque ligaueritis. 
+          er<lb ed="#C" n="71" break="no"/>go sicut sacerdos absoluit a peccato / ita 
+          si<lb ed="#C" n="72" break="no"/>iniungat penam confesso: ligat eum ad illam 
+          <lb ed="#C" n="73"/>soluendam. Et hoc expresse dicit auctoritas 
+          <lb ed="#C" n="74"/>quecumque ligaueritis.
+        </p>
+        <p xml:id="jacs34-w79104-d1e3387">
+          ¶ Secundo arguitur sic. in 
+          <lb ed="#C" n="75"/>foro exteriori si iudex habens iurisditionem 
+          <lb ed="#C" n="76"/>imponat reo aliquam penam non excedentem 
+          <lb ed="#C" n="77"/>crimen ratione criminis: alter qui absolutus 
+          <lb ed="#C" n="78"/>est tenetur illam penam suffere etiam in foro 
+          <lb ed="#C" n="79"/>conscientie. ergo cum sacerdos in foro 
+          con<lb ed="#C" n="80" break="no"/>scientie sit constitutus iudex a Christo: &amp; 
+          <lb ed="#C" n="81"/>nullus constituitur iudex quin habeat 
+          po<lb ed="#C" n="82" break="no"/>testatem coherciuam potest ipsum 
+          coherce<lb ed="#C" n="83" break="no"/>re ad aliquam penam. vnde si sacerdos 
+          im<lb ed="#C" n="84" break="no"/>ponat minorem penam quam deceat: confessus 
+          <lb ed="#C" n="85"/>illam sufferendo absoluitur a precepto 
+          sa<lb ed="#C" n="86" break="no"/>cerdotis: sed non satisfacit deo. &amp; postea in 
+          <lb ed="#C" n="87"/>purgatorio satisfaciet pro residuo. Si 
+          au<lb ed="#C" n="88" break="no"/>tem imponat maiorem quam debeat tenctur 
+          <lb ed="#C" n="89"/>semper illam soluere: sed errat in claue 
+          po<lb ed="#C" n="90" break="no"/>testatis / siue det nimis magnam / siue 
+          ni<lb ed="#C" n="91" break="no"/>mis paruam. Sed oportet assignare vnam 
+          <lb ed="#C" n="92"/>que sit inter illas penas: &amp; tunc quilibet 
+          <pb ed="#P" n="571"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>existens in illa latitudine / si imponatur est 
+          <lb ed="#C" n="2"/>sufficiens. &amp; non errat in claue potestatis &amp; 
+          <lb ed="#C" n="3"/>eius iudicium est approbatum in celis. ideo 
+          <lb ed="#C" n="4"/>quecunque ligaueritis claue non errante / nec 
+          <lb ed="#C" n="5"/>claue scientie in cognoscendo / siue in discer 
+          <lb ed="#C" n="6"/>nendo / nec claue potestatis in 
+          sententian<lb ed="#C" n="7" break="no"/>do approbatum est in celis &amp;c. Et sic 
+          sacer<lb ed="#C" n="8" break="no"/>dos virtute clauis potest penam iniungere 
+          <lb ed="#C" n="9"/>ita quod penitens tenetur illam accipere. Et 
+          <lb ed="#C" n="10"/>obligatur a sacerdote illam pati secundum 
+          <lb ed="#C" n="11"/>opinionem antiquorum. ita quod si non 
+          acce<lb ed="#C" n="12" break="no"/>ptat peccat: &amp; ponit obicem / licet doctor 
+          <lb ed="#C" n="13"/>sit in oppositum. Consequenter tangitur alia 
+          <lb ed="#C" n="14"/>difficultas / si sacerdos possit in penam: 
+          er<lb ed="#C" n="15" break="no"/>go pluries confitendo eadem peccata 
+          vir<lb ed="#C" n="16" break="no"/>tute absolutionis totiens reiterate 
+          liberabi<lb ed="#C" n="17" break="no"/>tur omnino a pena. ideo queritur vtrum 
+          da<lb ed="#C" n="18" break="no"/>ues iste possint pluries habere suam ef 
+          fica<lb ed="#C" n="19" break="no"/>ciam in eadem peccata precise. Videtur quod 
+          <lb ed="#C" n="20"/>non. nam baptismus non potest pluries 
+          ha<lb ed="#C" n="21" break="no"/>bere suam efficaciam in eadem persona. 
+          er<lb ed="#C" n="22" break="no"/>go a simili absolutio sacramentalis solum 
+          ha<lb ed="#C" n="23" break="no"/>bebit suum effectum precise: ita quod non 
+          pos<lb ed="#C" n="24" break="no"/>sit proluries efficaciter reiterari super eadem 
+          <lb ed="#C" n="25"/>peccata. Dicit doctor / quod non habet pluries 
+          <lb ed="#C" n="26"/>suum efsectum. hoc est dicere: sortes est 
+          con<lb ed="#C" n="27" break="no"/>fessus singula peccata virtute absolutionis 
+          <lb ed="#C" n="28"/>est remissum aliquid de pena si 
+          reconfitea<lb ed="#C" n="29" break="no"/>tur eadem peccata precise illa secunda abso 
+          <lb ed="#C" n="30"/>lutio virtute operis operati: nec remittit 
+          ali<lb ed="#C" n="31" break="no"/>quid de pena: nec augmentat gratiam. &amp; est 
+          <lb ed="#C" n="32"/>bona apparentia: quoniam sententia iuste 
+          la<lb ed="#C" n="33" break="no"/>ta non est amplius ferenda de eadem 
+          mate<lb ed="#C" n="34" break="no"/>ria: sed absolutio sacramentalis est quedam 
+          <lb ed="#C" n="35"/>sententia de peccatis commissis &amp; confessis. 
+          <lb ed="#C" n="36"/>si ergo sit iuste lata non est amplius reiteram 
+          <lb ed="#C" n="37"/>da. Vnde quamuis sacramenta que non 
+          im<lb ed="#C" n="38" break="no"/>primunt caracterem possint pluries 
+          reitera<lb ed="#C" n="39" break="no"/>ri: tamen hoc non est super eandem 
+          materi<lb ed="#C" n="40" break="no"/>am. vt sortes potest pluries vxorari: sed non 
+          <lb ed="#C" n="41"/>cum eadem muliere. Similiter peccator 
+          po<lb ed="#C" n="42" break="no"/>test pluries absolui: sed non de eisdem 
+          pec<lb ed="#C" n="43" break="no"/>catis. Argumentum apparens contra 
+          do<lb ed="#C" n="44" break="no"/>corem. Sit sortes qui adhibuit suffficientem 
+          <lb ed="#C" n="45"/>diligentiam ad recognitionem peccatorum 
+          <lb ed="#C" n="46"/>occurrunt ei singula excepto vno quod in 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>uincibiliter oblitus est: &amp; non habet 
+          suffidien<lb ed="#C" n="48" break="no"/>tem detestationem: vt consequatur gratiam 
+          <lb ed="#C" n="49"/>confitetur singula peccata quae cognoscit: &amp; 
+          <lb ed="#C" n="50"/>non oblita tunc virtute absolutionis 
+          sacramen<lb ed="#C" n="51" break="no"/>talis absoluitur ab omnibus non solum 
+          con<lb ed="#C" n="52" break="no"/>fessis sed oblitis. nam si absoluatur a 
+          confes<lb ed="#C" n="53" break="no"/>sis certum est quod etiam ab oblitis. &amp; tamen 
+          si<lb ed="#C" n="54" break="no"/>postea recordatur obliti tenetur illud confiteri 
+          <lb ed="#C" n="55"/>&amp; petere absolutionem sacramentalem 
+          de<lb ed="#C" n="56" break="no"/>illo. &amp; non tenetur confiteri nisi absolutio 
+          <lb ed="#C" n="57"/>sacramentalis esset ei vtilis (hinc est quod 
+          homi<lb ed="#C" n="58" break="no"/>nes non tenentur confiteri laico: quia illa 
+          <lb ed="#C" n="59"/>absolutio non esset eis vtilis) ergo 
+          absolu<lb ed="#C" n="60" break="no"/>tio secramentalis respectu eiusdem 
+          peccati<lb ed="#C" n="61" break="no"/>habet pluries suum effectum efficaciter. &amp; 
+          <lb ed="#C" n="62"/>virtute operis operati remittitur aliqua pars 
+          <lb ed="#C" n="63"/>pene que restabat. &amp; iterum confertur / &amp; 
+          <lb ed="#C" n="64"/>augmentatur gratia. Forte diceret doctor 
+          <lb ed="#C" n="65"/>quod obiectum precisum sacramenti 
+          peniten<lb ed="#C" n="66" break="no"/>tie non est peccatum non remissum. Sed 
+          ob<lb ed="#C" n="67" break="no"/>iectum proprium siue propria materia 
+          sa<lb ed="#C" n="68" break="no"/>crameti penitentie est peccatum non 
+          confes<lb ed="#C" n="69" break="no"/>sum &amp; non remissum simul 
+          sacramentali<lb ed="#C" n="70" break="no"/>ter. &amp; tunc tale peccatum oblitum est mate 
+          <lb ed="#C" n="71"/>ria &amp; obiectum penitentie sacramenti. Est 
+          <lb ed="#C" n="72"/>alia opinio quantum ad illam difficultatem 
+          <lb ed="#C" n="73"/>Dicit de Gandauo in septimo quolibeto. 
+          <lb ed="#C" n="74"/>circa finem quantum ad remissionem a 
+          cul<lb ed="#C" n="75" break="no"/>pa. Sacramentum penitentie non potest 
+          plu<lb ed="#C" n="76" break="no"/>ries habere effectum: quia peccatum 
+          semel<lb ed="#C" n="77" break="no"/>dimissum nunquam rediit: sed quantum ad 
+          re<lb ed="#C" n="78" break="no"/>missionem pene temporalis &amp; augmentum 
+          <lb ed="#C" n="79"/>gratie potest habere pluries suum effectum. 
+          Di<lb ed="#C" n="80" break="no"/>ces. ergo sacramentum penitentie est imperfectum 
+          <lb ed="#C" n="81"/>&amp; debile. Patet / quia omnis causa applicata 
+          pas<lb ed="#C" n="82" break="no"/>so quam non potest habere totum suum effectum est 
+          im<lb ed="#C" n="83" break="no"/>perfecta. nam sacramentum penitentie pr diuersas 
+          ap<lb ed="#C" n="84" break="no"/>plicationes tollit aliquid de pena &amp; 
+          augmen<lb ed="#C" n="85" break="no"/>tat gratiam &amp; non totam simul. ergo. Negat quod 
+          <lb ed="#C" n="86"/>hoc sit impefectionis: sed est ex parte magne 
+          <lb ed="#C" n="87"/>perfectionis. Nam sacramentum baptismi habet 
+          ca<lb ed="#C" n="88" break="no"/>lem perfectionem quod ad presentiam illius tollit &amp; 
+          <lb ed="#C" n="89"/>omnem culpam &amp; omnem penam: sed sacramentum 
+          <lb ed="#C" n="90"/>penitentie non habet illam virtutem quod ad 
+          praesen<lb ed="#C" n="91" break="no"/>tiam eiusremittatur quelibet pena: sed pars 
+          <lb ed="#C" n="92"/>seturlueqraigris pesgie isa icrnag 
+          <pb ed="#P" n="572"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>applicata remittatur aliquid de pena que 
+          re<lb ed="#C" n="2" break="no"/>stat / quam si nihil remitteret supposita tali insti 
+          <lb ed="#C" n="3"/>tutione quod non remittat totum / &amp; hoc videtur 
+          <lb ed="#C" n="4"/>probabile quod absolutio sacramentalis pluries 
+          <lb ed="#C" n="5"/>applicata eisdem peccatis remittat pluries 
+          <lb ed="#C" n="6"/>de pena / &amp; pluries gratiam augmentet quam 
+          <lb ed="#C" n="7"/>inuenit: sed non potest pluries remittere cul 
+          <lb ed="#C" n="8"/>pam. Alios casus facit de gandano. vide ibi. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

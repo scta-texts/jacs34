@@ -1,0 +1,571 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 4</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 4</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="522"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w72075"><!-- sent-l4d15q4 -->
+        <head xml:id="jacs34-w72075-Hd1e101">Quaestio 4</head>
+        <head xml:id="jacs34-w72075-Hd1e103" type="question-title">
+          Utrum 
+          damnificans alium in bonis fame 
+          teneatur ad restitutionem
+        </head>
+        <p xml:id="jacs34-w72075-d1e106">
+          <lb ed="#C" n="16"/>¶ Distin. xv. Questio. iiii. 
+        </p>
+        <p xml:id="jacs34-w72075-d1e111">
+          <lb ed="#C" n="17"/>QVARTO QVERTVR. vtrum 
+          <lb ed="#C" n="18"/>damnificans alium in bonis fame 
+          te<lb ed="#C" n="19" break="no"/>neatur ad restitutionem:
+        </p>
+        <p xml:id="jacs34-w72075-d1e120">
+          Respon<lb ed="#C" n="20" break="no"/>detur per distinctionem 
+          trimem<lb ed="#C" n="21" break="no"/>brem / nam aliquis potest alium tripliciter 
+          diffa<lb ed="#C" n="22" break="no"/>mare. Vno modo falsum crimen imponendo 
+          <lb ed="#C" n="23"/>Secundo modo verum crimen tamen occultum non seruato 
+          <lb ed="#C" n="24"/>ordine iuris in publico proponendo. Bona enim 
+          <lb ed="#C" n="25"/>fama non est nisi illa estimatio quam habetur 
+          de<lb ed="#C" n="26" break="no"/>aliquo erga homines. Tertio modo negando 
+          cri<lb ed="#C" n="27" break="no"/>men occultum quod realiter commisit &amp; sibi 
+          publi<lb ed="#C" n="28" break="no"/>ce imponitur. vt sortes est fur: &amp; nullus scit 
+          <lb ed="#C" n="29"/>preter me / accuso eum de furto: &amp; ipse negat 
+          <lb ed="#C" n="30"/>dicens non esse verum quod ei impono in ita 
+          <lb ed="#C" n="31"/>negando infamat me quia asserit me menda 
+          <lb ed="#C" n="32"/>cem &amp; calumniosum. De primo videlicet quo 
+          <lb ed="#C" n="33"/>aufert famam per impositionem falsi criminis 
+          <lb ed="#C" n="34"/>dicit doctor quod quicunque aufert famam per 
+          im<lb ed="#C" n="35" break="no"/>positionem falsi criminis tenetur simpliciter 
+          <lb ed="#C" n="36"/>&amp; absolute retractare id est dicere palam &amp; 
+          publi<lb ed="#C" n="37" break="no"/>ce quod non est ita quod alter commiserit crimen sicut 
+          <lb ed="#C" n="38"/>false ei imponebatur. ita quod palam &amp; publice 
+          <lb ed="#C" n="39"/>tenetur oppositum asserere: sicut publice sibi 
+          <lb ed="#C" n="40"/>imposuit quia alias non seruaret iusticiam 
+          <lb ed="#C" n="41"/>in reddendo proximo quod suum est. 
+          abstu<lb ed="#C" n="42" break="no"/>lit enim bonam eius famam que est bona esti 
+          <lb ed="#C" n="43"/>matio que habetur de illo erga homines. 
+          <lb ed="#C" n="44"/>Contra / quilibet magis obligatur ad 
+          con<lb ed="#C" n="45" break="no"/>seruationem fame proprie quam ad 
+          conserua<lb ed="#C" n="46" break="no"/>tionem fame proximi: sed sortes in tali casu ita 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>retractans quod imposuit alteri diffamat 
+          se<lb ed="#C" n="48" break="no"/>palam &amp; publice: quia fatetur se fuisse men 
+          <lb ed="#C" n="49"/>dacem &amp; perniciosum. ergo in tali casu non 
+          <lb ed="#C" n="50"/>tenetur hoc modo famam ab altero ablatam 
+          <lb ed="#C" n="51"/>restituere. ergo vbi non potest restitui fama 
+          <lb ed="#C" n="52"/>proximi nisi aufferendo famam propriam 
+          tene<lb ed="#C" n="53" break="no"/>tur magis propriam conseruare quam proximi. Re 
+          <lb ed="#C" n="54"/>spondetur quod maior est vera si iuste posset 
+          <lb ed="#C" n="55"/>conseruare famam propriam sicut dictum est 
+          su<lb ed="#C" n="56" break="no"/>pra / non est nisi vnicus panis qui est sortis &amp; 
+          <lb ed="#C" n="57"/>ambo sumus in extrema necessitate: non est 
+          <lb ed="#C" n="58"/>mihi licitum auferre ab illo pro conseruanda 
+          <lb ed="#C" n="59"/>vita mea proprias / quia illam conseruarem per 
+          <lb ed="#C" n="60"/>actum iniustum. Similiter in proposito 
+          sor<lb ed="#C" n="61" break="no"/>tes qui imponit prolatoni falsum crimem / iam ipse 
+          <lb ed="#C" n="62"/>conseruat propriam famam iniuste. &amp; detinet 
+          <lb ed="#C" n="63"/>&amp; iniuste abstulit famam prlatonis. in tali 
+          ca<lb ed="#C" n="64" break="no"/>su tenetur magis restituere famam platoni 
+          <lb ed="#C" n="65"/>quam iniuste abstulit quam conseruare propriam 
+          <lb ed="#C" n="66"/>quam iniuste habet. Et est resolutio fere 
+          om<lb ed="#C" n="67" break="no"/>nium doct. quod tenetur eodem modo publice 
+          <lb ed="#C" n="68"/>retractare &amp; dicere se falsum crimen 
+          impo<lb ed="#C" n="69" break="no"/>suisse: &amp; non esse ita sicut ipse imposuit. 
+          Pri<lb ed="#C" n="70" break="no"/>ma difficultas / capio sortem prelatum 
+          ma<lb ed="#C" n="71" break="no"/>gnum &amp; vtilem virum in communitate qui 
+          <lb ed="#C" n="72"/>imposuit persone priuate falsum crimen / 
+          si<lb ed="#C" n="73" break="no"/>talis persona retractet publice iam 
+          communi<lb ed="#C" n="74" break="no"/>tas ei subiecta non tantum illum estimabit 
+          <lb ed="#C" n="75"/>neque honorabit. &amp; sequantur ex hoc 
+          detrimen<lb ed="#C" n="76" break="no"/>tum in repu. An talis teneatur publice 
+          retra<lb ed="#C" n="77" break="no"/>ctare. Secunda difficultas / sit sortes qui imposuit 
+          <lb ed="#C" n="78"/>platoni crimen falsum: ex quo tame non sequitur 
+          <lb ed="#C" n="79"/>punitio mortis. si tamen publice <sic>retactet</sic> sequi 
+          <lb ed="#C" n="80"/>tur mors eius sicut sequitur mors falsi testis 
+          <lb ed="#C" n="81"/>retractando in iudicio quemadmodum imposuit 
+          <lb ed="#C" n="82"/>vt falsus testis occidetur. vtrum in tali casu 
+          sor<lb ed="#C" n="83" break="no"/>tes teneatur retractare:
+        </p>
+        <p xml:id="jacs34-w72075-d1e267">
+          ¶ Quantum ad primum 
+          <lb ed="#C" n="84"/>de prelato multum vtili reipublice: &amp; qu 
+          pre<lb ed="#C" n="85" break="no"/>est communitati / si imposuit priuate persone 
+          crimen<lb ed="#C" n="86" break="no"/>falsum / retractando publice pearibit estimatio 
+          <lb ed="#C" n="87"/>quam habet comunitas de illo: &amp; si preat sequantur 
+          ma<lb ed="#C" n="88" break="no"/>gnum incommodum in repu. &amp; erunt forte dissidia 
+          <lb ed="#C" n="89"/>Dico in tali casu quod talis non tenetur retractare 
+          <lb ed="#C" n="90"/>publice. Ratio mea est. nam habitum est prius 
+          <lb ed="#C" n="91"/>in secunda questione quod ille qu habetrem alienam in 
+          <lb ed="#C" n="92"/>omni casu in quo tenetur ille cuius est con¬ 
+          <pb ed="#P" n="523"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>sentire quod non fiat pro tunc restitutio non 
+          obli<lb ed="#C" n="2" break="no"/>gatur pro tunc restituere / sicut deduxit 
+          oparti<lb ed="#C" n="3" break="no"/>me doctor in vltimo articulo: sed in 
+          casuil<lb ed="#C" n="4" break="no"/>la priuata persona tenetur magis velle 
+          pati<lb ed="#C" n="5" break="no"/>illam penam infamie quam restitutionem: ex cuius 
+          <lb ed="#C" n="6"/>restitutione sequeretur diffamatio illius 
+          prae<lb ed="#C" n="7" break="no"/>lati vtilis in communitate / &amp; ex hoc 
+          incom<lb ed="#C" n="8" break="no"/>modum reipublice. Nam maius damnum 
+          <lb ed="#C" n="9"/>sequeretur ex restitutione quam commodum. 
+          con<lb ed="#C" n="10" break="no"/>mune enim bonum est preferendum bono 
+          <lb ed="#C" n="11"/>particulari. hinc est quod ille pro tali tempore 
+          <lb ed="#C" n="12"/>absoluitur a lege ab ipsa restitutione: sed 
+          te<lb ed="#C" n="13" break="no"/>netur facere erga quamncunque personam 
+          par<lb ed="#C" n="14" break="no"/>ticularem vt restituat famam persone lese / 
+          <lb ed="#C" n="15"/>dummodo non sequatur damnum boni 
+          pu<lb ed="#C" n="16" break="no"/>blici. Ad aliud apparet quod non teneatur 
+          pu<lb ed="#C" n="17" break="no"/>blice retractare. nam dictum est quandocumque 
+          <lb ed="#C" n="18"/>aliquis obligarur ad restituendum / &amp; conse 
+          <lb ed="#C" n="19"/>quitur multo maius damnum quam pars 
+          le<lb ed="#C" n="20" break="no"/>sa consequeretur commodum ex illa 
+          restitutio<lb ed="#C" n="21" break="no"/>ne: tenetur magis consentire quod ei non 
+          resti<lb ed="#C" n="22" break="no"/>tuatur cum tali detrimento. &amp; pars ledens 
+          <lb ed="#C" n="23"/>tunc deobligatur: sed in tali casu sortes plus 
+          <lb ed="#C" n="24"/>detrimenti consequeretur immo maximum 
+          scili<lb ed="#C" n="25" break="no"/>cet mortem. Vnde regula generalis in 
+          om<lb ed="#C" n="26" break="no"/>ni casu in quo obligatur aliquis consentire 
+          <lb ed="#C" n="27"/>quod pro tunc ei non restituatur alter pro 
+          tali<lb ed="#C" n="28" break="no"/>tempore non obligatur restituere: sed in 
+          ta<lb ed="#C" n="29" break="no"/>li casu sortes ex restitutione consequitur 
+          ma<lb ed="#C" n="30" break="no"/>ius malum scilicet mortem &amp; plato ex non 
+          <lb ed="#C" n="31"/>restitutione consequitur infamiam que est 
+          pri<lb ed="#C" n="32" break="no"/>uatio bone estimationis apud homines / sed 
+          <lb ed="#C" n="33"/>mors est peior sorti quam priuatio fame 
+          perlato<lb ed="#C" n="34" break="no"/>ni. ergo sortes tunc non tenetur ad 
+          restitutio<lb ed="#C" n="35" break="no"/>nem. Dico quod istud argumentum affert vnum 
+          <lb ed="#C" n="36"/>falsum videlicet quod mors sit peior quam 
+          imposi<lb ed="#C" n="37" break="no"/>tio falsi criminis. nam sapiens videtur dicere 
+          <lb ed="#C" n="38"/>oppositum cum ait A tribus timuit cor meum 
+          <lb ed="#C" n="39"/>a delatore ciuitatis siue communitatis id est 
+          pro<lb ed="#C" n="40" break="no"/>ditore / a congregatione populi. it seditione 
+          <lb ed="#C" n="41"/>a calumnia id est falsi nominis impositione siue 
+          <lb ed="#C" n="42"/>criminis / &amp; statim subiungit / super mortem 
+          <lb ed="#C" n="43"/>grauia omnia / ideo in tali casu tenetur 
+          sor<lb ed="#C" n="44" break="no"/>tes publice famam restituere / asserendo 
+          op<lb ed="#C" n="45" break="no"/>positum illius quod dixit. Ideo dico quod non 
+          <lb ed="#C" n="46"/>obstante quod sequetur mors de facto tenetur 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>dicere quod non commisit furtum. Sed dices 
+          ca<lb ed="#C" n="48" break="no"/>pio aliquem qui non asserit platonem furem. 
+          <lb ed="#C" n="49"/>sed asserit se audiuisse quod talis est fur. an 
+          te<lb ed="#C" n="50" break="no"/>neatur ad restitutionem per 
+          retractationen<lb ed="#C" n="51" break="no"/>Dicit primo doctor quod si sit ei probabile quod 
+          <lb ed="#C" n="52"/>per hoc quod dicit se audiuisse alii credent 
+          il<lb ed="#C" n="53" break="no"/>lum esse furem peccat in ita asserendo. quia 
+          <lb ed="#C" n="54"/>alios scandalisat / &amp; ita credere sine 
+          euiden<lb ed="#C" n="55" break="no"/>ti coniectura est peccatum. Vnde 
+          aposto<lb ed="#C" n="56" break="no"/>lus prime ad corinthios. xviii. Si proximum 
+          <lb ed="#C" n="57"/>scandalisem non manducabo carnes in 
+          eter<lb ed="#C" n="58" break="no"/>num. &amp; scandalum pusilorum est maxime 
+          <lb ed="#C" n="59"/>vitandum cum tales sint leues ad male 
+          cre<lb ed="#C" n="60" break="no"/>dendum. Item alii non debent credere / quia qui 
+          <lb ed="#C" n="61"/>faciliter credit leuis est corde: &amp; propterea 
+          <lb ed="#C" n="62"/>non sequitur ego audiui quod plato est fur. 
+          er<lb ed="#C" n="63" break="no"/>go est fur. solus auditus non causat directe 
+          <lb ed="#C" n="64"/>opinionem quod est fur: ideo non tenetur ad 
+          <lb ed="#C" n="65"/>restitutionem: sed si simpliciter asserit furem 
+          <lb ed="#C" n="66"/>tenetur ad restitutionem: sed asserendo 
+          au<lb ed="#C" n="67" break="no"/>diuisse nec antecedenter nec consequenter 
+          <lb ed="#C" n="68"/>asserit illum esse furem. &amp; licet scandaliset 
+          <lb ed="#C" n="69"/>tamen non tenetur ad restitucionem. &amp; sic 
+          <lb ed="#C" n="70"/>patet de primo membro de illo scilicet qui 
+          <lb ed="#C" n="71"/>falsum crimen imposuit. De illo vero qu 
+          pu<lb ed="#C" n="72" break="no"/>blice obiicit alteri verum crimen occultum 
+          <lb ed="#C" n="73"/>Sit prima propositio talis / non tenetur re¬ 
+          i<lb ed="#C" n="74" break="no"/>stituere famam per absolutam &amp; puram re. 
+          <lb ed="#C" n="75"/>tractationem asserendo oppositum vt pla 
+          <lb ed="#C" n="76"/>to de facto est fur sed occultus / imposui 
+          ei<lb ed="#C" n="77" break="no"/>quod erat fur in publico non teneor dicere &amp; 
+          <lb ed="#C" n="78"/>retractare dicendo in publico illum non esse 
+          <lb ed="#C" n="79"/>furem. quia peccarem peccato mendacii / &amp; 
+          <lb ed="#C" n="80"/>quilibet tenetur quodcunque peccatum siue 
+          <lb ed="#C" n="81"/>mortale siue veniale vitare: sed asserendo 
+          <lb ed="#C" n="82"/>ipsum non esse furem &amp; illud est michi 
+          notissi<lb ed="#C" n="83" break="no"/>mum vt suppono irem contra mentem. igitur 
+          pec<lb ed="#C" n="84" break="no"/>care peccato mendacii. ergo non teneor 
+          simpitr<lb ed="#C" n="85" break="no"/>&amp; absolute retractare. immo teneor non assere 
+          <lb ed="#C" n="86"/>re oppositum illius quod dixi quia teneor non 
+          pec<lb ed="#C" n="87" break="no"/>carem: ergo non mentiri. Secunda propoteo / teneor 
+          resti<lb ed="#C" n="88" break="no"/>tuere famam isto moo / ego male accusaui 
+          pla<lb ed="#C" n="89" break="no"/>tonem de furto non credatis eum esse furem. &amp; 
+          <lb ed="#C" n="90"/>illud est verum quod male accusaui quia erat 
+          <lb ed="#C" n="91"/>secretum. &amp; sic dicendonon mentior. 
+          Simi<lb ed="#C" n="92" break="no"/>liter dicendo non credatis eum esse furem: 
+          <pb ed="#P" n="524"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>sed oppositum dico verum / quia non 
+          de<lb ed="#C" n="2" break="no"/>bent credere furem: nisi probatum fuerit. 
+          <lb ed="#C" n="3"/>quia de proximo debemus iudicare in 
+          me<lb ed="#C" n="4" break="no"/>lius: sed quando ego solus asserui hoc non est 
+          <lb ed="#C" n="5"/>probatum: &amp; sic tenentur omnes credere &amp; 
+          iudi<lb ed="#C" n="6" break="no"/>care quod non est fur: &amp; bene estimare de eo. 
+          Ha<lb ed="#C" n="7" break="no"/>bemus ergo quantum ad istum articulum quod nunquam 
+          <lb ed="#C" n="8"/>licet alterum infamare etiam verum crimen 
+          secre<lb ed="#C" n="9" break="no"/>tum publice obiiciendo. Sed difficultas est 
+          <lb ed="#C" n="10"/>ex sacris litteris in duobus passibus / quod potest 
+          <lb ed="#C" n="11"/>licite obiici crimen occultum imponendo 
+          <lb ed="#C" n="12"/>in publico. Primo in ordine fraterne 
+          corre<lb ed="#C" n="13" break="no"/>ctionis: si peccauerit in te frater tuus. &amp;c. 
+          <lb ed="#C" n="14"/>voca duos vel tres testes: ergo oportet eis 
+          <lb ed="#C" n="15"/>denunciare peccatum. ergo tunc licet propala 
+          <lb ed="#C" n="16"/>re &amp; publicare crimen occultum &amp; manifesta 
+          <lb ed="#C" n="17"/>re aliis. Secundus passus habetur Leu itici 
+          <lb ed="#C" n="18"/>quinto. Si peccauerit anima &amp; audierit vocen 
+          <lb ed="#C" n="19"/>iurantis: testisque fuerit quod aut ipse vidit aut 
+          con<lb ed="#C" n="20" break="no"/>scius est: nisi indicauerit portabit 
+          iniquita<lb ed="#C" n="21" break="no"/>tem. Dicit augustinus ibidem / si audierit 
+          <lb ed="#C" n="22"/>alterum falso iurantem quia vidit 
+          opposi<lb ed="#C" n="23" break="no"/>tum eius quod iurat / aut scit oppositum / aut 
+          <lb ed="#C" n="24"/>testis est aut conscius: &amp; non reuelauerit tunc 
+          <lb ed="#C" n="25"/>portabit iniquitatem id est peccabit. Tunc sic 
+          ar<lb ed="#C" n="26" break="no"/>guitur / tenetur reuelare peccatum 
+          periurii<lb ed="#C" n="27" break="no"/>proximi. ergo tenetur alterum diffamare / 
+          <lb ed="#C" n="28"/>verum crimen imponendo quamuis occultum. 
+          <lb ed="#C" n="29"/>Item sit sortes qui imponit falsum 
+          crimen<lb ed="#C" n="30" break="no"/>platoni / cicero solus hoc scit quod imposuit 
+          fal<lb ed="#C" n="31" break="no"/>sum crimem. quia forte cicero erat presens cum 
+          <lb ed="#C" n="32"/>platone quando fuit ei impositum &amp; scit eui 
+          <lb ed="#C" n="33"/>denter. tunc cicero potest dicere sorti etiam 
+          <lb ed="#C" n="34"/>in publico quod non est ita sicut imposuit pla 
+          <lb ed="#C" n="35"/>toni. ergo potest ei imponere crimen in 
+          pu<lb ed="#C" n="36" break="no"/>blico quod soli ciceroni est notum. Patet ante 
+          <lb ed="#C" n="37"/>cedens. potest ipse sortes sibimet 
+          impone<lb ed="#C" n="38" break="no"/>re immo obligatur per predicta sibi impone 
+          <lb ed="#C" n="39"/>re: ergo a fortiori potest cicero ipsi sorti 
+          im<lb ed="#C" n="40" break="no"/>ponere. Patet / quilibet tenetur magis ad 
+          con<lb ed="#C" n="41" break="no"/>seruationem fame proprie quam alterius: sed 
+          sor<lb ed="#C" n="42" break="no"/>tes potest sibi imponere confitendo se falsum 
+          <lb ed="#C" n="43"/>crimem imposuisse. ergo cicero a fortiori 
+          po<lb ed="#C" n="44" break="no"/>test ipsi sorti imponere: quia non tantum 
+          obli<lb ed="#C" n="45" break="no"/>gatur ad conseruationem fame sortis sicut 
+          <lb ed="#C" n="46"/>ipse sortes.
+        </p>
+        <p xml:id="jacs34-w72075-d1e599">
+          ¶ Quantum ad primum dicit de 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>fontibus quod si peccauerit in te id est te solo 
+          scnien<lb ed="#C" n="48" break="no"/>te quod non est ita intelligendum / sed sic / te 
+          scien<lb ed="#C" n="49" break="no"/>te id est cum aliis corripe eum charitatiue ante 
+          <lb ed="#C" n="50"/>quam corripias iuridice / si te non audierit postquam 
+          <lb ed="#C" n="51"/>est publicum / voca testes &amp; denuncies 
+          eccle<lb ed="#C" n="52" break="no"/>sie id est iudici ecclesiastico. &amp; videtur satis 
+          bo<lb ed="#C" n="53" break="no"/>na expositio / iddo ex illa auctoritate non 
+          habe<lb ed="#C" n="54" break="no"/>tur quod prodat secretum. De altero qui audit 
+          <lb ed="#C" n="55"/>alterumfalse iurantem non tenetur reuelare 
+          <lb ed="#C" n="56"/>in publico: sed viro probo &amp; prudenti qui 
+          <lb ed="#C" n="57"/>vel prodesse potest secreta admonitione &amp; 
+          <lb ed="#C" n="58"/>non obesse. Vnde aliquis potest manifesta 
+          <lb ed="#C" n="59"/>re peccatum proximi secretum quando illa 
+          <lb ed="#C" n="60"/>manifestatio est in vtilitate peccantis: &amp; quando 
+          <lb ed="#C" n="61"/>manifestatur illi qui potest prodesse &amp; non 
+          <lb ed="#C" n="62"/>obesse. &amp; talis manifestatio non est 
+          prodi<lb ed="#C" n="63" break="no"/>tio nec tenetur ad restitutionem fame illius 
+          <lb ed="#C" n="64"/>Ad aliud nego quod cicero possit dicere 
+          sorti<lb ed="#C" n="65" break="no"/>quod mentitur imponendo platoni falsum 
+          cri<lb ed="#C" n="66" break="no"/>men: si ipse cicero solus sciat quia exponit 
+          <lb ed="#C" n="67"/>se periculo cum non possit probare &amp; alter 
+          <lb ed="#C" n="68"/>poterit contra eum agere actione 
+          iniuria<lb ed="#C" n="69" break="no"/>rum / &amp; ista consenquentianon valet: 
+          sor<lb ed="#C" n="70" break="no"/>tes potest dicere se mentitum in tali 
+          impo<lb ed="#C" n="71" break="no"/>sitione falsi criminis immo tenetur adhoc. 
+          er<lb ed="#C" n="72" break="no"/>go cicero hoc potest: quia sortes in ita 
+          dicen<lb ed="#C" n="73" break="no"/>do no exponit sem periculo / quia non agent 
+          <lb ed="#C" n="74"/>contra semetipsum actione iniuriarum: sed 
+          <lb ed="#C" n="75"/>Cicero exponit se periculo cum Sortes 
+          po<lb ed="#C" n="76" break="no"/>terit contra seipsum agere actione 
+          iniuria<lb ed="#C" n="77" break="no"/>rum.
+        </p>
+        <p xml:id="jacs34-w72075-d1e671">
+          ¶ Alia difficultas quam etiam tractat 
+          <lb ed="#C" n="78"/>de Fontibus in predicto quolibeto. sortes 
+          <lb ed="#C" n="79"/>scit de vero quod plato prodet ciuitatem &amp; 
+          ni<lb ed="#C" n="80" break="no"/>si reuelauerit tota ciuitas destruetur / &amp; scit 
+          <lb ed="#C" n="81"/>quod non potest impedire perditionem nisi 
+          <lb ed="#C" n="82"/>reuelet rectori ciuitatis an posset in tali 
+          ca<lb ed="#C" n="83" break="no"/>su reuelare. Dicit de Fontibus quod potest / 
+          <lb ed="#C" n="84"/>immo ex charitate debet. Nam ex charitate est 
+          <lb ed="#C" n="85"/>magis diligendum bonum commune quam 
+          pro<lb ed="#C" n="86" break="no"/>ximi. &amp; bonum commune quod est 
+          conser<lb ed="#C" n="87" break="no"/>uatio ciuitatis quam bonum proximi quod est 
+          <lb ed="#C" n="88"/>conseruatio fame illius prolatiois particularis 
+          <lb ed="#C" n="89"/>persone. ergo vbi euenit casus quod non potest 
+          <lb ed="#C" n="90"/>conseruari bonum cone sine perditione 
+          boni<lb ed="#C" n="91" break="no"/>particularis persone priuate tenetur magis 
+          con<lb ed="#C" n="92" break="no"/>seruare bonum cone quam particulare bonum fame 
+          <pb ed="#P" n="525"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>illius. Ideo si non posset aliter obuiare tene 
+          <lb ed="#C" n="2"/>tur prodere ex charirate illi vel illis qui 
+          pos<lb ed="#C" n="3" break="no"/>sunt conseruare illud bonum commune &amp; 
+          <lb ed="#C" n="4"/>conseruare ciuitatem in suo bono. quia 
+          prae<lb ed="#C" n="5" break="no"/>ferendum est commune particulari. Ideo quando 
+          <lb ed="#C" n="6"/>dicitur quicumque detegit peccatum secretum 
+          <lb ed="#C" n="7"/>quod solus nouit tenetur ad restitutionem. 
+          <lb ed="#C" n="8"/>verum est quando iniuste detegit: sed iuste 
+          <lb ed="#C" n="9"/>detegendo non facit actum iniusticie. 
+          Re<lb ed="#C" n="10" break="no"/>solutorie habetur quod dupliciter potest 
+          pec<lb ed="#C" n="11" break="no"/>catum secretum detegi. Primo quando detegitur 
+          <lb ed="#C" n="12"/>persone potenti prodesse &amp; non obesse 
+          si<lb ed="#C" n="13" break="no"/>cut dicit Augustinus. Secundo quando 
+          de<lb ed="#C" n="14" break="no"/>ctegitur persone publice ad euitandum 
+          ma<lb ed="#C" n="15" break="no"/>ius malum scilicet communitatis / nec 
+          tene<lb ed="#C" n="16" break="no"/>tur detegens ad restitutionem. Visum est 
+          prae<lb ed="#C" n="17" break="no"/>terea de illo qui falsum crimem imposuit quod 
+          <lb ed="#C" n="18"/>proprie dicitur calumnia: quomodo tenetur retracta 
+          <lb ed="#C" n="19"/>re dicendo publice illum non commisisse tale 
+          <lb ed="#C" n="20"/>crimen quale asseruit commisisse. Visum est 
+          <lb ed="#C" n="21"/>etiam de illo qui occultum imposuit quod non 
+          <lb ed="#C" n="22"/>tenetur retractare immo te netur non retra 
+          <lb ed="#C" n="23"/>ctare. quia mentiretur &amp; tenetur non mentiri 
+          <lb ed="#C" n="24"/>sed tenetur quantum in se est modo licito quos 
+          <lb ed="#C" n="25"/>inducit in malam opinionem inducere in bouam. 
+        </p>
+        <p xml:id="jacs34-w72075-d1e765">
+          <lb ed="#C" n="26"/>¶ In tertio membro. 
+        </p>
+        <p xml:id="jacs34-w72075-d1e770">
+          <lb ed="#C" n="27"/>¶ AM NN l To TERTo Articulo 
+          <lb ed="#C" n="28"/>doctor inquirit de illo qui negat verum 
+          cri<lb ed="#C" n="29" break="no"/>men sibi publice impositum est tamen 
+          occul<lb ed="#C" n="30" break="no"/>tum. iam diffamat imponentem cum videtur 
+          <lb ed="#C" n="31"/>calumpniari. vtrum tenetur restituere 
+          faman<lb ed="#C" n="32" break="no"/>imponenti tale crimen. &amp; si sic quomodo 
+          <lb ed="#C" n="33"/>tenetur. vt aliquis imposuit sorti verum 
+          cri<lb ed="#C" n="34" break="no"/>men publice occultum: tamen dicit se non 
+          con<lb ed="#C" n="35" break="no"/>mi sisse tale crimen vtrum peccauerit 
+          pec<lb ed="#C" n="36" break="no"/>cato menda cii ita dicendo? Doctor dicit 
+          <lb ed="#C" n="37"/>duo quantum ad hoc. Primum est / quod sortes non 
+          <lb ed="#C" n="38"/>tenetur retractare verba sua / hoc est dicere 
+          <lb ed="#C" n="39"/>postquam negauit se commisisse non tenetur postea 
+          <lb ed="#C" n="40"/>asserere oppositum. Ratio / non quilibet tenetur 
+          <lb ed="#C" n="41"/>peccatum secretum impositum publice confiteri: 
+          <lb ed="#C" n="42"/>immo tenetur non confiteri non taen dico quod 
+          tenea<lb ed="#C" n="43" break="no"/>tur negare: sed non confiteri. Ratio / si alter sit 
+          <lb ed="#C" n="44"/>obligatusnon imponere: a fortioricum quilibet 
+          <lb ed="#C" n="45"/>tenetur se magis diligere quantum ad singula &amp; 
+          <lb ed="#C" n="46"/>bona fortune &amp; bonos mores quam proximum 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>iste tenetur polus se non diffamare quam teneatur 
+          <lb ed="#C" n="48"/>alterum. ergo iste non solum im o tenetur non 
+          <lb ed="#C" n="49"/>confiteri peccatum postquam est secretum. ergo non 
+          <lb ed="#C" n="50"/>tenetur retractare verba / quia retractare verba 
+          <lb ed="#C" n="51"/>estasserere / oppositum illius quod impositum est 
+          <lb ed="#C" n="52"/>Dicit secundo doc. nihilominus iste bono 
+          <lb ed="#C" n="53"/>modo tenetur absque retractatione &amp; 
+          diffama<lb ed="#C" n="54" break="no"/>tione sui restituere famam alteri quantum potest: 
+          di<lb ed="#C" n="55" break="no"/>cendo non credatis illum calumniatorem deceptus 
+          <lb ed="#C" n="56"/>forsitam quia credebat me omisisse accusauit 
+          <lb ed="#C" n="57"/>me: sed deceptus fuit errore facti. Contra. sit 
+          <lb ed="#C" n="58"/>plato qui accusauit sortem publice de peccto 
+          <lb ed="#C" n="59"/>realiter perpetrato sed secrete commisso a sorte 
+          <lb ed="#C" n="60"/>Sortes dicit platoni tu mentiris / tunc arguitur 
+          <lb ed="#C" n="61"/>sic / in tali casu sortes obiicit platoni 
+          publi<lb ed="#C" n="62" break="no"/>ce peccatum. quia plato non mentitur quamuis 
+          pec<lb ed="#C" n="63" break="no"/>cet in ita dicendo. ergo ex dictis in primo 
+          ar<lb ed="#C" n="64" break="no"/>ticulo sortes postquam obiicit platoni falsum 
+          cri<lb ed="#C" n="65" break="no"/>men tenetur retractare illud. &amp; vltra 
+          ergo<lb ed="#C" n="66" break="no"/>postea tenetur publice fateri platonem non esse 
+          <lb ed="#C" n="67"/>mentitum. &amp; sic tenetur realiter fateri peccatum 
+          <lb ed="#C" n="68"/>secretum quod commisit: ergo sortes imponendo 
+          <lb ed="#C" n="69"/>platoni mendacium imponit falsum crimem 
+          pu<lb ed="#C" n="70" break="no"/>blice. ergo tenetur retractare quia quilbet 
+          pu<lb ed="#C" n="71" break="no"/>blice alterum diffamans tenetur postea 
+          retracta<lb ed="#C" n="72" break="no"/>re per assertionem oppositi. ergo sortes tenetur 
+          <lb ed="#C" n="73"/>publice fateri quod plato non estmentitus sed sic 
+          <lb ed="#C" n="74"/>fatendo publice / confitetur peccatum secretum. ergo 
+          <lb ed="#C" n="75"/>male dicit doc. quod non tenetur retractare. Quantum 
+          <lb ed="#C" n="76"/>ad argumentum admisso toto casu / nego 
+          il<lb ed="#C" n="77" break="no"/>lam / puta quod teneatur fateri se commisisse in 
+          pu<lb ed="#C" n="78" break="no"/>blico quia non sequitur plato non est mentitus. 
+          er<lb ed="#C" n="79" break="no"/>go sortes commisit illud crimem: quia si plato 
+          cre<lb ed="#C" n="80" break="no"/>didisset commisisse &amp; non commisit / non mentiretur 
+          <lb ed="#C" n="81"/>asserendo ipstm commisisse: quia non assereret 
+          con<lb ed="#C" n="82" break="no"/>tra mentem. ideo non sequitur plato asserendo 
+          <lb ed="#C" n="83"/>non mentitur: ergo sortes commisit. ergo sortes 
+          <lb ed="#C" n="84"/>dicendo ipsum esse mentitum non diffamat. ideo 
+          <lb ed="#C" n="85"/>argumentum non probat quod debeat fateri 
+          publi<lb ed="#C" n="86" break="no"/>ce peccatam secretum: debet tamen retractare vt supra 
+          <lb ed="#C" n="87"/>dictum est. Sed quaeritur vtrum sortes in ita 
+          negan<lb ed="#C" n="88" break="no"/>do peccet mortaliter. apperet quod sic. sortes 
+          men<lb ed="#C" n="89" break="no"/>titur perniciose. patet: primo mentitur im perniciem 
+          reipu<lb ed="#C" n="90" break="no"/>blice quia per talem negationem impeditur a iusticia 
+          fa<lb ed="#C" n="91" break="no"/>cienda. Secundo mentitur in pernitiem platonis 
+          accusan<lb ed="#C" n="92" break="no"/>tis quia per tale mendatium ondit platonem calun¬ 
+          <pb ed="#P" n="526"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>niatorem: ergo sortes in illo casu peccat 
+          mor<lb ed="#C" n="2" break="no"/>taliter: quia mendacium perniciosum est mortale 
+          <lb ed="#C" n="3"/>peccatum. Preuiter dico quod non peccat 
+          mor<lb ed="#C" n="4" break="no"/>taliter: sed si peccat / venialiter peccat. quia 
+          dif<lb ed="#C" n="5" break="no"/>ficultas est inter doctores an peccet. Et ad 
+          <lb ed="#C" n="6"/>argum estum in illo casu mentitur pernicio 
+          <lb ed="#C" n="7"/>se / dico quod mentitur officiose respectu sui: 
+          <lb ed="#C" n="8"/>&amp; nego quod mentiatur perniciose in ordine 
+          <lb ed="#C" n="9"/>ad rem publicam &amp; in ordinc ad accusantem. 
+          <lb ed="#C" n="10"/>Et ad probationem res publica priuatur 
+          pu<lb ed="#C" n="11" break="no"/>nitione. Dico quod respu. non debet omme 
+          pec<lb ed="#C" n="12" break="no"/>catum punire / sed duntaxat peccatum 
+          publi<lb ed="#C" n="13" break="no"/>cum &amp; publice probatum. Et hoc habetur 
+          <lb ed="#C" n="14"/>ex parabola Christi. Nolite &amp; isaniam 
+          aup<lb ed="#C" n="15" break="no"/>ferre quousque cognoscatur a tritico. quod 
+          expo<lb ed="#C" n="16" break="no"/>nit glo id est nolite punire malos quousque 
+          co<lb ed="#C" n="17" break="no"/>gnoscantur a bonis. Ideo respublica non 
+          te<lb ed="#C" n="18" break="no"/>netur nec debet quodlibet peccatum: sed quod 
+          <lb ed="#C" n="19"/>peruenit ad noticiam iudicis per plures 
+          te<lb ed="#C" n="20" break="no"/>stes punire. ideo in tali casu non priuat 
+          iu<lb ed="#C" n="21" break="no"/>sticiam punitione cum iustitia non debeat 
+          secre<lb ed="#C" n="22" break="no"/>tum punire.
+        </p>
+        <p xml:id="jacs34-w72075-d1e970">
+          ¶ Quantum ad secundum / sortes 
+          <lb ed="#C" n="23"/>mentitur in perniciem accusantis / quia 
+          diffa<lb ed="#C" n="24" break="no"/>mat eum. Dico quod non. sed accusans se 
+          diffa<lb ed="#C" n="25" break="no"/>mat cum accuset pretermisso ordine iuris / 
+          <lb ed="#C" n="26"/>accusat ene secretum propalando in publicum 
+          <lb ed="#C" n="27"/>ideo accusans diffamar seipsum: immo debet 
+          <lb ed="#C" n="28"/>puniri pena talionis id est pena qua puniretur 
+          <lb ed="#C" n="29"/>accusatus si probaretur &amp; de crimine 
+          obie<lb ed="#C" n="30" break="no"/>cto conuinceretur. ideo nego quod peccet 
+          pec<lb ed="#C" n="31" break="no"/>cato pernicioso nec in rempublicam nec in 
+          ac<lb ed="#C" n="32" break="no"/>cusantem. Sed vltra queritur quomodo potest 
+          <lb ed="#C" n="33"/>vitare peccatum? Dico quod peccat adminus 
+          <lb ed="#C" n="34"/>venialiter. quia mentitur adminus officiose 
+          <lb ed="#C" n="35"/>asserendo contra mentem: ergo mentitur. &amp; 
+          <lb ed="#C" n="36"/>si mentitur ergo peccat: quia cuilibet menda 
+          <lb ed="#C" n="37"/>cio est inuoluta culpa &amp; peccatum quod ab eo 
+          <lb ed="#C" n="38"/>non potest separari / quomodo ergo in 
+          casu<lb ed="#C" n="39" break="no"/>potest vitare peccatum: quia si confiteatur 
+          <lb ed="#C" n="40"/>peccat &amp; prodit seipsum &amp; magis tenetur 
+          <lb ed="#C" n="41"/>seruare famam suam quam proximi. Si neget peccat. 
+          <lb ed="#C" n="42"/>ergo videtur perplexus inter peccatum 
+          pro<lb ed="#C" n="43" break="no"/>ditionis suimet &amp; peccatum mendatii. Fateor 
+          <lb ed="#C" n="44"/>quod peccat: sed non est proplexus. Nam si 
+          intel<lb ed="#C" n="45" break="no"/>gat simpliciter dicendo: non feci quod in 
+          me<lb ed="#C" n="46" break="no"/>obiicis peccat. Sed si intelligat non feci sup¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>ple ita publice sicut imponis non peccat sie 
+          <lb ed="#C" n="48"/>intendendo refellere. Item potest tacere / 
+          <lb ed="#C" n="49"/>nec respondere nec fateri nec etiam negare. 
+          <lb ed="#C" n="50"/>Contra per tacitumitatem aggenerabit 
+          opi<lb ed="#C" n="51" break="no"/>nionem in audientibus quod commisit / ergo 
+          <lb ed="#C" n="52"/>tacendo diffamabit seipsum. Dicunt iuriste quod 
+          <lb ed="#C" n="53"/>neget propositum vt propositum. nam 
+          impo<lb ed="#C" n="54" break="no"/>nit publice negat quod commiserit publice: 
+          ta<lb ed="#C" n="55" break="no"/>lis nullo modo est perplexus. quia nullus 
+          <lb ed="#C" n="56"/>potest esse perplexus inter duo peccata (nisi 
+          <lb ed="#C" n="57"/>ex culpa sua) quin possit vtrumque vitare. 
+          <lb ed="#C" n="58"/>ln casu potest vtrumquod vitare tacendo. 
+          Simi<lb ed="#C" n="59" break="no"/>liter potest vitare peccatum negando vt 
+          pro<lb ed="#C" n="60" break="no"/>positum &amp; non mentitur quia non 
+          commi<lb ed="#C" n="61" break="no"/>sit vt propositum: tamen dicit doctor in 
+          fi<lb ed="#C" n="62" break="no"/>ne quod bonarum mentium est ibi timere 
+          cul<lb ed="#C" n="63" break="no"/>oam &amp;c. ergo a fortiori agnoscere culpam 
+          <lb ed="#C" n="64"/>vbi dubium est bonarum est mentium: &amp; sic 
+          <lb ed="#C" n="65"/>bonum esset quod peniteret sub conditione 
+          pu<lb ed="#C" n="66" break="no"/>ta: de veniali si est veniale: de mortali si sit 
+          <lb ed="#C" n="67"/>mortale. videtur tamen doc. quod non est 
+          mor<lb ed="#C" n="68" break="no"/>tale. habemus ergo resolutorie quod quilibet 
+          <lb ed="#C" n="69"/>damnificans alterum vel falsum crimen 
+          im<lb ed="#C" n="70" break="no"/>ponendo vel verum crimen occultum publice 
+          <lb ed="#C" n="71"/>imponendo: tenetur ad restitutionem / &amp; 
+          <lb ed="#C" n="72"/>qualiter. Item quod in casu potest secretum peccatum 
+          <lb ed="#C" n="73"/>reuelari quando est in detrimentum 
+          reipu<lb ed="#C" n="74" break="no"/>blice. Item quando reuelatur persone 
+          potenti<lb ed="#C" n="75" break="no"/>prodesse &amp; non obesse: hinc est si non 
+          pos<lb ed="#C" n="76" break="no"/>sem confiteri peccatum nisi reuelando 
+          pecca<lb ed="#C" n="77" break="no"/>tum fratris possum licite reuelare: vt postea 
+          <lb ed="#C" n="78"/>videbitur. Sed contra predicta arguitur quin 
+          <lb ed="#C" n="79"/>ta. quid est cap. Quiddam maligni spitus. 
+          Habe<lb ed="#C" n="80" break="no"/>tur quomodo quis quo libellum diffamatorium 
+          <lb ed="#C" n="81"/>apposuerat contra castorium sub pena 
+          excon<lb ed="#C" n="82" break="no"/>municationis precipitur vt reuelet peccatum 
+          <lb ed="#C" n="83"/>suum quod est secretum. quamuis ene factum sit publicum 
+          <lb ed="#C" n="84"/>peccator tamen est secretus in tali casu quamuis 
+          fa<lb ed="#C" n="85" break="no"/>ma sua sit adhuc integra potest se prodere. 
+          <lb ed="#C" n="86"/>ergo a fortiori potest prodi ab altero. 
+          An<lb ed="#C" n="87" break="no"/>tecedens patet / nam dicitur in capitulo quod 
+          si<lb ed="#C" n="88" break="no"/>non exierit &amp; publice confessus fuerit 
+          quis<lb ed="#C" n="89" break="no"/>quis ille sit qui hoc agere presumpserit vel 
+          <lb ed="#C" n="90"/>consensum tante iniquitatis consilio 
+          pre<lb ed="#C" n="91" break="no"/>buerit sit priuatus perceptione corporis &amp; 
+          <lb ed="#C" n="92"/>sanguinisdomini nostri Iesu Christi quod 
+          <pb ed="#P" n="527"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>si corpus domini &amp; sanguinem percipere 
+          <lb ed="#C" n="2"/>presumpserit anathematis vltione percutia 
+          <lb ed="#C" n="3"/>tur. quisquis igitur talis sic 
+          excommunicabi<lb ed="#C" n="4" break="no"/>tur / ergo licet peccatum secretum publice 
+          con<lb ed="#C" n="5" break="no"/>fiteri. nam fertur excommunicatio in ipsum 
+          <lb ed="#C" n="6"/>propter hoc quod non exit &amp; prodit 
+          pecca<lb ed="#C" n="7" break="no"/>tum. Concedo quod tenetur publice 
+          confite<lb ed="#C" n="8" break="no"/>ri se fecisse ad restituendam famam alterius: 
+          <lb ed="#C" n="9"/>quia alterum diffamauit. ergo tenetur illi 
+          fa<lb ed="#C" n="10" break="no"/>mam restituere. nam si esset aliud peccatum 
+          <lb ed="#C" n="11"/>quod non requireret publicam confessionem 
+          <lb ed="#C" n="12"/>ad restituendam famam non posset ferri 
+          senten<lb ed="#C" n="13" break="no"/>tia excomunicationis. vt quamuis furtum sit 
+          pu<lb ed="#C" n="14" break="no"/>blicum / &amp; ignoratur quis furatus est illam 
+          <lb ed="#C" n="15"/>rem non perossunt ferri censure propter hoc 
+          <lb ed="#C" n="16"/>quod fur non fatetur publice se furatum esse immo 
+          te<lb ed="#C" n="17" break="no"/>netur non fateri sed tenetur restituere: sed in alio 
+          <lb ed="#C" n="18"/>casu quamuis peccator esset ignotus: tamen res 
+          <lb ed="#C" n="19"/>exigebat publicam restitutionem / quia 
+          pu<lb ed="#C" n="20" break="no"/>blice infamatus erat. hinc est quod peccator 
+          te<lb ed="#C" n="21" break="no"/>nebatur publice exire &amp; se prodere / &amp; sic 
+          <lb ed="#C" n="22"/>poterat excommunicari propterea quod non 
+          pu<lb ed="#C" n="23" break="no"/>blice fatebatur se illud secisse. &amp; sic patet quod 
+          <lb ed="#C" n="24"/>sit dicendum ad argumenta. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

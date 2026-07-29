@@ -1,0 +1,680 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="232"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w08561"><!-- sent-l3d7q1 -->
+        <head xml:id="jacs34-w08561-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w08561-Hd1e103" type="question-title">
+          Utrum per 
+          idiomatum communicationem 
+          concreta utriusque naturae 
+          tam diuinae quam humanae de
+          seinuicem praedicentur
+        </head>
+        <p xml:id="jacs34-w08561-d1e106">
+          <lb ed="#C" n="31"/>¶ Distinctio septima.
+        </p>
+        <p xml:id="jacs34-w08561-d1e111">
+          <lb ed="#C" n="32"/>QVeritur. Vtrum per 
+          ydio<lb ed="#C" n="33" break="no"/>matum communicationem 
+          <lb ed="#C" n="34"/>concreta vtriusque nature 
+          <lb ed="#C" n="35"/>tam diuine quam humane de
+          <lb ed="#C" n="36"/>seinuicem predicentur. 
+        </p>
+        <p xml:id="jacs34-w08561-d1e124">
+          <lb ed="#C" n="37"/>¶ Pro ista questione no 
+          <lb ed="#C" n="38"/>to primo quod 
+          communica<lb ed="#C" n="39" break="no"/>tio ydiomatum: vt dicit Nicolaus Orem in 
+          tra<lb ed="#C" n="40" break="no"/>ctu suo de ista materia: nihil aliud est quam 
+          mu<lb ed="#C" n="41" break="no"/>tua predicatio concretorum vtriusque 
+          natu<lb ed="#C" n="42" break="no"/>re de seinuicem / &amp; de supposito subsistente 
+          <lb ed="#C" n="43"/>in illis naturis. Exemplum. llla conceditur 
+          <lb ed="#C" n="44"/>deus est homo: &amp; homo est deus: mortale 
+          <lb ed="#C" n="45"/>est immortale / passibile est impassibile / &amp; 
+          <lb ed="#C" n="46"/>econtra. Ista sunt concreta nature humane: 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>homo / passibile / mortale / &amp; ista diuine 
+          de<lb ed="#C" n="48" break="no"/>us / impassibile / immortale / que de seinuicem 
+          <lb ed="#C" n="49"/>&amp; de supposito subsistente in illis 
+          verifica<lb ed="#C" n="50" break="no"/>tur. id est de Christo / qui subsistit in illis 
+          na<lb ed="#C" n="51" break="no"/>turis tam diusa quam humana. Christus enim est 
+          <lb ed="#C" n="52"/>homo passibilis / immortalis / impassibilis. 
+        </p>
+        <p xml:id="jacs34-w08561-d1e164">
+          <lb ed="#C" n="53"/>¶ Noto preterea quod varia sunt genera 
+          con<lb ed="#C" n="54" break="no"/>cretorum. Quedam sunt concreta / que 
+          im<lb ed="#C" n="55" break="no"/>mediate supponunt pro illis de quibus 
+          ve<lb ed="#C" n="56" break="no"/>rificantur immediate. id est non per aliud 
+          <lb ed="#C" n="57"/>medium. Alia sunt quorum formale 
+          distin<lb ed="#C" n="58" break="no"/>guitur a materiali: qui non supponunt pro 
+          <lb ed="#C" n="59"/>materiali: nisi mediante formali / hinc 
+          defi<lb ed="#C" n="60" break="no"/>ciente connotato termini connotatiui 
+          defi<lb ed="#C" n="61" break="no"/>cit eius suppositio. Aliqui eni sunt 
+          termini<lb ed="#C" n="62" break="no"/>sic se habentes / qui non habent formale 
+          di<lb ed="#C" n="63" break="no"/>stinctum a materiali: quia sunt absoluti. &amp; 
+          <lb ed="#C" n="64"/>concreta secundi generis non supponunt 
+          <lb ed="#C" n="65"/>immediate pro illo significato materiali: sed 
+          <lb ed="#C" n="66"/>mediate. id est mediante significato forma 
+          <lb ed="#C" n="67"/>li. Sed concreta primi generis supponunt 
+          <lb ed="#C" n="68"/>immediate pro suo significato. Vnde 
+          suppo<lb ed="#C" n="69" break="no"/>nere immediate est de eo verificari etiam 
+          om<lb ed="#C" n="70" break="no"/>ni alio secluso / supponere mediate est 
+          veri<lb ed="#C" n="71" break="no"/>ficari de aliquo non omni alio secluso. Exen 
+          <lb ed="#C" n="72"/>plum. Iste terminus idem supponit pro 
+          me<lb ed="#C" n="73" break="no"/>&amp; pro quacunque re non per aliud distinctum 
+          <lb ed="#C" n="74"/>ab ipsa re / vel a me: sed per memetipsum. 
+          <lb ed="#C" n="75"/>Exemplum secundi: vt fortes est albus. 
+          Al<lb ed="#C" n="76" break="no"/>bus supponit pro sorte mediate id est per aliud 
+          <lb ed="#C" n="77"/>medium inherens ipsi sorti.
+        </p>
+        <p xml:id="jacs34-w08561-d1e221">
+          ¶ Concreta 
+          <lb ed="#C" n="78"/>ergo primi generis dicuntur / que 
+          imme<lb ed="#C" n="79" break="no"/>diate supponunt pro re / de qua 
+          verifican<lb ed="#C" n="80" break="no"/>tur. id est non per aliud medium.
+        </p>
+        <p xml:id="jacs34-w08561-d1e230">
+          ¶ Secundi 
+          <lb ed="#C" n="81"/>vero generis mediate supponunt pr re de qua 
+          <lb ed="#C" n="82"/>verificantur.
+        </p>
+        <p xml:id="jacs34-w08561-d1e237">
+          ¶ sertium genus est eorum 
+          <lb ed="#C" n="83"/>que immediate supponunt pro vno 
+          sign<lb ed="#C" n="84" break="no"/>ficato / &amp; mediate pro altero. Exemplum / 
+          <lb ed="#C" n="85"/>vt calefactiuum supponit pro subiecto 
+          cali<lb ed="#C" n="86" break="no"/>do mediate. id est mediante calore: sed imme 
+          <lb ed="#C" n="87"/>diate supponit pro calore. Calor enim est 
+          <lb ed="#C" n="88"/>immediate calefactiuus: quia quocumque alio 
+          <lb ed="#C" n="89"/>secluso calefacit. Similiter disgregatiuum 
+          vi<lb ed="#C" n="90" break="no"/>sus dicitur de albo / non nisi percolorem: &amp; iddo 
+          me<lb ed="#C" n="91" break="no"/>diate: &amp; de albedine dicitur immediate. Nam albe 
+          <lb ed="#C" n="92"/>do quocumque alio secluso est disgregatiua vi¬ 
+          <pb ed="#P" n="233"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>sus: &amp; ista tria genera concretorum sunt notam 
+          <lb ed="#C" n="2"/>da ad videndum in quibus concretis sit comunicatio 
+          <lb ed="#C" n="3"/>ydiomatum.
+        </p>
+        <p xml:id="jacs34-w08561-d1e272">
+          ¶ Tertio supponendum est: quod tria 
+          <lb ed="#C" n="4"/>sunt genera propositionum: in quibus est 
+          <lb ed="#C" n="5"/>difficultas in proposito: quedam sunt 
+          sim<lb ed="#C" n="6" break="no"/>pliciter de inesse: in quibus concreta sumun 
+          <lb ed="#C" n="7"/>tur sine quacumque ampliatione: vt mortale est 
+          <lb ed="#C" n="8"/>passibile: mortale est immortale. Quedam 
+          <lb ed="#C" n="9"/>sunt propositiones in quibus concreta 
+          su<lb ed="#C" n="10" break="no"/>muntur cum ampliatione: vt deus fuit 
+          ho<lb ed="#C" n="11" break="no"/>mo: Christus fuit homo: &amp; tertie 
+          proposi<lb ed="#C" n="12" break="no"/>tiones sunt in quibus talia concreta sumun 
+          <lb ed="#C" n="13"/>tur cum specificatione / seucum signo 
+          redu<lb ed="#C" n="14" break="no"/>plicatiuo. Exemplum. Christus est 
+          morta<lb ed="#C" n="15" break="no"/>lis inquantum homo: christus est creatura inquam. 
+          <lb ed="#C" n="16"/>tum homo: vel est creatura secundum quod est 
+          <lb ed="#C" n="17"/>homo: vel secundum humanitatem. In 
+          om<lb ed="#C" n="18" break="no"/>nibus talibus illi termini sumuntur 
+          specifi<lb ed="#C" n="19" break="no"/>catiue / vel cum signo reduplicatiuo: quod 
+          <lb ed="#C" n="20"/>idem est.
+        </p>
+        <p xml:id="jacs34-w08561-d1e311">
+          ¶ Notandum quarto / &amp; 
+          suppo<lb ed="#C" n="21" break="no"/>nendum ex logica: quod ad veritatem 
+          propo<lb ed="#C" n="22" break="no"/>sitionis affirmatiue semper requiritur: quod 
+          ex<lb ed="#C" n="23" break="no"/>trema supponant pro eodem: hoc est / quod 
+          prae<lb ed="#C" n="24" break="no"/>dicatum nihil denotet aliud: nisi illud 
+          pro<lb ed="#C" n="25" break="no"/>quo supponat subiectum esse illud pro quo 
+          <lb ed="#C" n="26"/>supponit predicatum.
+        </p>
+        <p xml:id="jacs34-w08561-d1e328">
+          ¶ Quinto notandum 
+          <lb ed="#C" n="27"/>quod vnio hypostutica habet conuenientiam 
+          <lb ed="#C" n="28"/>maximam cum vnione accidentis cum sub 
+          <lb ed="#C" n="29"/>iecto preter inherentiam. His suppositis 
+          <lb ed="#C" n="30"/>videndum que propositiones sunt 
+          conce<lb ed="#C" n="31" break="no"/>dende: &amp; in quibus concretis fit 
+          communs<lb ed="#C" n="32" break="no"/>catio ydiomatum: &amp; sit prima conclusio. 
+          <lb ed="#C" n="33"/>Non fit communicatio ydiomatum in 
+          con<lb ed="#C" n="34" break="no"/>cretis primi generis puta que supponunt in 
+          <lb ed="#C" n="35"/>mediate pro suis significatis: &amp; quocumque 
+          <lb ed="#C" n="36"/>alio secluso realiter: vel per ymaginationem 
+          <lb ed="#C" n="37"/>adhuc supponerent. Patet conclusio: quia 
+          <lb ed="#C" n="38"/>que solum immediate alicui conueniunt: &amp; 
+          <lb ed="#C" n="39"/>non conueniunt cuicunque per aliud talia sunt 
+          <lb ed="#C" n="40"/>ydiomata primi generis Vnde lyidem est in 
+          <lb ed="#C" n="41"/>mediate supponens de re assumpta / &amp; 
+          assu<lb ed="#C" n="42" break="no"/>mente: ergo virtute talis vnionis non 
+          po<lb ed="#C" n="43" break="no"/>test concedi Christus est idem huic rei: ergo 
+          <lb ed="#C" n="44"/>non fit communicatio ydiomatum in concretis 
+          <lb ed="#C" n="45"/>primi generis. patet minor: bene sequitur / 
+          <lb ed="#C" n="46"/>christus est idem huic rei: ergo Christus est 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>hec res: puta humanitas. &amp; vltra: ergo 
+          Chri<lb ed="#C" n="48" break="no"/>stus est creatura: que sunt in probatuia 
+          distin<lb ed="#C" n="49" break="no"/>ctione precedenti. Dices / ly homo est de 
+          con<lb ed="#C" n="50" break="no"/>cretis primi generis: quia quilibet terminus 
+          <lb ed="#C" n="51"/>absolutus supponit pro suo significato quo 
+          <lb ed="#C" n="52"/>cunque alio secluso: &amp; certum est quod sit 
+          com<lb ed="#C" n="53" break="no"/>municatio ydiomatum in isto termino hoe 
+          <lb ed="#C" n="54"/>quia Christus est homo: &amp; deus est homo. 
+        </p>
+        <p xml:id="jacs34-w08561-d1e393">
+          <lb ed="#C" n="55"/>¶ Dico quod homo tripliciter capitur. Vnomo 
+          <lb ed="#C" n="56"/>do absolute: &amp; sic est compositum ex 
+          cor<lb ed="#C" n="57" break="no"/>pore / &amp; anima rationali: &amp; supponit 
+          imme<lb ed="#C" n="58" break="no"/>diate pro suo supposito quolibet alio secluso 
+          <lb ed="#C" n="59"/>&amp; isto modo implicat contradictionem: quod 
+          <lb ed="#C" n="60"/>fiat communicatio ydiomatum in isto 
+          ter<lb ed="#C" n="61" break="no"/>mino homo: nam ista tunc est impossibilis 
+          <lb ed="#C" n="62"/>Christus est homo: sicut ista / Christus est 
+          con<lb ed="#C" n="63" break="no"/>positus. Aliter capitur homo pro 
+          compo<lb ed="#C" n="64" break="no"/>sito ex corpore &amp; anima rationali non 
+          su<lb ed="#C" n="65" break="no"/>stentato: ita quod connotat independentiam 
+          quan<lb ed="#C" n="66" break="no"/>tum ad terminationem suppositalem / 
+          secun<lb ed="#C" n="67" break="no"/>dum quam humanitas assumpta non potest 
+          <lb ed="#C" n="68"/>dici homo: &amp; isto modo non potest fieri 
+          con<lb ed="#C" n="69" break="no"/>municatio ydiomatum: implicat enim quod 
+          chri<lb ed="#C" n="70" break="no"/>stus sit homo isto modo quia semper 
+          infer<lb ed="#C" n="71" break="no"/>tur: ergo Christus est compositus. Tertio 
+          mo<lb ed="#C" n="72" break="no"/>do capitur homo pro stistentante / vel 
+          ter<lb ed="#C" n="73" break="no"/>minante dependentiam suppositalem 
+          hu<lb ed="#C" n="74" break="no"/>manitatis: &amp; sic homo non est de primo 
+          ge<lb ed="#C" n="75" break="no"/>nere concretorum: quia non supponit pro 
+          <lb ed="#C" n="76"/>suo significato omni alio secluso: nam 
+          sup<lb ed="#C" n="77" break="no"/>ponit pro Christo: &amp; non supponeret 
+          seclu<lb ed="#C" n="78" break="no"/>sa humanitate: sed est de secundo genere: 
+          quo<lb ed="#C" n="79" break="no"/>niam in eo fit communicatio ydiomatum 
+          <lb ed="#C" n="80"/>Vnde notandum est. quod omnis propositio 
+          <lb ed="#C" n="81"/>de concreto / que conceditur in diuinis sic 
+          se<lb ed="#C" n="82" break="no"/>habet: quod vtrumque extremum tam 
+          subiectum<lb ed="#C" n="83" break="no"/>quam predicatum supponit pro verbo: alias 
+          il<lb ed="#C" n="84" break="no"/>la propositio est falsa: sed sic est quod in istis 
+          al<lb ed="#C" n="85" break="no"/>terum illorum supponit pro verbo non 
+          in<lb ed="#C" n="86" break="no"/>mediate / sed mediante humanitate ab 
+          ipso<lb ed="#C" n="87" break="no"/>assumpta: vt mortale / passibile / homo / 
+          ta<lb ed="#C" n="88" break="no"/>lia non supponunt pro humanitate in istis 
+          <lb ed="#C" n="89"/>Christus est homo: Christus est mortalis / 
+          <lb ed="#C" n="90"/>passibilis &amp;c. sed pro verbo ratione 
+          huma<lb ed="#C" n="91" break="no"/>nitatis: quia seclusa humanitate: non 
+          sup<lb ed="#C" n="92" break="no"/>ponerent amplius pro ipso verbo. 
+          <pb ed="#P" n="234"/>
+          <cb ed="#P" n="a"/>
+        </p>
+        <p xml:id="jacs34-w08561-d1e482">
+          <lb ed="#C" n="1"/>¶ Secunda conclusio. Concreta primi ordinis 
+          na<lb ed="#C" n="2" break="no"/>ture diuine. id est que de natura diuina imme 
+          <lb ed="#C" n="3"/>diate predicantur dicuntur bene de Christo: 
+          <lb ed="#C" n="4"/>vt Christus est deus: ly deus est concretum 
+          <lb ed="#C" n="5"/>primi ordinis: immo abstracta que 
+          conue<lb ed="#C" n="6" break="no"/>niunt diuinitati dicuntur de Christo: vt 
+          si<lb ed="#C" n="7" break="no"/>cut filius in diuinis est essentia diuina: &amp; 
+          de<lb ed="#C" n="8" break="no"/>itas: ita conceditur. christus est essentia diuina &amp; 
+          dei<lb ed="#C" n="9" break="no"/>tas.
+        </p>
+        <p xml:id="jacs34-w08561-d1e504">
+          ¶ Tetria conclusio. Concreta tam. 
+          ter<lb ed="#C" n="10" break="no"/>tii / quam secundi ordinis nata predicari 
+          medi<lb ed="#C" n="11" break="no"/>ate de natura humana / aut de natura 
+          diui<lb ed="#C" n="12" break="no"/>na: predicantur de se mutuo: &amp; de Christo 
+          <lb ed="#C" n="13"/>Exemplum: vt si humanitas Christi esset 
+          al<lb ed="#C" n="14" break="no"/>ba: ista concederetur Christus est albus: 
+          al<lb ed="#C" n="15" break="no"/>bum enim predicatur de humanitate 
+          medi<lb ed="#C" n="16" break="no"/>ate: quia mediante albedine: que quidem 
+          al<lb ed="#C" n="17" break="no"/>bedo non est humanitas: sed accidens 
+          sepa<lb ed="#C" n="18" break="no"/>rabile ab ipsa. Similiter istud predicatum 
+          <lb ed="#C" n="19"/>mortale predicatur seorsum de natura huma 
+          <lb ed="#C" n="20"/>na mediate: nam vna quamque res composita est 
+          <lb ed="#C" n="21"/>generabilis &amp; corruptibilis ratione forme: 
+          <lb ed="#C" n="22"/>quia non corrumpitur nisi ratione forme: 
+          <lb ed="#C" n="23"/>vtputa per separationem vel informationem 
+          <lb ed="#C" n="24"/>ergo generabile &amp; corruptibile dicuntur 
+          de<lb ed="#C" n="25" break="no"/>forma immmediate: vnde forma dicitur genea 
+          <lb ed="#C" n="26"/>ri terminatiue: &amp; aggregatum totalitatiue: 
+          <lb ed="#C" n="27"/>&amp; materia subiectiue. Ista enim conceditur 
+          <lb ed="#C" n="28"/>Christus est mortalis: quia mortale dicitur 
+          <lb ed="#C" n="29"/>de forma: &amp; sic mediateiChristus est genera 
+          <lb ed="#C" n="30"/>tus: generabilis: ideo concreta vtriusque 
+          na<lb ed="#C" n="31" break="no"/>ture que seorsum competunt illis naturis 
+          me<lb ed="#C" n="32" break="no"/>diate id est ratione alterius ab ipsa natura / vel 
+          <lb ed="#C" n="33"/>partis / vel aggregati sic se habent quod 
+          predi<lb ed="#C" n="34" break="no"/>cantur &amp; verificantur de se mutuo. vt 
+          passi<lb ed="#C" n="35" break="no"/>bile est impassibile. Etiam omnia illa 
+          predi<lb ed="#C" n="36" break="no"/>cantur de supposito subsistente in illis 
+          na<lb ed="#C" n="37" break="no"/>curis duabus.
+        </p>
+        <p xml:id="jacs34-w08561-d1e567">
+          ¶ Contra hanc conclusionem 
+          <lb ed="#C" n="38"/>arguitur sic. Sequitur quod contraria / immo 
+          pri<lb ed="#C" n="39" break="no"/>uatiue opposita verificarentur de eodem: quod 
+          <lb ed="#C" n="40"/>est impossibile: quia priuatiue opposita in 
+          <lb ed="#C" n="41"/>ferunt contradictoria: ergo ista non est 
+          con<lb ed="#C" n="42" break="no"/>cedenda de Christo: passibile est 
+          impassibi<lb ed="#C" n="43" break="no"/>le. Doct. faciunt multa argumenta: sed non 
+          <lb ed="#C" n="44"/>est magna apparentia nisi in isto. &amp; sic quan 
+          <lb ed="#C" n="45"/>do infertur quod contraria possent verificari 
+          de<lb ed="#C" n="46" break="no"/>eodem. Dicitur quod hoc est possibile: quia de¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>us potest ponere caliditatem &amp; frigiditatem 
+          <lb ed="#C" n="48"/>in eodem subiecto: &amp; tunc concederetur: 
+          ea<lb ed="#C" n="49" break="no"/>lidum est frigidum / immo est probabile: quod 
+          <lb ed="#C" n="50"/>supernaturaliter in Christo fuerunt tristitia 
+          <lb ed="#C" n="51"/>&amp; gaudium contraria. Aliqui dicerent: quod 
+          <lb ed="#C" n="52"/>si deus precise poneret tantum de albedine 
+          <lb ed="#C" n="53"/>in vno subiecto: quantum de nigredine: quod illud 
+          <lb ed="#C" n="54"/>non esset simul album &amp; nigrum diuisiue. 
+          <lb ed="#C" n="55"/>non est album. neque nigrum. quia nigredo 
+          <lb ed="#C" n="56"/>impedit ne denominetur album: &amp; albedo 
+          <lb ed="#C" n="57"/>ne denominetur nigrum: sed si poneretur plus 
+          <lb ed="#C" n="58"/>de albedine esset album / &amp; non nigrum: &amp; 
+          <lb ed="#C" n="59"/>econtra: sed hoc stat ad nomen.
+        </p>
+        <p xml:id="jacs34-w08561-d1e619">
+          ¶ Sed de 
+          pri<lb ed="#C" n="60" break="no"/>uatiue oppositis: an sit possibile quod verificen 
+          <lb ed="#C" n="61"/>tur de eodem: videtur quod sit impossibile: quia 
+          <lb ed="#C" n="62"/>priuatiuum includit contradictorium 
+          posi<lb ed="#C" n="63" break="no"/>tiui: vt cecus / non videns: &amp; propterea 
+          vi<lb ed="#C" n="64" break="no"/>detur apparentia: quod priuatiue opposita eti 
+          <lb ed="#C" n="65"/>am supernaturaliter non possunt 
+          verificari<lb ed="#C" n="66" break="no"/>de eodem.
+        </p>
+        <p xml:id="jacs34-w08561-d1e638">
+          ¶ Pro solutione dico quod 
+          priuati<lb ed="#C" n="67" break="no"/>ue oppositum capitur dupliciter: 
+          vnomo<lb ed="#C" n="68" break="no"/>do vt importat negationem positiui: vt 
+          im<lb ed="#C" n="69" break="no"/>mortale id est non habens naturam mortalem 
+          <lb ed="#C" n="70"/>tunc ista est falsa: Christus est immortalis: 
+          <lb ed="#C" n="71"/>quia ista est falsa: non habet naturam 
+          mor<lb ed="#C" n="72" break="no"/>talem: &amp; sic priuat dispositionem quantum ad 
+          <lb ed="#C" n="73"/>omnem naturam subiecti. Secundo modo 
+          <lb ed="#C" n="74"/>capitur vt priuat dispositionem quantum 
+          <lb ed="#C" n="75"/>ad certam naturam subiecti: vt immortale 
+          tan<lb ed="#C" n="76" break="no"/>tum valet: sicut habens naturam non 
+          mor<lb ed="#C" n="77" break="no"/>talem: &amp; sic Christus est immortalis id est 
+          ha<lb ed="#C" n="78" break="no"/>bens naturam immortalem: quia diuinam 
+          <lb ed="#C" n="79"/>&amp; non mortalem: &amp; Christus est mortalis: 
+          <lb ed="#C" n="80"/>id est habens naturam mortalem: &amp; isto secundo 
+          <lb ed="#C" n="81"/>modo priuatiue opposita possunt per 
+          po<lb ed="#C" n="82" break="no"/>tentiam diuinam eidem conuenire: nec sic in 
+          <lb ed="#C" n="83"/>ferunt contradictoria: sed verificantur de vno 
+          <lb ed="#C" n="84"/>tertio. vnde Scotus dicit quod si idem ponere 
+          <lb ed="#C" n="85"/>tur in duobus locis: &amp; in vno quiesceret: &amp; 
+          <lb ed="#C" n="86"/>in alio moueretur: ista esset simpliciter 
+          con<lb ed="#C" n="87" break="no"/>cedenda. lste quiescit. Alii dicunt quod 
+          quie<lb ed="#C" n="88" break="no"/>scit id est non mouetur: ideo immortale / vt est 
+          <lb ed="#C" n="89"/>habens naturam non mortalem non 
+          oppo<lb ed="#C" n="90" break="no"/>nitur priuatiue isti termino mortale. Et non 
+          <lb ed="#C" n="91"/>facio difficultatem / quin contraria possint 
+          de<lb ed="#C" n="92" break="no"/>eodem verificari: vnde si Christus habuisset 
+          <pb ed="#P" n="235"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>duas humanitates: vnam albam / &amp; aliam 
+          ni<lb ed="#C" n="2" break="no"/>gram: tunc Christus fuisset albus: &amp; fuisset 
+          <lb ed="#C" n="3"/>niger diuisiue. Sed de priuatiue &amp; 
+          contra<lb ed="#C" n="4" break="no"/>dictorie oppositis implicat quod verificentur 
+          <lb ed="#C" n="5"/>de eodem.
+        </p>
+        <p xml:id="jacs34-w08561-d1e712">
+          ¶ Quarta conclusio in 
+          proposi<lb ed="#C" n="6" break="no"/>tionibus ampliatiuis plus consideranda est 
+          <lb ed="#C" n="7"/>appellatio quam ampliatio ad veritates illarum 
+          <lb ed="#C" n="8"/>cognoscendas. Vnde ista conceditur: 
+          chri<lb ed="#C" n="9" break="no"/>stus fuit homo: sed si capiam istam: Christus 
+          <lb ed="#C" n="10"/>hoc tempore fuit homo: demonstrando 
+          ten<lb ed="#C" n="11" break="no"/>pus ante incarnationem est falsa propter 
+          aper<lb ed="#C" n="12" break="no"/>pellationem. Nam homo a parte predicati: 
+          <lb ed="#C" n="13"/>appellat humanitatem pro illo tempore 
+          fu<lb ed="#C" n="14" break="no"/>isse assumptam. Ssergo sit difficultas in 
+          pro<lb ed="#C" n="15" break="no"/>positione / in qua ponitur ampliatio: 
+          semp<lb ed="#C" n="16" break="no"/>prouenit ratione appellationis: &amp; non am 
+          <lb ed="#C" n="17"/>pliationis.
+        </p>
+        <p xml:id="jacs34-w08561-d1e741">
+          ¶ Posset esse difficultas: an 
+          chri<lb ed="#C" n="18" break="no"/>stus sit vbique homo. vnde Christus est hic. 
+          <lb ed="#C" n="19"/>Sed vtrum sit hic homo: videtur quod non: quia 
+          <lb ed="#C" n="20"/>humanitas Christi non est regulariter nisi in 
+          <lb ed="#C" n="21"/>celo / &amp; in sacramento eucharistie: 
+          apparen<lb ed="#C" n="22" break="no"/>tia est ergo quod Christus non sit hic homo. 
+          <lb ed="#C" n="23"/>Dico quod non est hic homo: nam sicut non 
+          fu<lb ed="#C" n="24" break="no"/>it semper homo / &amp; ita non est vbique homo 
+          <lb ed="#C" n="25"/>sed christus homo est vbiqe: christus homo 
+          <lb ed="#C" n="26"/>est hic: sed addendo terminum hic / huic 
+          ter<lb ed="#C" n="27" break="no"/>mino homo: vt christus est hic homo est 
+          fal<lb ed="#C" n="28" break="no"/>sa: quia appellat quod hic sustentet 
+          humanita<lb ed="#C" n="29" break="no"/>tem: ideo quando est adiunctum: prius est 
+          re<lb ed="#C" n="30" break="no"/>spiciendum ad appellationem: quam ad quodcumque 
+          <lb ed="#C" n="31"/>aliud. Patet ex dictis quomodo 
+          communi<lb ed="#C" n="32" break="no"/>cantur ydiomata propter vnionem vposta 
+          <lb ed="#C" n="33"/>ticam &amp; in quibus concretis.
+        </p>
+        <p xml:id="jacs34-w08561-d1e778">
+          ¶ Consequenter 
+          <lb ed="#C" n="34"/>videndum quam propositio nes sunt concedende 
+          <lb ed="#C" n="35"/>in quibus ponuntur termini importantes in 
+          <lb ed="#C" n="36"/>ceptionem seu desitionem / similiter in 
+          qui<lb ed="#C" n="37" break="no"/>bus ponuntur reduplicatiua de quibus 
+          poe<lb ed="#C" n="38" break="no"/>nuntur conclusiones sequendo ordinem. 
+          <lb ed="#C" n="39"/>Quinta conclusio in terminis 
+          importanti<lb ed="#C" n="40" break="no"/>bus inceptionem / &amp; desitionem / aut 
+          alicu<lb ed="#C" n="41" break="no"/>ius reifactionem. diligenter attendere oportet 
+          <lb ed="#C" n="42"/>eorundem appellatioem: hoc est diligenter attende 
+          <lb ed="#C" n="43"/>re oportet cui appellent seu denotent aliquid 
+          con<lb ed="#C" n="44" break="no"/>uenire / seu inesse: hoc est / quibus illi 
+          termi<lb ed="#C" n="45" break="no"/>ni appellent factionem / inceptionem / aut 
+          <lb ed="#C" n="46"/>desitonem compctere: quia penes hot tales 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>propositiones sunt concedende / aut negan 
+          <lb ed="#C" n="48"/>de.
+        </p>
+        <p xml:id="jacs34-w08561-d1e815">
+          ¶ Pro cuius declaratione ponuntur 
+          due<lb ed="#C" n="49" break="no"/>regule. Prima: incipit non verificatur de 
+          a<lb ed="#C" n="50" break="no"/>liquo / quin de illo immediate: hoc est l in 
+          <lb ed="#C" n="51"/>cipit est de primo genere concretorum: 
+          simi<lb ed="#C" n="52" break="no"/>liter desinit: fit: vels factum / quod idem est. 
+          <lb ed="#C" n="53"/>Vnde qamuis sortes in cipiat esse: per hoc quod anima 
+          <lb ed="#C" n="54"/>icipit informare corpus tamen non incipit esse per hoc 
+          <lb ed="#C" n="55"/>quod anima incipit esse / nam est possibile quod sortes 
+          <lb ed="#C" n="56"/>incipiat esse: &amp; anima non / puta si prius 
+          cre<lb ed="#C" n="57" break="no"/>ata fuisset / quam informaret corpus: ergo non in 
+          <lb ed="#C" n="58"/>cipit precise esse sortes per hoc quod anima 
+          in<lb ed="#C" n="59" break="no"/>cipit esse: quia esse sortis non incipit per 
+          ani<lb ed="#C" n="60" break="no"/>mam: quia immediate sortes acquirit esse: 
+          <lb ed="#C" n="61"/>ergo ly incipit verificatur de re / pro qua 
+          sup<lb ed="#C" n="62" break="no"/>ponit immediate.
+        </p>
+        <p xml:id="jacs34-w08561-d1e848">
+          ¶ Secunda regula. si 
+          isti<lb ed="#C" n="63" break="no"/>termino incipit non adiungitur 
+          determina<lb ed="#C" n="64" break="no"/>tio: sed ponatur per se: vel si adiungitur de 
+          <lb ed="#C" n="65"/>terminatio adiungitur absoluta: tunc 
+          impor<lb ed="#C" n="66" break="no"/>tat inceptionem simpliciter: &amp; ita iste 
+          termi<lb ed="#C" n="67" break="no"/>nus fit: &amp; desinit important factonem / 
+          vel<lb ed="#C" n="68" break="no"/>desitionem simpliciter: sed si adiungatur 
+          de<lb ed="#C" n="69" break="no"/>terminatio connotatiua / important 
+          incepti<lb ed="#C" n="70" break="no"/>onem vel desitionem secundum quid. Exem 
+          <lb ed="#C" n="71"/>plum primi. Sortes incipit esse: sensus est: 
+          <lb ed="#C" n="72"/>sortes non est: &amp; immediate post hoc erit: 
+          <lb ed="#C" n="73"/>&amp; tunc non est ens: ergo incipit esse 
+          simpli<lb ed="#C" n="74" break="no"/>citer. Sed dicendo Sortes incipit esse albus 
+          <lb ed="#C" n="75"/>vel fit albus: non est sensus quod simpliciter 
+          ac<lb ed="#C" n="76" break="no"/>quirat esse: sed esse accidentale id est albedinem. 
+          <lb ed="#C" n="77"/>ex hoc videndum est / que propositiones 
+          <lb ed="#C" n="78"/>sunt comcedende vel negande in hac mate 
+          <lb ed="#C" n="79"/>ria: vnde ista negatur. Homo incipit esse 
+          de<lb ed="#C" n="80" break="no"/>us: quia quocunque homine dato: falsum est 
+          <lb ed="#C" n="81"/>dicere: quod incipit esse deus: &amp; in tali 
+          propo<lb ed="#C" n="82" break="no"/>sitione inceptio denotatur conuenire deo 
+          <lb ed="#C" n="83"/>ita quod sit aliqua res / que incipiat esse secundum 
+          <lb ed="#C" n="84"/>denominationem dei / &amp; tunc esset deus 
+          re<lb ed="#C" n="85" break="no"/>cens: sed in ista Christus incipit esse homo 
+          <lb ed="#C" n="86"/>vel deus incipit esse homo / inceptio 
+          deno<lb ed="#C" n="87" break="no"/>tatur conuenire deo secmndum esse 
+          homi<lb ed="#C" n="88" break="no"/>nis. Iam Christus acquisiuit de nouo esse 
+          ho<lb ed="#C" n="89" break="no"/>minem scilicet in incarnatione: &amp; hoc manifestum 
+          <lb ed="#C" n="90"/>est respiciendo ad expositiones logicales. 
+          <lb ed="#C" n="91"/>Vnde scotus in tertio tenet quod ista est vera. 
+          <lb ed="#C" n="92"/>Christus incepit esse: que tamenfuit damna¬ 
+          <pb ed="#P" n="236"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>ta afacultate theologie. Vnde si teneremus 
+          <lb ed="#C" n="2"/>Christum esse compositum: non esset 
+          diffi<lb ed="#C" n="3" break="no"/>cultas: sed Christus est secunda persona in 
+          <lb ed="#C" n="4"/>diuinis sustentans human itatem: &amp; tunc ista 
+          <lb ed="#C" n="5"/>est falsissima &amp; heretica Christus incepit esse: 
+          <lb ed="#C" n="6"/>nam bene sequitur: Christus incepit esse: &amp; 
+          <lb ed="#C" n="7"/>quicquid est Christus: vel fuit christus est hoc 
+          <lb ed="#C" n="8"/>demonst rato secundo supposito in diuinis: 
+          <lb ed="#C" n="9"/>ergo hoc incepit esse: sed consequens est 
+          he<lb ed="#C" n="10" break="no"/>reticum: arguitur in Disamis / si Christus esset 
+          <lb ed="#C" n="11"/>terminus commuins: sed est singularis: ideo 
+          <lb ed="#C" n="12"/>est bonus sillogismus expositorius: sed 
+          be<lb ed="#C" n="13" break="no"/>ne conceditur ista: hoc incepit esse christus. 
+          <lb ed="#C" n="14"/>Nam christus non dicitur de deo: nisi post 
+          <lb ed="#C" n="15"/>assumptionem: &amp; ante instans assumptionins 
+          <lb ed="#C" n="16"/>humanitatis non fuit Christus: ergo tunc in 
+          <lb ed="#C" n="17"/>cepit esse christus: sed in ista christus incepit 
+          <lb ed="#C" n="18"/>esse appellat inceptionem simpliciter. 
+          <lb ed="#C" n="19"/>.Difficultas est logica satis facilis / si iam 
+          secun<lb ed="#C" n="20" break="no"/>da persona in diuinis inciperet assumere 
+          na<lb ed="#C" n="21" break="no"/>turam humanam: ita quod immediate post erit 
+          <lb ed="#C" n="22"/>assumpta: tuuc arguitur quod christus incipit 
+          <lb ed="#C" n="23"/>esse: ista est vera tunc christus non est: quia 
+          <lb ed="#C" n="24"/>non habet adhuc humanitatem: er go 
+          chri<lb ed="#C" n="25" break="no"/>stus incipit esse. ab exponente ad 
+          exponi<lb ed="#C" n="26" break="no"/>bilem. Dico quod ista propositio est prius 
+          re<lb ed="#C" n="27" break="no"/>soluenda quam exponenda. &amp; tunc est falsa 
+          pre<lb ed="#C" n="28" break="no"/>ponendo affirmatiuam negatiue sic videli 
+          <lb ed="#C" n="29"/>cet ex ponendo. christus immediate post hoc 
+          <lb ed="#C" n="30"/>erit &amp; idem non est: immo est ens.
+        </p>
+        <p xml:id="jacs34-w08561-d1e986">
+          ¶ Sexta 
+          <lb ed="#C" n="31"/>pie conclusio: ille propositiones sunt conceden 
+          <lb ed="#C" n="32"/>de in quibus ponitur signum reduplicatiuum 
+          <lb ed="#C" n="33"/>vel specificatiuum. Sed pro ista conclusione 
+          <lb ed="#C" n="34"/>noto quod ista dictio secundum quod: &amp; ista 
+          dic<lb ed="#C" n="35" break="no"/>tio secundum sumpta per se id est sine ly quod 
+          dif<lb ed="#C" n="36" break="no"/>ferunt: nam ista dictio secundum quod / est 
+          re<lb ed="#C" n="37" break="no"/>duplicatiua siue specificatiua. Sed ly 
+          secun<lb ed="#C" n="38" break="no"/>dum per se sumpta non est reduplicatiua: 
+          <lb ed="#C" n="39"/>vel specificatiua: sed potius distractiua. 
+          vn<lb ed="#C" n="40" break="no"/>de ista propositio Ethiops secundum quod 
+          ha<lb ed="#C" n="41" break="no"/>bet dentes est albus non conceditur: sed 
+          be<lb ed="#C" n="42" break="no"/>ne conceditur ista Et hiops secundum 
+          den<lb ed="#C" n="43" break="no"/>tes est albus: &amp; ista dictio secundum distra 
+          <lb ed="#C" n="44"/>hit istum terminum albus / &amp; denotatur quod 
+          <lb ed="#C" n="45"/>Ethiops habet dentes albos: ita dico quod ista 
+          <lb ed="#C" n="46"/>est vera. Christus est creatura secundum huma 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>nitatem quia nichil denotatur nisi quod christus 
+          <lb ed="#C" n="48"/>habet humanitatem que est creatura. 
+          tamen<lb ed="#C" n="49" break="no"/>non sequitur ergo est creatura. sicut nonse 
+          <lb ed="#C" n="50"/>quitur Ethiops est albus secundum dentes: 
+          <lb ed="#C" n="51"/>ergo est albus. Sed Ny secundum quod capitur 
+          du<lb ed="#C" n="52" break="no"/>pliciter. Vno modo: vt est dictio 
+          reduplica<lb ed="#C" n="53" break="no"/>tiua. Alio modo vt est specificatiua. 
+          Specifi<lb ed="#C" n="54" break="no"/>catiue capitur dupliciter. vnomodo: vt 
+          spe<lb ed="#C" n="55" break="no"/>cificat conceptum illius termini cui 
+          adiungi<lb ed="#C" n="56" break="no"/>tur / &amp; tunc facit appellare propriam 
+          ratio<lb ed="#C" n="57" break="no"/>nem. Alio modo: vt specificat causam rei 
+          in<lb ed="#C" n="58" break="no"/>mediate per terminum cui immediate 
+          pre<lb ed="#C" n="59" break="no"/>ponitur: &amp; sic quando lsecundum quod capitur 
+          <lb ed="#C" n="60"/>reduplicatiue tunc ad veritatem 
+          propositi<lb ed="#C" n="61" break="no"/>onis in qua ponitur nichil aliud requiritur 
+          <lb ed="#C" n="62"/>nisi quod exponentes sint vere: &amp; sic ista cpius 
+          <lb ed="#C" n="63"/>secundum quod homo est creatura si capitur 
+          re<lb ed="#C" n="64" break="no"/>duplicatiue sensus estt cpius est creatura: christus 
+          <lb ed="#C" n="65"/>est homo: &amp; omnis homo est creatura &amp; si 
+          a<lb ed="#C" n="66" break="no"/>liquid vel quia aliquid est homo illud est 
+          crea<lb ed="#C" n="67" break="no"/>tura &amp; talis est falsa: quia primia / tertia / &amp; 
+          quar<lb ed="#C" n="68" break="no"/>ta / exponentes sunt false. Sed ista est vera. 
+          chri<lb ed="#C" n="69" break="no"/>stus secundum quod deus est creator immensus 
+          <lb ed="#C" n="70"/>infinitus / patet per exponentes / Christus est 
+          <lb ed="#C" n="71"/>deus: christus est creator &amp; vnus deus est 
+          im<lb ed="#C" n="72" break="no"/>mensus &amp; creator. Item ista est falsa. christus 
+          secun<lb ed="#C" n="73" break="no"/>dum quod deus est filius virginis: quia prima&amp; 
+          <lb ed="#C" n="74"/>quarta exponentes sunt false: nam ista est 
+          fal<lb ed="#C" n="75" break="no"/>sa omnis deus est filius virgis. Ideo 
+          redupli<lb ed="#C" n="76" break="no"/>catiue capiendo respiciendum est ad 
+          exponen<lb ed="#C" n="77" break="no"/>tes. Sed specificatiue capitur dupliciter. vt 
+          di<lb ed="#C" n="78" break="no"/>ctum est vnomodo vt specificat conceptum 
+          ter<lb ed="#C" n="79" break="no"/>mini immediate sequentis vt christus est 
+          creatu<lb ed="#C" n="80" break="no"/>ra secundum quod homo id est secundum 
+          concep<lb ed="#C" n="81" break="no"/>tum hominis: &amp; est falsa &amp; non debet capi sic 
+          <lb ed="#C" n="82"/>in proposito. Nam certum est quod cpritus non 
+          <lb ed="#C" n="83"/>est creatura secundum conceptum hominis: 
+          <lb ed="#C" n="84"/>sed in proposito capiendum est: vt 
+          specifi<lb ed="#C" n="85" break="no"/>cat causam rei pro qua supponit terminus in 
+          <lb ed="#C" n="86"/>mediaie precedens &amp;. sic ista christus est 
+          creatu<lb ed="#C" n="87" break="no"/>ra secundum quod homo facit talem sensum. 
+          <lb ed="#C" n="88"/>christus est creatura: &amp; causa quare cpius est 
+          <lb ed="#C" n="89"/>creatura est esse hominem &amp; / sic illa est falsa: 
+          <lb ed="#C" n="90"/>nam specificatiua illa requirit duo ad 
+          suive<lb ed="#C" n="91" break="no"/>ritatem copulatiue. primum quod sit creatura: 
+          <lb ed="#C" n="92"/>secundum quod causa quare est creatura sit esse 
+          <pb ed="#P" n="237"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>hominem: vnde ista preiacens est falsa cpius 
+          <lb ed="#C" n="2"/>est craatura. vnde quando istud complexum 
+          <lb ed="#C" n="3"/>secundum quod capitur specificatiue &amp; de 
+          no<lb ed="#C" n="4" break="no"/>tat causam rei pro qua supponit terminus 
+          <lb ed="#C" n="5"/>praecedens cui adiungitur non oportet nisi 
+          vi<lb ed="#C" n="6" break="no"/>dere: vtrum preiacens sit vera &amp; causa 
+          pro<lb ed="#C" n="7" break="no"/>pter quam predicatum conuenit subiecto: 
+          <lb ed="#C" n="8"/>vtrum sit res importata &amp;c. sequitur quod ista est 
+          <lb ed="#C" n="9"/>falsissima: cpius est creatura secundum quod hom: 
+          <lb ed="#C" n="10"/>sed ista est vera: christus est filius virginis 
+          secun<lb ed="#C" n="11" break="no"/>dum quod homo: quia tota causa cur est filius 
+          <lb ed="#C" n="12"/>virginis est quia est homo. Ista autem cpiuns 
+          <lb ed="#C" n="13"/>est deus secundum quod homo est falsa / quia 
+          <lb ed="#C" n="14"/>causa quare est deus non est esse hominem 
+          <lb ed="#C" n="15"/>nam aliquando erat deus quando non erat 
+          <lb ed="#C" n="16"/>homo. Septima conclusio: &amp; octaua satis 
+          <lb ed="#C" n="17"/>patent.
+        </p>
+        <p xml:id="jacs34-w08561-d1e1166">
+          ¶ Dubitatur primo: vtrum ille 
+          pro<lb ed="#C" n="18" break="no"/>positiones sint concedende: deus est homo 
+          <lb ed="#C" n="19"/>cpitus est homo secundum proprietatem 
+          ser<lb ed="#C" n="20" break="no"/>monis. videtur quod non / bene sequitur: est hon 
+          <lb ed="#C" n="21"/>ergo est compositum ex animarationali&amp; 
+          <lb ed="#C" n="22"/>corpore / sed hoc est falsum. consequentia 
+          <lb ed="#C" n="23"/>tenet a diffinitione ad diffinitum. Item 
+          be<lb ed="#C" n="24" break="no"/>ne sequitur: cpius est homo: ergo est 
+          rationa<lb ed="#C" n="25" break="no"/>lis: ergo habet animam tanquam partem sui: 
+          con<lb ed="#C" n="26" break="no"/>sequens est falsum quia non habet partes. 
+        </p>
+        <p xml:id="jacs34-w08561-d1e1188">
+          <lb ed="#C" n="27"/>¶ Pro solutione: notandum quod homo est 
+          con<lb ed="#C" n="28" break="no"/>cretum predicamenti substantie huius 
+          ab<lb ed="#C" n="29" break="no"/>soluti humanitas. homo enim significat 
+          sup<lb ed="#C" n="30" break="no"/>positum existens in natura humana &amp; 
+          sup<lb ed="#C" n="31" break="no"/>ponit pro ipso: vnde non potest concedi 
+          se<lb ed="#C" n="32" break="no"/>cundum proprietatem sermonis cpius est hon 
+          <lb ed="#C" n="33"/>si homo capiatur absolute ratio est. Quan 
+          <lb ed="#C" n="34"/>docunque terminus absolutus suppont 
+          pro<lb ed="#C" n="35" break="no"/>re non potest desinere supponere pro illa 
+          re<lb ed="#C" n="36" break="no"/>ipsa remanente: quia si desinat supponere: 
+          <lb ed="#C" n="37"/>hoc est propter defectum congnotati / &amp; sic 
+          <lb ed="#C" n="38"/>non est terminus absolutus. Vnde bene 
+          dif<lb ed="#C" n="39" break="no"/>finitur homo absolute esse quid 
+          composi<lb ed="#C" n="40" break="no"/>tum ex corpore &amp; anima rationali. Sed 
+          si<lb ed="#C" n="41" break="no"/>iste terminus homo capiatur congnotatine 
+          <lb ed="#C" n="42"/>cpius est homo: ita quod homo tantum valet 
+          <lb ed="#C" n="43"/>sicut subsistens in natura humana: tunc 
+          con<lb ed="#C" n="44" break="no"/>ceditur secundum rigorem sermonis sicut 
+          <lb ed="#C" n="45"/>ista. sortes est albus si habet albedinem. Ideo 
+          <lb ed="#C" n="46"/>in eo sensu in quo est vera secundum rigo 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>rem terminorum conceditur. &amp; rigor 
+          termi<lb ed="#C" n="48" break="no"/>norum facit veritatem propositionis. Dicit 
+          <lb ed="#C" n="49"/>tamen gabriel quod ly homo sic acceptus est in 
+          <lb ed="#C" n="50"/>predicamento substantie. sed credo quod non. 
+          <lb ed="#C" n="51"/>immo quod est accidens separabile &amp; sic 
+          speci<lb ed="#C" n="52" break="no"/>es alterius predicamenti a predicamento sub 
+          <lb ed="#C" n="53"/>stantie. sed cum hoc stat quod sit predicabile 
+          ac<lb ed="#C" n="54" break="no"/>cidens &amp; sic quando querit in secundo 
+          du<lb ed="#C" n="55" break="no"/>bio. vtrum homo predicetur de christo &amp; 
+          <lb ed="#C" n="56"/>de nobis vniuoce vel equiuoce. dicitur 
+          ca<lb ed="#C" n="57" break="no"/>piendo homo vt tantum valet sicut 
+          subsi<lb ed="#C" n="58" break="no"/>stens in natura humana tunc est terminus 
+          con<lb ed="#C" n="59" break="no"/>notatiuus: &amp; dicitur de Christo vere &amp; non 
+          <lb ed="#C" n="60"/>de humanintate: quia humanitas non subsistit. 
+          <lb ed="#C" n="61"/>sic ista est contingens hoc est homo me 
+          de<lb ed="#C" n="62" break="no"/>monstrato quia est possibile me remanente 
+          <lb ed="#C" n="63"/>quod terminet dependentiam meam. sed 
+          dice<lb ed="#C" n="64" break="no"/>rem quod ista est accidentalis hoc est homo 
+          de<lb ed="#C" n="65" break="no"/>monstrando christum. Aliqui dicunt quod est 
+          <lb ed="#C" n="66"/>disparata / quia naturaliter non est possibile 
+          <lb ed="#C" n="67"/>quod hoc sit homo: &amp; sic non est 
+          accidenta<lb ed="#C" n="68" break="no"/>lis nec essentialis: sed dicerem quod est 
+          acciden<lb ed="#C" n="69" break="no"/>talis. Quando queritur vltra. Vtrum 
+          ho<lb ed="#C" n="70" break="no"/>mo dicatur vniuoce de deo &amp; de me. Dico 
+          <lb ed="#C" n="71"/>quod sic: quia secundum significationem 
+          secun<lb ed="#C" n="72" break="no"/>dum quam chrisfus est homo secundum 
+          il<lb ed="#C" n="73" break="no"/>lam dicitur de me. Nam dicitur de deo 
+          secun<lb ed="#C" n="74" break="no"/>dum quod subsistit in natura humana: &amp; etiam 
+          <lb ed="#C" n="75"/>de me secundum quod subsisto in natura 
+          huma<lb ed="#C" n="76" break="no"/>na: sed dicitur de me secundum aliquam 
+          si<lb ed="#C" n="77" break="no"/>gnificationem secundum quam non dicitur 
+          <lb ed="#C" n="78"/>de deo: quia de me absolute: &amp; de deo 
+          acci<lb ed="#C" n="79" break="no"/>dentaliter. &amp; sic equiuoce.
+        </p>
+        <p xml:id="jacs34-w08561-d1e1308">
+          ¶ Vltra 
+          dubita<lb ed="#C" n="80" break="no"/>tur. vtrum homo inquantum predicatur de deo 
+          <lb ed="#C" n="81"/>&amp; de homine puro sit species specialissima 
+          <lb ed="#C" n="82"/>videtur quod non: quia homo purus &amp; deus 
+          <lb ed="#C" n="83"/>differunt specie sicut creator &amp; creatura. &amp; 
+          <lb ed="#C" n="84"/>tamen de illis predicatur iste terminus deus. 
+          <lb ed="#C" n="85"/>igitur non est species specialissima. 
+          Respoeo<lb ed="#C" n="86" break="no"/>detur quod homo simpliciter est species 
+          speci<lb ed="#C" n="87" break="no"/>alissima / quia solum predicatur quiditatiue 
+          <lb ed="#C" n="88"/>de pluribus solo numero differentibus. 
+          ho<lb ed="#C" n="89" break="no"/>mo enim vt est terminus absolutus non 
+          prae<lb ed="#C" n="90" break="no"/>dicatur quiditatiue de deo. secundum enim 
+          <lb ed="#C" n="91"/>significatum formalescilicet secundum humanita 
+          <lb ed="#C" n="92"/>tem non habet plura significata specie dif¬ 
+          <pb ed="#P" n="238"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>ferentia sed solo numero / &amp; sic est species 
+          spe<lb ed="#C" n="2" break="no"/>cialissima neque predicatur de pluribus spene 
+          <lb ed="#C" n="3"/>dif ferentibus secundum formale. Indirecte 
+          <lb ed="#C" n="4"/>autem &amp; non quiditatiue predicatur de 
+          plus<lb ed="#C" n="5" break="no"/>quam numero differentibus. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

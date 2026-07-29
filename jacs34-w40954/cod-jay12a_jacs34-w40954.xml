@@ -1,0 +1,406 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="378"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w40954"><!-- sent-l3d28q1 -->
+        <head xml:id="jacs34-w40954-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w40954-Hd1e103" type="question-title">
+          diligere nihil 
+          est aliud quam alicui velle 
+          bonum
+        </head>
+        <p xml:id="jacs34-w40954-d1e106">
+          ¶ Distinctio. xxviii. 
+          <lb ed="#C" n="82"/>PRo faciliori huius 
+          distin<lb ed="#C" n="83" break="no"/>ctionis intelligentia 
+          notan<lb ed="#C" n="84" break="no"/>dum primo quod diligere nihil 
+          <lb ed="#C" n="85"/>est aliud quam alicui velle 
+          bo<lb ed="#C" n="86" break="no"/>num: ergo possum diligere 
+          <lb ed="#C" n="87"/>ex charitate. tamen aliquid dicitur 
+          <lb ed="#C" n="88"/>diligibile secundum quod 
+          <lb ed="#C" n="89"/>aliquid dicitur bonum dupliciter. vno modo per se &amp; 
+          <lb ed="#C" n="90"/>essentialiter. Aliomodo secundario &amp; 
+          par<lb ed="#C" n="91" break="no"/>ticipatiue. aliquid dicitur diligibile vno modo per 
+          <lb ed="#C" n="92"/>se &amp; primario / &amp; sic solus deus est diligibi¬ 
+          <pb ed="#P" n="379"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>lis: quia vt dicit <ref xml:id="jacs34-w40954-Rd1e138">
+            <name xml:id="jacs34-w40954-Nd1e140">De alyaco</name> quaestione vnica tertii</ref>
+          <lb ed="#C" n="2"/>obiectum adequatum &amp; immediatum charitatis est 
+          <lb ed="#C" n="3"/>deus quod solum propter se diligitur 
+          tan<lb ed="#C" n="4" break="no"/>quam finis vltimus. Secundo alia quam deus vult 
+          <lb ed="#C" n="5"/>an obis diligi sunt secundario a nobis pro 
+          <lb ed="#C" n="6"/>pter deum diligenda. Et per obiecta secunda 
+          <lb ed="#C" n="7"/>ria intelliguntur creature rationales quam 
+          finali<lb ed="#C" n="8" break="no"/>ter sunt beatitudinis participes. &amp; sic 
+          exclu<lb ed="#C" n="9" break="no"/>duntur omnes creature irrationales quam non sunt 
+          <lb ed="#C" n="10"/>partes creature rationalis. Aduerte tamen quod 
+          du<lb ed="#C" n="11" break="no"/>pliciter potest dici creatura particeps 
+          beati<lb ed="#C" n="12" break="no"/>tudinis: quia obne potest dici dupliciter 
+          beati<lb ed="#C" n="13" break="no"/>ficabile. vno modo formaliter: quia potest 
+          per<lb ed="#C" n="14" break="no"/>actum beatificum formaliter tendere in deum 
+          vi<lb ed="#C" n="15" break="no"/>dendo deum &amp; fruendo. Et sic corpus 
+          me<lb ed="#C" n="16" break="no"/>um non esset beatificabile: quia illomodo 
+          <lb ed="#C" n="17"/>non est capax beatitudinis. Alio modo aliquid 
+          <lb ed="#C" n="18"/>dicitur beatificabile participatiue: puta quia 
+          <lb ed="#C" n="19"/>suscipit aliquem effectum beatitudinis in se. Et 
+          <lb ed="#C" n="20"/>istomodo corpus meum est beatificabile: quia 
+          <lb ed="#C" n="21"/>est susceptibile gradus beatitudinis. quia 
+          <lb ed="#C" n="22"/>potest recipere dotes: puta agilitatem / 
+          im<lb ed="#C" n="23" break="no"/>passibilitatem. &amp;c. Dicit ergo gab. quod omm 
+          bea<lb ed="#C" n="24" break="no"/>titudinis particeps: siue primo modo siue 
+          se<lb ed="#C" n="25" break="no"/>cundomodo est diligibile ex charitate. Et 
+          <lb ed="#C" n="26"/>sic corpus meum est diligibile ex charitate. 
+          <lb ed="#C" n="27"/>Et si dicatur quod tunc demones &amp; anime dannate 
+          <lb ed="#C" n="28"/>essent ex charitate diligibiles: patet. quiasunt 
+          <lb ed="#C" n="29"/>beatificabiles. distinguendum est vel de 
+          poten<lb ed="#C" n="30" break="no"/>tia dei ordinata: nego. vel de potentia abso 
+          <lb ed="#C" n="31"/>luta transeat / modo intelligitur de potentia 
+          or<lb ed="#C" n="32" break="no"/>dinata.
+        </p>
+        <p xml:id="jacs34-w40954-d1e211">
+          ¶ Circa istud sunt due parue difficul 
+          <lb ed="#C" n="33"/>tates. &amp; prino queritur vtrum omnis creatura 
+          <lb ed="#C" n="34"/>sit diligibilis ex charitate. Patet quod sic: quia 
+          <lb ed="#C" n="35"/>omne diligibile meritorie est diligibile 
+          ex<lb ed="#C" n="36" break="no"/>charitate: sed quelibet crearura est meritorie 
+          <lb ed="#C" n="37"/>diligibilis: ergo quelibet creatura est 
+          diligi<lb ed="#C" n="38" break="no"/>bilis ex charitate. maior patet. quia omnis actus 
+          <lb ed="#C" n="39"/>meritorius est ex charitate: sed omnis 
+          creatu<lb ed="#C" n="40" break="no"/>ra mundi est diligibilis meritorie / ergo est 
+          <lb ed="#C" n="41"/>diligibilis ex charitate. Minor probatur / ego 
+          <lb ed="#C" n="42"/>possnm elicere circa quancumque creaturam actum 
+          <lb ed="#C" n="43"/>dilectionis bonum moraliter &amp; vltimate 
+          re<lb ed="#C" n="44" break="no"/>ferre in deum: sed omnis actus moraliter 
+          bo<lb ed="#C" n="45" break="no"/>nus factus in charitate propter deum: &amp; 
+          cum<lb ed="#C" n="46" break="no"/>omnibus circunstantiis requisitis est merito 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>rius / ergo videtur quod omnis creatura sit ex 
+          cha<lb ed="#C" n="48" break="no"/>ritate diligibilis.
+        </p>
+        <p xml:id="jacs34-w40954-d1e250">
+          ¶ Secunda difficultas. tu 
+          di<lb ed="#C" n="49" break="no"/>cis quod obne charitatis est quid beatificabile 
+          <lb ed="#C" n="50"/>de lege ordinata. Sequitur quod reprobi quamuis sint 
+          <lb ed="#C" n="51"/>viatores non sunt diligendi ex charitate: 
+          pa<lb ed="#C" n="52" break="no"/>tet. non sunt beatificabiles de lege 
+          ordina<lb ed="#C" n="53" break="no"/>ta: quia deus ordinauit quod damnarentur. 
+          <lb ed="#C" n="54"/>si ergo ita ordinauerit non sunt 
+          beatificabi<lb ed="#C" n="55" break="no"/>les / ergo non sunt diligibiles ex charitate. 
+          <lb ed="#C" n="56"/>forte dices quod aliquid possibile fieri de potem 
+          <lb ed="#C" n="57"/>tia dei ordinata praest dupliciter intelligi 
+          vno<lb ed="#C" n="58" break="no"/>modo quod illud possibile fieri repugnet 
+          <lb ed="#C" n="59"/>formaliter reuelatis a nobis.
+        </p>
+        <p xml:id="jacs34-w40954-d1e277">
+          ¶ Alio modo 
+          <lb ed="#C" n="60"/>potest aliquid de potentia ordinata fieri. sic 
+          <lb ed="#C" n="61"/>quod illud fieri non repugnet his que sunt nobis 
+          <lb ed="#C" n="62"/>reuelata. sed sic est quod iste sic reprobus quod 
+          <lb ed="#C" n="63"/>sit damnatus aut saluatus non repugnat 
+          ali<lb ed="#C" n="64" break="no"/>cui reuelato. Non enim habemus nisi duas 
+          re<lb ed="#C" n="65" break="no"/>uelationes scilicet qui perseuerauerit vsque in 
+          fi<lb ed="#C" n="66" break="no"/>nem saluus erit. Et qui non perseuerauerit 
+          conden<lb ed="#C" n="67" break="no"/>nabitur.
+        </p>
+        <p xml:id="jacs34-w40954-d1e297">
+          ¶ Dices ergo ad minus si esset 
+          reue<lb ed="#C" n="68" break="no"/>latum &amp; sciretur sequitur quod non esset ex charita 
+          <lb ed="#C" n="69"/>te diligibilis.
+        </p>
+        <p xml:id="jacs34-w40954-d1e304">
+          ¶ Gtum ad primum cum 
+          arguitur<lb ed="#C" n="70" break="no"/>oene diligibile actu meritorio est diligibile 
+          ex<lb ed="#C" n="71" break="no"/>charitate: sed sic est quod omme ens mundi potest 
+          <lb ed="#C" n="72"/>mediate vel immediate diligi meritorie / 
+          er<lb ed="#C" n="73" break="no"/>go. Preuiter dico quod hoc stat ad nomem: quia 
+          <lb ed="#C" n="74"/>ibi doctores quando dicunt quod sunt quattuor 
+          <lb ed="#C" n="75"/>diligibilia ex chari. capiun diligibile ex 
+          cha<lb ed="#C" n="76" break="no"/>ri. vt tanme valet sicut diligibile ad 
+          beatitudi<lb ed="#C" n="77" break="no"/>nem: moo non qualibet creatura est diligibilis ad 
+          <lb ed="#C" n="78"/>beatitudinem / igitur. argumentum non currit isto 
+          <lb ed="#C" n="79"/>modo. bene verum est si proprie caperetur 
+          dili<lb ed="#C" n="80" break="no"/>gere ex charitate id est secundum illam virtutem 
+          theo<lb ed="#C" n="81" break="no"/>logicam que vocatur charitas quod tunc 
+          argumen<lb ed="#C" n="82" break="no"/>tum bene probaret quod omne ens mundi elicitiue 
+          vl<lb ed="#C" n="83" break="no"/>imperatiue est diligibile ex charitate. Et per 
+          <lb ed="#C" n="84"/>hoc patet ad primam difficultatem
+        </p>
+        <p xml:id="jacs34-w40954-d1e339">
+          ¶ Otum 
+          <lb ed="#C" n="85"/>ad secundam sit ita quod danatio sortis sit 
+          expli<lb ed="#C" n="86" break="no"/>cite reuelata sequitur quod sortes non esset amplius 
+          <lb ed="#C" n="87"/>diligibilis ex charitate saltem illi cui reuelata 
+          <lb ed="#C" n="88"/>est dannatio sortis. Breuiter hic tangitur 
+          vna<lb ed="#C" n="89" break="no"/>difficultas quam tangit Gregorius in fine 
+          pri<lb ed="#C" n="90" break="no"/>mi sententiarum / sit ita quod deus reuelet damnatio 
+          <lb ed="#C" n="91"/>nem sortis reuelatione interiori. Vtrum illa 
+          re<lb ed="#C" n="92" break="no"/>uelatione imparticulari facta teneor dilige¬ 
+          <pb ed="#P" n="380"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>re sortem. Rnndetur tenendo opinionem satis 
+          <lb ed="#C" n="2"/>communem quod teneor assentire reuelatis in 
+          par<lb ed="#C" n="3" break="no"/>ticulari: tunc non est difficultas. in illo 
+          casu<lb ed="#C" n="4" break="no"/>non est diligibilis ex charitate: patet. quia 
+          as<lb ed="#C" n="5" break="no"/>sentio quod ipse erit dannatus: ido non possum 
+          di<lb ed="#C" n="6" break="no"/>ligere ad beatitudinem.
+        </p>
+        <p xml:id="jacs34-w40954-d1e376">
+          ¶ Notandum secundo 
+          <lb ed="#C" n="7"/>quod actus proprius charitatis est amor 
+          amici<lb ed="#C" n="8" break="no"/>tie dei. Sicut diximus in questionibus de 
+          fi<lb ed="#C" n="9" break="no"/>de: quod habitus fidei infuse primo inclinat ad 
+          <lb ed="#C" n="10"/>assentiendum vni primo credibili puta deus est 
+          <lb ed="#C" n="11"/>verax: vel omne reuelatum a deo est verum. Et 
+          <lb ed="#C" n="12"/>mediante illo assensio aliis credibilibus. Sicut 
+          <lb ed="#C" n="13"/>dicitur quod omnis actus immediatus charitatis est 
+          <lb ed="#C" n="14"/>amor dei &amp; amor proximi est actus 
+          media<lb ed="#C" n="15" break="no"/>tus. Et voco actum charitatis immediatum non 
+          <lb ed="#C" n="16"/>quia referatur post alium: sed quia terminatur 
+          <lb ed="#C" n="17"/>talis amor in deum precise quo deus in se&amp; 
+          <lb ed="#C" n="18"/>propter se diligitur. Et voco amorem media 
+          <lb ed="#C" n="19"/>tum quo amore primo amatur proximus: &amp; 
+          <lb ed="#C" n="20"/>per proximum amatur deus: ideo talis actus 
+          amo<lb ed="#C" n="21" break="no"/>ris proximi dicitur actus charitatis mediante 
+          <lb ed="#C" n="22"/>amore dei. Nam vt frequenter dictum est sicut 
+          se<lb ed="#C" n="23" break="no"/>benent principia in speculabilibus: ita se habet 
+          <lb ed="#C" n="24"/>finis in agibilibus ita quod primo assentio prin 
+          <lb ed="#C" n="25"/>cipiis &amp; per principia conclusioni / ita quod 
+          assen<lb ed="#C" n="26" break="no"/>sus fertur immediate in princimpia &amp; mediam 
+          <lb ed="#C" n="27"/>tibus principiis in conclusionem: sic in 
+          propo<lb ed="#C" n="28" break="no"/>sito volitio circa finem immediate inclinat ad 
+          <lb ed="#C" n="29"/>actum circa finem &amp; mediate ad media circa 
+          il<lb ed="#C" n="30" break="no"/>lum finem. volo ergo dicere quodomnis actus charita 
+          <lb ed="#C" n="31"/>tis est amor amicitie dei mediate vel 
+          imme<lb ed="#C" n="32" break="no"/>diate. si sit immediatus est actus amicitie 
+          dei<lb ed="#C" n="33" break="no"/>precise: sed mediatus ditr quia causatur 
+          median<lb ed="#C" n="34" break="no"/>te amore amicitie dei. Resolutio igitur est 
+          ha<lb ed="#C" n="35" break="no"/>bitus infusus charitatis immediate inclinat 
+          <lb ed="#C" n="36"/>ad amorem circa primum amabile quam est ratio 
+          pro<lb ed="#C" n="37" break="no"/>pria &amp; formalis propter quam alia diligibilia 
+          <lb ed="#C" n="38"/>diliguntur sicut proportionabiliter de fide 
+          de<lb ed="#C" n="39" break="no"/>claratum est.
+        </p>
+        <p xml:id="jacs34-w40954-d1e450">
+          ¶ Sed contra sequeretur eodem 
+          mo<lb ed="#C" n="40" break="no"/>quod amor concupiscentie dei esset obne media 
+          <lb ed="#C" n="41"/>tum charitatis: &amp; etiam actus mediatus. Patet 
+          <lb ed="#C" n="42"/>manifeste: quia talis actus amoris 
+          concupiscen<lb ed="#C" n="43" break="no"/>tie dicitur esse actus charitatis mediante 
+          actu<lb ed="#C" n="44" break="no"/>amoris amicitie: saltem si sit licitus vt declara 
+          <lb ed="#C" n="45"/>tum est de spe seu actu spei: ergo sicut amor 
+          pro<lb ed="#C" n="46" break="no"/>ximi est actus mediatus ita amor concupiscen¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>tie dei. Breuiter dico quod argumentum 
+          conclu<lb ed="#C" n="48" break="no"/>dit / quia talis actus est actus virtutis theolo 
+          <lb ed="#C" n="49"/>gice: &amp; non nisi charitatis: ergo tales actus 
+          <lb ed="#C" n="50"/>imperati a charitate infusa sunt charitatis: 
+          me<lb ed="#C" n="51" break="no"/>diate tam.
+        </p>
+        <p xml:id="jacs34-w40954-d1e482">
+          ¶ Notandum tertio quod sicut dictum 
+          <lb ed="#C" n="52"/>est in praecedentibus duplex est habitus fidei / 
+          <lb ed="#C" n="53"/>similiter spei: scilicet infusus &amp; acquisitus: ita 
+          <lb ed="#C" n="54"/>duplex est habitus charitatis: scilicet infusus 
+          <lb ed="#C" n="55"/>&amp; acquisitus. Et sicut dictum est quod est vnus 
+          hin<lb ed="#C" n="56" break="no"/>tus infusus fidei: respectu diuersorum 
+          credibi<lb ed="#C" n="57" break="no"/>um: ita charitatis est vnus habitus infusus 
+          <lb ed="#C" n="58"/>respectu omnim diligibilium dei scilicet &amp; 
+          crea<lb ed="#C" n="59" break="no"/>ture peroper deum qui principaliter inclinat ad 
+          di<lb ed="#C" n="60" break="no"/>ligendum deum perper se &amp; omnquod vult deus 
+          dili<lb ed="#C" n="61" break="no"/>gi peroper deum &amp; mediante illo tanquam principio 
+          par<lb ed="#C" n="62" break="no"/>tiali inclinat ad diligendum proximum. Et loquen 
+          <lb ed="#C" n="63"/>do de habitu acquisito / sicut respectu diuer 
+          <lb ed="#C" n="64"/>sorum credibilium sunt diuersi habitus acquisiti 
+          din<lb ed="#C" n="65" break="no"/>stincti specie: ita respectu diuersorum 
+          amabi<lb ed="#C" n="66" break="no"/>lim sunt diuersi habitus charitatis acquisite 
+          <lb ed="#C" n="67"/>distincti specie: quia actus per obiecta &amp; 
+          habi<lb ed="#C" n="68" break="no"/>tus per actus specie distinguuntur. Ex dictis in 
+          <lb ed="#C" n="69"/>fertur quod bonitas proximi non est causa mouens 
+          <lb ed="#C" n="70"/>diligendi eum caritatiue: sed bonitas dei 
+          pro<lb ed="#C" n="71" break="no"/>pter cuius praeceptum de diligendo proximum 
+          dili<lb ed="#C" n="72" break="no"/>gens deum vult diligere proximum siue sit bonus 
+          <lb ed="#C" n="73"/>siue malus.
+        </p>
+        <p xml:id="jacs34-w40954-d1e532">
+          ¶ Notandum quarto quod per 
+          di<lb ed="#C" n="74" break="no"/>lectionem proximi intelligitur proximus 
+          cu<lb ed="#C" n="75" break="no"/>ius dilectio est deo grata: &amp; breuiter intelli 
+          <lb ed="#C" n="76"/>gitur per proximum quilibet beatitudinis 
+          capax<lb ed="#C" n="77" break="no"/>de potentia dei ordinata: quia diligere 
+          pro<lb ed="#C" n="78" break="no"/>ximum charitatiue propter deum est velle 
+          pro<lb ed="#C" n="79" break="no"/>ximo inesse dilectionem dei: quia nihil melius 
+          <lb ed="#C" n="80"/>possum proximo velle inesse quam dilectionem 
+          <lb ed="#C" n="81"/>dei: cum sit summum bonum / &amp; bonum proximo 
+          <lb ed="#C" n="82"/>communicabile: &amp; hoc debeo velle sub 
+          con<lb ed="#C" n="83" break="no"/>ditione: puta si sit deo gratum &amp; quia 
+          bono<lb ed="#C" n="84" break="no"/>rum dilectio est deo grata absolute volendum 
+          <lb ed="#C" n="85"/>dilectionem dei esse. sed circa dannatos aut 
+          de<lb ed="#C" n="86" break="no"/>mones qui sunt actualiter deo displicentes 
+          <lb ed="#C" n="87"/>non debemus eos velle deum diligere sicut 
+          di<lb ed="#C" n="88" break="no"/>cit Scotus. nam dannati non sunt poximi 
+          nostri<lb ed="#C" n="89" break="no"/>quia dilectio damnatorum non est deo 
+          gra<lb ed="#C" n="90" break="no"/>ta. &amp; cetera. Contra / ex hoc sequitur quod 
+          exi<lb ed="#C" n="91" break="no"/>stens in mrotali non est proximus noster quia 
+          <lb ed="#C" n="92"/>eius dilectio non est deo grata. Ad hoc dico 
+          <pb ed="#P" n="381"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>quia nescimus certitudinaliter de quocumque 
+          via<lb ed="#C" n="2" break="no"/>totur signato an sit in mortali vrnon &amp; deo 
+          gra<lb ed="#C" n="3" break="no"/>tus / non possumus diligere proximum nisi sub 
+          <lb ed="#C" n="4"/>conditione vt volo proximum habere beati 
+          <lb ed="#C" n="5"/>tudinem si sit gratus deo. circa viatores autem in 
+          <lb ed="#C" n="6"/>comi quia super praesumendum est pr bono possumus 
+          <lb ed="#C" n="7"/>hrtre actus absolutos volendi deum abeis 
+          con<lb ed="#C" n="8" break="no"/>diligi. lstis suppositis ponuntur conclusiones 
+          <lb ed="#C" n="9"/>que sunt satis faciles.
+        </p>
+        <p xml:id="jacs34-w40954-d1e600">
+          ¶ Prima conclusio. 
+          <lb ed="#C" n="10"/>Quattuor sunt diligenda tanum: probatur 
+          con<lb ed="#C" n="11" break="no"/>clusio / est aliquid beatificabile de lege 
+          ordi<lb ed="#C" n="12" break="no"/>nata: vel ergo illud est essentialiter beatifica 
+          <lb ed="#C" n="13"/>bile: &amp; sic solus deus est beatificabilis: vel 
+          ac<lb ed="#C" n="14" break="no"/>cidentaliter: &amp; hoc dupliciter / vel 
+          formali<lb ed="#C" n="15" break="no"/>ter &amp; actiue: &amp; sic est angelus vel anima 
+          ratio<lb ed="#C" n="16" break="no"/>nalis: vel participatiue / &amp; susceptiue / &amp; sic 
+          <lb ed="#C" n="17"/>corpus hominis est beatificabile. Et sic 
+          pa<lb ed="#C" n="18" break="no"/>tet quomodo ista quat tuor sunt 
+          beatificabi<lb ed="#C" n="19" break="no"/>lia / deus per se / angelus: &amp; anima rationalis 
+          <lb ed="#C" n="20"/>&amp; corpus: &amp; omnes isti continentur sub obiecto 
+          <lb ed="#C" n="21"/>charitatis. patet igitur quod sunt quattuor 
+          dili<lb ed="#C" n="22" break="no"/>gibilia genere differentia: quia notum est quod 
+          il<lb ed="#C" n="23" break="no"/>la differunt. hoc etiam patet ex auctoritate 
+          bea<lb ed="#C" n="24" break="no"/>ti Augustini. Q autem sint tanmn quattuor 
+          pa<lb ed="#C" n="25" break="no"/>tet: quia nulla alia sunt beatitudinis capacia 
+          <lb ed="#C" n="26"/>ergo nulla alia continentur sub obiecto 
+          cha<lb ed="#C" n="27" break="no"/>ritatis.
+        </p>
+        <p xml:id="jacs34-w40954-d1e642">
+          ¶ Secunda conclusio. Onim istorum 
+          <lb ed="#C" n="28"/>diligibilium est vnus specie habitus infusus: 
+          <lb ed="#C" n="29"/>probatur: quandocunque est aliquis habitus qui 
+          ha<lb ed="#C" n="30" break="no"/>bet vnum obiectum immediatum dato quod plura sint 
+          <lb ed="#C" n="31"/>mediata: ille habitus est vnicus: sed sic est quod 
+          <lb ed="#C" n="32"/>omnes charitates que sunt in diuersis &amp; 
+          singu<lb ed="#C" n="33" break="no"/>lis hominibus habent idem obiectum propinquum 
+          <lb ed="#C" n="34"/>&amp; immediatum: ergo omnes ille charitates sunt 
+          <lb ed="#C" n="35"/>eiusdem speciei sicut de fide: quia omnis fides in 
+          <lb ed="#C" n="36"/>fusa in antiqua lege &amp; in noua sunt eiusdem 
+          <lb ed="#C" n="37"/>speciei: vt fides Abrahe &amp; beati Petri: sicut 
+          <lb ed="#C" n="38"/>vnus est habitus principiorum: licet sint diuer 
+          <lb ed="#C" n="39"/>si conclusionum. Et ista opinio est 
+          probabi<lb ed="#C" n="40" break="no"/>lior.
+        </p>
+        <p xml:id="jacs34-w40954-d1e673">
+          ¶ Tertia conclusio. Tot sunt 
+          ponendi<lb ed="#C" n="41" break="no"/>habitus charitatis acquisiti specie distincti 
+          <lb ed="#C" n="42"/>quot sunt actus specie distincti. Ista conclusio 
+          <lb ed="#C" n="43"/>est clara: quia actus specie distincti producunt 
+          <lb ed="#C" n="44"/>habitus distinctos specie: modo clarum est 
+          <lb ed="#C" n="45"/>quod actus distinguuntur specie cum hbent diuersa 
+          <lb ed="#C" n="46"/>obiecta. plus ene distinguuntur quam duo actus 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>eiusdem obiecti in diuersis subiectis. tales auem 
+          <lb ed="#C" n="48"/>numero differunt / ergo actus plus differentes: 
+          <lb ed="#C" n="49"/>specie differunt. cum omnis differentia maior 
+          nu<lb ed="#C" n="50" break="no"/>merali sit specifica. igitur &amp;c.
+        </p>
+        <p xml:id="jacs34-w40954-d1e699">
+          ¶ Dubitatur 
+          <lb ed="#C" n="51"/>primo Vtrum angeli &amp; beati sint proximi ni: 
+          <lb ed="#C" n="52"/>&amp; tota difficultas istius dubii iacet in hoc quod 
+          <lb ed="#C" n="53"/>illud dtur regulariter proximus / cui possumus 
+          <lb ed="#C" n="54"/>impendere bene ficium charitatiuum. nam secundum 
+          <lb ed="#C" n="55"/>parabolam luce. xt proximus est cui 
+          beneface<lb ed="#C" n="56" break="no"/>re possumus / sed sic est quod angelis &amp; beatis non 
+          <lb ed="#C" n="57"/>possumus benefacere: ideo angeli non daer 
+          proximi<lb ed="#C" n="58" break="no"/>breuiter dicunt doc. quod adhoc vt quis dicatur 
+          <lb ed="#C" n="59"/>proximus sufficit impendere posse beneficium 
+          <lb ed="#C" n="60"/>charitatis / vel econtra / seu vice versa / modo 
+          li<lb ed="#C" n="61" break="no"/>cet non possimus angelis &amp; beatis 
+          gratificari<lb ed="#C" n="62" break="no"/>ipsi tamen possunt &amp; de facto continue nobis 
+          <lb ed="#C" n="63"/>impendunt vt declarant doctores. &amp; 
+          breui<lb ed="#C" n="64" break="no"/>ter omnis creatura beatitudinis capax 
+          formali<lb ed="#C" n="65" break="no"/>ter noster proximus est.
+        </p>
+        <p xml:id="jacs34-w40954-d1e735">
+          ¶ Vtrum demones vel 
+          <lb ed="#C" n="66"/>anime damnate sint proximi nostri. Rnnendetur 
+          <lb ed="#C" n="67"/>quod non sicut dictum est in quarto notabili quia 
+          <lb ed="#C" n="68"/>ipsi nobis: nec nos ipsis prodesse possumus 
+          <lb ed="#C" n="69"/>licet possint nobis nocermr: ideo non sunt 
+          pro<lb ed="#C" n="70" break="no"/>ximi nec ex charitate diligibiles Nam aliquid 
+          <lb ed="#C" n="71"/>ex charitate diligere est ipsem diligere ex 
+          gra<lb ed="#C" n="72" break="no"/>tia tanquam amicum secum in beatitudine comnicatiuum. 
+          <lb ed="#C" n="73"/>&amp; sic patet de secundo dubio.
+        </p>
+        <p xml:id="jacs34-w40954-d1e755">
+          ¶ Dubitatur tertio 
+          <lb ed="#C" n="74"/>Vtrum nosmetipsos possumus ex charitate 
+          di<lb ed="#C" n="75" break="no"/>ligere. Et videtur quod non: quia dicit Apsus 
+          <lb ed="#C" n="76"/>Charitas non quaerit qua sua sunt. Et Grego. 
+          Ne<lb ed="#C" n="77" break="no"/>mo ad seiprisum charitatem hre dct. Dico breuiter 
+          <lb ed="#C" n="78"/>quod charitas non respicit bona temprismralia nisi put 
+          <lb ed="#C" n="79"/>ordinantur ad spitumalia. Ideo quando dicit Apsus 
+          <lb ed="#C" n="80"/>Charitas non quaerit qua sua sunt intelligitur quod non 
+          <lb ed="#C" n="81"/>tendit ad bona tempriseralia / sed spiritualia: 
+          Secun<lb ed="#C" n="82" break="no"/>do dico quod quis non tenetur optare boesa sibi vt 
+          <lb ed="#C" n="83"/>illa solum sint ei vtilia: sed vt sibi prosint &amp; 
+          <lb ed="#C" n="84"/>aliis: &amp; ido debet sic intelligi auctoritas. &amp; sic 
+          <lb ed="#C" n="85"/>patet de numero diligendorum.
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

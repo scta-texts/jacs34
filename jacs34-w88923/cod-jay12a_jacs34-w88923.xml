@@ -1,0 +1,381 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 2</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 2</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="600"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w88923"><!-- sent-l4d25q2 -->
+        <head xml:id="jacs34-w88923-Hd1e101">Quaestio 2</head>
+        <head xml:id="jacs34-w88923-Hd1e103" type="question-title">
+          Utrum 
+          sexus muliebris et etas 
+          puerilis impediant 
+          susceptionem ordinum
+        </head>
+        <p xml:id="jacs34-w88923-d1e106">
+          <lb ed="#C" n="45"/>¶ Questio secunda. De 
+          impedi<lb ed="#C" n="46" break="no"/>mento nature.
+        </p>
+        <p xml:id="jacs34-w88923-d1e113">
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>COnsequenter queritur 
+          de<lb ed="#C" n="48" break="no"/>impedimento nature. vtrum 
+          <lb ed="#C" n="49"/>sexus muliebris &amp; etas 
+          pu<lb ed="#C" n="50" break="no"/>erilis impediant 
+          suscepti<lb ed="#C" n="51" break="no"/>onem ordinum hoc est si 
+          at<lb ed="#C" n="52" break="no"/>tentet mulier suscipere 
+          or<lb ed="#C" n="53" break="no"/>dines sacros an recipiat. Similiter 
+          episco<lb ed="#C" n="54" break="no"/>pus attentet aliquem puerum 
+          consecraren<lb ed="#C" n="55" break="no"/>&amp; conferre ei ordines sacros. an de 
+          factoil<lb ed="#C" n="56" break="no"/>los suscipiat.
+        </p>
+        <p xml:id="jacs34-w88923-d1e139">
+          ¶ Pro ista questione 
+          suppo<lb ed="#C" n="57" break="no"/>nendum est / quod aliquid potest impediri a 
+          su<lb ed="#C" n="58" break="no"/>sceptione ordinum tripliciter. Vno modo 
+          <lb ed="#C" n="59"/>ab honesta susceptione. ita quod non cum illo 
+          po<lb ed="#C" n="60" break="no"/>test honeste suscipere / secundo modo 
+          impe<lb ed="#C" n="61" break="no"/>ditur a licita susceptione ita quod cum illo non potest 
+          <lb ed="#C" n="62"/>licite id est sine peccato suscipere. Tertio quod 
+          im<lb ed="#C" n="63" break="no"/>pediatur a susceptione de facto ita quod si tentet 
+          <lb ed="#C" n="64"/>de facto nichil fit. Hoc supposito. 
+          respon<lb ed="#C" n="65" break="no"/>detur primo de sexu quod sexus muliebris 
+          impe<lb ed="#C" n="66" break="no"/>dit a susceptione sacri ordinis istis tribus 
+          mo<lb ed="#C" n="67" break="no"/>dis ita quod non susciperet neque reue renter / 
+          ne<lb ed="#C" n="68" break="no"/>que licite / neque de facto si attentet.
+        </p>
+        <p xml:id="jacs34-w88923-d1e169">
+          ¶ Pro isto 
+          <lb ed="#C" n="69"/>notandum est quod omne sacramentum est 
+          insti<lb ed="#C" n="70" break="no"/>tutum a Christo. vt satis probatum est in 
+          princi<lb ed="#C" n="71" break="no"/>pio quarti. Secundo supponintur ex eo quod 
+          om<lb ed="#C" n="72" break="no"/>ne sacramentum requirit debitam materiam &amp; 
+          for<lb ed="#C" n="73" break="no"/>mam &amp; si sit institutum a Christo cuiuslibet 
+          sa<lb ed="#C" n="74" break="no"/>cramenti materia &amp; forma est instituta ab 
+          <lb ed="#C" n="75"/>illo ita quod non potest in altera materia 
+          sacra<lb ed="#C" n="76" break="no"/>mentum conferri nec in altera forma 
+          sacra<lb ed="#C" n="77" break="no"/>mentum confici / vt non potest aliquis 
+          bapti<lb ed="#C" n="78" break="no"/>sari nisi ex aqua &amp; forma a Christo 
+          institu<lb ed="#C" n="79" break="no"/>ta.
+        </p>
+        <p xml:id="jacs34-w88923-d1e195">
+          ¶ Secundo supponendum est quod ecclesia 
+          vni<lb ed="#C" n="80" break="no"/>uersalis materiam a Christo institutam 
+          ali<lb ed="#C" n="81" break="no"/>cuius sacramenti non potest facere quin sit 
+          <lb ed="#C" n="82"/>materia illius nec de illo quod non est materia 
+          <lb ed="#C" n="83"/>ex institutione Christi quod sit materia 
+          alicu<lb ed="#C" n="84" break="no"/>ius sacramenti vt tota ecclesia non potest 
+          <lb ed="#C" n="85"/>facere quod illud quod non est materia penitem 
+          <lb ed="#C" n="86"/>tie sacramenti vel ordinis de nouo incipiat 
+          <lb ed="#C" n="87"/>esse materia &amp; efficiatur materia 
+          sacramenti<lb ed="#C" n="88" break="no"/>que Isto supposito declarat quodo sexus 
+          mu<lb ed="#C" n="89" break="no"/>liebris non potest esse materia 
+          sacramenti<lb ed="#C" n="90" break="no"/>ordinis. Nam collati sunt ordines in cena 
+          <lb ed="#C" n="91"/>quando Christus dedit ap constolis 
+          potesta<lb ed="#C" n="92" break="no"/>tem consecrandidicens hoc facite in meam con¬ 
+          <pb ed="#P" n="601"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>memorationem id est hoc faciendi accipite 
+          po<lb ed="#C" n="2" break="no"/>testatem / vel in die resurrectionis cum ingressus 
+          <lb ed="#C" n="3"/>est ianuis clausis cum dicit accipite spiritum 
+          <lb ed="#C" n="4"/>sanctum quoruncunque remiseritis peccata &amp;c. 
+          <lb ed="#C" n="5"/>Et arguitur comuniter a doc. Christus instituit 
+          <lb ed="#C" n="6"/>sacramentum ordinis quantum ad vnam 
+          par<lb ed="#C" n="7" break="no"/>tem secundum doctores in cena. &amp; quantum 
+          <lb ed="#C" n="8"/>ad alteram partem in die resurrectionis: sed 
+          <lb ed="#C" n="9"/>sic est quod nullam mulierem ordinauit immo nec 
+          <lb ed="#C" n="10"/>matrem. ergo sexus virilis videtur esse 
+          con<lb ed="#C" n="11" break="no"/>ditio ex institutione Christi se tenens ex 
+          par<lb ed="#C" n="12" break="no"/>te materie.
+        </p>
+        <p xml:id="jacs34-w88923-d1e256">
+          ¶ Altera ratio. Paulus prima ad 
+          <lb ed="#C" n="13"/>Thimo. prohibuit mulieres in ecclesia 
+          lo<lb ed="#C" n="14" break="no"/>qui. Ait enim docere mulierem non 
+          permit<lb ed="#C" n="15" break="no"/>toid est predicare. ergo prohibuit mulieres 
+          a<lb ed="#C" n="16" break="no"/>toto genere crdinari. Consequentia tenet / 
+          <lb ed="#C" n="17"/>quia ordinatis in ecclesia competit ex 
+          offi<lb ed="#C" n="18" break="no"/>cio loqui id est predicare euangelium dei: 
+          <lb ed="#C" n="19"/>sed si hoc fuisset concessum a Christo 
+          mulie<lb ed="#C" n="20" break="no"/>ribus quod possent ordinari fieret eis in iniuria. 
+          <lb ed="#C" n="21"/>ergo a poparet quod ex institutione Christi de 
+          ne<lb ed="#C" n="22" break="no"/>cessitate requiritur illa conditio sexus 
+          viri<lb ed="#C" n="23" break="no"/>lis ex parte materie. Dicit Depalude quod 
+          mu<lb ed="#C" n="24" break="no"/>lier ex ordinacione &amp; institutione ecclesie 
+          <lb ed="#C" n="25"/>posset tonsurari: quia tonsura non est 
+          sa<lb ed="#C" n="26" break="no"/>cramentum sed sacramentale de institutio 
+          <lb ed="#C" n="27"/>ne ecclesie: &amp; non Christi. &amp; sic ecclesia 
+          <lb ed="#C" n="28"/>potest variare sacramentalia: sicut 
+          cathecis<lb ed="#C" n="29" break="no"/>mum &amp; exorcismum / ita posset variare 
+          ton<lb ed="#C" n="30" break="no"/>suram / sed secus est de ordinibus que non 
+          <lb ed="#C" n="31"/>sunt de institutione ecclesie: sed Cnristi / quia 
+          <lb ed="#C" n="32"/>alias ordo non esset sacramentum nisi esset 
+          <lb ed="#C" n="33"/>de institutione Christi. quare ecclesia non 
+          po<lb ed="#C" n="34" break="no"/>test variare maceriam nec formam illorum. 
+        </p>
+        <p xml:id="jacs34-w88923-d1e306">
+          <lb ed="#C" n="35"/>¶ De etate. Vtrum etas puerilis impediat 
+          <lb ed="#C" n="36"/>a su sceptione ordinum. Primo notum est 
+          <lb ed="#C" n="37"/>quod impedit ab honesta susceptione: quia puer 
+          <lb ed="#C" n="38"/>non potest se disponere vt honeste &amp; 
+          reue<lb ed="#C" n="39" break="no"/>renter suscipiat. lmpedit ergo a licita 
+          susce<lb ed="#C" n="40" break="no"/>ptione vel saltem a licita collatione / quia 
+          mi<lb ed="#C" n="41" break="no"/>nister ordinans paruulum peccat. Sed 
+          diffi<lb ed="#C" n="42" break="no"/>cultas est vtrum de facto paruulus suscipiat 
+          <lb ed="#C" n="43"/>sacros ordines / si epriscopus attentet illum 
+          <lb ed="#C" n="44"/>ordinare infra annosdiscretionis 
+          constitu<lb ed="#C" n="45" break="no"/>tum puta quod realiter sit dyaconus vel pres¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="46"/>byter secundum quod episcopus ordinauerit. 
+          <lb ed="#C" n="47"/>Respondetur quod duplex est modus 
+          dicendi<lb ed="#C" n="48" break="no"/>Durandus tenet quod si talis paruulus 
+          nullo<lb ed="#C" n="49" break="no"/>modo sit capax rationis / ira quod omnino 
+          ca<lb ed="#C" n="50" break="no"/>reat vsu rationis. id est quod non possit 
+          consen<lb ed="#C" n="51" break="no"/>tire neque dissentire / ita quod non cognoscit quod 
+          <lb ed="#C" n="52"/>elt ordo: neque cognoscere potest vt 
+          paruu<lb ed="#C" n="53" break="no"/>lus duum vel trium annorum episcopus at 
+          <lb ed="#C" n="54"/>tentans eum ordinare nihil facit. Ratio eius 
+          <lb ed="#C" n="55"/>est / ad susceptionem cuiuslibet sacranenti 
+          <lb ed="#C" n="56"/>requiritur intentio formalis vel virtualis in 
+          <lb ed="#C" n="57"/>suscipiente / &amp; semper requiritur formalis 
+          <lb ed="#C" n="58"/>in conferente. Sed in paruulo qui nullum 
+          <lb ed="#C" n="59"/>habet vsum rationis non potest esse 
+          inten<lb ed="#C" n="60" break="no"/>tio nec virtualis nec formalis. De 
+          formali<lb ed="#C" n="61" break="no"/>notum est / sed de virtuali quamuis intentio 
+          pa<lb ed="#C" n="62" break="no"/>rentum sit virtualis quantum ad ea que sunt 
+          <lb ed="#C" n="63"/>necessitatis ad salutem corporalem aut 
+          spi<lb ed="#C" n="64" break="no"/>ritualem paruuli: tamen quantum ad ea quam sunt 
+          <lb ed="#C" n="65"/>supererogationis / intentio parentum non est 
+          <lb ed="#C" n="66"/>virtualis pro paruulo. nam paruulus est 
+          con<lb ed="#C" n="67" break="no"/>missus parentibus quantum ad ea que sunt 
+          <lb ed="#C" n="68"/>necessaria ad salutem corporis &amp; anime sed 
+          <lb ed="#C" n="69"/>non quantum ad ea que sunt supererogatio 
+          <lb ed="#C" n="70"/>nis ita quod non tenentur paruulo quantum ad ea 
+          <lb ed="#C" n="71"/>que lunt superogationis: ergo intentio 
+          pa<lb ed="#C" n="72" break="no"/>rentum de susceptione ordinum non sufficit 
+          <lb ed="#C" n="73"/>vt paruulus suscipiat / quia suscipere ordines 
+          <lb ed="#C" n="74"/>non est de necessitate. Item paruulus contrahit 
+          ori<lb ed="#C" n="75" break="no"/>giale ex parentibus contra quod est 
+          ordinatusbaptis<lb ed="#C" n="76" break="no"/>mus. propterea sufficit intentio parentum vt 
+          paruu<lb ed="#C" n="77" break="no"/>lus suscipiat baptismum: sed illud contra quod est 
+          <lb ed="#C" n="78"/>ordinatum sacramentum ordinis non contrahitur 
+          ex<lb ed="#C" n="79" break="no"/>parentibus. ergo.
+        </p>
+        <p xml:id="jacs34-w88923-d1e408">
+          ¶ Alius modus dicendi 
+          con<lb ed="#C" n="80" break="no"/>munior quem tenet doc. &amp; ferme omnes doc. quod 
+          <lb ed="#C" n="81"/>si episcopus attentet paruulum in cunabulis 
+          <lb ed="#C" n="82"/>nullum habentem adhuc vsum rationis ordinare 
+          de<lb ed="#C" n="83" break="no"/>facto illum consecrat. &amp; talis suscipit ordines 
+          <lb ed="#C" n="84"/>quos intendit conferre episcopus. Patet 
+          cap<lb ed="#C" n="85" break="no"/>vnico de clerico per saltum promoto: ex quo 
+          <lb ed="#C" n="86"/>textu hanentur duo. Primum / quod si episcopus 
+          at<lb ed="#C" n="87" break="no"/>tentet alicui conferre praesbyteratum qu non est 
+          dya<lb ed="#C" n="88" break="no"/>conus / puta superiorem ordinem omisso 
+          infe<lb ed="#C" n="89" break="no"/>riori de facto confert. Secundum / si episcopus 
+          <lb ed="#C" n="90"/>attentet conferre ordinem bresbyteratus non 
+          <pb ed="#P" n="602"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>habenti vsum rationis. id est non 
+          consen<lb ed="#C" n="2" break="no"/>tienti (non dico dissentienti) de facto 
+          con<lb ed="#C" n="3" break="no"/>fert. Ratio est / sacramenta que non habent 
+          <lb ed="#C" n="4"/>contractum vt matrimonium / nichil 
+          peni<lb ed="#C" n="5" break="no"/>tus requirunt ex parte materie nisi ipsam 
+          <lb ed="#C" n="6"/>materiam &amp; intentionem ministri &amp; 
+          for<lb ed="#C" n="7" break="no"/>mam / sed paruulus est materia quia vir. &amp; 
+          <lb ed="#C" n="8"/>episcopus est minister vtens debita forma 
+          <lb ed="#C" n="9"/>&amp; habens debitam intentionem. ergo ibi 
+          <lb ed="#C" n="10"/>de facto est verum sacramentum ordinis / 
+          <lb ed="#C" n="11"/>&amp; ista opinio est probabilior.
+        </p>
+        <p xml:id="jacs34-w88923-d1e463">
+          ¶ Sed tunc 
+          <lb ed="#C" n="12"/>queritur vtrum talis paruulus obligetur ad 
+          <lb ed="#C" n="13"/>continentiam cum peruenerit ad vsum 
+          ra<lb ed="#C" n="14" break="no"/>tionis &amp; cognouerit se esse ordinatum 
+          an<lb ed="#C" n="15" break="no"/>te vsum rationis. quam difficultatem 
+          mo<lb ed="#C" n="16" break="no"/>uet glo. in capitulo allegato. Et apparet 
+          <lb ed="#C" n="17"/>quod non / castitas non est res precepti sed res 
+          <lb ed="#C" n="18"/>consilii ad quam nullus obligari potest 
+          ni<lb ed="#C" n="19" break="no"/>si per proprium consensum / quia alias esset 
+          <lb ed="#C" n="20"/>preceptum si aliquis me ad castitatem 
+          obli<lb ed="#C" n="21" break="no"/>gare posset. Vnde summus pontifex 
+          nul<lb ed="#C" n="22" break="no"/>lum potest sine peccato obligare ad opera 
+          <lb ed="#C" n="23"/>supererogationis nisi ipso consentiente. 
+          se<lb ed="#C" n="24" break="no"/>cus est propter peccatum / quia potest 
+          obli<lb ed="#C" n="25" break="no"/>gare ad ingrediendum aliquam religionem: 
+          <lb ed="#C" n="26"/>ergo non potest paruulus iste cum non 
+          con<lb ed="#C" n="27" break="no"/>sentiat &amp; non peccet obligari ad castitatem / 
+          <lb ed="#C" n="28"/>ergo quando peruenerit ad annos 
+          discretio<lb ed="#C" n="29" break="no"/>nis non obligatur ad castitatem / &amp; in ista 
+          <lb ed="#C" n="30"/>difficultate altercantur doc. Aliqui dicunt 
+          <lb ed="#C" n="31"/>quod obligatur ad castitatem non ratione 
+          vo<lb ed="#C" n="32" break="no"/>ti / quia non fuit capax vouendi / cum votum 
+          <lb ed="#C" n="33"/>debeat esse deliberatum: sed obligatur ad 
+          <lb ed="#C" n="34"/>castitatem eo quod ordini sacro annexa est 
+          ca<lb ed="#C" n="35" break="no"/>stitas. Vnde si aliquis esset illegitimatus ad 
+          <lb ed="#C" n="36"/>contrahendum matrimonium cum omni 
+          <lb ed="#C" n="37"/>muliere. puta quia omnes mulieres sunt 
+          vxo<lb ed="#C" n="38" break="no"/>rate / ille obligaretur ad castitatem non ratio 
+          <lb ed="#C" n="39"/>ne voti: sed quia non habet materiam cum 
+          <lb ed="#C" n="40"/>qua possit exercere actus matrimoniales cum 
+          <lb ed="#C" n="41"/>per casum nulla sit apta ad contrahendum 
+          <lb ed="#C" n="42"/>matrimonium cum eo. Si ergo dicant quod 
+          or<lb ed="#C" n="43" break="no"/>do sacer saltem presbyteratus ex iure 
+          diui<lb ed="#C" n="44" break="no"/>no illegitimatur ad contrahendum in 
+          futu<lb ed="#C" n="45" break="no"/>ro ille tenetur ad castitatem. Vnde visum est 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="46"/>satis quod vxoratus presbiteretur: sed nunquam 
+          <lb ed="#C" n="47"/>est visum quod presbyter contraheret. Ideo 
+          di<lb ed="#C" n="48" break="no"/>cunt ex iure diuino quod presbyteratus 
+          illegi<lb ed="#C" n="49" break="no"/>timat ad contrahendum matrimonium / 
+          <lb ed="#C" n="50"/>cum ergo talis habeat ordinem 
+          presbytera<lb ed="#C" n="51" break="no"/>tus si attentet contrahere nihil facit. igitur 
+          <lb ed="#C" n="52"/>non potest licite contrahere: &amp; sic 
+          obliga<lb ed="#C" n="53" break="no"/>tur ad castitatem. Verumtamen opposita pars 
+          <lb ed="#C" n="54"/>puta quod presbyteratus non illegitimat nisi 
+          <lb ed="#C" n="55"/>ex iure humano ad contrahendum / vt tenet 
+          san<lb ed="#C" n="56" break="no"/>ctus Thomas in materia de voto potest cum 
+          il<lb ed="#C" n="57" break="no"/>lo dispensari. Nam est practicatum a 
+          pau<lb ed="#C" n="58" break="no"/>cis temporibus in presbytero ducatus 
+          nor<lb ed="#C" n="59" break="no"/>manie vt duceret vxorem. ergo non erat de 
+          <lb ed="#C" n="60"/>iure diuino quod obligaretur ad castitatem. 
+          <lb ed="#C" n="61"/>&amp; sic dico tenendo quod presbyteratus 
+          illegi<lb ed="#C" n="62" break="no"/>timat solum iure humano quod iste non 
+          obli<lb ed="#C" n="63" break="no"/>gatur ad castitatem seruandam. Ratio est 
+          <lb ed="#C" n="64"/>quando aliquis efficitur presbyter tenetur 
+          <lb ed="#C" n="65"/>seruare castitatem propterea quia vouit 
+          il<lb ed="#C" n="66" break="no"/>lam saltem virtualiter: quia non requiritur 
+          <lb ed="#C" n="67"/>formaliter sed interpretatiue vouit castitatem 
+          <lb ed="#C" n="68"/>quia voluntarie suscepit illud cui est 
+          anne<lb ed="#C" n="69" break="no"/>xa castitas iure positiuo ecclesie: &amp; sic 
+          vo<lb ed="#C" n="70" break="no"/>uit interpretatiue. Sicut ille qui vltra annum 
+          <lb ed="#C" n="71"/>probationis in monasterio deffert habitum 
+          <lb ed="#C" n="72"/>monachi &amp; professi quamuis non vouerit 
+          <lb ed="#C" n="73"/>formaliter tenetur perpetuo manere in 
+          religi<lb ed="#C" n="74" break="no"/>one: sed iste paruulus nec vouit formaliter 
+          <lb ed="#C" n="75"/>nec interpretatiue: quia quamuis suscipiat 
+          ali<lb ed="#C" n="76" break="no"/>quid cui ex statuto ecclesie annexa est 
+          casti<lb ed="#C" n="77" break="no"/>tas / non tamen suscipit voluntarie quia non 
+          <lb ed="#C" n="78"/>est capax voluntarii nec inuoluntarii. ideo 
+          <lb ed="#C" n="79"/>non vouet nec formaliter nec interpretatiue. 
+          <lb ed="#C" n="80"/>Ideo dicit Panor. in dicto capitulo. si velit 
+          <lb ed="#C" n="81"/>gaudere priuilegio clericali debet seruare 
+          <lb ed="#C" n="82"/>castitatem: sed si nolit gaudere poterit 
+          vxo<lb ed="#C" n="83" break="no"/>rari. Et ad rationem Durandi / nego quod 
+          re<lb ed="#C" n="84" break="no"/>quiratur in suscipiente sacramentum 
+          inten<lb ed="#C" n="85" break="no"/>tio formalis vel virtualis. Ratio / quia 
+          Du<lb ed="#C" n="86" break="no"/>randus dicit quod intentio virtualis est 
+          inten<lb ed="#C" n="87" break="no"/>tio parentum / vel eorum cui commissus est 
+          <lb ed="#C" n="88"/>puer ad custodiam quantum ad ea quam sunt 
+          necessa<lb ed="#C" n="89" break="no"/>ria pro salute corporis &amp; anime. Tunc arguitur sic. Si 
+          <lb ed="#C" n="90"/>aliquis inuitis parentibus aut quabus custodie da¬ 
+          <pb ed="#P" n="603"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>tus est puer capiat illum &amp; baptisaretur 
+          de<lb ed="#C" n="2" break="no"/>facto est baptismus / ergo ad sacramentum 
+          ba<lb ed="#C" n="3" break="no"/>ptismivt de facto suscipiatu (non dicode 
+          iu<lb ed="#C" n="4" break="no"/>re non requiritur intentio neque virtualis nequoe 
+          <lb ed="#C" n="5"/>formalis. immo dico si aliquis attentet 
+          bapti<lb ed="#C" n="6" break="no"/>sare paruulum iudei inuitis parentibus 
+          con<lb ed="#C" n="7" break="no"/>tra prohibitionem ecclesie (quia hoc 
+          pro<lb ed="#C" n="8" break="no"/>hibet ecclesia. xl. distinctione capi. de iude 
+          <lb ed="#C" n="9"/>is) talis est baptisatus &amp; ecclesia dissentit / 
+          <lb ed="#C" n="10"/>ergo non requiritur intentio alicuius 
+          ad<lb ed="#C" n="11" break="no"/>hoc quod paruulus suscipiat sacramentum 
+          ni<lb ed="#C" n="12" break="no"/>si intentio ministri. ideo nego quod 
+          requira<lb ed="#C" n="13" break="no"/>tur intentio virtualis vel formalis in 
+          susci<lb ed="#C" n="14" break="no"/>piente. Eene verum est quod requiritur quod non 
+          <lb ed="#C" n="15"/>dissentiat: sed non requiritur quod consentiat 
+          <lb ed="#C" n="16"/>&amp; argumentum nullam apparentiam 
+          ha<lb ed="#C" n="17" break="no"/>bet. Habemus ergo ex isto articulo quod 
+          se<lb ed="#C" n="18" break="no"/>xus muliebris impediret. etas non impedit 
+          <lb ed="#C" n="19"/>de facto licet de iure. 
+        </p>
+        <p xml:id="jacs34-w88923-d1e685">
+          <lb ed="#C" n="20"/>¶ AD AR VMENTA. Dicit 
+          aposto<lb ed="#C" n="21" break="no"/>lus ad gala. quarto. In Christo Iesu non est 
+          <lb ed="#C" n="22"/>seruus neque liber &amp;c. Dico quod intelligitur 
+          <lb ed="#C" n="23"/>quantum ad consequutionem felicitatis eter 
+          <lb ed="#C" n="24"/>ne nemo excluditur a beatitudine: sed bene 
+          <lb ed="#C" n="25"/>excludit aliquos ab aliis actibus vt feminas 
+          <lb ed="#C" n="26"/>ab actibus ordinum.
+        </p>
+        <p xml:id="jacs34-w88923-d1e703">
+          ¶ Secundo arguitur / 
+          <lb ed="#C" n="27"/>in iure reperitur quod mulier vocatur 
+          dyaco<lb ed="#C" n="28" break="no"/>nissa. xxxii. distinctione. ergo dyaconatus 
+          <lb ed="#C" n="29"/>vel presbyteratus potest mulieri conferri. 
+          <lb ed="#C" n="30"/>Dico quod illa monialis vocatur dyaconissa 
+          <lb ed="#C" n="31"/>cui ex officio data est potestas legendi 
+          ome<lb ed="#C" n="32" break="no"/>liam non quod habeat ordinem dyaconatus: 
+          <lb ed="#C" n="33"/>sed quia exercet officium illius dyachoni / 
+          <lb ed="#C" n="34"/>tamen non potest proprium officium 
+          dya<lb ed="#C" n="35" break="no"/>coni exercere scilicet ministrare materiam 
+          <lb ed="#C" n="36"/>sacramenti &amp;c. Similiter dico quod vocatur 
+          <lb ed="#C" n="37"/>mulier presbyterissa protempore quo erant 
+          <lb ed="#C" n="38"/>presbyteri vxorati. &amp; sic vocatur non ab 
+          or<lb ed="#C" n="39" break="no"/>dine. sed a viro. Sed apud nos latinos 
+          vbi<lb ed="#C" n="40" break="no"/>castitas non solum coniugalis: sed 
+          simpli<lb ed="#C" n="41" break="no"/>citer est ordini annexa: presbytera potest 
+          di<lb ed="#C" n="42" break="no"/>ci aliqua bona matrona vidua: vel perfecta 
+          <lb ed="#C" n="43"/>inter alias mulieres. Ex predictis patet quod 
+          <lb ed="#C" n="44"/>sit ordo / &amp; de difficultatibus circa 
+          ordi<lb ed="#C" n="45" break="no"/>nem emergentibus. 
+        </p>
+        <p xml:id="jacs34-w88923-d1e747">
+          <lb ed="#C" n="46"/>¶ Sequitur de matrimonio. 
+          <cb ed="#P" n="b"/>
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

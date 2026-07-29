@@ -1,0 +1,313 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="640"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w97647"><!-- sent-l4d37q1 -->
+        <head xml:id="jacs34-w97647-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w97647-Hd1e103" type="question-title">
+          Utrum sacer
+          ordo impediat matrimonium 
+          contrahendum et dirimat 
+          contractum
+        </head>
+        <p xml:id="jacs34-w97647-d1e106">
+          <lb ed="#C" n="74"/>¶ Distinctio. xxxvii
+        </p>
+        <p xml:id="jacs34-w97647-d1e111">
+          <lb ed="#C" n="75"/>INquirit de alio 
+          impedimen<lb ed="#C" n="76" break="no"/>to matrimonii. vtrum sacer
+          <lb ed="#C" n="77"/>ordo impediat matrimonium 
+          <lb ed="#C" n="78"/>contrahendum &amp; dirimat 
+          <lb ed="#C" n="79"/>contractum. 
+        </p>
+        <p xml:id="jacs34-w97647-d1e124">
+          Arguitur quod 
+          <lb ed="#C" n="80"/>non: quia dicit Paulus 
+          pri<lb ed="#C" n="81" break="no"/>ma thimo. iii. loquens 
+          de<lb ed="#C" n="82" break="no"/>episcopo / oportet ipsum esse 
+          irreprehensi<lb ed="#C" n="83" break="no"/>bilem vnius vxoris virum. ergo licebat 
+          epi<lb ed="#C" n="84" break="no"/>scopo habere vxorem. &amp; capit ibidem epsom 
+          <lb ed="#C" n="85"/>pro sacerdote. In oppositum capitulo 
+          pla<lb ed="#C" n="86" break="no"/>cuit. xxii. distinctione vbi prohibetur 
+          pres<lb ed="#C" n="87" break="no"/>byteris / dyachonis / &amp; sudyachonis / 
+          habe<lb ed="#C" n="88" break="no"/>revxores. In hac questione conclusio est 
+          cer<lb ed="#C" n="89" break="no"/>tascilicet quod sacer ordo impedit contrahendum &amp; 
+          <lb ed="#C" n="90"/>dirimit contractum / hoc est / constitutus 
+          <lb ed="#C" n="91"/>in sacris sitentet contrahere peccat. &amp; sic 
+          im<lb ed="#C" n="92" break="no"/>pedit contrahendum. Secundo si tentet con¬ 
+          <pb ed="#P" n="641"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>trahere nichil facit. &amp; sic dirimit contractum 
+          <lb ed="#C" n="2"/>Vnde dirimere contractum non est facere 
+          de<lb ed="#C" n="3" break="no"/>contractu qui fuit quod nichil amplius teneat 
+          <lb ed="#C" n="4"/>quia solum votum solempne hoc facit / sed 
+          <lb ed="#C" n="5"/>est facere quod si tentent contrahere nihil fit &amp; 
+          <lb ed="#C" n="6"/>dirimere contrahendum. &amp; si quis attentet 
+          <lb ed="#C" n="7"/>peccare &amp; illicite agere. Ideo sacer ordo 
+          di<lb ed="#C" n="8" break="no"/>rimit contractum &amp; impedit conrahendum 
+        </p>
+        <p xml:id="jacs34-w97647-d1e177">
+          <lb ed="#C" n="9"/>¶ Sed difficultas est vtrum hoc sit ex 
+          statu<lb ed="#C" n="10" break="no"/>to ecclesie / vel ex statuto christi. Quantum ad 
+          <lb ed="#C" n="11"/>dyaconatum &amp; subd vya. est solum ex statuto 
+          <lb ed="#C" n="12"/>ecclesie / quia aliquando in talibus 
+          ordini<lb ed="#C" n="13" break="no"/>bus contrahebant. &amp; illi ordines non erant 
+          <lb ed="#C" n="14"/>sacri. llli sacri vocantur quibus annexa erat 
+          <lb ed="#C" n="15"/>castitas. Sed de presbyteratu vtrum dirimat 
+          <lb ed="#C" n="16"/>contractum &amp; contrahendum ex solo 
+          statu<lb ed="#C" n="17" break="no"/>to ecclesie vel christi. Dicit doctor quod 
+          secun<lb ed="#C" n="18" break="no"/>dum non videtur probabile. ratio in 
+          primi<lb ed="#C" n="19" break="no"/>tiam ecclesia sacerdotes erant vxorati. &amp; hoc 
+          <lb ed="#C" n="20"/>verum est sed vxorati erant antequam ordinarentur 
+          <lb ed="#C" n="21"/>&amp; licuit vxorato ordinari &amp; suscipere sacros 
+          <lb ed="#C" n="22"/>ordines. Sed vtrum aliquando licuerit 
+          pre<lb ed="#C" n="23" break="no"/>sbytero contrahere est difficultas / &amp; videitur 
+          <lb ed="#C" n="24"/>quod non. immo apud grecos in quibus sacerdo. 
+          <lb ed="#C" n="25"/>tes sunt vxorati / non licet presbytero post 
+          <lb ed="#C" n="26"/>sacros ordines vxorari. &amp; quod plus est 
+          mor<lb ed="#C" n="27" break="no"/>tuo sacerdote: vxor non potest amplius cum 
+          <lb ed="#C" n="28"/>secundo contrahere. ideo non est 
+          vndiqua<lb ed="#C" n="29" break="no"/>que certum / an sit ex statuto ecclesie vel 
+          chri<lb ed="#C" n="30" break="no"/>sti quod sacerdos non possit contrahere. 
+          Mul<lb ed="#C" n="31" break="no"/>ti doctores tenent quod est ex statuto christi &amp; 
+          <lb ed="#C" n="32"/>licet non habeatur in euangelio / tamen 
+          ha<lb ed="#C" n="33" break="no"/>bemus ex traditione apostolorum &amp; 
+          semp<lb ed="#C" n="34" break="no"/>vsque nunc obseruatum est. Se. tho. &amp; doct. 
+          <lb ed="#C" n="35"/>in materia de voto dicunt quod est solum ex 
+          sta<lb ed="#C" n="36" break="no"/>tuto cclesie. &amp; sic practicatum est nuper in 
+          du<lb ed="#C" n="37" break="no"/>catu normanie. Et dicit. S. tho. quod papa 
+          po<lb ed="#C" n="38" break="no"/>test dispensare in voto sollempni quod fit 
+          <lb ed="#C" n="39"/>in sacris ordinibus sed non in voto sollem 
+          <lb ed="#C" n="40"/>ni de ingressum religionis / &amp; videtur multum 
+          <lb ed="#C" n="41"/>probabile quod est solum ex statuto ecclesie quod 
+          <lb ed="#C" n="42"/>presbyter in sacris non potest contrahere. 
+          <lb ed="#C" n="43"/>Sed vtrum hoc sit propter votum quia 
+          su<lb ed="#C" n="44" break="no"/>scipiens ordines vouet sollempniter 
+          prop<lb ed="#C" n="45" break="no"/>terea non potest contrahere / vel an sit solum 
+          <lb ed="#C" n="46"/>quia ecclesia precipit quod non contrahat / cum 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>talis sacerdos non sit impossibilitatus ad 
+          con<lb ed="#C" n="48" break="no"/>trahendum ex precepto diuino sed 
+          huma<lb ed="#C" n="49" break="no"/>no solum / de hoc sunt due opiniones quas 
+          <lb ed="#C" n="50"/>impugnat doct. non potest dici propter 
+          <lb ed="#C" n="51"/>primum / ratio doct. Nullus vouet aliquid 
+          <lb ed="#C" n="52"/>qui simpliciter &amp; absolute itendit facere 
+          op<lb ed="#C" n="53" break="no"/>positum &amp; nunquam adimplere votum / quia 
+          <lb ed="#C" n="54"/>votum importat propositum de aliquo 
+          fa<lb ed="#C" n="55" break="no"/>ciendo cum intentione se obligandi ad 
+          il<lb ed="#C" n="56" break="no"/>lud faciendum. sed sic est quod aliquis 
+          suscipi<lb ed="#C" n="57" break="no"/>ens sacros ordines stat quod non intendat 
+          ser<lb ed="#C" n="58" break="no"/>uare chastitatem. immo stat quod intendat 
+          op<lb ed="#C" n="59" break="no"/>positum &amp; proponit quod non seruabit. ergo 
+          <lb ed="#C" n="60"/>apparet quod non quilibet suscipiens sacros 
+          ordi<lb ed="#C" n="61" break="no"/>nes de facto vouet / cum votum importet 
+          ac<lb ed="#C" n="62" break="no"/>tum animi interiorem qui est propositum 
+          de<lb ed="#C" n="63" break="no"/>aliquo faciendo vel non faciendo in 
+          futu<lb ed="#C" n="64" break="no"/>ro / ille ergo non vouet hoc quam intendit numquam 
+          <lb ed="#C" n="65"/>se facturum hoc &amp;c. Vnde aliquis 
+          suscipi<lb ed="#C" n="66" break="no"/>ens ordines cum intentione non 
+          seruandi<lb ed="#C" n="67" break="no"/>chastitatem / talis intentio non impedit quin 
+          <lb ed="#C" n="68"/>suscipiat caracterem ordinis. ergo non 
+          opor<lb ed="#C" n="69" break="no"/>tet quod suscipiens voueat. Item certum est 
+          ex<lb ed="#C" n="70" break="no"/>doctore ex supradictis / quod episcopus 
+          atten<lb ed="#C" n="71" break="no"/>tens paruulum carentem vsu rationis 
+          or<lb ed="#C" n="72" break="no"/>dinarie de facto ordinat / &amp; tamen ille 
+          pu<lb ed="#C" n="73" break="no"/>er non vouet. immo non est capax voti: quia 
+          <lb ed="#C" n="74"/>de ratione voti est quod sit actus liber. ergo non 
+          <lb ed="#C" n="75"/>est propter votum quod non potest contrahe 
+          <lb ed="#C" n="76"/>re. Tertio / sit aliquis qui metu 
+          cadenteincon<lb ed="#C" n="77" break="no"/>stantem virum ad suscipiendum sacros 
+          or<lb ed="#C" n="78" break="no"/>dines / ille realiter suscipit &amp; in eo 
+          imprimi<lb ed="#C" n="79" break="no"/>tur caracter sicut patet in capit. de iudeis quod 
+          <lb ed="#C" n="80"/>suscipiens baptismum per metum realiter est 
+          <lb ed="#C" n="81"/>baptisatus / eodemmodo de illo dicendum qu 
+          su<lb ed="#C" n="82" break="no"/>scipit ordines. sed sic est / quod nullus potest 
+          obli<lb ed="#C" n="83" break="no"/>gari ex voto per metum cadentem in 
+          con<lb ed="#C" n="84" break="no"/>stantem virum ex torto: vt patet de his qui 
+          <lb ed="#C" n="85"/>vi metu causa fiunt &amp;c. ergo non est 
+          preci<lb ed="#C" n="86" break="no"/>se quod non potest contrahere quia vouet 
+          so<lb ed="#C" n="87" break="no"/>lempniter castitatem. propterea 
+          aliquidi<lb ed="#C" n="88" break="no"/>cunt quod hoc est / quia ecclesia prohibet 
+          contra<lb ed="#C" n="89" break="no"/>here matrimonium existenti in sacris 
+          pro<lb ed="#C" n="90" break="no"/>pterea non potest. &amp; iste modus dicendi non 
+          <lb ed="#C" n="91"/>est sufficiens / patet matrimonium 
+          contra<lb ed="#C" n="92" break="no"/>interdictum ecclesie vt est matrimonium clan¬ 
+          <pb ed="#P" n="642"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>destinum similiter factum tempore 
+          prohi<lb ed="#C" n="2" break="no"/>bito vt in temporibus ab ecclesina 
+          prohibi<lb ed="#C" n="3" break="no"/>tis est verum matrimonium / &amp; tamen 
+          eccle<lb ed="#C" n="4" break="no"/>sia prohibet ne fiat. non potest ergo dici quod 
+          si<lb ed="#C" n="5" break="no"/>presbyter attentet contrahere quod non contra 
+          <lb ed="#C" n="6"/>hit propter prohibitionem ecclesie. ld eo 
+          il<lb ed="#C" n="7" break="no"/>la ratio non sufficit. &amp; ideo ponitur opiniodoc. 
+          <lb ed="#C" n="8"/>que semper visa est michi probabilior quod 
+          prae<lb ed="#C" n="9" break="no"/>sbyter non possit contrahere hoc non est quia 
+          <lb ed="#C" n="10"/>vouet sollempniter: quia si vouet hoc est in 
+          <lb ed="#C" n="11"/>terpretatiue solum. Sed hoc ideo est quia 
+          <lb ed="#C" n="12"/>ecclesia illegitimat. vnde ecclesia prohibet 
+          <lb ed="#C" n="13"/>aliquando contractum matrimonii fieri vt 
+          <lb ed="#C" n="14"/>in clandestino &amp; extra tempora debita / 
+          ve<lb ed="#C" n="15" break="no"/>rumtamen cum si actentent contrahere 
+          reali<lb ed="#C" n="16" break="no"/>ter contrahunt. &amp; hoc quia licet ecclesia prhibeat 
+          <lb ed="#C" n="17"/>non tamen illegitinat contrahentes vt post votum de 
+          ca<lb ed="#C" n="18" break="no"/>stitate prohibuit ne contrahant tamen si 
+          atten<lb ed="#C" n="19" break="no"/>tent contrahunt. Non valet ista 
+          consequen<lb ed="#C" n="20" break="no"/>tia. ecclesia prohibet talem contractum. ergo 
+          <lb ed="#C" n="21"/>ta liter contrahentes illegittimat ad 
+          contra<lb ed="#C" n="22" break="no"/>hendum / sed bene valet ediuerso / ecclesia 
+          il<lb ed="#C" n="23" break="no"/>legitimat illas personas. ergo prohibet 
+          con<lb ed="#C" n="24" break="no"/>tractum inter eas. ideo dico quod tota ratio 
+          quan<lb ed="#C" n="25" break="no"/>re constitutus in sacris ordinibus non 
+          po<lb ed="#C" n="26" break="no"/>test contrahere est illegitinatio ecclesie / sicut 
+          <lb ed="#C" n="27"/>tota ratio quare in tertio &amp; quarto 
+          gra<lb ed="#C" n="28" break="no"/>dibus non fit contractus matrimonii est quia 
+          <lb ed="#C" n="29"/>ecclesia illegitimauit tales personas. &amp; non est 
+          <lb ed="#C" n="30"/>tota ratio quia ecclesia prohibuit. eodemmo 
+          <lb ed="#C" n="31"/>do ecclesia illegitimat constitutos in sacris 
+          <lb ed="#C" n="32"/>ne contrahant cum quacunque / &amp; si attentent 
+          ni<lb ed="#C" n="33" break="no"/>chil faciunt / &amp; istius illegitimationis est 
+          can<lb ed="#C" n="34" break="no"/>rationalis propter eorum officium ad quod 
+          de<lb ed="#C" n="35" break="no"/>putati sunt / quia ad illud peragendum requi 
+          <lb ed="#C" n="36"/>ritur actiuitas intellectus &amp; vis contemplatiua. 
+          <lb ed="#C" n="37"/>Sed actus matrimonialis maxime ista 
+          impe<lb ed="#C" n="38" break="no"/>dit / &amp; sic ecclesia rationaliter illegitimauit. 
+          <lb ed="#C" n="39"/>ergo est tota ratio secundum doct. quia non 
+          <lb ed="#C" n="40"/>possunt contrahere. Dico vltra / ecclesia non 
+          <lb ed="#C" n="41"/>potest vxoratum impedire quin suscipiat 
+          or<lb ed="#C" n="42" break="no"/>dinem si attentet: quia ecclesia non habet 
+          po<lb ed="#C" n="43" break="no"/>testatem super sacramenta quam sacramenta non 
+          <lb ed="#C" n="44"/>sunt contractus facere quod si conferantur a 
+          mini<lb ed="#C" n="45" break="no"/>stro ydoneo quin operentur / vt non potest 
+          <lb ed="#C" n="46"/>ecclesia facere quod si baptismus alicui paruu¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>lo applicetur quin habeat suum effectum&amp; 
+          <lb ed="#C" n="48"/>imprimatur caracter. eodem modo de ordine 
+          <lb ed="#C" n="49"/>tamen sacramentum matrimonii est cum hoc 
+          <lb ed="#C" n="50"/>contractus &amp; quia contractus dependet a 
+          su<lb ed="#C" n="51" break="no"/>periorem egrum qui contrahunt. propterea 
+          <lb ed="#C" n="52"/>ecclesia potest facere quod talis contractus inter 
+          <lb ed="#C" n="53"/>cotrahentes sit nullus. &amp; sic facit de eo 
+          qui<lb ed="#C" n="54" break="no"/>suscepit sacros ordines in ordine ad 
+          quem<lb ed="#C" n="55" break="no"/>libet mulierem. Arguitur sic / aliquando 
+          li<lb ed="#C" n="56" break="no"/>cuit dya. &amp; subdya. ducere vxorem ita quod 
+          du<lb ed="#C" n="57" break="no"/>cendo non peccauit neque peccat / &amp; erat verum 
+          <lb ed="#C" n="58"/>matrimonium / capio illud tempus ill ius 
+          pri<lb ed="#C" n="59" break="no"/>me illegitimationis ab ecclesia / tunc arguitur 
+          <lb ed="#C" n="60"/>sic. lste qui erat subdya. ante illam 
+          illegitti<lb ed="#C" n="61" break="no"/>mationem qui nunquam contraxerat efficiebatur 
+          <lb ed="#C" n="62"/>illegitimus ita quod postea non poterat 
+          con<lb ed="#C" n="63" break="no"/>trahere. tunc arguitur sic. Ecclesia non praest 
+          ali<lb ed="#C" n="64" break="no"/>quem obligare ad opera consilii nisi ex 
+          ali<lb ed="#C" n="65" break="no"/>quo facto aut peccato eius sed sic est quod talis 
+          <lb ed="#C" n="66"/>qui erat dyacho. antequam fieret talis 
+          illegiti<lb ed="#C" n="67" break="no"/>matio ab ecclesia non tenebatur ad opera 
+          <lb ed="#C" n="68"/>consilii ante illam illegitimationem / nec 
+          <lb ed="#C" n="69"/>est aliquod opus eius post vel tunc per quod 
+          <lb ed="#C" n="70"/>obligetur ad castitatem / quia non suscepit 
+          <lb ed="#C" n="71"/>ordinem de nouo / nec vouet nec commisit 
+          <lb ed="#C" n="72"/>culpam propter quam debeat obligari ad 
+          <lb ed="#C" n="73"/>castitatem ab ecclesia. Vnde ocham in 
+          ter<lb ed="#C" n="74" break="no"/>tia parte dyalogi ait / nunquam ecclesia potest 
+          a<lb ed="#C" n="75" break="no"/>licui iniungere consilium ipso 
+          contradicen<lb ed="#C" n="76" break="no"/>te vel saltem nisi faciat opus exterius cui sit 
+          <lb ed="#C" n="77"/>annexum votum castitatis / vel nisi pro 
+          pec<lb ed="#C" n="78" break="no"/>cato: hic est quod propter peccatum iniungit 
+          <lb ed="#C" n="79"/>aliquando ingressum arctissime religionis. 
+          <lb ed="#C" n="80"/>sed talis dyaco. non commisit &amp;c. immo 
+          dif<lb ed="#C" n="81" break="no"/>sentiebat illegitimationi. ergo ecclesia non 
+          <lb ed="#C" n="82"/>potest eum ligare. &amp; sic ista illegitimatio 
+          <lb ed="#C" n="83"/>non ligat omnes dyaco. &amp; subdyaco. 
+          <lb ed="#C" n="84"/>Quantum ad hoc diceretur quod statutum non 
+          <lb ed="#C" n="85"/>extendebatur ad eos qui ante statutum erant 
+          <lb ed="#C" n="86"/>in sacris constituti. quia statuta non se extem 
+          <lb ed="#C" n="87"/>dunt ad preterita sed ad futura / ergo vide 
+          <lb ed="#C" n="88"/>tur quod statutum solum extendebatur ad eos 
+          <lb ed="#C" n="89"/>qui erant suscepturi facros ordines. Dicere 
+          <lb ed="#C" n="90"/>tur facile quod extendebatur ad futura. vt sub 
+          <lb ed="#C" n="91"/>dyaconi siue ante siue post quin sunt in 
+          tempo<lb ed="#C" n="92" break="no"/>re futuro contracturi non cotrahant. quia 
+          <pb ed="#P" n="643"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>constitutio illa se extendit ad omnes contra 
+          <lb ed="#C" n="2"/>ctus futuros. Contra / ergo ecclesia obligat 
+          <lb ed="#C" n="3"/>ad opus supererogationis absque 
+          consensu<lb ed="#C" n="4" break="no"/>&amp; peccato. dico quod sic pro aliquam 
+          rationabili<lb ed="#C" n="5" break="no"/>causa. Dico secundo quod ecclesia non potest 
+          <lb ed="#C" n="6"/>iniungere certe persone sine consensu eius aut 
+          <lb ed="#C" n="7"/>peccato opus supererogationis &amp; non 
+          obli<lb ed="#C" n="8" break="no"/>gentur alii / sed ecclesia bene potest impone 
+          <lb ed="#C" n="9"/>re castitatem alicui toti scatui. &amp; per illud 
+          <lb ed="#C" n="10"/>statutum quo ecclesia impont alicui vni 
+          to<lb ed="#C" n="11" break="no"/>ti statui non certe persone singulari stat 
+          ali<lb ed="#C" n="12" break="no"/>quem esse obligatum ad castitatem non 
+          ex<lb ed="#C" n="13" break="no"/>consensu nec ratione alicuius facti ab 
+          ip<lb ed="#C" n="14" break="no"/>so post illud institutum / neque ratione pec¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="15"/>cati: sed quia est illius status cui imponit 
+          ec<lb ed="#C" n="16" break="no"/>clesia illud statutum. &amp; sic dya. &amp; subdya. 
+          <lb ed="#C" n="17"/>post statutum non poterant contrahere / sed 
+          <lb ed="#C" n="18"/>qui prius contraxerant inter illos erat verum 
+          <lb ed="#C" n="19"/>mat rimonium. 
+          <lb ed="#C" n="20"/>Et hic finit /candide lector)/ clarissimi doa¬
+          o<lb ed="#C" n="21" break="no"/>ris theologi magistri Iacobi Almain 
+          seno<lb ed="#C" n="22" break="no"/>nensis perutilis in quartum lectura quam 
+          vl<lb ed="#C" n="23" break="no"/>tra arduis interceptus negotiis protendere 
+          <lb ed="#C" n="24"/>non valuit: a quodam suo discipulo 
+          ipso<lb ed="#C" n="25" break="no"/>legente excepta &amp; in presentem formulam 
+          <lb ed="#C" n="26"/>fideliter redacta. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

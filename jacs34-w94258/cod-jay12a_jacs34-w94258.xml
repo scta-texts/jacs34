@@ -1,0 +1,817 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="624"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w94258"><!-- sent-l4d33q1 -->
+        <head xml:id="jacs34-w94258-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w94258-Hd1e103" type="question-title">Circa matrimonium antiquorum 
+          patrum</head>
+        <p xml:id="jacs34-w94258-d1e106">
+          <lb ed="#C" n="82"/>¶ Distinctio Trigesimatertia.
+        </p>
+        <p xml:id="jacs34-w94258-d1e111">
+          <lb ed="#C" n="83"/>CIRCA 
+          DISTINCTIO<lb ed="#C" n="84" break="no"/>nem. vxxiii. in qua agitur 
+          <lb ed="#C" n="85"/>de matrimonio antiquo 
+          <lb ed="#C" n="86"/>rum patrum. Et quia 
+          dif<lb ed="#C" n="87" break="no"/>ficultas est quo modo 
+          po<lb ed="#C" n="88" break="no"/>test reddi debitum 
+          con<lb ed="#C" n="89" break="no"/>iugale vbi est pluralitas 
+          <lb ed="#C" n="90"/>vxorum quia stat quod omnes simul petant / &amp; 
+          <lb ed="#C" n="91"/>sic homo esset <sic>imposibilitatus</sic> ad reddendum 
+          <lb ed="#C" n="92"/>Ideo in ista. xxxiii. distinctione inquirit do¬ 
+          <pb ed="#P" n="625"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>ctor consequenter ad magistrum de bigamia 
+          <lb ed="#C" n="2"/>de pluralitate vxorum / &amp; tanguntur due 
+          dif<lb ed="#C" n="3" break="no"/>ficultates circa matrimonium antiquorum 
+          <lb ed="#C" n="4"/>patrum. primo de pluralitate vxorum quod 
+          <lb ed="#C" n="5"/>licitum erat illis / secundo queritur de 
+          repu<lb ed="#C" n="6" break="no"/>dio / repudiabat enim in lege vir habens 
+          vxo<lb ed="#C" n="7" break="no"/>rem sibi non placentem. 
+        </p>
+        <p xml:id="jacs34-w94258-d1e157">
+          Circa materiam 
+          de<lb ed="#C" n="8" break="no"/>bigamia facit duas questiones. prima vtrum 
+          <lb ed="#C" n="9"/>vxores aliquando fuerit licitum habere plures 
+          vxo<lb ed="#C" n="10" break="no"/>res: Secunda / vtrum bigamus &amp; post ea 
+          bap<lb ed="#C" n="11" break="no"/>tisatus non sit amplius bigamus &amp; 
+          pos<lb ed="#C" n="12" break="no"/>sit ordines recipere.
+        </p>
+        <p xml:id="jacs34-w94258-d1e171">
+          ¶ Quantum ad primam 
+          <lb ed="#C" n="13"/>arguitur quod non / illud non est nec vnquam 
+          fu<lb ed="#C" n="14" break="no"/>it licitum quod est contra legem nature / sed 
+          <lb ed="#C" n="15"/>habere plures vxores est contra legem nature 
+          <lb ed="#C" n="16"/>igitur. nam tempore nature institute dictum est / 
+          <lb ed="#C" n="17"/>erunt duo in carne vna &amp; non ponuntur tres 
+          <lb ed="#C" n="18"/>aut quatuor igitur / In oppositum arguitu / 
+          <lb ed="#C" n="19"/>Abraham / &amp; ali i / vt Dauid plures vxores 
+          <lb ed="#C" n="20"/>habuerunt &amp; plures ancillas &amp; illi non 
+          vi<lb ed="#C" n="21" break="no"/>tuperantur / ergo habere plures est licitum 
+        </p>
+        <p xml:id="jacs34-w94258-d1e193">
+          <lb ed="#C" n="22"/>¶ Dico primo quod questio dupliciter 
+          intelli<lb ed="#C" n="23" break="no"/>gitur. vtrum sit licitum successie vnam 
+          <lb ed="#C" n="24"/>post aliam habere plures / &amp; sic de illo 
+          sensu<lb ed="#C" n="25" break="no"/>non est questio / nam aliqui fuerunt 
+          heretici<lb ed="#C" n="26" break="no"/>condemnati dicentes. quod mortua prima non 
+          <lb ed="#C" n="27"/>licebat conuolare ad secundas nuptias. 
+          Se<lb ed="#C" n="28" break="no"/>cundus sensus est / an sit licitum habere plures 
+          <lb ed="#C" n="29"/>simul &amp; semel &amp; sic querit questio &amp; doct. 
+          <lb ed="#C" n="30"/>duo facit. Primo inquirit cum matrimonium 
+          <lb ed="#C" n="31"/>sit quidam contractus quid requiritur ad 
+          <lb ed="#C" n="32"/>iusticiam simpliciter in isto contractu 
+          reperi<lb ed="#C" n="33" break="no"/>endam. secundo quid in casu / vnde vt 
+          contra<lb ed="#C" n="34" break="no"/>ctus iste sit iustus / vt in aliis contractibus 
+          re<lb ed="#C" n="35" break="no"/>quiritur inter res permutandas quantum ad 
+          il<lb ed="#C" n="36" break="no"/>lum finem ad quem permutantur equalitas 
+          si<lb ed="#C" n="37" break="no"/>cut in. xv. distinctione dictum est quod medium 
+          iu<lb ed="#C" n="38" break="no"/>sticie commutatiue est equalitas. Nam in 
+          omni<lb ed="#C" n="39" break="no"/>iusticia commutatiua requiritur equalicas vt 
+          <lb ed="#C" n="40"/>si sit venditio inter rem &amp; precium / si permu 
+          <lb ed="#C" n="41"/>tatio inter res permutatas &amp; sic de aliis 
+          spe<lb ed="#C" n="42" break="no"/>ciebus iusticie commutatiue / cum ergo iste 
+          con<lb ed="#C" n="43" break="no"/>tractus matrimonialis sit verus contractus 
+          <lb ed="#C" n="44"/>&amp; permutatio quedam vera est vna species 
+          iu<lb ed="#C" n="45" break="no"/>sticie commutatiue inter res que permutantur 
+          <lb ed="#C" n="46"/>vt contractus sit licitus requiritur equalitas 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>adminus secundum dictamem recte rationis 
+          <lb ed="#C" n="48"/>secundum veram opinionem / &amp; secundum aliam 
+          equa<lb ed="#C" n="49" break="no"/>litas rei &amp; hoc ad illum finem ad quem fit talis 
+          per<lb ed="#C" n="50" break="no"/>mutatio / nam stat res que inter se sunt inequam 
+          <lb ed="#C" n="51"/>les permutari sed equales quantum ad finem 
+          <lb ed="#C" n="52"/>ad quem permutantur. Vnde matrimo 
+          nii<lb ed="#C" n="53" break="no"/>duplex est finis. Primus procreatio prolis 
+          <lb ed="#C" n="54"/>Secundus vitatio fornicationis seu reditio 
+          <lb ed="#C" n="55"/>debiti. primus est essentialis &amp; 
+          principalior<lb ed="#C" n="56" break="no"/>&amp; ad hunc finem in tempore nature 
+          institu<lb ed="#C" n="57" break="no"/>te institutum est matrimonium in officium. 
+          <lb ed="#C" n="58"/>id est in procreationem prolis. &amp; quantum ad 
+          <lb ed="#C" n="59"/>istum primum finem scilicet procreationem 
+          pro<lb ed="#C" n="60" break="no"/>lis plus valet vir quam mulier: quia vir potest 
+          <lb ed="#C" n="61"/>simul fecundare multas mulieres / sed 
+          muli<lb ed="#C" n="62" break="no"/>er non nisi ab vno viro fecundari potest / ideo 
+          <lb ed="#C" n="63"/>plus valet vir. sed quantum ad secundum finem / 
+          <lb ed="#C" n="64"/>aliquando plus valet mulier / quia potest red 
+          <lb ed="#C" n="65"/>dere sepius quam vir / &amp; vt iste contractus sit 
+          iu<lb ed="#C" n="66" break="no"/>sfus adminus oportet seruare equalitatem 
+          ra<lb ed="#C" n="67" break="no"/>tionis sed vt sit completio iusticie &amp; deter 
+          <lb ed="#C" n="68"/>minatio siue approbatio superiorum. nam 
+          si<lb ed="#C" n="69" break="no"/>cut habitum est in omni contractu vt sit 
+          vali<lb ed="#C" n="70" break="no"/>dus oportet quod non sit auctoritate 
+          superio<lb ed="#C" n="71" break="no"/>ris prohibitus siue reprobatus a quo 
+          de<lb ed="#C" n="72" break="no"/>pendent contrahentes in contrahendo / &amp; 
+          <lb ed="#C" n="73"/>si sit reprobatus est iniustus. ideo 
+          comple<lb ed="#C" n="74" break="no"/>tio iusticie / &amp; vt sit iustus requiritur 
+          app<lb ed="#C" n="75" break="no"/>batio adminus non reprobatio ipsius 
+          su<lb ed="#C" n="76" break="no"/>perioris. idest dei a quo dependent 
+          contra<lb ed="#C" n="77" break="no"/>hentes in contrahendo / &amp; sic est contractus 
+          iu<lb ed="#C" n="78" break="no"/>stus quia approbatus. Sed vtrum aliquando 
+          <lb ed="#C" n="79"/>fuerit licitum in casu habere plures? Hoc est 
+          <lb ed="#C" n="80"/>an ille contractus erat iustus in quo idem 
+          vir<lb ed="#C" n="81" break="no"/>contrahebat &amp; habebat plures simul &amp; 
+          se<lb ed="#C" n="82" break="no"/>mel hoc est seclusa dispensatione dei / an erat 
+          <lb ed="#C" n="83"/>licitum quod idem vir cum pluribus contrahe 
+          <lb ed="#C" n="84"/>ret ita quod non fuisset specialis approbatio 
+          <lb ed="#C" n="85"/>nec specialis reprobatio illorum 
+          contractu<lb ed="#C" n="86" break="no"/>um: Secundo an fuerit licitum cum 
+          dispen<lb ed="#C" n="87" break="no"/>satione. Depalude allegat duas 
+          opinio<lb ed="#C" n="88" break="no"/>nes &amp; Bonauentura videtur declinare ad 
+          <lb ed="#C" n="89"/>vnam videlicet quod ex consensu prime 
+          muli<lb ed="#C" n="90" break="no"/>eris erat licitum contrahere cum secunda. 
+          <lb ed="#C" n="91"/>dum modo non esset vel non sit specialis 
+          re<lb ed="#C" n="92" break="no"/>probatio dei de non contrahendo cum secunda. 
+          <pb ed="#P" n="626"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>&amp; quod requiratur consensus prine mulieris fundanc 
+          <lb ed="#C" n="2"/>se in facto sarre cum apparentia. quia 
+          habe<lb ed="#C" n="3" break="no"/>tur Gene. xvi. quod dedit agar abrahe &amp; sic 
+          fu<lb ed="#C" n="4" break="no"/>it vera vxor. Alia ratio eorum / sicut mulier 
+          <lb ed="#C" n="5"/>potest renunciare totaliter iuri suo ita quod si post 
+          <lb ed="#C" n="6"/>ea petat non tenebitur vir reddere / ita potest 
+          <lb ed="#C" n="7"/>renunciare parti iuris sui id est particulariter 
+          <lb ed="#C" n="8"/>iuri suo cedere quod transferat ius quod cedit in 
+          <lb ed="#C" n="9"/>aliam. &amp; hoc videtur licitum dum modo non 
+          <lb ed="#C" n="10"/>sit specialis reprobatio superioris. Ideo 
+          di<lb ed="#C" n="11" break="no"/>cunt quod antequam efficeretur specialis 
+          reproba<lb ed="#C" n="12" break="no"/>tio quod de consensu prime poterat vir in aliam 
+          <lb ed="#C" n="13"/>potest atem partialem sui corporis 
+          transfer<lb ed="#C" n="14" break="no"/>re. Alia est opinio communior quam 
+          ferme<lb ed="#C" n="15" break="no"/>tenent omnes doct. quod nisi fuerit specialis 
+          re<lb ed="#C" n="16" break="no"/>uelatio &amp; concessio &amp; dispensatio dei viuem 
+          <lb ed="#C" n="17"/>te prima nunquam potest cum secunda contra 
+          <lb ed="#C" n="18"/>here / ratio est nam vir &amp; mulier quantum ad hoc 
+          vi<lb ed="#C" n="19" break="no"/>dentur pares. ita quod vir habet potestatem 
+          su<lb ed="#C" n="20" break="no"/>per corpus mulieris &amp; econtra / sed nunquam 
+          fu<lb ed="#C" n="21" break="no"/>it licitum absque reuelatione quod mulier 
+          con<lb ed="#C" n="22" break="no"/>traheret cum secundo etiam ex consensu 
+          vi<lb ed="#C" n="23" break="no"/>ri ipso viuente / ergo seclusa omnimoda 
+          re<lb ed="#C" n="24" break="no"/>probatione dum modo non sit specialis 
+          con<lb ed="#C" n="25" break="no"/>cessio de viro non potest cum secundamuli 
+          <lb ed="#C" n="26"/>ere contrahere viuente prima. Numquam fuit 
+          lici<lb ed="#C" n="27" break="no"/>citum quamuis non fuisset specialis reprobatio 
+          <lb ed="#C" n="28"/>quod mulier contraheret cum secundo viro etiam 
+          <lb ed="#C" n="29"/>de consensu viri / ergo nec per consensum 
+          <lb ed="#C" n="30"/>mulieris fuit licitum viro contrahere cum 
+          se<lb ed="#C" n="31" break="no"/>cunda. &amp; ideo si fuit licitum hoc fuit ex 
+          disposi<lb ed="#C" n="32" break="no"/>tione diuina. &amp; sic tota completio iusticie in 
+          <lb ed="#C" n="33"/>illis contractibus fuit dispensatio diuina. 
+          <lb ed="#C" n="34"/>Nam quantuncumque quis sit danes rei 
+          nichilomi<lb ed="#C" n="35" break="no"/>nus illa res est dei ac si nullus alius 
+          domini<lb ed="#C" n="36" break="no"/>um haberet vt tantum dominium habet deus 
+          <lb ed="#C" n="37"/>in libro meo ac si nullius esset / ergo 
+          corpo<lb ed="#C" n="38" break="no"/>ra viri &amp; mulieris quamuis transtulerint 
+          adin<lb ed="#C" n="39" break="no"/>uicem adhuc sunt dei quantum ad polenum 
+          do<lb ed="#C" n="40" break="no"/>minium. &amp; deus potest totaliter aufferre 
+          cor<lb ed="#C" n="41" break="no"/>pus viri a muliere. &amp; eodem modo potest 
+          <lb ed="#C" n="42"/>partialiter remanente dominio prime 
+          muli<lb ed="#C" n="43" break="no"/>eris partiali. ergo hoc ex dispensatione 
+          di<lb ed="#C" n="44" break="no"/>uina fuit factum / quod autem debuit 
+          dispen<lb ed="#C" n="45" break="no"/>sari est ratio. Nam quandocumque aliquid ordinatur 
+          <lb ed="#C" n="46"/>ad duos fines ad vnue principalem / &amp; ad alium 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>minus principalem obseruationi minus 
+          prin<lb ed="#C" n="48" break="no"/>cipalis aliquando derogandum est propter 
+          <lb ed="#C" n="49"/>assecutionem finis magis principalis. sed sic est 
+          <lb ed="#C" n="50"/>quod matrimonium est ordinatum ad duos 
+          fi<lb ed="#C" n="51" break="no"/>nes / ad principaliorem qui est procreatio 
+          pro<lb ed="#C" n="52" break="no"/>lis / &amp; ad redditionem debiti siue vitationem 
+          <lb ed="#C" n="53"/>fornicationis quod est finis minus 
+          princi<lb ed="#C" n="54" break="no"/>palis / &amp; vbi non potest esse consecutio 
+          fi<lb ed="#C" n="55" break="no"/>nis principalis absque derogatione finis 
+          mi<lb ed="#C" n="56" break="no"/>nus pricipalis potest illi derogari: sed 
+          vbi<lb ed="#C" n="57" break="no"/>erat paucitas prolis ad cultum diuinum non 
+          po<lb ed="#C" n="58" break="no"/>terat ampliari nisi idem vir plures haberet 
+          <lb ed="#C" n="59"/>vxores. Ideo congruum fuit vt derogaretur 
+          <lb ed="#C" n="60"/>fini minus principali / ergo fuit dispensatum 
+          <lb ed="#C" n="61"/>in lege / sed vbi &amp; quando / non habetur 
+          ex<lb ed="#C" n="62" break="no"/>pressus passus / &amp; quod hoc sit modo reuocatum 
+          <lb ed="#C" n="63"/>habetur matthei. xix. vbi dicitur quod vir 
+          pro<lb ed="#C" n="64" break="no"/>pter fornicationem habeat vxorem. &amp; subium 
+          <lb ed="#C" n="65"/>gitur si aliam duxerit iam mechatur. ideo 
+          du<lb ed="#C" n="66" break="no"/>cere secundam est peccatum / ergo iam &amp; tunc est 
+          re<lb ed="#C" n="67" break="no"/>uocata dispensatio qua perm ittebatur 
+          ha<lb ed="#C" n="68" break="no"/>bere plures. immo reprobatus secundus 
+          con<lb ed="#C" n="69" break="no"/>tractus. Ideo in noua lege nullus potest 
+          se<lb ed="#C" n="70" break="no"/>cundam ducere propter quancumque necessitatem / 
+          <lb ed="#C" n="71"/>aut vtilitatem immo si attentet nihil facit nec 
+          ne<lb ed="#C" n="72" break="no"/>cessario ecclesia potest dispensare quod secundam 
+          <lb ed="#C" n="73"/>habeat viuente prima quia est specialis 
+          inhi<lb ed="#C" n="74" break="no"/>bitio dei. Et sic iam est reprobatum quod in 
+          <lb ed="#C" n="75"/>lege erat approbatum.
+        </p>
+        <p xml:id="jacs34-w94258-d1e521">
+          ¶ Difficultas est cum 
+          <lb ed="#C" n="76"/>in lege erat licitum habere plures vxores an 
+          <lb ed="#C" n="77"/>etiam erat licitum habere concubinas / &amp; 
+          vi<lb ed="#C" n="78" break="no"/>detur quod sic. nam Iacob ingressus est ad 
+          ancil<lb ed="#C" n="79" break="no"/>las &amp; similiter Dauid. ergo concubinatus 
+          <lb ed="#C" n="80"/>in lege erat licitus. &amp; sic erat dispensatum in 
+          <lb ed="#C" n="81"/>lege habere concubinas. Bonauentura 
+          vi<lb ed="#C" n="82" break="no"/>detur expresse hoc dicere. Sed regulariter 
+          <lb ed="#C" n="83"/>omnes doctores tenent oppositum. videli 
+          <lb ed="#C" n="84"/>cet quod in precepto / non mechaberis omnis 
+          <lb ed="#C" n="85"/>actus non vxorius prohibetur. Ideo 
+          opor<lb ed="#C" n="86" break="no"/>tet fateri quod ille erant realiter vxores: sed non 
+          <lb ed="#C" n="87"/>erant vxores nisi de consensu vxorum 
+          prin<lb ed="#C" n="88" break="no"/>cipalium vel vxoris principalis ita quod non 
+          te<lb ed="#C" n="89" break="no"/>nebatur eis reddere debitum qui eas 
+          accepe<lb ed="#C" n="90" break="no"/>rat contradicente vxore vel vxoribus 
+          prin<lb ed="#C" n="91" break="no"/>cipalibus. Ideo vocabantur concubine &amp; 
+          an<lb ed="#C" n="92" break="no"/>cille quuis essent realiter vxores alias concu¬ 
+          <pb ed="#P" n="627"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>binatus fuisset permissus in lege quod videitur 
+          <lb ed="#C" n="2"/>absurdum. Aliud potest queri cum habebant 
+          <lb ed="#C" n="3"/>plures vxores si omnes simul petiuissent 
+          de<lb ed="#C" n="4" break="no"/>bitum / quid tunc faciendum fuisset viro 
+          ha<lb ed="#C" n="5" break="no"/>benti plures: Aliqui dicunt quod illi quam prius 
+          <lb ed="#C" n="6"/>habuisset. sed quia dictum est quod secundum 
+          <lb ed="#C" n="7"/>matrimonium nullo modo dependebat 
+          a<lb ed="#C" n="8" break="no"/>consensu prime vxoris / sed quia deus 
+          dispen<lb ed="#C" n="9" break="no"/>sauerat &amp; equaliter erant vxores. apparet 
+          <lb ed="#C" n="10"/>michi dicendum quod indifferenter ad voluntatem 
+          <lb ed="#C" n="11"/>viri poterant reddere debitum sicut si duo 
+          es<lb ed="#C" n="12" break="no"/>sent in extrema necessitate &amp; non possum 
+          <lb ed="#C" n="13"/>succurrere nisi vni possum indifferenter 
+          cui<lb ed="#C" n="14" break="no"/>cunque volo succurrere &amp; non peccabo non 
+          <lb ed="#C" n="15"/>succurrendo alteri. Eodem modo videtur 
+          <lb ed="#C" n="16"/>hic dicendum. Aliqui dicunt quod eas debet 
+          <lb ed="#C" n="17"/>concordare &amp; si non posset committant sortem 
+          <lb ed="#C" n="18"/>sed hoc est ridiculum. Et sic patet de 
+          matrimo<lb ed="#C" n="19" break="no"/>nio antiquorum patrum. &amp; ad argumentum 
+          <lb ed="#C" n="20"/>factum in principio questionis quia bigamia 
+          <lb ed="#C" n="21"/>est contra legem nature. Genesis id et. Erunt 
+          <lb ed="#C" n="22"/>duo in carne vna. dico quod non est contra 
+          pri<lb ed="#C" n="23" break="no"/>cipia legis nature nec contra conclusioens 
+          neces<lb ed="#C" n="24" break="no"/>sario &amp; euidenter sequentes ex illis / sed illud 
+          <lb ed="#C" n="25"/>dicitur esse contra legem naturc id est contra 
+          ea<lb ed="#C" n="26" break="no"/>que sunt conformia legi nature / &amp; in 
+          tali<lb ed="#C" n="27" break="no"/>bus potest deus dispensare &amp; non in 
+          prin<lb ed="#C" n="28" break="no"/>cipiis &amp; conclusionibus euidenter sequen 
+          <lb ed="#C" n="29"/>tibus ex principiis legis nature. 
+        </p>
+        <p xml:id="jacs34-w94258-d1e628">
+          <lb ed="#C" n="30"/>¶ Ad secundum. 
+          <lb ed="#C" n="31"/>lsum est vtrum licuerit aliquando 
+          contrahe<lb ed="#C" n="32" break="no"/>re cum pluribus / &amp; quia ex illo 
+          contra<lb ed="#C" n="33" break="no"/>ctu oritur bigamia siue contraxerit cum 
+          <lb ed="#C" n="34"/>pfibus sil viuentibus siue successine puta prima 
+          <lb ed="#C" n="35"/>mortua contraxerit cum secunda.
+        </p>
+        <p xml:id="jacs34-w94258-d1e644">
+          ¶ Queritur vtrum 
+          <lb ed="#C" n="36"/>qui contraxit cum pluribus ante baptismum 
+          <lb ed="#C" n="37"/>possit post baptismum ad sacros ordines 
+          pro<lb ed="#C" n="38" break="no"/>moueri/ Arguitur quod non / auctoritate Hie 
+          <lb ed="#C" n="39"/>ronimi qui dicit expresse quod non imputatur 
+          ei<lb ed="#C" n="40" break="no"/>contractus qui cum pluribus ante baptismum 
+          <lb ed="#C" n="41"/>contraxit. &amp; ponitur distinctione. xx vi.c. i. 
+          <lb ed="#C" n="42"/>lgitur non incurrit irregularitatem. 
+        </p>
+        <p xml:id="jacs34-w94258-d1e662">
+          <lb ed="#C" n="43"/>¶ Opositum arguitur auctoritate 
+          Au<lb ed="#C" n="44" break="no"/>gustini super epistolam ad titum. &amp; 
+          po<lb ed="#C" n="45" break="no"/>nitur distinctione. xx vi.c.d ii.
+        </p>
+        <p xml:id="jacs34-w94258-d1e672">
+          ¶ Doct. duo 
+          fa<lb ed="#C" n="46" break="no"/>cit primo inquirit quid sit tenendum. Secundo 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>propterquam causam.
+        </p>
+        <p xml:id="jacs34-w94258-d1e681">
+          ¶ Circa primum quid 
+          <lb ed="#C" n="48"/>tenendum est fuit antiqua disceptatio inter 
+          <lb ed="#C" n="49"/>Hieronymum &amp; Augustinum. vt patet 
+          ex<lb ed="#C" n="50" break="no"/>auctoritatibus eorum / aliqui sequuti sunt 
+          <lb ed="#C" n="51"/>Hieronymum vt Henricus degandauo. sed 
+          <lb ed="#C" n="52"/>maior pars doct. augusti. sicut regulariter 
+          <lb ed="#C" n="53"/>faciunt in questionibus / sed in transsatione 
+          <lb ed="#C" n="54"/>sequuntur plus hieronymum vt patet de cessatio 
+          <lb ed="#C" n="55"/>ne legalium regulariter tenetur 
+          Augusti<lb ed="#C" n="56" break="no"/>nus &amp; non Hieronymus. Dicebat ergo hie 
+          <lb ed="#C" n="57"/>ronymus &amp; post eum henricus quod qui 
+          contra<lb ed="#C" n="58" break="no"/>xit cum pluribus ante baptismum vel cum 
+          vna<lb ed="#C" n="59" break="no"/>&amp; post baptismum cum alia non est irtegula 
+          <lb ed="#C" n="60"/>ris / &amp; huius opinionis sunt apparentie. 
+          pri<lb ed="#C" n="61" break="no"/>ma quia irregularitas contrahitur ex 
+          statu<lb ed="#C" n="62" break="no"/>to ecclesie sed ante baptismum nullus est sub 
+          <lb ed="#C" n="63"/>iectus ecdlesie / quia non est adhuc pars 
+          eccle<lb ed="#C" n="64" break="no"/>sie. vt ait apostolus non est michi cure 
+          de<lb ed="#C" n="65" break="no"/>isque foris sunt / nam non est data petro 
+          <lb ed="#C" n="66"/>&amp; apostolis cura nisi de iis que sunt in 
+          ec<lb ed="#C" n="67" break="no"/>dlesia / &amp; per consequens nec successoribus 
+          <lb ed="#C" n="68"/>petri. ergo ante baptismum non 
+          contrahi<lb ed="#C" n="69" break="no"/>tur irregularitas hinc est quod homicida vt 
+          eti<lb ed="#C" n="70" break="no"/>am tenet augustinus &amp; omnes ante 
+          baptis<lb ed="#C" n="71" break="no"/>mum postea baptisatus non est irregularis 
+          <lb ed="#C" n="72"/>quia vt dictum est irregularitas contrahitur 
+          <lb ed="#C" n="73"/>ex statuto ecclesie cui tempore 
+          homicidii<lb ed="#C" n="74" break="no"/>non subiiciebatur / ergo nec punitioni 
+          ec<lb ed="#C" n="75" break="no"/>clesie / hinc est etiam quod non baptisatus 
+          per<lb ed="#C" n="76" break="no"/>cutiens clericum non est excommunicatus 
+          <lb ed="#C" n="77"/>Secundo &amp; ista est ratio Henrici / nunquam 
+          ali<lb ed="#C" n="78" break="no"/>quis pro tempore pro quo non est natus 
+          <lb ed="#C" n="79"/>suscipere habitum est capax priuationis 
+          <lb ed="#C" n="80"/>illius habitus vt catulus ante nonum dien non 
+          <lb ed="#C" n="81"/>est capax habitus videndi / ideo non dicitur 
+          <lb ed="#C" n="82"/>cecus / quia priuatio importat semper 
+          apti<lb ed="#C" n="83" break="no"/>tudinem pro tempore &amp;c. sed ante 
+          baptis<lb ed="#C" n="84" break="no"/>mum homo non est capax ordinis. immo 
+          si<lb ed="#C" n="85" break="no"/>quantum ad apparentiam efficeretur presbyter 
+          es<lb ed="#C" n="86" break="no"/>set reordinandus. ergo si non est capax 
+          ordi<lb ed="#C" n="87" break="no"/>nis ante baptismum non videtur capax 
+          irregu<lb ed="#C" n="88" break="no"/>laritatis. quia irregularitas non dicit nisi 
+          pri<lb ed="#C" n="89" break="no"/>uationem ad illum habitum. &amp; per 
+          conse<lb ed="#C" n="90" break="no"/>quens apparet quod potest suscipere sacros 
+          or<lb ed="#C" n="91" break="no"/>dines. Sed doct. est alterius sententie post 
+          <lb ed="#C" n="92"/>Augustinum conformiter ad maiorem partem 
+          <pb ed="#P" n="628"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>doctorum quod hoincida ante baptismum post 
+          bap<lb ed="#C" n="2" break="no"/>tismum non est irregfaris sed bigamus ante 
+          ba<lb ed="#C" n="3" break="no"/>ptismum post baptismum est irregularis. Et 
+          <lb ed="#C" n="4"/>ad argumentum Henrici concedo quod ante 
+          <lb ed="#C" n="5"/>baptismum non est capax ordinis. ergo nec 
+          <lb ed="#C" n="6"/>priuationis ordinum sed pro tempore 
+          an<lb ed="#C" n="7" break="no"/>te baptismum potest aliquid facere in quo 
+          <lb ed="#C" n="8"/>tempore sequitur de necessitate statuti 
+          inca<lb ed="#C" n="9" break="no"/>pacitas ad ordines pro tem pore pro quo est 
+          <lb ed="#C" n="10"/>capax. &amp; cum arguitur non subiicitur pro illo 
+          <lb ed="#C" n="11"/>tempore ecclesie nec potest penam ecclesia 
+          <lb ed="#C" n="12"/>sticam pro illo tempore incurrere. Dico quod 
+          <lb ed="#C" n="13"/>non efficitur irregularis ante baptismum. 
+          <lb ed="#C" n="14"/>sed tamen in illo tempore potest facere 
+          ali<lb ed="#C" n="15" break="no"/>quid ad quod sequetur talis pena 
+          ecclesia<lb ed="#C" n="16" break="no"/>stica.
+        </p>
+        <p xml:id="jacs34-w94258-d1e820">
+          ¶ Sed que est causa quare incurritur 
+          ex<lb ed="#C" n="17" break="no"/>bigamia irregularitas &amp; non ex 
+          homicidio<lb ed="#C" n="18" break="no"/>Alegantur ad hoc tres modi dicendi / aliqui 
+          <lb ed="#C" n="19"/>dicunt quod baptismus institutus est contra 
+          pec<lb ed="#C" n="20" break="no"/>catum &amp; non contra alia que non sunt 
+          pec<lb ed="#C" n="21" break="no"/>catum / propterea tollit omnem penam 
+          de<lb ed="#C" n="22" break="no"/>bitam peccato sed non tollit penam 
+          omnen<lb ed="#C" n="23" break="no"/>que contrahitur ex non peccato. sed 
+          irregu<lb ed="#C" n="24" break="no"/>laritas que contrahitur ex homicidio est 
+          ex<lb ed="#C" n="25" break="no"/>peccato &amp; illa que contrahirtur ex bigamia 
+          <lb ed="#C" n="26"/>non est ex peccato. Et hec est opinio 
+          cuius<lb ed="#C" n="27" break="no"/>dam glo. Et hoc allegat Richardus / baptis 
+          <lb ed="#C" n="28"/>mus ergo tollit irregularitatem ex homicin 
+          <lb ed="#C" n="29"/>dio / tollit inquam priuatiue id est impedit ne 
+          po<lb ed="#C" n="30" break="no"/>natur irregularitas ex homicidio. Contra 
+          <lb ed="#C" n="31"/>ergo non deletur irregularitas que 
+          con<lb ed="#C" n="32" break="no"/>trahitur ex homicidio licito. quod falsum est 
+          <lb ed="#C" n="33"/>nam sicut aliquis est homicida per actum 
+          pec<lb ed="#C" n="34" break="no"/>cati / ita potest esse per actum licitum 
+          homici<lb ed="#C" n="35" break="no"/>da. vt iudex iuste condemnans &amp; executor 
+          iu<lb ed="#C" n="36" break="no"/>sticie &amp; occidens in bello iusto omnes tales 
+          <lb ed="#C" n="37"/>sunt irregulares / si sit ergo causa propter quam 
+          <lb ed="#C" n="38"/>non contrahitur irregularitas ex homicidio 
+          <lb ed="#C" n="39"/>post baptismum / quia baptismus est 
+          con<lb ed="#C" n="40" break="no"/>tra peccatum &amp; auf fert omnem penam 
+          pecca<lb ed="#C" n="41" break="no"/>ti &amp; non auffert penam non peccati. ergo 
+          <lb ed="#C" n="42"/>iudex &amp; occidens in bello iusto &amp; qui se 
+          tu<lb ed="#C" n="43" break="no"/>etur &amp; occidit cum moderamine 
+          inculpa<lb ed="#C" n="44" break="no"/>te tutele remanent irregulares post 
+          baptis<lb ed="#C" n="45" break="no"/>mum sicut bigamus. Dico quod aliqui 
+          conce<lb ed="#C" n="46" break="no"/>dunt illatum / tamen non videtur multum 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>apparens quod iuste occidens post baptismum 
+          <lb ed="#C" n="48"/>remaneat irregularis &amp; occidens iniuste non 
+          <lb ed="#C" n="49"/>remaneat irregularis. Propterea dicunt 
+          alii<lb ed="#C" n="50" break="no"/>quod verum est quod tale homicidium non est 
+          pec<lb ed="#C" n="51" break="no"/>catum simpliciter sed esset peccatum ex se 
+          ni<lb ed="#C" n="52" break="no"/>si esset propter circunstantiam que impedit 
+          ne<lb ed="#C" n="53" break="no"/>sit peccatum puta propter bonum commune. 
+          <lb ed="#C" n="54"/>Dicunt ergo quamuis iudex iuste occidat 
+          homi<lb ed="#C" n="55" break="no"/>cidium de se est peccatum seclusa illa 
+          circun<lb ed="#C" n="56" break="no"/>stantia non autem bigamia. Contra / ergo ad 
+          <lb ed="#C" n="57"/>minus ille qui contraxit bigamiam per actum 
+          <lb ed="#C" n="58"/>peccati post baptismum non erit amplius 
+          <lb ed="#C" n="59"/>irregularis / patet quia baptismus tollit 
+          om<lb ed="#C" n="60" break="no"/>nem penam peccati saltem omnem penam 
+          <lb ed="#C" n="61"/>peccati proprii / non tollit penas contractas 
+          <lb ed="#C" n="62"/>ex peccato alieno puta ex peccato primi 
+          pa<lb ed="#C" n="63" break="no"/>rentis. lste solutiones non videntur multum 
+          <lb ed="#C" n="64"/>apparentes. Ideo dicunt alii quod contrahitur 
+          <lb ed="#C" n="65"/>ex homicidio irregularitas iure pure 
+          posi<lb ed="#C" n="66" break="no"/>tiuo &amp; humano. sed ex bigamia non contra 
+          <lb ed="#C" n="67"/>hitur iure pure positiuo &amp; humano sed 
+          di<lb ed="#C" n="68" break="no"/>uino. immo quasi ex natura rei propter defectum 
+          <lb ed="#C" n="69"/>significatiois propterea quia homicide 
+          an<lb ed="#C" n="70" break="no"/>te baptismum non subi iciuntur iure positiuo 
+          <lb ed="#C" n="71"/>ecclesiastico sed bene diuino / hinc est quod 
+          ho<lb ed="#C" n="72" break="no"/>micida ante baptismum non est irregularis / 
+          <lb ed="#C" n="73"/>sed bene bigamus / quia bigamia inducitur 
+          <lb ed="#C" n="74"/>non statuto solo humano sed irregularitas 
+          <lb ed="#C" n="75"/>ex homicidio inducitur ex solo statuto 
+          hu<lb ed="#C" n="76" break="no"/>mano. Hinc est quod paulus explicat 
+          irregu<lb ed="#C" n="77" break="no"/>laritatem ex bigamia. oportet enim epilco 
+          <lb ed="#C" n="78"/>pum id est presbyterum (nam per episcopum 
+          <lb ed="#C" n="79"/>paulus semper presbyterum intelligit esse 
+          <lb ed="#C" n="80"/>vnius vxoris virum / ergo irregularitas 
+          con<lb ed="#C" n="81" break="no"/>trahitur ex bigamia iure diuino. sed ex 
+          sta<lb ed="#C" n="82" break="no"/>tuto solo humano solum contrahitur irre 
+          <lb ed="#C" n="83"/>gularitas ex homicidio. Ideo est magna 
+          dif<lb ed="#C" n="84" break="no"/>ferentia quare contrahitur ante baptismum &amp;c. 
+          <lb ed="#C" n="85"/>Contra hoc videtur esse practica antiqua / 
+          <lb ed="#C" n="86"/>nam dispensauit martinus quintus cum 
+          bi<lb ed="#C" n="87" break="no"/>gamo vt promoueretur ad subdiaconatum. 
+          <lb ed="#C" n="88"/>ltemn alius papa cum episcopo Panormita 
+          <lb ed="#C" n="89"/>no qui erat bigamus. sed sic est quod non potest 
+          <lb ed="#C" n="90"/>disensare papa contra statuta diuina quamuis 
+          <lb ed="#C" n="91"/>sint positiua. ergo sequitur quod non 
+          contra<lb ed="#C" n="92" break="no"/>hitur irregularitas &amp; bigamia ex statuto di¬ 
+          <pb ed="#P" n="629"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>uino sed humano solum / nam cartum est quod 
+          pa<lb ed="#C" n="2" break="no"/>pa non potest dispensare in d uinis 
+          statu<lb ed="#C" n="3" break="no"/>tis quia inferior non potest dispensare in sta 
+          <lb ed="#C" n="4"/>tutis superioris sicut nec episcopus in 
+          statu<lb ed="#C" n="5" break="no"/>tis pape. Propterea dicunt ferme omnes quod 
+          <lb ed="#C" n="6"/>incurritur irregularitas ex bigamia solum 
+          ex<lb ed="#C" n="7" break="no"/>statuto humano. &amp; est statutum pauli 
+          apo<lb ed="#C" n="8" break="no"/>stoli. vnde paulus aliqua promulgauit vt 
+          <lb ed="#C" n="9"/>statuta diuina. &amp; hoc potest cognosci ex 
+          se<lb ed="#C" n="10" break="no"/>quentibus vel ex precedentibus. Dicit 
+          eni<lb ed="#C" n="11" break="no"/>aliquando non ego sed dominus &amp; hoc est 
+          <lb ed="#C" n="12"/>quando promulgauit vt statutum diuinum 
+          <lb ed="#C" n="13"/>&amp; aliqua promulgauit tanquam humana inter 
+          <lb ed="#C" n="14"/>que ponunt doct. irregularitatem ex 
+          biga<lb ed="#C" n="15" break="no"/>bia. Vltra dicunt / certum est quod paulus non 
+          <lb ed="#C" n="16"/>fuit maioris auctoritatis in statuendo quam 
+          pa<lb ed="#C" n="17" break="no"/>pa immo minoris / quia non erat papa &amp; 
+          om<lb ed="#C" n="18" break="no"/>nes subiiciuntur petro &amp; successoribus eius 
+          <lb ed="#C" n="19"/>&amp; successores tantam potestatem habent sicut 
+          <lb ed="#C" n="20"/>petrus. Vltra dicunt quod postquam statutum est 
+          a<lb ed="#C" n="21" break="no"/>minori quam papa potest papa in tali statuto 
+          di<lb ed="#C" n="22" break="no"/>spensare / quia snperior in preceptis inferio 
+          <lb ed="#C" n="23"/>ris dispensare potest sed non contra / &amp; est 
+          <lb ed="#C" n="24"/>communis opinio. Occam vero tenet 
+          oppo<lb ed="#C" n="25" break="no"/>situm contra apostolum &amp; Gerson. &amp; dice 
+          <lb ed="#C" n="26"/>rent quod dispensauerit vt promoueretur ad 
+          sub<lb ed="#C" n="27" break="no"/>dyaconatum / &amp; regulariter quod potest 
+          dispen<lb ed="#C" n="28" break="no"/>sare quod promoueatur bigamus ad subdyaco 
+          <lb ed="#C" n="29"/>natum sed non ad sacerdotium. &amp; cum 
+          intitu<lb ed="#C" n="30" break="no"/>lo de bigamis dicitur quod non potest 
+          intelli<lb ed="#C" n="31" break="no"/>gi quod non potest id est non debet nisi 
+          vrgen<lb ed="#C" n="32" break="no"/>te maxima causa / sed potest simpliciter. 
+          <lb ed="#C" n="33"/>Hoc supposito cum sit ex statuto pure 
+          hu<lb ed="#C" n="34" break="no"/>mano quare ex homicidio ante baptismum 
+          <lb ed="#C" n="35"/>non contrahitur ita bene sicut ex bigamia 
+          <lb ed="#C" n="36"/>ante baptismum &amp; contra. Vltima 
+          resolu<lb ed="#C" n="37" break="no"/>tio est / quod propter statutum ecclesie &amp; non est 
+          <lb ed="#C" n="38"/>alia causa. ecclesia statuit quod bigamus quacito 
+          <lb ed="#C" n="39"/>est baptisatus efficiatur irregularis &amp; non 
+          <lb ed="#C" n="40"/>de homicida. Ratio / irregularitas ex 
+          biga<lb ed="#C" n="41" break="no"/>mia est propter defectum significations 
+          ordi<lb ed="#C" n="42" break="no"/>nis sacri in bigamo sed in homicida fuit 
+          fa<lb ed="#C" n="43" break="no"/>ctum statutum propter horrorem sanguinis 
+          <lb ed="#C" n="44"/>Estimatur iste qui baptisatur quod mutetur &amp; 
+          <lb ed="#C" n="45"/>efficiatur de lupo agnus. &amp; peropterea quod non 
+          <lb ed="#C" n="46"/>subiaceat horrori amplius / sicut patet de¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>paulo propterea noluit quod contraheretur 
+          ir<lb ed="#C" n="48" break="no"/>regularitas ex homicidio post baptismum 
+          <lb ed="#C" n="49"/>sed in bigamo non remanet eadem 
+          signifi<lb ed="#C" n="50" break="no"/>catio sacri ordinis sicut eadem causa. Ideo 
+          <lb ed="#C" n="51"/>statuit ecdesia quod ex vtraque bigamia 
+          incurre<lb ed="#C" n="52" break="no"/>retur irregularitas. Vnde sacramentum 
+          matri<lb ed="#C" n="53" break="no"/>monii significat conuersionem Christi ad 
+          <lb ed="#C" n="54"/>animam fidelem ad ecclesiam &amp; ad 
+          huma<lb ed="#C" n="55" break="no"/>nitatem &amp; illas duas vltimas significatoes 
+          <lb ed="#C" n="56"/>habet matrimonium consummatum id est 
+          Chri<lb ed="#C" n="57" break="no"/>sti ad ecclesiam &amp; humanitatem / sed 
+          matri<lb ed="#C" n="58" break="no"/>monium non consummatum non habet 
+          ni<lb ed="#C" n="59" break="no"/>si primam significationem id et Christi ad 
+          ani<lb ed="#C" n="60" break="no"/>mam / cum ergo quantum ad duas vltimas sit 
+          <lb ed="#C" n="61"/>sponsus vnice sponce nam non est nisi 
+          vni<lb ed="#C" n="62" break="no"/>ca ecclesia nec est nisi vna humanitas assum 
+          <lb ed="#C" n="63"/>pta&amp; qui contraxit cum pluribus non 
+          ha<lb ed="#C" n="64" break="no"/>bet illam significationem. Ideo statuit 
+          eccle<lb ed="#C" n="65" break="no"/>sia quod non ordinetur. Vnde irregularitas 
+          ex<lb ed="#C" n="66" break="no"/>bigamia contrahitur multis modis. Vno 
+          <lb ed="#C" n="67"/>modo quando aliquis duxit congitam ab alio: 
+          <lb ed="#C" n="68"/>siue in matrimonio &amp; sic est vidua siue 
+          ac<lb ed="#C" n="69" break="no"/>tu metricio talis est realiter bigamus &amp; 
+          ir<lb ed="#C" n="70" break="no"/>regularis. Similiter si aliquis ducat virginem 
+          <lb ed="#C" n="71"/>&amp; illam cognoscat / &amp; postea illa adulteretur 
+          <lb ed="#C" n="72"/>&amp; post adulterium iterum cognoscat 
+          eam<lb ed="#C" n="73" break="no"/>(quia semper manet sua vxor) efficitur 
+          bi<lb ed="#C" n="74" break="no"/>gamus. Tertio si aliquis de iure contrahat 
+          <lb ed="#C" n="75"/>cum vna &amp; cognoscat alteram post ea de 
+          fa<lb ed="#C" n="76" break="no"/>cto &amp; non de iure est realiter bigamus / sed 
+          <lb ed="#C" n="77"/>si cognouit virginem que efficirur meretrix 
+          <lb ed="#C" n="78"/>eius &amp; post ea ducat eam secus est / sed si 
+          du<lb ed="#C" n="79" break="no"/>xerit cognitam ante a viro efficitur bigamus 
+          <lb ed="#C" n="80"/>propter deffectum significationis / quia 
+          diui<lb ed="#C" n="81" break="no"/>dit carnem suam cum pluribns vel cum 
+          ea<lb ed="#C" n="82" break="no"/>que diuisit cum pluribus statuit ecclesia quod 
+          <lb ed="#C" n="83"/>talis incurreret irregularitatem. Ad auctori 
+          <lb ed="#C" n="84"/>tatem Hieronvmi in principio lectionis ad 
+          <lb ed="#C" n="85"/>ductam dico quod in hocHieronymus non tenetur. 
+        </p>
+        <p xml:id="jacs34-w94258-d1e1180">
+          <lb ed="#C" n="86"/>¶ De repudio. 
+          <lb ed="#C" n="87"/>Abitum est quod bigamia erat licita in 
+          <lb ed="#C" n="88"/>lege mosayca etiam pro eodem 
+          ten<lb ed="#C" n="89" break="no"/>pore quia licuit tunc habere plures 
+          <lb ed="#C" n="90"/>res vxores.
+        </p>
+        <p xml:id="jacs34-w94258-d1e1193">
+          ¶ Queritur vtrum fuerit viro 
+          <lb ed="#C" n="91"/>licitum repudiare vxorem: arguitur quod sic. 
+          <lb ed="#C" n="92"/>deute. xxiiii. Dicitur si quis duxerit vxorem 
+          <pb ed="#P" n="630"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>&amp; non inuenerit gratiam ante oculos eius 
+          scri<lb ed="#C" n="2" break="no"/>bet ei libellum repudii ergo fuit licitum. 
+          <lb ed="#C" n="3"/>C Opopositum arguitur quia hoc est contra 
+          <lb ed="#C" n="4"/>legem nature promulgatam per Adam 
+          re<lb ed="#C" n="5" break="no"/>linquet homo patrem &amp; matrem &amp; adhere 
+          <lb ed="#C" n="6"/>bit vxori sue. Item non erat licitum 
+          mulie<lb ed="#C" n="7" break="no"/>ri repudiare virum suum / ergo nec viro 
+          re<lb ed="#C" n="8" break="no"/>pudiare vxorem quam tenet quia quantum ad 
+          a<lb ed="#C" n="9" break="no"/>ctus matrimoniales vir &amp; mulier sunt pares 
+          <lb ed="#C" n="10"/>vnde est controuersia in expositione littere. 
+          <lb ed="#C" n="11"/>Tenet De lyra quod nunquam fuit licitum viro 
+          re<lb ed="#C" n="12" break="no"/>pudiare vxorem &amp; eiusdem sententie est tho. 
+          <lb ed="#C" n="13"/>&amp; plerique antiqui doctores &amp; ferme ommnes. 
+          <lb ed="#C" n="14"/>Sed burgensis in additionibus nititur 
+          o<lb ed="#C" n="15" break="no"/>stendere oppositum quod erat licitum 
+          repudi<lb ed="#C" n="16" break="no"/>are vxorem / &amp; huius sententie est doct. &amp; 
+          <lb ed="#C" n="17"/>Richardus. Pro quo supponendum quod 
+          repu<lb ed="#C" n="18" break="no"/>diare dupliciter capitur. vno modo repudiare est 
+          <lb ed="#C" n="19"/>eam a se excludere quantum ad actum 
+          matrimo<lb ed="#C" n="20" break="no"/>niale mid est redditionem debiti. Secundo 
+          mo<lb ed="#C" n="21" break="no"/>do eam repudiare est facere ne sit amplius 
+          <lb ed="#C" n="22"/>vxor.
+        </p>
+        <p xml:id="jacs34-w94258-d1e1252">
+          ¶ Secundo supponendum est quod in 
+          ve<lb ed="#C" n="23" break="no"/>teri lege non repudiabatur vxor solum 
+          pro<lb ed="#C" n="24" break="no"/>pter fornicationem quemadmodum repudiatur 
+          <lb ed="#C" n="25"/>in lege noua propter hoc(nam propter 
+          for<lb ed="#C" n="26" break="no"/>nicationem fuit licitum repudiare in lege 
+          ve<lb ed="#C" n="27" break="no"/>ceri &amp; etiam noua / patet ex auctoritate 
+          Chri<lb ed="#C" n="28" break="no"/>sti quantum ad thorum nichilominus remane 
+          <lb ed="#C" n="29"/>bat vxor Matthei. xix.) sed in veteri 
+          repudi<lb ed="#C" n="30" break="no"/>abatur non solum propter adulterium sed 
+          <lb ed="#C" n="31"/>etiam propter maculam corporalem.
+        </p>
+        <p xml:id="jacs34-w94258-d1e1275">
+          ¶ Iam 
+          <lb ed="#C" n="32"/>est questio / vtrum taliter repudiare vxorem 
+          <lb ed="#C" n="33"/>esset licitum &amp; an repudiata remanserit ad 
+          <lb ed="#C" n="34"/>huc vxor prioris viri post repudiationem 
+          <lb ed="#C" n="35"/>vel an esset soluta sicut illa cuius vir 
+          ingre<lb ed="#C" n="36" break="no"/>ditur religionem ante matrimonium consum 
+          <lb ed="#C" n="37"/>matum. Difficultas / ergo est inter doct. an 
+          <lb ed="#C" n="38"/>repudiare propter alteram causam ab adul 
+          <lb ed="#C" n="39"/>terio fuerit licitum in antiquo testamento 
+          <lb ed="#C" n="40"/>&amp; ex hoc consequenter oritur difficultas / 
+          <lb ed="#C" n="41"/>an repudium faciebat quod non esset amplius 
+          <lb ed="#C" n="42"/>vxor. Est apparentia ad vtranque partem. 
+          pri<lb ed="#C" n="43" break="no"/>mo quod non fuerit licitum taliter repudiare 
+          <lb ed="#C" n="44"/>seclusa fornicatione. apparet ex dicto 
+          Chri<lb ed="#C" n="45" break="no"/>sti quos deus coniunxit homo non separet 
+          <lb ed="#C" n="46"/>nisi propter fornicationem / &amp; in antiquo 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>testamento postquam deus per moysem 
+          loquu<lb ed="#C" n="48" break="no"/>tus est de libello repudii statim subiunxit 
+          <lb ed="#C" n="49"/>hoc propter duritiam cordis vestri. ergo 
+          vi<lb ed="#C" n="50" break="no"/>detur hoc fuisse permissum ad euitandum 
+          <lb ed="#C" n="51"/>maius malum scilicet vxoricidium.
+        </p>
+        <p xml:id="jacs34-w94258-d1e1323">
+          ¶ Sed 
+          opposi<lb ed="#C" n="52" break="no"/>tum habet apparentiam quod patet sic / 
+          nihil<lb ed="#C" n="53" break="no"/>est peccatum in veteri lege quin possit 
+          cogno<lb ed="#C" n="54" break="no"/>sci peccatum aut ex lege aut saltem ex 
+          pro<lb ed="#C" n="55" break="no"/>phetis qui postea declarauerunt legem sed 
+          <lb ed="#C" n="56"/>sic est quod repudiare vxorem non potest 
+          co<lb ed="#C" n="57" break="no"/>gnosci peccatum ex lege / quia illud erat 
+          pro<lb ed="#C" n="58" break="no"/>missum ex lege / nec ex prophetis. nam Michee 
+          <lb ed="#C" n="59"/>ii. habetur. Si odio habueris eam repudia. 
+          <lb ed="#C" n="60"/>vnde in lege veteri permittebatur vsura cum 
+          <lb ed="#C" n="61"/>alienigenis &amp; extraneis erat tamen peccatum 
+          <lb ed="#C" n="62"/>sed tamen qamuis non cognosceretur ex lege 
+          <lb ed="#C" n="63"/>cognoscebatur per prophetas. &amp; 
+          psalmi<lb ed="#C" n="64" break="no"/>stam. qui non dedit ad vsuram &amp;c. In quibus 
+          <lb ed="#C" n="65"/>damnabatur vsura / sed sic est quod nullibi in 
+          pro<lb ed="#C" n="66" break="no"/>phetis aut psalmis damnatur repudium. 
+          er<lb ed="#C" n="67" break="no"/>go approbatur. cum ergo lex &amp; prophete 
+          fu<lb ed="#C" n="68" break="no"/>it sufficiens ad cognoscendum peccatum 
+          sequi<lb ed="#C" n="69" break="no"/>tur quod repudiare non erat illicitum &amp; 
+          pecca<lb ed="#C" n="70" break="no"/>tum. &amp; per consequens vir poterat vxorem 
+          repu<lb ed="#C" n="71" break="no"/>diare.
+        </p>
+        <p xml:id="jacs34-w94258-d1e1369">
+          ¶ Alia apparentia nunquam fuit licitum in 
+          <lb ed="#C" n="72"/>lege antiqua vxori habere plures viros / sed 
+          <lb ed="#C" n="73"/>veteri lege permirtebatur vxori repudiate 
+          <lb ed="#C" n="74"/>nubere secundo viro. vt patet Exo. xxiiii. 
+          <lb ed="#C" n="75"/>Et si secundus eam repudiasset non poterat 
+          <lb ed="#C" n="76"/>redire ad primum nec ad quemuis alium / 
+          per<lb ed="#C" n="77" break="no"/>mittebatur ergo repudiate capere alterum 
+          <lb ed="#C" n="78"/>virum / sed si secundus quem accipiebat non 
+          <lb ed="#C" n="79"/>fuisset vir &amp; maritus eius adulterata fuisset 
+          <lb ed="#C" n="80"/>&amp; per consequens lapidata quia adulterium 
+          <lb ed="#C" n="81"/>puniebatur lapidatione &amp; morte / &amp; sic 
+          <lb ed="#C" n="82"/>secundum legem fuisset morte plectenda. 
+          <lb ed="#C" n="83"/>sed omnino oppositum erat. ergo sequitur 
+          <lb ed="#C" n="84"/>quod erat simpliciter licitum dare repudium. 
+          <lb ed="#C" n="85"/>Item non permittebatur aliquod malum in 
+          <lb ed="#C" n="86"/>lege nisi ad vitandum maius malum sed sic 
+          <lb ed="#C" n="87"/>est quod per illum secundum contractum 
+          ma<lb ed="#C" n="88" break="no"/>trimonialem in quo contrahebat 
+          repudia<lb ed="#C" n="89" break="no"/>ta cum secundo non vitabatur maius malum 
+          <lb ed="#C" n="90"/>nisi fuisset vera vxor quia adulterata 
+          fuis<lb ed="#C" n="91" break="no"/>set. ergo si fuisset malum contrahere cum 
+          secun<lb ed="#C" n="92" break="no"/>do non fuisset permissum in lege / quia non 
+          <pb ed="#P" n="631"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>permittebat lex quod eadem mulier haberet 
+          plu<lb ed="#C" n="2" break="no"/>res viros / ecce quantum ad vtrumque. Vnde 
+          aduer<lb ed="#C" n="3" break="no"/>tendum est quod in repudiatione fiebant duo. 
+          pri<lb ed="#C" n="4" break="no"/>mo erat repudiatio / secundo datio libelli. 
+        </p>
+        <p xml:id="jacs34-w94258-d1e1430">
+          <lb ed="#C" n="5"/>¶ Quantum ad repuditionem non erat 
+          precep<lb ed="#C" n="6" break="no"/>tum sed permissio &amp; repudiatione facta 
+          pre<lb ed="#C" n="7" break="no"/>cipiebatur secundum videlicet quod daretur libel 
+          <lb ed="#C" n="8"/>lus repudii in manus repudiate. Queritur 
+          <lb ed="#C" n="9"/>quid erat iste libellus repudii / aliqui dicunt 
+          <lb ed="#C" n="10"/>vt losephus quod erat tantum modo charta 
+          scri<lb ed="#C" n="11" break="no"/>pta in quo scriptum etat / nolo te amplius / 
+          <lb ed="#C" n="12"/>alii dicunt quod erat scriptura que continebat 
+          <lb ed="#C" n="13"/>causas repudiationis. sed prima opinio 
+          vi<lb ed="#C" n="14" break="no"/>detur probabilior quia non licet viro 
+          scri<lb ed="#C" n="15" break="no"/>bere peccatum vxoris si sit secretum neque pro 
+          <lb ed="#C" n="16"/>palare. Secundum ergo erat praeceptum supposito 
+          <lb ed="#C" n="17"/>primoscilicet quod daretur libellus repudii.
+        </p>
+        <p xml:id="jacs34-w94258-d1e1461">
+          ¶ Sed 
+          <lb ed="#C" n="18"/>difficultas est de primo / vtrum videlicet 
+          repu<lb ed="#C" n="19" break="no"/>diare vxorem esset licitum de facto. Tenet 
+          <lb ed="#C" n="20"/>doct. quod sic / &amp; est opinio probabilior 
+          mul<lb ed="#C" n="21" break="no"/>to quam opposita. nam sicut dictum est vltimata 
+          <lb ed="#C" n="22"/>ratio &amp; completa iusticie actus 
+          matrimoni<lb ed="#C" n="23" break="no"/>alis est approbatio diuina quamuis ex parte 
+          re<lb ed="#C" n="24" break="no"/>rum permutandarum sit inchoatio iusticie 
+          pu<lb ed="#C" n="25" break="no"/>ta quando est equalitas nichilominus 
+          vlti<lb ed="#C" n="26" break="no"/>mata perfectio &amp; complementum illius 
+          con<lb ed="#C" n="27" break="no"/>tractus est approbatio diuina. sed sic est quando 
+          <lb ed="#C" n="28"/>est equalitas rerum permutandarum &amp; 
+          preci<lb ed="#C" n="29" break="no"/>pue ad acttum principalem finis 
+          matrimo<lb ed="#C" n="30" break="no"/>nialis id est ad procreandum prolem 
+          conue<lb ed="#C" n="31" break="no"/>niens est quodeus approbet illum contractum 
+          <lb ed="#C" n="32"/>&amp; quia presertim quando est paucitas 
+          ho<lb ed="#C" n="33" break="no"/>minum dedicatorum seruitio diuino 
+          ha<lb ed="#C" n="34" break="no"/>bet vir equalitatem cum pluribus 
+          mulieri<lb ed="#C" n="35" break="no"/>bus quantum ad procreandum prolem quia 
+          po<lb ed="#C" n="36" break="no"/>test plures fecundare &amp; propterea in 
+          vete<lb ed="#C" n="37" break="no"/>ri lege fuit multum conueniens quod 
+          approba<lb ed="#C" n="38" break="no"/>retur contractus matrimonialis cum 
+          pluri<lb ed="#C" n="39" break="no"/>bus vxoribus propter necessitatem illius 
+          fi<lb ed="#C" n="40" break="no"/>nis id est generande prolis. Dicit ergo sicut in 
+          <lb ed="#C" n="41"/>antiqua lege per dispensationem fuit licitum 
+          <lb ed="#C" n="42"/>quod vnus vir haberet plures &amp; hoc non est 
+          <lb ed="#C" n="43"/>licitum nisi sit dispensatio quamuis non erat 
+          for<lb ed="#C" n="44" break="no"/>maliter contra legem nature / tamen erat 
+          con<lb ed="#C" n="45" break="no"/>tra conformia legi nature. eodem modo 
+          di<lb ed="#C" n="46" break="no"/>dicendum quod indissolubilitas matrimonii est 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>ex ordinatione diuina propter qualicatem 
+          <lb ed="#C" n="48"/>temporis &amp; suppositorum illius temporis 
+          <lb ed="#C" n="49"/>dispensabilis. nam ad vitandum maius 
+          ma<lb ed="#C" n="50" break="no"/>lumscilicet vxoricidium fuit conueniens quod 
+          dis<lb ed="#C" n="51" break="no"/>solueretur matrimonium per repudium. 
+          vn<lb ed="#C" n="52" break="no"/>de nunquam licuit vxori repudiare virum quia 
+          <lb ed="#C" n="53"/>deus non approbauit illud quia non erat 
+          <lb ed="#C" n="54"/>canta causa siue tantum periculum puta quod 
+          <lb ed="#C" n="55"/>vxor occidisset virum sicut contra licuit 
+          tan<lb ed="#C" n="56" break="no"/>tum viro repudiare. Vnde Moyses fuit 
+          <lb ed="#C" n="57"/>rromulgator dei &amp; dispensationis eius quando 
+          <lb ed="#C" n="58"/>dixit si non placeat vxor in oculis viri 
+          repu<lb ed="#C" n="59" break="no"/>diet. Non dicit vt moyses sed vt preco 
+          dei<lb ed="#C" n="60" break="no"/>qui condidit illam legem. ergo deus dicitur 
+          <lb ed="#C" n="61"/>approbasse dissolutionem matrimonii 
+          prop<lb ed="#C" n="62" break="no"/>ter odium quod contraxerat vir in vxorem. 
+          <lb ed="#C" n="63"/>ratione alicuius macule corporalis. 
+          Reso<lb ed="#C" n="64" break="no"/>lutio ergo est licuit viro repudiare vxorem. 
+          <lb ed="#C" n="65"/>Secundo repudiatione facta non erat 
+          ampli<lb ed="#C" n="66" break="no"/>us vxor eius &amp; realiter dissoluebatur matrino 
+          <lb ed="#C" n="67"/>nium. Tertio repudiatione facta licebat 
+          re<lb ed="#C" n="68" break="no"/>pudiate contrahere cum secundo &amp; erat 
+          ve<lb ed="#C" n="69" break="no"/>rum matrimonium. sed si suisset iterum 
+          re<lb ed="#C" n="70" break="no"/>pudiata a secundo viro deus illegitimabat 
+          <lb ed="#C" n="71"/>illam mulierem ita quod non licuisset cuiquam 
+          post<lb ed="#C" n="72" break="no"/>ea cum ea contrah ere nec ipsi postea cum 
+          ali<lb ed="#C" n="73" break="no"/>quo contrahere.
+        </p>
+        <p xml:id="jacs34-w94258-d1e1587">
+          ¶ Consequenter ad 
+          doc<lb ed="#C" n="74" break="no"/>torem dicendum quod non peccabat vir repudiam 
+          <lb ed="#C" n="75"/>do vxorem &amp; vxor repudiata non 
+          mane<lb ed="#C" n="76" break="no"/>bat amplius vxor repudiantis. sicut dictum 
+          <lb ed="#C" n="77"/>est &amp; non erat ita sicut in nostra lege / &amp; 
+          il<lb ed="#C" n="78" break="no"/>lam reuocauit Christus ita quod si propter 
+          for<lb ed="#C" n="79" break="no"/>nicationem iuste nunc vir repudiet vxorem 
+          <lb ed="#C" n="80"/>remanet adhuc eius vxor.
+        </p>
+        <p xml:id="jacs34-w94258-d1e1606">
+          ¶ Ad rationes 
+          <lb ed="#C" n="81"/>partis opposite videtur esse contra legem 
+          <lb ed="#C" n="82"/>nature / relinquet homo patrem &amp; matrem 
+          <lb ed="#C" n="83"/>&amp;c. Dico quod illud non est de primariis 
+          pri<lb ed="#C" n="84" break="no"/>cipiis &amp; per se notis legis nature / sed est 
+          so<lb ed="#C" n="85" break="no"/>lum de conformibus &amp; conuenientibus cum 
+          <lb ed="#C" n="86"/>lege nature &amp; in illis cadit dispensatio &amp; in 
+          <lb ed="#C" n="87"/>veteri lege dispensabat deus ad vitandum 
+          <lb ed="#C" n="88"/>vxoricidium &amp; tunc licite fiebat 
+          repudia<lb ed="#C" n="89" break="no"/>tio.
+        </p>
+        <p xml:id="jacs34-w94258-d1e1628">
+          ¶ Quado vlterius dicitur deus hoc 
+          so<lb ed="#C" n="90" break="no"/>lum permisit propter duritiam cordis iudeo 
+          <lb ed="#C" n="91"/>rum ad vitandum maius malum. Dico quod 
+          <lb ed="#C" n="92"/>propter duritiam subditorum alicuius le¬ 
+          <pb ed="#P" n="632"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>gis frequenter. aliquid abrogatur de illa a 
+          le<lb ed="#C" n="2" break="no"/>gissatore. Vnde dicit Richar. xxxviii. 
+          distin<lb ed="#C" n="3" break="no"/>ctione quod pronitas illius qui emisit votum 
+          <lb ed="#C" n="4"/>simplex ad frangendum est sufficiens 
+          cau<lb ed="#C" n="5" break="no"/>sa vt papa dispenset cum illo vel illa. Ideo 
+          di<lb ed="#C" n="6" break="no"/>spensauit propter duritiam cordis eorum / &amp; 
+          <lb ed="#C" n="7"/>non vult dicere quod moyses puniuerit.d estt quod 
+          <lb ed="#C" n="8"/>non permiserit tanquam minus malum ad 
+          vi<lb ed="#C" n="9" break="no"/>tandum maius sed permiserit dispensando 
+          <lb ed="#C" n="10"/>vt promulgator legis non vt legislator 
+          di<lb ed="#C" n="11" break="no"/>spensauit de indisolubilitate &amp; causa quare 
+          <lb ed="#C" n="12"/>dispensauit fuit duritia cordis ad vitandum 
+          <lb ed="#C" n="13"/>maius malum ideo permisit tanquam licitum 
+          <lb ed="#C" n="14"/>ad vitandum maius malum &amp; ista pars 
+          vi<lb ed="#C" n="15" break="no"/>detur probabilior. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

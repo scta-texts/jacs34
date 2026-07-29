@@ -1,0 +1,711 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 2</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 2</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="201"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w01838"><!-- sent-l3d1q2 -->
+        <head xml:id="jacs34-w01838-Hd1e101">Quaestio 2</head>
+        <head xml:id="jacs34-w01838-Hd1e103" type="question-title">
+          Utrum verbum et quaelibet 
+          persona diuina possit 
+          dependentiam 
+          indifferenter cuiuscunque naturae 
+          terminare tam rationalis quam 
+          irrationalis / tam 
+          substantiae quam accidentis
+        </head>
+        <p xml:id="jacs34-w01838-d1e106">
+          <lb ed="#C" n="57"/>¶ Questio secunda 
+        </p>
+        <p xml:id="jacs34-w01838-d1e111">
+          <lb ed="#C" n="58"/>VTrum verbum &amp; quelibet 
+          <lb ed="#C" n="59"/>persona diuina possit 
+          de<lb ed="#C" n="60" break="no"/>pendentiam 
+          indifferen<lb ed="#C" n="61" break="no"/>ter cuiuscunque nature 
+          ter<lb ed="#C" n="62" break="no"/>minare tam rationalis quam 
+          <lb ed="#C" n="63"/>irrationalis / tam 
+          substan<lb ed="#C" n="64" break="no"/>tie quam accidentis. 
+        </p>
+        <p xml:id="jacs34-w01838-d1e129">
+          Constat 
+          <lb ed="#C" n="65"/>ex fide quod potest terminare dependentiam 
+          na<lb ed="#C" n="66" break="no"/>ture rationalis ad minus humane. sed 
+          diffi<lb ed="#C" n="67" break="no"/> ultas est an possit terminare dependentiam 
+          <lb ed="#C" n="68"/>aliarum creaturarum vt lapidis / arboris / &amp; 
+          <lb ed="#C" n="69"/>accidentalis nature.
+        </p>
+        <p xml:id="jacs34-w01838-d1e143">
+          ¶ Circa hoc est duplex 
+          <lb ed="#C" n="70"/>modus dicendis / &amp; est communis opinio / quod 
+          <lb ed="#C" n="71"/>deus potest sibi vnire hypostatices / aut / 
+          per<lb ed="#C" n="72" break="no"/>sonaliter / aut saltem quantum ad illum 
+          de<lb ed="#C" n="73" break="no"/>pendentiam indifferenter quamlibet 
+          crea<lb ed="#C" n="74" break="no"/>turam siue rationalem siue irrationalem: 
+          pa<lb ed="#C" n="75" break="no"/>tet / non est maior repugnantia quod lapis 
+          sup<lb ed="#C" n="76" break="no"/>positetur a supposito siue persona in 
+          diui<lb ed="#C" n="77" break="no"/>nis quam homo. ergo. Patet in pura potentia 
+          <lb ed="#C" n="78"/>obedientiali se habet lapis ad deum sicut 
+          ho<lb ed="#C" n="79" break="no"/>mo: ergo sicut potest terminare 
+          dependen<lb ed="#C" n="80" break="no"/>tiam suppositalem hominis / &amp; etiam 
+          lapi<lb ed="#C" n="81" break="no"/>dis: vel asini. &amp; credo magis huic opinioni quam 
+          op<lb ed="#C" n="82" break="no"/>posite.
+        </p>
+        <p xml:id="jacs34-w01838-d1e174">
+          ¶ Alia ratio fortissima quae apparet. in 
+          <lb ed="#C" n="83"/>triduo erat anima separata corpore 
+          Chri<lb ed="#C" n="84" break="no"/>sti &amp; tunc corpus Christi non erat 
+          anima<lb ed="#C" n="85" break="no"/>tum anima rationali: immo dicunt doct. pro 
+          <lb ed="#C" n="86"/>maiori parte quod tunc erat informe saltem 
+          quan<lb ed="#C" n="87" break="no"/>tum ad formam substantialem / tenendo quod 
+          <lb ed="#C" n="88"/>non sit nisi vnica forma substantialis in 
+          ho<lb ed="#C" n="89" break="no"/>mine / oportet hoc necessario fateri quod in 
+          tri<lb ed="#C" n="90" break="no"/>duo erat informe &amp; non erat forma 
+          cadaue<lb ed="#C" n="91" break="no"/>ris / quia tunc de nouo deus aliquid 
+          assum<lb ed="#C" n="92" break="no"/>psisset scilicet formam cadaueris. nam tunc 
+          <pb ed="#P" n="202"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>in triduo erat illud corpus vnitum 
+          supposi<lb ed="#C" n="2" break="no"/>to diuino sicut &amp; anima rationalis erat 
+          vni<lb ed="#C" n="3" break="no"/>ta: sed in triduo corpus nullo modo erat 
+          ra<lb ed="#C" n="4" break="no"/>tionale: quia non habebat animam 
+          rationa<lb ed="#C" n="5" break="no"/>lem nec assistentem, quia descenderat ad 
+          in<lb ed="#C" n="6" break="no"/>feros / secundum communiorem opinionem 
+          <lb ed="#C" n="7"/>&amp; probabiliorem: ergo si possit vnire sibi 
+          <lb ed="#C" n="8"/>&amp; assumere corpus sine anima poterit eodem 
+          <lb ed="#C" n="9"/>modo res irrationales &amp; inanimatas immo 
+          <lb ed="#C" n="10"/>etiam in corporeas assumere. Hoc 
+          confirma<lb ed="#C" n="11" break="no"/>tur / nam in triduo non erat corpus vnitum 
+          <lb ed="#C" n="12"/>anime &amp; erat vnitum verbo. similiter erat 
+          <lb ed="#C" n="13"/>anima vnita supposito diuino &amp; non 
+          cor<lb ed="#C" n="14" break="no"/>pori: ergo poterat deus deserere animam non 
+          <lb ed="#C" n="15"/>deserendo corpus quo facto fuisset verum 
+          di<lb ed="#C" n="16" break="no"/>cere aliquod irrationale: id est non 
+          rationa<lb ed="#C" n="17" break="no"/>le negatiue precise est vnitum supposito in 
+          <lb ed="#C" n="18"/>diuinis. &amp; prima consequentia videtur 
+          ap<lb ed="#C" n="19" break="no"/>parens quia corpus erat vnitum. &amp; non per 
+          <lb ed="#C" n="20"/>animam / quia non erat medium per quod 
+          <lb ed="#C" n="21"/>vniretur corpus. &amp; ista ratio inter ceteras 
+          <lb ed="#C" n="22"/>videtur apparentior &amp; rationabiliter 
+          supe<lb ed="#C" n="23" break="no"/>positis aucoritatibus sacre scripture. Ideo 
+          <lb ed="#C" n="24"/>potest assumere quancumque naturam &amp; 
+          substan<lb ed="#C" n="25" break="no"/>tialem &amp; accidentalem corpoream &amp; 
+          incor<lb ed="#C" n="26" break="no"/>poream. Ex quo sequitur quod ista est 
+          possibi<lb ed="#C" n="27" break="no"/>lis deus est lapis / deus est asinus. nam si deus 
+          <lb ed="#C" n="28"/>assumeret in vnitatem suppositi lapidem vt 
+          <lb ed="#C" n="29"/>assumpsit humanitatem ista esset 
+          conceden<lb ed="#C" n="30" break="no"/>da deus est lapis sicut ista nunc / deus est 
+          ho<lb ed="#C" n="31" break="no"/>mo. Queret aliquis supposito quod deus 
+          assu<lb ed="#C" n="32" break="no"/>mat albedinem sicut assumpsit humanitatem 
+          <lb ed="#C" n="33"/>vtrum deus esset albus. dico quod non: quia 
+          es<lb ed="#C" n="34" break="no"/>se album non solum importat 
+          dependen<lb ed="#C" n="35" break="no"/>tiam talem: sed etiam inhesionem &amp; albedo 
+          <lb ed="#C" n="36"/>non potest inherere secunde persone in 
+          di<lb ed="#C" n="37" break="no"/>uinis / quia non est capax inhesionis vel 
+          in<lb ed="#C" n="38" break="no"/>formationis cuiuscunque forme: quis ergo 
+          <lb ed="#C" n="39"/>assumeret albedinem non concederetur 
+          <lb ed="#C" n="40"/>deus est albus: sed bene concederetur tunc 
+          <lb ed="#C" n="41"/>deus est albedo. christus autem bene 
+          deno<lb ed="#C" n="42" break="no"/>minatur albus ab albedine inherente 
+          huma<lb ed="#C" n="43" break="no"/>nitati quam assumpsit in vnitatem suppositi 
+          <lb ed="#C" n="44"/>sed si assumeret albedinem per se non potest 
+          de<lb ed="#C" n="45" break="no"/>nominari albus. Sed vtrum posset assumere 
+          <lb ed="#C" n="46"/>peccatum sicut potest assumere albedinem 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>vel naturam actu peccantem vel dyabolum. 
+          <lb ed="#C" n="48"/>&amp; si sic: ergo esset concedendum: deus 
+          pec<lb ed="#C" n="49" break="no"/>cat &amp; deus est damnatus que videntur 
+          mul<lb ed="#C" n="50" break="no"/>tum absurda: &amp; ista omnia currunt de 
+          po<lb ed="#C" n="51" break="no"/>tentia absoluta &amp; non ordinata. Vnde ad 
+          <lb ed="#C" n="52"/>hoc quod assumat aliquam naturam non 
+          reqi<lb ed="#C" n="53" break="no"/>ritur quod sit in gratia ita quod nulla dispositio 
+          ac<lb ed="#C" n="54" break="no"/>cidentalis requiritur vt assumat.
+        </p>
+        <p xml:id="jacs34-w01838-d1e322">
+          ¶ Aliqui  
+          <lb ed="#C" n="55"/>concedunt illa correlaria / sed propter 
+          offen<lb ed="#C" n="56" break="no"/>tionem piarum aurium non conceditur quod 
+          <lb ed="#C" n="57"/>posset assumere naturam peccantem actu: 
+          pu<lb ed="#C" n="58" break="no"/>ta quod hec duo sint vera simul assumit hanc 
+          na<lb ed="#C" n="59" break="no"/>turam: &amp; hec natura peccat. Et cum dicitur 
+          <lb ed="#C" n="60"/>quod non requiritur accidentalis dispositio ad 
+          <lb ed="#C" n="61"/>hoc quod deus assumat naturam. concedo quod non 
+          <lb ed="#C" n="62"/>requiritur accidentalis dispositio ex parte 
+          natu<lb ed="#C" n="63" break="no"/>re. Sed dico quod requritur accidentalis dispositionis 
+          <lb ed="#C" n="64"/>priuatio ita quod non est necessarium ex parte 
+          natu<lb ed="#C" n="65" break="no"/>re que assumitur quod habeat qualitatem 
+          posi<lb ed="#C" n="66" break="no"/>tiuam sed est necessarium quod habeat alicuius 
+          <lb ed="#C" n="67"/>qualitatis priuationem. ideo ex parte 
+          natu<lb ed="#C" n="68" break="no"/>re de necessitate requiritur peccati priuatio 
+          <lb ed="#C" n="69"/>quia videretur contra bonitatem dei quod 
+          as<lb ed="#C" n="70" break="no"/>sumeret sibi naturam peccantem. sed hoc ad 
+          <lb ed="#C" n="71"/>misso quod possit assumere peccatum non 
+          sequi<lb ed="#C" n="72" break="no"/>tur ipsum esse peccatorem: sicut adipsum 
+          as<lb ed="#C" n="73" break="no"/>sumere albedinem non sequitur ipsum 
+          es<lb ed="#C" n="74" break="no"/>se album.
+        </p>
+        <p xml:id="jacs34-w01838-d1e368">
+          ¶ An possit assumere actum qui  
+          <lb ed="#C" n="75"/>est peccatum. Dico quod potest absolute 
+          assu<lb ed="#C" n="76" break="no"/>mere &amp; non erit volitio aut nolitio quia non 
+          <lb ed="#C" n="77"/>erit in subiecto immutabili vitaliter. Dico 
+          <lb ed="#C" n="78"/>ergo quod non potest assumere actum peccati 
+          <lb ed="#C" n="79"/>qui tempore assumptionis sit peccatum. 
+          reso<lb ed="#C" n="80" break="no"/>lutio ergo est quod deus sicut potest rationalem 
+          <lb ed="#C" n="81"/>naturam ita potest indifferenter quascumque 
+          <lb ed="#C" n="82"/>naturas simpliciter assumere. Queritur si 
+          as<lb ed="#C" n="83" break="no"/>sumeret albedinem / an illam assumeret in 
+          vni<lb ed="#C" n="84" break="no"/>tatem suppositi. vel vtrum esset sibi 
+          simpli<lb ed="#C" n="85" break="no"/>citer vnire albedinem. apparet quod non quia 
+          <lb ed="#C" n="86"/>albedo in se non est suppositum. Dico quod 
+          ter<lb ed="#C" n="87" break="no"/>minare suppositum duo dicit. primo quod 
+          <lb ed="#C" n="88"/>illud quod terminat sit suppositum. secundo 
+          <lb ed="#C" n="89"/>quod illud quod assumi potest in se derelictum sit 
+          sup<lb ed="#C" n="90" break="no"/>positum / cum ergo albedo in se non esset 
+          sup<lb ed="#C" n="91" break="no"/>positum quia suppositum importat 
+          nega<lb ed="#C" n="92" break="no"/>tionem ad informandum falsum esset dice¬ 
+          <pb ed="#P" n="203"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>re quod albedo vniretur suppositaliter secunde 
+          <lb ed="#C" n="2"/>persone diuine / vel quod secunda persona 
+          sup<lb ed="#C" n="3" break="no"/>positaret albedinem: sed capiendo large 
+          se<lb ed="#C" n="4" break="no"/>cus est: patet quid dicendum secundum hanc 
+          opi<lb ed="#C" n="5" break="no"/>nionem. Iam accedo ad declarandum 
+          secun<lb ed="#C" n="6" break="no"/>dam opinionem quam multi tenuerunt. vt 
+          <lb ed="#C" n="7"/>Henriicus in quolibeto quinto. Pro quo 
+          <lb ed="#C" n="8"/>notandum est quo vnio apud eos nihil aliud 
+          <lb ed="#C" n="9"/>est quam quedam entitas accidentalis positiua in 
+          <lb ed="#C" n="10"/>herens nature vnite / qua illa natura 
+          deno<lb ed="#C" n="11" break="no"/>minatur vnita / sicut albedine denominatur 
+          <lb ed="#C" n="12"/>corpus album / ita quod illa entitate destructa 
+          <lb ed="#C" n="13"/>natura non esset amplius assumpta. 
+          supponi<lb ed="#C" n="14" break="no"/>tur vltra quod apud eos in christo ponitur 
+          tri<lb ed="#C" n="15" break="no"/>plex gratia: Est gratia persone singularis / 
+          <lb ed="#C" n="16"/>est gratia capitis / &amp; est gratia vnionis. gratia 
+          <lb ed="#C" n="17"/>singularis persone nichil aliud est quam habitus 
+          <lb ed="#C" n="18"/>supernatualiter infusus anime christi per 
+          <lb ed="#C" n="19"/>quam anima christi dicitur deo grata &amp; 
+          pla<lb ed="#C" n="20" break="no"/>cens: scriptum est enim Mathei. iii. &amp; hic 
+          <lb ed="#C" n="21"/>est filius meus dilectus in quo bene michi 
+          com<lb ed="#C" n="22" break="no"/>placui. &amp; nichil aliud est quam gratia gratum 
+          fa<lb ed="#C" n="23" break="no"/>ciens animam per christi perficiens quam 
+          ho<lb ed="#C" n="24" break="no"/>mo cristus secundum naturam assumptam 
+          <lb ed="#C" n="25"/>excellenter &amp; singulariter placuit deo &amp; 
+          si<lb ed="#C" n="26" break="no"/>milem habemus quantum ad speciem: sed 
+          ma<lb ed="#C" n="27" break="no"/>ior multo intetione fuit christi gratia 
+          gra<lb ed="#C" n="28" break="no"/>tia capitis est gratia per quam non solum 
+          si<lb ed="#C" n="29" break="no"/>bi meruit sed tanquam caput ecclesie gratiam 
+          <lb ed="#C" n="30"/>influit membris eiusdem corporis de qua ad 
+          <lb ed="#C" n="31"/>ephe. i. ipsum dedit caput super omnem 
+          ec<lb ed="#C" n="32" break="no"/>clesiam que est corpus eius. Nam sicut in 
+          ca<lb ed="#C" n="33" break="no"/>pite sunt omnes sensus ita in christo 
+          eminen<lb ed="#C" n="34" break="no"/>ter &amp; meritorie sunt omnia merita nostra. 
+          <lb ed="#C" n="35"/>Non immerito igitur in christo habitat omnis 
+          <lb ed="#C" n="36"/>plenitudo gratie sicut in capite omnis 
+          sen<lb ed="#C" n="37" break="no"/>sus ait augustinus.
+        </p>
+        <p xml:id="jacs34-w01838-d1e494">
+          ¶ Paulus posuit eum 
+          ca<lb ed="#C" n="38" break="no"/>put super omnem ecclesiam. gratia igitur 
+          ca<lb ed="#C" n="39" break="no"/>pitis est gratia per quam meruit efficaciam 
+          <lb ed="#C" n="40"/>omnibus sacramentis quibus viuificamur 
+          <lb ed="#C" n="41"/>quia per sacramenta nobis confertur gratia 
+          <lb ed="#C" n="42"/>viuificans. Nam quod in sacramentis sit illa 
+          vir<lb ed="#C" n="43" break="no"/>tus viuificandi est ex institutione dei &amp; quod 
+          <lb ed="#C" n="44"/>deus in illis instituit talem virtutem est non 
+          <lb ed="#C" n="45"/>ex meritis nobis / sed capitis
+        </p>
+        <p xml:id="jacs34-w01838-d1e514">
+          ¶ Alia est 
+          gra<lb ed="#C" n="46" break="no"/>tia vnionis. Et est qualitas per quam dispo¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>nitur natura vt vniatur hypostatice 
+          suppo<lb ed="#C" n="48" break="no"/>sito diuino: &amp; Alexander vocat eam dei 
+          as<lb ed="#C" n="49" break="no"/>similationem. Vnde quilibet existens in 
+          cha<lb ed="#C" n="50" break="no"/>ritate aliqua vnione vnitur diuinitati: sed 
+          <lb ed="#C" n="51"/>per talem vnionem equaliter vnitur cuilibet 
+          <lb ed="#C" n="52"/>particulari persone &amp; per talem non 
+          veri<lb ed="#C" n="53" break="no"/>ficatur ista deus est homo. Ideo preter 
+          chari<lb ed="#C" n="54" break="no"/>tatem que est vnio illa requiritur alia maior 
+          <lb ed="#C" n="55"/>&amp; perfectior gratia que vocatur dei 
+          assimi<lb ed="#C" n="56" break="no"/>latio, quia per illam efficitur homo deus.
+        </p>
+        <p xml:id="jacs34-w01838-d1e544">
+          ¶ Ex 
+          <lb ed="#C" n="57"/>istis possunt trahi duo: Primum quod illa 
+          gra<lb ed="#C" n="58" break="no"/>tia vnionis vocatur dei assimilatio. 
+          Secun<lb ed="#C" n="59" break="no"/>dum illa est maior gratia quam gratum faciens 
+          <lb ed="#C" n="60"/>vnde non est intelligendum quod natura 
+          huma<lb ed="#C" n="61" break="no"/>na efficiatur deus. Certum est si 
+          concedere<lb ed="#C" n="62" break="no"/>tur hoc est deus: &amp; hoc non semper fuit 
+          de<lb ed="#C" n="63" break="no"/>us: tunc concederetur ista. Aliquando hoc 
+          <lb ed="#C" n="64"/>incepit esse deus / &amp; sic daretur deus nouus 
+          <lb ed="#C" n="65"/>sed efficit hanc veram homo est deus: quia 
+          <lb ed="#C" n="66"/>vi talis vnionis assumens efficitur homo. 
+          <lb ed="#C" n="67"/>Vltra dicit quod talis vel talis vel talis gratia inter 
+          <lb ed="#C" n="68"/>omnes est pefectior &amp; maior &amp; sic augustinus 
+          <lb ed="#C" n="69"/>comparans istam gratiam ad alias dict in 
+          re<lb ed="#C" n="70" break="no"/>bus ex tempore factis suprema gratia vel 
+          ma<lb ed="#C" n="71" break="no"/>xima est gtatia vnionis siue incarnationis. 
+          <lb ed="#C" n="72"/>&amp; sic ista gratia vnionis est perfectior quam 
+          gra<lb ed="#C" n="73" break="no"/>tia singularis persone &amp; qua gratia capitis
+        </p>
+        <p xml:id="jacs34-w01838-d1e583">
+          ¶ 
+          Di<lb ed="#C" n="74" break="no"/>ceret aliquis si ista essent separabilia puta 
+          il<lb ed="#C" n="75" break="no"/>la vnio &amp; beatitudo &amp; daretur optio 
+          na<lb ed="#C" n="76" break="no"/>ture alterum illorum solum eligendi an 
+          me<lb ed="#C" n="77" break="no"/>lius foret nature que assumitur quod esset solum 
+          <lb ed="#C" n="78"/>vnita &amp; non beatificata: vel quod esset 
+          beatifi<lb ed="#C" n="79" break="no"/>cata: &amp; non assumpta. quod illorum esset 
+          <lb ed="#C" n="80"/>magis eligendum? Videtur quod deberet 
+          citi<lb ed="#C" n="81" break="no"/>us eligere quod esset vnitas / quia gratia 
+          vnio<lb ed="#C" n="82" break="no"/>nis est maior gratia &amp; perfeciors / quam gratia 
+          <lb ed="#C" n="83"/>gratum faciens. sed tamen ista non sunt 
+          se<lb ed="#C" n="84" break="no"/>parabilia secundum hanc opinionem.
+        </p>
+        <p xml:id="jacs34-w01838-d1e609">
+          ¶ His 
+          <lb ed="#C" n="85"/>suppositis sit prima conclusio. Persona in 
+          <lb ed="#C" n="86"/>diuinis non potest immediate assumere 
+          na<lb ed="#C" n="87" break="no"/>turam non rationalem. patet: bene sequitur 
+          <lb ed="#C" n="88"/>natura non rationalis non est capax gratie 
+          <lb ed="#C" n="89"/>gratum facientis propter sui imperfectionem 
+          <lb ed="#C" n="90"/>&amp; perfectionem gratie gratum facientis: 
+          er<lb ed="#C" n="91" break="no"/>go non est capax gratie vnionis. ergo non 
+          <lb ed="#C" n="92"/>est vnibilis. nec immediate assumptibilis aver¬ 
+          <pb ed="#P" n="204"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>bo ad vnitatem suppositi. patet 
+          consequent<lb ed="#C" n="2" break="no"/>tia. quandocumque sunt aliqua duo se 
+          haben<lb ed="#C" n="3" break="no"/>tia sicut magis perfectum &amp; minus 
+          perfec<lb ed="#C" n="4" break="no"/>tum: &amp; datur tertium quod non est capax 
+          mi<lb ed="#C" n="5" break="no"/>nus perfectia fortiori non erit capax 
+          perfec<lb ed="#C" n="6" break="no"/>tioris: sed gratia vnionis est multo 
+          perfecti<lb ed="#C" n="7" break="no"/>or quam gratia gratum faciens. ergo natura non 
+          <lb ed="#C" n="8"/>rationalis que non est capax gratie gratum 
+          <lb ed="#C" n="9"/>facientis propter sui imperfectionem non 
+          <lb ed="#C" n="10"/>erit capax gratie vnionis que est in termino 
+          per<lb ed="#C" n="11" break="no"/>fectionis gratie create. &amp; per consequens nec 
+          <lb ed="#C" n="12"/>erit vnibilis.
+        </p>
+        <p xml:id="jacs34-w01838-d1e659">
+          ¶ Secunda conclusio gratia 
+          vni<lb ed="#C" n="13" break="no"/>onis est qualitas inherens anime christi 
+          secun<lb ed="#C" n="14" break="no"/>dum eius portionem superiorem &amp; non 
+          se<lb ed="#C" n="15" break="no"/>cundum inferiorem id est sensualem que est 
+          no<lb ed="#C" n="16" break="no"/>bis communis cum brutis: patet. bene sequitur 
+          <lb ed="#C" n="17"/>eodem modo sicut inprima conclusione 
+          ip<lb ed="#C" n="18" break="no"/>sa charitas propter perfectionem eius 
+          inhe<lb ed="#C" n="19" break="no"/>ret anime secundum partem superiorem / ergo 
+          <lb ed="#C" n="20"/>cum gratia vnionis sit perfectior inherebit 
+          <lb ed="#C" n="21"/>anime secundum partem superiorem. 
+          nobi<lb ed="#C" n="22" break="no"/>liori enim forme debetur subiectum nobilius / 
+          <lb ed="#C" n="23"/>antecedens patet quia caritas siue gratia gratum faciens 
+          <lb ed="#C" n="24"/>est in subiecto in quo potest habere 
+          opera<lb ed="#C" n="25" break="no"/>tionem naturalem que est inclinare in bonum 
+          <lb ed="#C" n="26"/>eternum tanquam in finem vltimum quod est 
+          so<lb ed="#C" n="27" break="no"/>lius portionis superioris anime / igitur. 
+        </p>
+        <p xml:id="jacs34-w01838-d1e694">
+          <lb ed="#C" n="28"/>¶ Tertia conclusio per gratiam inherentem 
+          <lb ed="#C" n="29"/>soli anime totum compositum &amp; quelibet 
+          <lb ed="#C" n="30"/>pars compositi est secunde persone vnita 
+          <lb ed="#C" n="31"/>id est quelibet pars humane nature tam 
+          es<lb ed="#C" n="32" break="no"/>sentialis quam integralis &amp; proprietas 
+          conse<lb ed="#C" n="33" break="no"/>quens naturam per vnionem soli anime 
+          ad<lb ed="#C" n="34" break="no"/>herentem est a secunda persona in diuinis 
+          as<lb ed="#C" n="35" break="no"/>sumpta patet per damascenum totam 
+          ho<lb ed="#C" n="36" break="no"/>minis naturam &amp; animam &amp; carnem &amp; 
+          ha<lb ed="#C" n="37" break="no"/>rum proprietates siue accidentia assumpsit 
+          <lb ed="#C" n="38"/>omnia inquam que in nostra natura plantauit 
+          <lb ed="#C" n="39"/>dei verbum assumpsit scilicet corpus &amp; 
+          ani<lb ed="#C" n="40" break="no"/>mam intellectualem &amp; horum ydeomata. 
+          <lb ed="#C" n="41"/>Vltra fatendum est quod immediatum 
+          assum<lb ed="#C" n="42" break="no"/>ptum &amp; proximum non est humanitas sed 
+          <lb ed="#C" n="43"/>anima christi quod est directe contra Scotum 
+          <lb ed="#C" n="44"/>Cum ipsa vnio inhereat immediate anime 
+          <lb ed="#C" n="45"/>&amp; mediate anima inheret toti composito ita 
+          <lb ed="#C" n="46"/>quod totum compositum est subiectum remotum 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>&amp; non proximum / igitur. Et hec est 
+          resolu<lb ed="#C" n="48" break="no"/>tio illius opinionis.
+        </p>
+        <p xml:id="jacs34-w01838-d1e744">
+          ¶ Vltra dicit ista 
+          opi<lb ed="#C" n="49" break="no"/>nio quod non potest esse natura humana 
+          vni<lb ed="#C" n="50" break="no"/>ta alicui nisi habeat gratiam ita quod gratia 
+          re<lb ed="#C" n="51" break="no"/>quiritur de necessitate ad vnionem: immo 
+          di<lb ed="#C" n="52" break="no"/>cit quod requiritur actualis fruitio. Breuiter 
+          quam<lb ed="#C" n="53" break="no"/>uis ista opinio videatur rationabilis 
+          appa<lb ed="#C" n="54" break="no"/>ret tamen mihi multum difficilis ad sustinendum / &amp; 
+          <lb ed="#C" n="55"/>precipue secundum istum doctorem scilicet 
+          Ga<lb ed="#C" n="56" break="no"/>brielem qui ponit vnionem esse qualitatem 
+          abso<lb ed="#C" n="57" break="no"/>lutam. Nam quandocunque sunt due entitates 
+          ab<lb ed="#C" n="58" break="no"/>solute totaliter distincte adiuitem deus 
+          po<lb ed="#C" n="59" break="no"/>test alterum illorum conseruare altero 
+          destru<lb ed="#C" n="60" break="no"/>cto apud omnes: sed apud doc. gratia 
+          sin<lb ed="#C" n="61" break="no"/>gularis persone &amp; gratia vnionis sunt 
+          hu<lb ed="#C" n="62" break="no"/>iusmodi scilicet sunt qualitates absolunte 
+          omni<lb ed="#C" n="63" break="no"/>no realiter distincte sic quod vna non est pars 
+          <lb ed="#C" n="64"/>alterius / ergo potest deus alterum istorum 
+          <lb ed="#C" n="65"/>conseruare altero destructo &amp;c. Et vltra. 
+          er<lb ed="#C" n="66" break="no"/>go deus poterit conseruare gratiam 
+          vnio<lb ed="#C" n="67" break="no"/>nis non conseruando gratiam singularis 
+          per<lb ed="#C" n="68" break="no"/>sone: quo facto erit concedendum quod illa 
+          na<lb ed="#C" n="69" break="no"/>tura sit vnita quamuis non sit in gratia &amp; 
+          simili<lb ed="#C" n="70" break="no"/>ter quis non fruatur deo.
+        </p>
+        <p xml:id="jacs34-w01838-d1e795">
+          ¶ Similiter est vnum 
+          <lb ed="#C" n="71"/>aliud quod sequitur ex doctore quod totum 
+          com<lb ed="#C" n="72" break="no"/>positum non sit immediate assumptum / sed 
+          <lb ed="#C" n="73"/>sola anima. hoc videtur satis periculosum 
+          im<lb ed="#C" n="74" break="no"/>mo aliqui dicunt oppositum vt Sco. &amp; 
+          be<lb ed="#C" n="75" break="no"/>ne quod ipsa humanitas est immediatum 
+          assum<lb ed="#C" n="76" break="no"/>ptum: nam ipsa humanitas in se relicta esset 
+          <lb ed="#C" n="77"/>suppositum &amp; non anima: ergo est illud 
+          <lb ed="#C" n="78"/>hypostatice assumitur in vnitatem 
+          supposi<lb ed="#C" n="79" break="no"/>ti &amp; non ipsa anima. patet. illud est 
+          immedi<lb ed="#C" n="80" break="no"/>ate assumptum cuius esse suppositale 
+          termi<lb ed="#C" n="81" break="no"/>natur ad aliud id est ad secundam personam 
+          <lb ed="#C" n="82"/>in diuinis quod in se relictum haberet esse 
+          <lb ed="#C" n="83"/>suppositale / sed propter dependentiam &amp; 
+          <lb ed="#C" n="84"/>vnionem non habet esse suppositale sed 
+          su<lb ed="#C" n="85" break="no"/>um esse suppositale transit in aliud. melius 
+          <lb ed="#C" n="86"/>ergo dicitur quod illud aggregatum est quod 
+          im<lb ed="#C" n="87" break="no"/>mediate assumitur &amp; non ipsa anima sola 
+          <lb ed="#C" n="88"/>est immediate assumpta: &amp; malem tenere 
+          pri<lb ed="#C" n="89" break="no"/>mam opinionem quam secundam.
+        </p>
+        <p xml:id="jacs34-w01838-d1e839">
+          ¶ Sed 
+          secun<lb ed="#C" n="90" break="no"/>dum secundam opinionem quid dicendum 
+          <lb ed="#C" n="91"/>est ad rationes prime: vna est: omnes creature 
+          <lb ed="#C" n="92"/>sunt indifferenter in pura potentia obedien¬ 
+          <pb ed="#P" n="205"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>tiali respectu dei siue rationales: ergo 
+          indif<lb ed="#C" n="2" break="no"/>ferenter potest deus eorum existentiam &amp; 
+          <lb ed="#C" n="3"/>dependentiam terminare: vel sic / non est 
+          im<lb ed="#C" n="4" break="no"/>possibile apud deum omne verbum id est 
+          ni<lb ed="#C" n="5" break="no"/>chil est deo impossibile quod non implicat 
+          co<lb ed="#C" n="6" break="no"/>tradictionem / sed non est repugnantia ex 
+          par<lb ed="#C" n="7" break="no"/>te dei quin possit terminare dependentiam 
+          <lb ed="#C" n="8"/>lapidis / nec ex parte lapidis. igitur. Dico quod 
+          <lb ed="#C" n="9"/>repugnat ex parte dei &amp; lapidis quod deus 
+          ter<lb ed="#C" n="10" break="no"/>minet: quia sicut repugnat lapidi vniti deo 
+          <lb ed="#C" n="11"/>gratifice &amp; beatifice ita repugnat lapidi 
+          vni<lb ed="#C" n="12" break="no"/>ri deo hypostatice / quia non est capax 
+          illi<lb ed="#C" n="13" break="no"/>us qualitatis per quam fit vnio 
+          hypostati<lb ed="#C" n="14" break="no"/>ca / nec gratie gratum facientis: &amp; tota 
+          repu<lb ed="#C" n="15" break="no"/>gnantia est / quia talis vnio fit per aliquid 
+          <lb ed="#C" n="16"/>superadditum cuius nullum est subiectum 
+          <lb ed="#C" n="17"/>preter animam rationalem. Ideo facile datur 
+          <lb ed="#C" n="18"/>repugnantia quare non vniuntur ei 
+          irrati<lb ed="#C" n="19" break="no"/>onaliam.
+        </p>
+        <p xml:id="jacs34-w01838-d1e894">
+          ¶ Alia ratio apparentior de 
+          corpo<lb ed="#C" n="20" break="no"/>re in triduo. nam secunda persona in triduo 
+          <lb ed="#C" n="21"/>sustentabat corpus. &amp; tamen non erat 
+          ani<lb ed="#C" n="22" break="no"/>ma nec informatiue neque localiter quia 
+          ali<lb ed="#C" n="23" break="no"/>ter non fuisset mortuus: ergo vnio per quam 
+          <lb ed="#C" n="24"/>sustentabatur corpus non erat in anima: sed 
+          <lb ed="#C" n="25"/>in corpore. &amp; hoc argumentum est 
+          apparen<lb ed="#C" n="26" break="no"/>tius. vnde nullus potest maiorem negare / 
+          <lb ed="#C" n="27"/>sed negant consequentiam / immo dicit 
+          ex<lb ed="#C" n="28" break="no"/>presse Alexander: quod quamuis anima non 
+          infor<lb ed="#C" n="29" break="no"/>maret corpus tamen adhuc diuinitas 
+          susten<lb ed="#C" n="30" break="no"/>tabat corpus mediante anima: nam in triduo 
+          <lb ed="#C" n="31"/>forma non sustentabat corpus &amp; anima dat 
+          es<lb ed="#C" n="32" break="no"/>se quia forma substantialis dat esse animato 
+          <lb ed="#C" n="33"/>tum ergo corpus Christi in triduo realiter 
+          <lb ed="#C" n="34"/>esset corpus oportet quod sit ab aliqua forma 
+          <lb ed="#C" n="35"/>quia forma dat esse materie &amp; quamuis non 
+          <lb ed="#C" n="36"/>fuisset forma informans nichilominus 
+          po<lb ed="#C" n="37" break="no"/>terat dare esse illud corpori / quod dabat quando 
+          <lb ed="#C" n="38"/>informabat. nam anima ex quo vnitur 
+          cor<lb ed="#C" n="39" break="no"/>pori relinquit in corpore dispositionem 
+          <lb ed="#C" n="40"/>que remanet in corpore separata anima ab ipso 
+          <lb ed="#C" n="41"/>&amp; illa dispositiones est ipsius anime sicut 
+          effe<lb ed="#C" n="42" break="no"/>ctus quidem &amp; propter hoc quicquid fit per 
+          <lb ed="#C" n="43"/>illam dispositionem vel mediante illa fit 
+          me<lb ed="#C" n="44" break="no"/>diante anima. Ideo dicunt consequenter quod 
+          <lb ed="#C" n="45"/>intriduo quamuis non informaret anima 
+          cor<lb ed="#C" n="46" break="no"/>pus: nichilominus diuinitas / corpus medi¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>diante anima sustentabat.
+        </p>
+        <p xml:id="jacs34-w01838-d1e959">
+          ¶ Restat nunc 
+          a<lb ed="#C" n="48" break="no"/>liqua dubia occurrentia soluere. primum vtrum 
+          <lb ed="#C" n="49"/>natura humana assumpta sit vnita verbo vna 
+          <lb ed="#C" n="50"/>vnione aut pluribus. Ad hoc respondetur 
+          <lb ed="#C" n="51"/>secundum duas opiniones prius declaratas. 
+          <lb ed="#C" n="52"/>nam secundum opinionem secundam tenentem 
+          <lb ed="#C" n="53"/>solam naturam gratificabilem esse 
+          supposi<lb ed="#C" n="54" break="no"/>tabilem a verbo &amp; quod vnio est res absoluta 
+          <lb ed="#C" n="55"/>&amp; non relatiua dicendum est: quod secundum 
+          <lb ed="#C" n="56"/>vnam vnionem formalem dumtaxat quae in est 
+          <lb ed="#C" n="57"/>anime tantum subiectiue ratione cuius 
+          ani<lb ed="#C" n="58" break="no"/>ma / primo &amp; perse vnitur verbo &amp; corpus 
+          <lb ed="#C" n="59"/>secundario id est mediante anima. Secundum 
+          ve<lb ed="#C" n="60" break="no"/>ro primam oportet dicere quod tot 
+          vnioni<lb ed="#C" n="61" break="no"/>bus quod sunt partes vnite realiter distincte: 
+          <lb ed="#C" n="62"/>ita quod alia vnione vnita est caro alia anima. 
+          <lb ed="#C" n="63"/>nam sicut deus potest sustentare brachium 
+          so<lb ed="#C" n="64" break="no"/>lum non sustentendo corpus totum: immo 
+          <lb ed="#C" n="65"/>sicut anima secundum multos incipit 
+          infor<lb ed="#C" n="66" break="no"/>mare successiue ita poterat deus incipere 
+          su<lb ed="#C" n="67" break="no"/>stentare successiue: est ergo alia sustentatio 
+          <lb ed="#C" n="68"/>vnius partis &amp; aliarum partium. &amp; sic erunt 
+          <lb ed="#C" n="69"/>tot vniones realiter distincte quot vnita 
+          re<lb ed="#C" n="70" break="no"/>aliter distincta.
+        </p>
+        <p xml:id="jacs34-w01838-d1e1011">
+          ¶ Aliud dubium logicum. 
+          <lb ed="#C" n="71"/>vtrum possit assumere suppositum. 
+          Respon<lb ed="#C" n="72" break="no"/>deo ad hoc breuiter: conformiter ad Occam 
+          <lb ed="#C" n="73"/>quod suppositum potest assumi a persona in 
+          di<lb ed="#C" n="74" break="no"/>uinis vt est diuisa propositio modalis. 
+          pa<lb ed="#C" n="75" break="no"/>tet: hoc potest assumi a natura diuina demon 
+          <lb ed="#C" n="76"/>strando sortem &amp; hoc est suppositum. Igitur 
+          <lb ed="#C" n="77"/>sed ista est impossibilis. suppositum assumitur 
+          <lb ed="#C" n="78"/>a persona in diuinis. Nam bene sequitur hoc 
+          <lb ed="#C" n="79"/>assumitur / ergo non est suppositum / quam 
+          <lb ed="#C" n="80"/>si assumitur ergo ab alio sustentatur &amp; si ab 
+          <lb ed="#C" n="81"/>alio sustentatur: ergo non est suppositum 
+          <lb ed="#C" n="82"/>ergo ista est impossibilis persona in diuinis 
+          <lb ed="#C" n="83"/>potest assumere suppositum / quia sua de in 
+          <lb ed="#C" n="84"/>esse est impossibilis. Tertio dubitatur. vtrum 
+          <lb ed="#C" n="85"/>eadem persona in diuinis possit assumere 
+          si<lb ed="#C" n="86" break="no"/>mul plures naturas. Conueniunt omnes quod 
+          <lb ed="#C" n="87"/>sic / quod idem suppositum in numero potest 
+          <lb ed="#C" n="88"/>plures naturas immo omnes assumptibiles 
+          si<lb ed="#C" n="89" break="no"/>mul assumere / ratio istorum est. ille 
+          depen<lb ed="#C" n="90" break="no"/>dentie suppositales ad idem suppositum 
+          ter<lb ed="#C" n="91" break="no"/>minate non repugnant magis quam 
+          dependen<lb ed="#C" n="92" break="no"/>tie effectiue aut finales / sed simul &amp; semel 
+          <pb ed="#P" n="206"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>efficaciter &amp; finaliter dependent omnes 
+          crea<lb ed="#C" n="2" break="no"/>ture a deo. &amp; non videtur maior 
+          repugnan<lb ed="#C" n="3" break="no"/>tia inter dependentias suppositales quam inter 
+          <lb ed="#C" n="4"/>effectiuas aut finales. ergo simul &amp; semel 
+          po<lb ed="#C" n="5" break="no"/>test idem suppositum dependentias 
+          suppo<lb ed="#C" n="6" break="no"/>sitales terminare. certum est quod eadem causa 
+          <lb ed="#C" n="7"/>potest esse causa totalis diuersorum effectuum 
+          <lb ed="#C" n="8"/>deus enim simul &amp; semeltanq causatotalis 
+          <lb ed="#C" n="9"/>plureseffectispotestproducere: imo agens 
+          <lb ed="#C" n="10"/>creatuuitanquam causa totalis creata simul 
+          <lb ed="#C" n="11"/>potest plures effectus producere: vt ignis 
+          <lb ed="#C" n="12"/>calorem &amp; lucem simul &amp; semel producit: 
+          <lb ed="#C" n="13"/>ergo idem suppositum simul &amp; semel potest 
+          <lb ed="#C" n="14"/>dependentiam suppositalem plurium immo 
+          om<lb ed="#C" n="15" break="no"/>nes dependentias omnium creaturarum 
+          assum<lb ed="#C" n="16" break="no"/>ptibilium terminarae. Sed contra sequeretur 
+          <lb ed="#C" n="17"/>contaria &amp; disparata verificari de eodem 
+          <lb ed="#C" n="18"/>supposito vt si secunda persona in diuinis 
+          <lb ed="#C" n="19"/>assumat ethiopem / &amp; hominem album: ista est 
+          conce<lb ed="#C" n="20" break="no"/>denda demonstrato isto supposito: hoc est 
+          al<lb ed="#C" n="21" break="no"/>bum &amp; eodem demonstrato hoc est nigrum: &amp; 
+          sup<lb ed="#C" n="22" break="no"/>posito quod asinus sit assumptibilis tunc ista 
+          con<lb ed="#C" n="23" break="no"/>cedetur hoc est homo: hoc est asinus: &amp; sic 
+          <lb ed="#C" n="24"/>disparata &amp; contraria de eodem verificarentur. 
+          <lb ed="#C" n="25"/>Item si assumeret plures humanitates idem 
+          <lb ed="#C" n="26"/>esset homo vnus &amp; plures homines 
+          demon<lb ed="#C" n="27" break="no"/>strato eodem supposito. Item videtur 
+          pos<lb ed="#C" n="28" break="no"/>sibile quod idem sit pater &amp; filius suimet. patet 
+          <lb ed="#C" n="29"/>sicut suppositum in diuinis potest 
+          assume<lb ed="#C" n="30" break="no"/>re naturam sortis &amp; platonis / potest 
+          assume<lb ed="#C" n="31" break="no"/>re sortem postquam genuerit Platonem / quo 
+          <lb ed="#C" n="32"/>facto / concedetur hoc suppositum est pater 
+          <lb ed="#C" n="33"/>demonstratom supposito assumente. patet / 
+          <lb ed="#C" n="34"/>quia habet naturam ex qua genitum est 
+          ali<lb ed="#C" n="35" break="no"/>quid quod est pater &amp; eadem ratione hoc 
+          <lb ed="#C" n="36"/>suppositum est filius. Et si ista sit 
+          conceden<lb ed="#C" n="37" break="no"/>da hoc suppositum est pater non est pater 
+          <lb ed="#C" n="38"/>nisi suimet: quia non est pater nature 
+          susten<lb ed="#C" n="39" break="no"/>tate: quia non est pater nec mater: ergo 
+          oport<lb ed="#C" n="40" break="no"/>tet necessario concedere quod hoc suppositum 
+          <lb ed="#C" n="41"/>sit pater suimet: &amp; vltra: ergo generauit se 
+          <lb ed="#C" n="42"/>&amp; vltra: ergo idem est causa &amp; effectus / &amp; tunc 
+          <lb ed="#C" n="43"/>idem est prius &amp; posterius seipso quo nihil 
+          <lb ed="#C" n="44"/>videtur impossibilius secundum 
+          augusti<lb ed="#C" n="45" break="no"/>num. Item non est difficultas quin 
+          supposi<lb ed="#C" n="46" break="no"/>tum diuinum possit sustentare mulierem &amp; 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>stante illa potest concipi fetus: &amp; in instanti 
+          <lb ed="#C" n="48"/>conceptionis sibi vniri quo facto concederet 
+          <lb ed="#C" n="49"/>quod hoc suppositum nascitur ex hoc 
+          suppo<lb ed="#C" n="50" break="no"/>sito: &amp; sic tota difficultas est in correlariis 
+          <lb ed="#C" n="51"/>sequentibus. nam potest simul sustentare 
+          di<lb ed="#C" n="52" break="no"/>uersas naturas si assumat illas diuersas: an 
+          <lb ed="#C" n="53"/>hoc suppositum sit vnicus homo vel plus 
+          <lb ed="#C" n="54"/>res. dico si assumeret plures naturas 
+          huma<lb ed="#C" n="55" break="no"/>nas esset vnicus homo / implicat enim hoc 
+          <lb ed="#C" n="56"/>suppositum esse plures homines / quia tunc 
+          <lb ed="#C" n="57"/>esset plures persone &amp; plura supposita / &amp; 
+          <lb ed="#C" n="58"/>impossibile est quod suppositum diuinum sit 
+          <lb ed="#C" n="59"/>plura supposita: quia si esset duo supposita 
+          <lb ed="#C" n="60"/>&amp; adhuc sunt duo / in trinitate esset 
+          quater<lb ed="#C" n="61" break="no"/>nitas. ideo implicat quod sint plures homines 
+          <lb ed="#C" n="62"/>sed vnicus quamuis sit qualificatus diuersis 
+          qua<lb ed="#C" n="63" break="no"/>litatibus est tamen vnus / quia terminus 
+          nu<lb ed="#C" n="64" break="no"/>meralis adiunctus importat significata 
+          ma<lb ed="#C" n="65" break="no"/>terialia &amp; non formalia. Ad aliud dico quod 
+          con<lb ed="#C" n="66" break="no"/>cederetur quod esset album &amp; nigrum quia omnia 
+          <lb ed="#C" n="67"/>predicata non importantia imperfectionem 
+          <lb ed="#C" n="68"/>conueniunt supposito sustentanti.
+        </p>
+        <p xml:id="jacs34-w01838-d1e1215">
+          ¶ 
+          Simi<lb ed="#C" n="69" break="no"/>liter concederetur hoc suppositum ascendit 
+          <lb ed="#C" n="70"/>&amp; descendit / &amp; ita de aliis predicatis que 
+          vi<lb ed="#C" n="71" break="no"/>dentur contraria: sed non est contrarietas 
+          es<lb ed="#C" n="72" break="no"/>se album &amp; nigrum secundum diuersas 
+          na<lb ed="#C" n="73" break="no"/>turas.
+        </p>
+        <p xml:id="jacs34-w01838-d1e1229">
+          ¶ Queritur si tale suppositum 
+          pos<lb ed="#C" n="74" break="no"/>set assumere diuersas naturas contrario 
+          mo<lb ed="#C" n="75" break="no"/>do vnam passibilem / &amp; alteram impassibilem: 
+          <lb ed="#C" n="76"/>an tunc concederetur hoc est mortuum &amp; 
+          <lb ed="#C" n="77"/>viuum quod videtur implicares / &amp; est quaestio 
+          <lb ed="#C" n="78"/>de priuatiue oppositis. Dicit scotus quaeuis 
+          <lb ed="#C" n="79"/>idem ponatur in diuersis locis &amp; quiescat in 
+          <lb ed="#C" n="80"/>vno &amp; non in alio non est concedendum 
+          <lb ed="#C" n="81"/>quod hoc quiescat. similiter si assumat duas 
+          na<lb ed="#C" n="82" break="no"/>turas &amp; moriatur vna &amp; non alia an conce— 
+          <lb ed="#C" n="83"/>deretur hoc est mortuum. Dico quod hoc stat ad 
+          <lb ed="#C" n="84"/>nomen. si mortuum importat simpliciter non 
+          <lb ed="#C" n="85"/>viuere non est mortuum: sed si importat 
+          vi<lb ed="#C" n="86" break="no"/>uere in vna natura &amp; non plus in ista tunc 
+          <lb ed="#C" n="87"/>esset mortuum. Ad aliud dico quod idem 
+          sup<lb ed="#C" n="88" break="no"/>positum potest dici pater suimet secundum 
+          <lb ed="#C" n="89"/>diuersas naturas: sed non secundum eandem 
+          <lb ed="#C" n="90"/>naturam. Et quod est prius se ipso secundum 
+          di<lb ed="#C" n="91" break="no"/>uersas naturas sed non est simpliciter 
+          conce<lb ed="#C" n="92" break="no"/>dendum quod sit prius semetipso. &amp; sic concor¬ 
+          <pb ed="#P" n="207"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>dant omnes in hoc quod idem suppositum potest 
+          <lb ed="#C" n="2"/>sustentare simul diuersas naturas. Vltimo 
+          <lb ed="#C" n="3"/>dubitatur. vtrum suppositum creatum 
+          pos<lb ed="#C" n="4" break="no"/>sit sustentare naturam creatam: vnde pro hoc 
+          <lb ed="#C" n="5"/>suppono primo quod suppositum increatum 
+          <lb ed="#C" n="6"/>non potest sustentare aliud suppositum 
+          in<lb ed="#C" n="7" break="no"/>creatum / filius non potest sustentare patrem 
+          <lb ed="#C" n="8"/>in diuinis hoc implicat quia pater filius &amp; 
+          <lb ed="#C" n="9"/>spiritus sanctus sunt eiusdem nature. &amp; 
+          o<lb ed="#C" n="10" break="no"/>portet quod sustentans sit alterius nature quam 
+          su<lb ed="#C" n="11" break="no"/>stentatum quia vnio est diuersorum. Sed 
+          <lb ed="#C" n="12"/>difficultas est / an suppositum creatum possit 
+          su<lb ed="#C" n="13" break="no"/>stentare naturam creatam: pro declaratione 
+          re<lb ed="#C" n="14" break="no"/>spondetur quod dupliciter intelligitur quod 
+          <lb ed="#C" n="15"/>aliquis aliquid sustentet vno modo quod sustentet 
+          ter<lb ed="#C" n="16" break="no"/>minatiue id est quod terminet illam vnionem / &amp; 
+          <lb ed="#C" n="17"/>alio modo actiue id est agendo illam vnionem: 
+          <lb ed="#C" n="18"/>&amp; sic pater &amp; spiritus sanctus agunt illam vnionem 
+          <lb ed="#C" n="19"/>sicut filius sed non sustentant terminatiue 
+          <lb ed="#C" n="20"/>hoc supposito ad dubium Dicunt Sco. &amp; 
+          <lb ed="#C" n="21"/>Occham quod vnum suppositum creatum non 
+          <lb ed="#C" n="22"/>potest sustentare aliud suppositum creatum 
+          <lb ed="#C" n="23"/>actiue id est non possunt illa agere 
+          dependen<lb ed="#C" n="24" break="no"/>tiam. Secundo probabiliter dicunt quod potest 
+          <lb ed="#C" n="25"/>sustentare terminatiue ita quod deus potest 
+          il<lb ed="#C" n="26" break="no"/>lam dependentiam subiectiue causare in 
+          il<lb ed="#C" n="27" break="no"/>la natura &amp; terminari ad vnum suppositum 
+          <lb ed="#C" n="28"/>creatum: sicut tota trinitas agit totam 
+          depen<lb ed="#C" n="29" break="no"/>dentiam humanitatis ad Christum &amp; non 
+          ter<lb ed="#C" n="30" break="no"/>minat eam. lta potest esse quod sortes sustentet 
+          <lb ed="#C" n="31"/>naturam platonis: est tum difficile adducere 
+          <lb ed="#C" n="32"/>rationem efficacem sed non videtur aliqua 
+          <lb ed="#C" n="33"/>contradictio: ergo non est negandum de 
+          po<lb ed="#C" n="34" break="no"/>tentia dei quod hoc suppositum creatum 
+          termi<lb ed="#C" n="35" break="no"/>net dependentiam alterius nature create. 
+          <lb ed="#C" n="36"/>Dices antequam aliquod suppositum possit 
+          ter<lb ed="#C" n="37" break="no"/>minare dependentiam alicuius &amp; sit 
+          vltima<lb ed="#C" n="38" break="no"/>tus terminus dependentie / oportet et quod sit 
+          omni<lb ed="#C" n="39" break="no"/>no independens / sed non potest dari 
+          supposi<lb ed="#C" n="40" break="no"/>tum creatum omnino independens. igitur. 
+          <lb ed="#C" n="41"/>dico quod non oportet quod sit independens in 
+          <lb ed="#C" n="42"/>genere cause efficientis. Contra antequam 
+          termi<lb ed="#C" n="43" break="no"/>net dependentiam alterius oportet quod sit 
+          in<lb ed="#C" n="44" break="no"/>finite perfectionis. dicit Scotus in 
+          quolibe<lb ed="#C" n="45" break="no"/>tis suppositum diuinum scilicet filius terminat 
+          <lb ed="#C" n="46"/>dependentiam nature secundum proprie¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>tatem filialem qui secundum illam non est 
+          <lb ed="#C" n="48"/>formaliter infinitus quamuis alii doct. eum 
+          im<lb ed="#C" n="49" break="no"/>pugnent. Omne quod est in se suppositum potest 
+          <lb ed="#C" n="50"/>alterius nature adminus imperfectioris omni 
+          <lb ed="#C" n="51"/>modam dependentiam terminare: sed 
+          ne<lb ed="#C" n="52" break="no"/>cessarium est quod deus agat illam &amp; sic 
+          assume<lb ed="#C" n="53" break="no"/>ret in vnitatem non actiue sed terminatiue 
+          <lb ed="#C" n="54"/>&amp; sic homo erit asinus secundum illam 
+          su<lb ed="#C" n="55" break="no"/>stentationem. Similiter si sortes albus 
+          susten<lb ed="#C" n="56" break="no"/>taret naturam nigram tunc album esset nigrum: 
+          <lb ed="#C" n="57"/>est vnum album secundum suppositum 
+          sunsten<lb ed="#C" n="58" break="no"/>tans &amp; nigrum secundum naturam 
+          susten<lb ed="#C" n="59" break="no"/>tatam. &amp; tenendo quod creatum suppositum 
+          pos<lb ed="#C" n="60" break="no"/>set sustentare naturam creatam non 
+          pos<lb ed="#C" n="61" break="no"/>sunt inferri maiora inconuenientia quam 
+          tenen<lb ed="#C" n="62" break="no"/>do quod idem suppositum potest sustentare 
+          du<lb ed="#C" n="63" break="no"/>as naturas simul. &amp; eadem inconuenientia 
+          <lb ed="#C" n="64"/>que inferuntur ex solutione primi dubii 
+          in<lb ed="#C" n="65" break="no"/>feruntur ex secundo. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

@@ -1,0 +1,477 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="223"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w06675"><!-- sent-l3d5q1 -->
+        <head xml:id="jacs34-w06675-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w06675-Hd1e103" type="question-title">
+          Utrum 
+          verbum et natura 
+          humana vniantur adinuicem in unitate 
+          suppositi vel unitate nature
+        </head>
+        <p xml:id="jacs34-w06675-d1e106">
+          <lb ed="#C" n="91"/>¶ Distinctio quinta. 
+        </p>
+        <p xml:id="jacs34-w06675-d1e111">
+          <pb ed="#P" n="224"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>VISUM EST IN 
+          PRE<lb ed="#C" n="2" break="no"/>cedentibus de qualitate 
+          <lb ed="#C" n="3"/>nature assumpte &amp; de 
+          per<lb ed="#C" n="4" break="no"/>sona assumente iam 
+          quaeri<lb ed="#C" n="5" break="no"/>tur consequenter vtrum 
+          <lb ed="#C" n="6"/>verbum &amp; natura 
+          huma<lb ed="#C" n="7" break="no"/>na vniantur adinuicem in vnitate 
+          supposi<lb ed="#C" n="8" break="no"/>ti vel vnitate nature.
+        </p>
+        <p xml:id="jacs34-w06675-d1e135">
+          ¶ Pro hoc suppono 
+          <lb ed="#C" n="9"/>ex primo notabili differentiam inter 
+          natu<lb ed="#C" n="10" break="no"/>ram / &amp; personam. que habita est in prima 
+          <lb ed="#C" n="11"/>questione huius tertii. vnde natura in 
+          pro<lb ed="#C" n="12" break="no"/>posito nihil aliud est quam entitas positiua id est 
+          <lb ed="#C" n="13"/>res realiter existens que non est formaliter 
+          <lb ed="#C" n="14"/>incommunicabilis. Et persona nihil aliud 
+          <lb ed="#C" n="15"/>est quam suppositum intellectuale: siue entitas 
+          <lb ed="#C" n="16"/>distincta ab alio non sustentata: intellectua 
+          <lb ed="#C" n="17"/>lis / non nata alteri inherere / nec alterum 
+          in<lb ed="#C" n="18" break="no"/>formare. Ex quibus notatur quod ista duo sunt 
+          <lb ed="#C" n="19"/>impertinentia natura / &amp; persona id est nec se 
+          in<lb ed="#C" n="20" break="no"/>ferunt: nec repugnant. vnum. n. non infert 
+          <lb ed="#C" n="21"/>aliud: nam non sequitur. Hoc est natura: 
+          er<lb ed="#C" n="22" break="no"/>go hoc est persona / quia asinus est natura: 
+          <lb ed="#C" n="23"/>&amp; non est persona: similiter lapis / albedo. 
+          <lb ed="#C" n="24"/>Similiter non sequitur: hoc est persona: 
+          er<lb ed="#C" n="25" break="no"/>go hoc est natura quia certum est de 
+          perso<lb ed="#C" n="26" break="no"/>na in diuinis: vt filius in diuinis est 
+          formali<lb ed="#C" n="27" break="no"/>ter persona &amp; non est formaliter natura: im 
+          <lb ed="#C" n="28"/>mo distinguitur formaliter a natura diuina 
+          <lb ed="#C" n="29"/>&amp; essentia formaliter distinguitur a 
+          perso<lb ed="#C" n="30" break="no"/>nis id est non est eadem personis conuertibiliter: 
+          <lb ed="#C" n="31"/>vnde secundum Occham idem sunt 
+          distin<lb ed="#C" n="32" break="no"/>ctio formalis &amp; identica non conuertibiliter 
+          <lb ed="#C" n="33"/>non ergo sequitur: hoc est formaliter perso 
+          <lb ed="#C" n="34"/>na: ergo est formaliter natura id est non sequifur 
+          <lb ed="#C" n="35"/>hoc est persona identice conuertibiliter: ergo 
+          <lb ed="#C" n="36"/>hoc est natura: &amp; ista simul stant: hoc est 
+          per<lb ed="#C" n="37" break="no"/>sona: &amp; hoc idem est natura: vt sortes est 
+          na<lb ed="#C" n="38" break="no"/>tura &amp; persona. vnde natura humana iuxta 
+          <lb ed="#C" n="39"/>dictum magistri nichil aliud est nisi 
+          aggre<lb ed="#C" n="40" break="no"/>gatum ex corpore / &amp; anima / &amp; persona 
+          sup<lb ed="#C" n="41" break="no"/>positum intellectuale: &amp; suppositum est 
+          en<lb ed="#C" n="42" break="no"/>titas ab altero non sustentata: nec alteri 
+          inhe<lb ed="#C" n="43" break="no"/>rens aptitudine: nec aliud informans 
+          apti<lb ed="#C" n="44" break="no"/>tudine. per primum excluditur natura 
+          susten<lb ed="#C" n="45" break="no"/>tata. per secundum accidens: per tertium / 
+          for<lb ed="#C" n="46" break="no"/>me substantiales.
+        </p>
+        <p xml:id="jacs34-w06675-d1e221">
+          ¶ Secundo supponitur dif¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>ferentia inter vnire &amp; suppositare / siue per 
+          <lb ed="#C" n="48"/>sonare / vniri / suppositari / siue personari 
+          <lb ed="#C" n="49"/>vnde ille res dicuntur a dinuicem vnite: quam in 
+          <lb ed="#C" n="50"/>eodem supposito concurrunt: sed 
+          supposi<lb ed="#C" n="51" break="no"/>tari est ab alio sustentari / seu dependentiam 
+          <lb ed="#C" n="52"/>suppositalem ad aliud terminari. Essentia 
+          <lb ed="#C" n="53"/>vnitur humanitati: quia essentia / &amp; huma 
+          <lb ed="#C" n="54"/>nitas simul concurrunt in eodem 
+          supposi<lb ed="#C" n="55" break="no"/>toscilicet in secunda persona in diuinis: ibi est 
+          es<lb ed="#C" n="56" break="no"/>sentia / &amp; humanitas: &amp; sicut ista propositio 
+          <lb ed="#C" n="57"/>est concedenda. humanitas vnitur essentie 
+          <lb ed="#C" n="58"/>seu nature diuine: ita hec propositio est 
+          con<lb ed="#C" n="59" break="no"/>cedenda. natura diuina vnitur 
+          humanitati<lb ed="#C" n="60" break="no"/>&amp; econtra. nam sicut natura humana vnitur 
+          <lb ed="#C" n="61"/>verbo: ita verbum humane nature: quia 
+          il<lb ed="#C" n="62" break="no"/>la concurrunt in eodem supposito: sed quamuis 
+          <lb ed="#C" n="63"/>ista propositio sit concedenda suppositum 
+          <lb ed="#C" n="64"/>seu verbum diuinum suppositat humanita 
+          <lb ed="#C" n="65"/>tem: tamen ista est falsa humanitas 
+          suppo<lb ed="#C" n="66" break="no"/>sitat verbum diuinum: similiter hec est falsa 
+          <lb ed="#C" n="67"/>verbum diuinum suppositatur in 
+          humani<lb ed="#C" n="68" break="no"/>tate: quia suppositum diuinum / vel 
+          suppo<lb ed="#C" n="69" break="no"/>siti diuini dependentia non terminatur ad i 
+          <lb ed="#C" n="70"/>humanitatem: sed bene econtra: non est 
+          er<lb ed="#C" n="71" break="no"/>go idem vniri &amp; suppositari: quia 
+          supposi<lb ed="#C" n="72" break="no"/>tum diuinum vnitur humanintati / &amp; non 
+          sup<lb ed="#C" n="73" break="no"/>positatur ab humanintate.
+        </p>
+        <p xml:id="jacs34-w06675-d1e284">
+          ¶ Similiter non est 
+          <lb ed="#C" n="74"/>idem suppositare &amp; vnire. nam pater &amp; 
+          sin<lb ed="#C" n="75" break="no"/>militer spiunssanctus vnit humanitatem 
+          ver<lb ed="#C" n="76" break="no"/>bo / &amp; tamen pater neque spiussanctus 
+          suppo<lb ed="#C" n="77" break="no"/>sitat. Similiter essentia vnit humanitatem 
+          ver<lb ed="#C" n="78" break="no"/>bo: sed non suppositat humanitatem. 
+          Ecce<lb ed="#C" n="79" break="no"/>ergo ista differunt vniri &amp; suppositari 
+          vni<lb ed="#C" n="80" break="no"/>re &amp; supp consitare. Non sequitur: hoc vnitur 
+          il<lb ed="#C" n="81" break="no"/>li. ergo suppositatur in illo: sicut verbum vnitur 
+          <lb ed="#C" n="82"/>humanitati &amp; non suppositatur ab huma 
+          <lb ed="#C" n="83"/>nitate
+        </p>
+        <p xml:id="jacs34-w06675-d1e308">
+          ¶ Similiter non sequitur hoc vnit 
+          er<lb ed="#C" n="84" break="no"/>go suppositat: nam pater vnit humanitatem 
+          <lb ed="#C" n="85"/>actiue: verbo / &amp; tamen non suppositat 
+          hu<lb ed="#C" n="86" break="no"/>manitatem: quia non terminat 
+          dependenti<lb ed="#C" n="87" break="no"/>am eius / &amp; similiter essentia.
+        </p>
+        <p xml:id="jacs34-w06675-d1e319">
+          ¶ Tertio 
+          sup<lb ed="#C" n="88" break="no"/>ponitur quod suppositare / seu personare non 
+          <lb ed="#C" n="89"/>est efficere illud suppositum vel personam 
+          <lb ed="#C" n="90"/>sed est eius dependentiam suppositalem 
+          ter<lb ed="#C" n="91" break="no"/>minare.
+        </p>
+        <p xml:id="jacs34-w06675-d1e330">
+          ¶ lstis suppositis ponuntur septem 
+          <lb ed="#C" n="92"/>conclusiones. Prima: vnio deitatis &amp; huma¬ 
+          <pb ed="#P" n="225"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>uitas in Christo facta non est natura diuina: 
+          <lb ed="#C" n="2"/>sed in supposito diuino. Patet sic. vnio 
+          ali<lb ed="#C" n="3" break="no"/>quorum est eorum conucursus in eodem supposito 
+          <lb ed="#C" n="4"/>sed sic est quod humanitas &amp; natura diuina 
+          concur<lb ed="#C" n="5" break="no"/>runt in verbo vt in supposito &amp; non in natura. 
+          <lb ed="#C" n="6"/>Vnde humanitas &amp; naturadiuina concurrunt 
+          <lb ed="#C" n="7"/>in eodem supposito / ergo facta est vnio in 
+          sup<lb ed="#C" n="8" break="no"/>posito diuino &amp; non in natura. vel sic vnio 
+          <lb ed="#C" n="9"/>istarum duarum naturarum puta diuine &amp; humane 
+          <lb ed="#C" n="10"/>facta est in illo in quo suppositatur humana 
+          na<lb ed="#C" n="11" break="no"/>tura / quia in illo est concursus illarum: sed 
+          suppo<lb ed="#C" n="12" break="no"/>sitatur non in natura: sed in supposito: quia 
+          de<lb ed="#C" n="13" break="no"/>ratione suppositantis est quod sit formaliter 
+          sup<lb ed="#C" n="14" break="no"/>positum. Natura vero non est formaliter 
+          sup<lb ed="#C" n="15" break="no"/>positum: sed solum identice: ergo ille nature 
+          <lb ed="#C" n="16"/>vniuntur in supposito &amp; non in natura. 
+        </p>
+        <p xml:id="jacs34-w06675-d1e374">
+          <lb ed="#C" n="17"/>¶ Si ergo suppositum diuinum assumeret duas 
+          <lb ed="#C" n="18"/>naturas vnirentur non inter se: sed illi 
+          suppo<lb ed="#C" n="19" break="no"/>sito assumenti. eodemmodo quia suppositum 
+          <lb ed="#C" n="20"/>diuinum habet naturam diuinam &amp; non 
+          sup<lb ed="#C" n="21" break="no"/>positat eam: &amp; cum hoc habet humanam 
+          quam<lb ed="#C" n="22" break="no"/>suppositat / ille ambe vniuntur inillo 
+          suppo<lb ed="#C" n="23" break="no"/>sito in quo concurrunt.
+        </p>
+        <p xml:id="jacs34-w06675-d1e393">
+          ¶ Secunda conclusio sicut 
+          <lb ed="#C" n="24"/>natura humana diuine est vnita ita econtra. 
+          <lb ed="#C" n="25"/>at et sicut natura humana concurrit in eodem 
+          <lb ed="#C" n="26"/>suppositoscilicet in verbo cundiuina ita diuina in 
+          <lb ed="#C" n="27"/>eodem concurrit cum humana. Nam dicit Damasce 
+          <lb ed="#C" n="28"/>nus quod nomen christus duarum naturarum est 
+          signifi<lb ed="#C" n="29" break="no"/>catiuum scilicet deitatis &amp; humanitatis. ergo 
+          ambe<lb ed="#C" n="30" break="no"/>nature vere &amp; realitersunt in supposito 
+          chri<lb ed="#C" n="31" break="no"/>sti. igitur conclusio vera.
+        </p>
+        <p xml:id="jacs34-w06675-d1e413">
+          ¶ Tertia 
+          conclu<lb ed="#C" n="32" break="no"/>sio. Sola humana natura &amp; non diuina 
+          ve<lb ed="#C" n="33" break="no"/>re diciturassumpta. Patet sic: aliquid dicitur 
+          <lb ed="#C" n="34"/>vere assumptum cuius dependentia supposite 
+          <lb ed="#C" n="35"/>lis ad aliud terminatur: sed sic est quod 
+          suppo<lb ed="#C" n="36" break="no"/>sitalis dependentia humane nature 
+          termina<lb ed="#C" n="37" break="no"/>tur ad suppositum diuinum scilicet ad verbum 
+          <lb ed="#C" n="38"/>&amp; non econtra: ergo qamuis humana supposita 
+          <lb ed="#C" n="39"/>tur in diuina / non potest tamen dicisuppositari 
+          <lb ed="#C" n="40"/>ab humana.
+        </p>
+        <p xml:id="jacs34-w06675-d1e435">
+          ¶ Quarta conclusio. quamuis natura 
+          <lb ed="#C" n="41"/>diuina humanam sibi vniuit / nontamen eam assum 
+          <lb ed="#C" n="42"/>psit. Patet prima pars / natura humana est 
+          vni<lb ed="#C" n="43" break="no"/>ta diuine &amp; econtra. ergo ab aliquo actiue: 
+          si<lb ed="#C" n="44" break="no"/>ergo ab aliquo actiue / ergo a tota trinitate 
+          <lb ed="#C" n="45"/>&amp; essentia. Nam principium effectiuum omnim 
+          <lb ed="#C" n="46"/>operationum ad extaest diuia essentia eadem 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>in tribus propter quod opera trinitatis ad 
+          ex<lb ed="#C" n="48" break="no"/>tra sunt indiuisa sicut &amp; essentia indiuisa est. 
+          <lb ed="#C" n="49"/>ergo ista conceditur diuina natura vniuit 
+          sibi<lb ed="#C" n="50" break="no"/>humanam: sicut conceditur diuina natura 
+          crea<lb ed="#C" n="51" break="no"/>uit naturam humanam / immo concedendum est quod 
+          di<lb ed="#C" n="52" break="no"/>uina natura semetipsam vniuit humane 
+          na<lb ed="#C" n="53" break="no"/>ture. Secunda pars patet: nihil suppositat alid 
+          <lb ed="#C" n="54"/>nisi ipsum sit formaliter suppositum: sed 
+          natu<lb ed="#C" n="55" break="no"/>ra diuina non est formaliter suppositum quis 
+          <lb ed="#C" n="56"/>sit identice pater / &amp; filius / &amp; spitussanctus. 
+          er<lb ed="#C" n="57" break="no"/>go diuina natura non suppositat humanam. 
+          <lb ed="#C" n="58"/>Vnde non est idem suppositare &amp; vnire: quia 
+          to<lb ed="#C" n="59" break="no"/>ta trinitas vniuit humanam naturam secunde 
+          pr<lb ed="#C" n="60" break="no"/>sone in diuinis: sed falsum est quod tota trinitas 
+          <lb ed="#C" n="61"/>suppositauit illam naturam humanam. quia vt 
+          <lb ed="#C" n="62"/>dictum est suppositare est formaliter 
+          depen<lb ed="#C" n="63" break="no"/>dentiam alicuius nature terminare. Vnde sicut 
+          <lb ed="#C" n="64"/>pater non terminat / nec spiussanctus: ita 
+          natu<lb ed="#C" n="65" break="no"/>ra diuina non terminat formaliter.
+        </p>
+        <p xml:id="jacs34-w06675-d1e494">
+          ¶ Postquam 
+          <lb ed="#C" n="66"/>ergo natura non terminat formaliter natura 
+          <lb ed="#C" n="67"/>non suppositat. Habemus ergo quod quamuis 
+          na<lb ed="#C" n="68" break="no"/>tura diuina vniat sibi humanam non tamen 
+          suppo<lb ed="#C" n="69" break="no"/>sitat neque personat humanam quod idem est.
+        </p>
+        <p xml:id="jacs34-w06675-d1e505">
+          ¶ Qui 
+          <lb ed="#C" n="70"/>ta conclusio. quamuis solum verbum assumpsit 
+          natu<lb ed="#C" n="71" break="no"/>ram humanam: non est tamen solum ipsum incarnatum. 
+          <lb ed="#C" n="72"/>Prima pars patet: quia solum verbum 
+          termina<lb ed="#C" n="73" break="no"/>uit vnionem suppositalem nature humane. 
+          As<lb ed="#C" n="74" break="no"/>sumere naturam humanam &amp; suppositare 
+          siue<lb ed="#C" n="75" break="no"/>personare idem. Assumere autem non 
+          impor<lb ed="#C" n="76" break="no"/>tat solum actionem: sed etiam terminationem 
+          sup<lb ed="#C" n="77" break="no"/>positalis dependentie. Vnde termini quo non 
+          im<lb ed="#C" n="78" break="no"/>portant actionem daer de solo verbo: sed qu 
+          im<lb ed="#C" n="79" break="no"/>portant actionem conueniunt omnibus personis &amp; 
+          <lb ed="#C" n="80"/>essentie vt vnire: sed suppositare &amp; assume 
+          <lb ed="#C" n="81"/>re non dicunt solum actionem / quia tunc concederetur quod 
+          <lb ed="#C" n="82"/>essentia assumpsit / quod suppositat / &amp; personat 
+          <lb ed="#C" n="83"/>Ideo ista conceditur solum verbum assumpsit 
+          huma<lb ed="#C" n="84" break="no"/>nam naturam: sed negatur ista. solum verbum est in 
+          <lb ed="#C" n="85"/>carnatum. Patet: esentia diuina est incarnata / 
+          <lb ed="#C" n="86"/>ergo non solum verbum. patet antes. Idem est 
+          incar<lb ed="#C" n="87" break="no"/>nari &amp; carni vniri passiue: sed sic est quod deitas 
+          <lb ed="#C" n="88"/>carni est vnita: sicut dictum est in primo 
+          notabi<lb ed="#C" n="89" break="no"/>li caro &amp; deitas concurrunt in eodem supposito 
+          <lb ed="#C" n="90"/>ergo deitas est incarnata: sed non conceditur pater 
+          <lb ed="#C" n="91"/>est incarnatus: quia non concurrit in eodem 
+          suppo<lb ed="#C" n="92" break="no"/>sito: quia pater non concurrit in filio: sed essentia 
+          <pb ed="#P" n="226"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>concurrit in filio: ergo ista propositio est vera 
+          <lb ed="#C" n="2"/>Deitas est incarnata. Solum ergo verbum assum 
+          <lb ed="#C" n="3"/>psit humanitatem siue solum verbum 
+          supopersi<lb ed="#C" n="4" break="no"/>tat: sed non solum verbum est incarnatum. 
+          <lb ed="#C" n="5"/>lsta tamen in logica est concedenda: solum 
+          <lb ed="#C" n="6"/>verbum est incarnatum. Patet per 
+          expo<lb ed="#C" n="7" break="no"/>nentes. scilicet verbum est incarnatum: &amp; nul 
+          <lb ed="#C" n="8"/>la res que non est verbum est incarnata. 
+          pa<lb ed="#C" n="9" break="no"/>tet: contradictoria eius est falsa. Aliqua res 
+          <lb ed="#C" n="10"/>que non est verbum: est incarnata: vel illa est 
+          <lb ed="#C" n="11"/>pater: &amp; sic est falsa: quia pater qui non est 
+          <lb ed="#C" n="12"/>verbum non est incarnatus: &amp; sic de spiritu 
+          <lb ed="#C" n="13"/>sancto: vel est essentia &amp; hoc non: quia 
+          nul<lb ed="#C" n="14" break="no"/>la est essentia que non sit verbum. ergo ista in 
+          <lb ed="#C" n="15"/>rigore logices est concedenda: solum verbum 
+          <lb ed="#C" n="16"/>est incarnatum: quia non potest dari aliqua 
+          <lb ed="#C" n="17"/>res que sit verbum quin sit incarnata: sed 
+          ta<lb ed="#C" n="18" break="no"/>men ad hunc sensum debet concedi. Non 
+          <lb ed="#C" n="19"/>solum verbum est incarnatum / solum 
+          ver<lb ed="#C" n="20" break="no"/>bum formaliter est incarnatum: &amp; non stat 
+          <lb ed="#C" n="21"/>in rigore logice.
+        </p>
+        <p xml:id="jacs34-w06675-d1e607">
+          ¶ Sexta condlusio. 
+          <lb ed="#C" n="22"/>Diuina natura nec est facta homo nec 
+          conce<lb ed="#C" n="23" break="no"/>pta: nec incarnata: nec temporaliter nata ex 
+          <lb ed="#C" n="24"/>virgine: quod non sit facta homo. Patet: 
+          <lb ed="#C" n="25"/>non est formaliter suppositum: sed quicquid 
+          <lb ed="#C" n="26"/>factum est homo est formaliter suppositum. 
+          <lb ed="#C" n="27"/>lsta tamen est vera diuina natura est homo 
+          <lb ed="#C" n="28"/>quia homo est hic supponens pro verbo. 
+        </p>
+        <p xml:id="jacs34-w06675-d1e626">
+          <lb ed="#C" n="29"/>¶ Omne enim substantiuum quod 
+          immedia<lb ed="#C" n="30" break="no"/>diate supponit pro verbo conuenit nature. 
+          <lb ed="#C" n="31"/>implicat enim substantiuum verificari de 
+          sup<lb ed="#C" n="32" break="no"/>posito quin de essentia: sed de adiectiuis aliud 
+          <lb ed="#C" n="33"/>est. cum ergo homo sit substantiuum &amp; 
+          ve<lb ed="#C" n="34" break="no"/>rificatur de verbo: ergo de natura. ergo hec 
+          <lb ed="#C" n="35"/>est concedenda natura est homo: &amp; non 
+          sem<lb ed="#C" n="36" break="no"/>per fuit homo: &amp; incepit esse homo: ergo 
+          <lb ed="#C" n="37"/>facta est homo: ergo apparet quod ista sit falsa 
+          <lb ed="#C" n="38"/>natura diuina non est homo.
+        </p>
+        <p xml:id="jacs34-w06675-d1e650">
+          ¶ Modus 
+          an<lb ed="#C" n="39" break="no"/>tiquorum fuit distinguere de istis 
+          proposi<lb ed="#C" n="40" break="no"/>tionibus in quibus ponuntur substantiua. 
+          <lb ed="#C" n="41"/>vt essentia est pater: essentia est filius. Dicit 
+          <lb ed="#C" n="42"/>&amp;onauentura quod filius aliquando capitur 
+          <lb ed="#C" n="43"/>substantiue: aliquando adiectiue. Si 
+          capia<lb ed="#C" n="44" break="no"/>tur filius substantiue ista est falsa essentia 
+          <lb ed="#C" n="45"/>est filius / quia sensus est / essentia est genita 
+          <lb ed="#C" n="46"/>ex altero. Consequenter distinguit / essentia 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>est homo: substantiue vera est: si vero 
+          adie<lb ed="#C" n="48" break="no"/>ctiue falsa est / quia sensus est: essentia est 
+          ho<lb ed="#C" n="49" break="no"/>mo: id est suppositans humanitatem. Sed 
+          <lb ed="#C" n="50"/>dico quod ista essentia non est homo potest 
+          <lb ed="#C" n="51"/>saluari dicendo essentia non est facta homo 
+          <lb ed="#C" n="52"/>formaliter: est tamen facta homo identice / 
+          <lb ed="#C" n="53"/>nam ista in rigore est vera essentia est homo 
+          <lb ed="#C" n="54"/>&amp; cum ipsa non semper fuerit homo: facta 
+          <lb ed="#C" n="55"/>est homo / seu incepit esse homo: sed non est 
+          <lb ed="#C" n="56"/>facta homo formaliter: sed solum identice / 
+          <lb ed="#C" n="57"/>conceditur: ergo ista essentia est facta 
+          ho<lb ed="#C" n="58" break="no"/>mo in rigore / sed non ad sensum doctroum. 
+        </p>
+        <p xml:id="jacs34-w06675-d1e698">
+          <lb ed="#C" n="59"/>¶ Septima conclusio / accipiendo hominem 
+          <lb ed="#C" n="60"/>concretiue est impossibile assumere in 
+          vni<lb ed="#C" n="61" break="no"/>tatem persone. Patet / quia accipiendo 
+          ho<lb ed="#C" n="62" break="no"/>minem concretiue supponit pro persona: 
+          <lb ed="#C" n="63"/>sed impossibile est assumere personam vt 
+          di<lb ed="#C" n="64" break="no"/>ctum est. nam est impossibile assumptum esse 
+          <lb ed="#C" n="65"/>suppositum: quia bene sequitur assumpsit: 
+          <lb ed="#C" n="66"/>ergo non suppositum / ista enim 
+          proposi<lb ed="#C" n="67" break="no"/>tio est nota: impossibile est assumptum esse 
+          <lb ed="#C" n="68"/>suppositum. Nam homo est nomen 
+          sup<lb ed="#C" n="69" break="no"/>positi: ergo impossibile est hominem esse 
+          <lb ed="#C" n="70"/>assumptum.
+        </p>
+        <p xml:id="jacs34-w06675-d1e727">
+          ¶ Vnde notant doctores quod 
+          ho<lb ed="#C" n="71" break="no"/>mo tripliciter capitur. vno modo absolute 
+          <lb ed="#C" n="72"/>&amp; tunc implicat aliquid esse hominem quin 
+          <lb ed="#C" n="73"/>semper sit homo / quandiu manet. quia nunquam 
+          <lb ed="#C" n="74"/>terminus absolutus supponit pro aliquo 
+          <lb ed="#C" n="75"/>quin semper supponat pro ipso existente. 
+          <lb ed="#C" n="76"/>Hinc dicunt multi quod quelibet pars 
+          homi<lb ed="#C" n="77" break="no"/>nis est homo. Alio modo capitur homo 
+          <lb ed="#C" n="78"/>conotatiue. &amp; hoc dupliciter. Vno modo 
+          <lb ed="#C" n="79"/>vt tantum valet sicut aliquid humanam na 
+          <lb ed="#C" n="80"/>turam sustentans. &amp; sic conuenit filio in 
+          di<lb ed="#C" n="81" break="no"/>uinis. Alio modo vt tantum valet sicut 
+          na<lb ed="#C" n="82" break="no"/>tura humana non sustentata: ita quod homo 
+          co<lb ed="#C" n="83" break="no"/>notat negationem sustentantis &amp; in vtraque 
+          <lb ed="#C" n="84"/>acceptionum est terminus conotatiuus. Si 
+          pri<lb ed="#C" n="85" break="no"/>mo modo capiatur: suppositum diuinum assumpsit 
+          <lb ed="#C" n="86"/>hoinem: nam si talis non esst assumptus / esst homo: 
+          er<lb ed="#C" n="87" break="no"/>go est homo per regulam iam dictam. Si tertio modo. 
+          im<lb ed="#C" n="88" break="no"/>plicat contradictionem quod suppositum diuinum 
+          as<lb ed="#C" n="89" break="no"/>sumat hominem quia si assumeret honinem illa 
+          na<lb ed="#C" n="90" break="no"/>cura quam assumpsit est sustentata / &amp; si est 
+          susten<lb ed="#C" n="91" break="no"/>tata non est hon tertio modo. Qndo autem capitur 
+          hoo<lb ed="#C" n="92" break="no"/>put est de praedicamento substantie &amp; conuenit mi¬ 
+          <pb ed="#P" n="227"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>chi&amp; conuenit verbo: capitur equoce: &amp; vt 
+          con<lb ed="#C" n="2" break="no"/>uenit mihi &amp; nature simul capitur equiuoce. 
+          <lb ed="#C" n="3"/>Si autem capitur absolute conuenit nature 
+          <lb ed="#C" n="4"/>humane sustentate. vnde quando sancti 
+          do<lb ed="#C" n="5" break="no"/>ctores negant quod verbum assumpsit hominem 
+          <lb ed="#C" n="6"/>capiunt hominem conotatiue &amp; non absolute. 
+        </p>
+        <p xml:id="jacs34-w06675-d1e795">
+          <lb ed="#C" n="7"/>¶ Circa predicta dubitatur primo. Vtrum 
+          <lb ed="#C" n="8"/>anima sit persona. Dico quod anima neque 
+          sepa<lb ed="#C" n="9" break="no"/>rata neque coniuncta est posona / nam 
+          perso<lb ed="#C" n="10" break="no"/>na vt habitum est importat quadruplicem 
+          <lb ed="#C" n="11"/>incommunicabilitatem. Negat enim 
+          in<lb ed="#C" n="12" break="no"/>ter ceteras incommunicabilitates 
+          apptitudi<lb ed="#C" n="13" break="no"/>nem ad informandum: sed sic est quod anima 
+          <lb ed="#C" n="14"/>quantuncunque separata a corpore appetit in 
+          <lb ed="#C" n="15"/>formare suum corpus. Hinc est quod anime 
+          bca<lb ed="#C" n="16" break="no"/>torum habent appetitum naturalem ad 
+          in<lb ed="#C" n="17" break="no"/>formandum corpora. Cum ergo anima 
+          se<lb ed="#C" n="18" break="no"/>parata sit communicabilis materie non conue 
+          <lb ed="#C" n="19"/>nit ei ratio persone. &amp; licet persona non 
+          ne<lb ed="#C" n="20" break="no"/>get aptitudinem ad sustentandum negat 
+          ta<lb ed="#C" n="21" break="no"/>men aptitudinem ad informandum &amp; 
+          inhe<lb ed="#C" n="22" break="no"/>rendum.
+        </p>
+        <p xml:id="jacs34-w06675-d1e832">
+          ¶ Secuudo dubitatur quare 
+          ne<lb ed="#C" n="23" break="no"/>gatur ista propositio: verbum assumpsit 
+          <lb ed="#C" n="24"/>hominem. Dico propter errorem 
+          dicen<lb ed="#C" n="25" break="no"/>tium quod in Christo erant duo supposita / &amp; 
+          <lb ed="#C" n="26"/>due persone / &amp; cum homo videtur 
+          nomen<lb ed="#C" n="27" break="no"/>persone ad euitandum ne incidamus in 
+          er<lb ed="#C" n="28" break="no"/>rorem dicentium esse in Christo duas 
+          perso<lb ed="#C" n="29" break="no"/>nas / negatur ista verbum assumpsit 
+          homi<lb ed="#C" n="30" break="no"/>nem. Sed humanitas non videtur nomen 
+          <lb ed="#C" n="31"/>suppositi. ideo conceditur verbum 
+          assum<lb ed="#C" n="32" break="no"/>psit humanitatem: homo autem videtur 
+          no<lb ed="#C" n="33" break="no"/>men suppositi. ideo negatur vna &amp; non alia. 
+          <lb ed="#C" n="34"/>Ideo si inueniatur in auctoritatibus sancto 
+          <lb ed="#C" n="35"/>rum quod verbum assumpsit hominem ly 
+          ho<lb ed="#C" n="36" break="no"/>minem debet capi abstractiue pro natura 
+          hu<lb ed="#C" n="37" break="no"/>mana.
+        </p>
+        <p xml:id="jacs34-w06675-d1e868">
+          ¶ Dubitatur tertio. Vtrum in 
+          Chri<lb ed="#C" n="38" break="no"/>sto sit eadem vnio anime ad corpus &amp; 
+          ani<lb ed="#C" n="39" break="no"/>me ad verbum. Dico quod non / nam in morte 
+          <lb ed="#C" n="40"/>Christi est fracta vnio anime ad corpus: sed 
+          <lb ed="#C" n="41"/>non anime ad verbum / non est ergo eadem 
+          <lb ed="#C" n="42"/>vnio anime ad corpus &amp; ad verbum / immo 
+          <lb ed="#C" n="43"/>est impossibile quod frangatur vnio anime ad 
+          <lb ed="#C" n="44"/>verbum &amp; remaneat vnio anime ad corpus 
+          <lb ed="#C" n="45"/>Ideo non est eadem vnio. Item si vnio dicat 
+          <lb ed="#C" n="46"/>quid respectiuum / ad distinctionem relatio 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>num sufficit distinctio terminorum: iste vnio 
+          <lb ed="#C" n="48"/>nes sunt diuersi termini: ergo iste vniones 
+          <lb ed="#C" n="49"/>distinguntur realiter adinuicem: ideo dico quod 
+          <lb ed="#C" n="50"/>sunt specie distincte. Si dicas ad numerum 
+          <lb ed="#C" n="51"/>vnionum multiplicantur persone. ergo 
+          sin<lb ed="#C" n="52" break="no"/>in Christo sint due vniones erunt in 
+          chri<lb ed="#C" n="53" break="no"/>sto due persone quod est hereticum. Nam 
+          ca<lb ed="#C" n="54" break="no"/>tholica canit ecclesia in diuinitate plures esse 
+          <lb ed="#C" n="55"/>personas &amp; naturam vnam. in Christo 
+          ve<lb ed="#C" n="56" break="no"/>ro econuerso duas esse naturas &amp; personam 
+          <lb ed="#C" n="57"/>vnam. Negatur quod persone multiplicentur 
+          <lb ed="#C" n="58"/>ad numerum vnionufn. Nam in toto hoc 
+          <lb ed="#C" n="59"/>mine sunt distincte vniones partium / tum 
+          <lb ed="#C" n="60"/>essentialium / tum integralium / &amp; formarum 
+          <lb ed="#C" n="61"/>tum essentialium tum accidentalium: &amp; 
+          ta<lb ed="#C" n="62" break="no"/>men homo est tanumn vna persona. quare &amp;c. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

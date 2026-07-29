@@ -1,0 +1,232 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-29">July 29, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-29" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="la">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="589"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w86424"><!-- sent-l4d23q1 -->
+        <head xml:id="jacs34-w86424-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w86424-Hd1e103" type="question-title">An extrema 
+          vnctio sit sacramentum 
+          nouelegis</head>
+        <p xml:id="jacs34-w86424-d1e106">
+          <lb ed="#C" n="4"/>¶ De sacramento extreme vnctionis 
+          di<lb ed="#C" n="5" break="no"/>stinctio vigesimatertia.
+        </p>
+        <p xml:id="jacs34-w86424-d1e113">
+          <lb ed="#C" n="6"/>IN HAC 
+          DISTINCTI<lb ed="#C" n="7" break="no"/>one querit an extrema 
+          vn<lb ed="#C" n="8" break="no"/>ctio sit sacramentum 
+          noue<lb ed="#C" n="9" break="no"/>legis. Hic sunt duo 
+          viden<lb ed="#C" n="10" break="no"/>da primum quod possibile est 
+          es<lb ed="#C" n="11" break="no"/>se aliquod sacramentum noue 
+          le<lb ed="#C" n="12" break="no"/>gis quod sit signum efficax 
+          fi<lb ed="#C" n="13" break="no"/>nalis remissioninis venialium Nam possibile est deum 
+          <lb ed="#C" n="14"/>finaliter remittere venialia. ergo possibile 
+          <lb ed="#C" n="15"/>est sibi instituisignum efficax illius remissionis. 
+          <lb ed="#C" n="16"/>Patet consequentia / deus potest instituere signum 
+          ef<lb ed="#C" n="17" break="no"/>ficax remissionis mortalium &amp; originalis vt 
+          <lb ed="#C" n="18"/>est baptismus &amp; penitentia. ergo potest institue 
+          <lb ed="#C" n="19"/>re signum efficax remissionis venialium. &amp; hoc 
+          <lb ed="#C" n="20"/>congruum fuit. &amp; in isto primo articulo nulla 
+          <lb ed="#C" n="21"/>est difficultas.
+        </p>
+        <p xml:id="jacs34-w86424-d1e150">
+          ¶ In secundo articlo vult onndere 
+          <lb ed="#C" n="22"/>quod sit extrema vnctio &amp; quid sit: &amp; dicitur quod est 
+          <lb ed="#C" n="23"/>vnctio hc ins infirmi &amp; penitentis facta 
+          inde<lb ed="#C" n="24" break="no"/>terminatis partibus corporis cum oleo oliuarum 
+          <lb ed="#C" n="25"/>consecrato ex institutione Christi significans 
+          re<lb ed="#C" n="26" break="no"/>missionem venialium / in qua disfinitione 
+          poni<lb ed="#C" n="27" break="no"/>tur ly vnctio loco generis. &amp; est multiplex 
+          <lb ed="#C" n="28"/>vnctio / quedam qua vnguntur reges: &amp; illa non 
+          <lb ed="#C" n="29"/>est sacramentalis neque sacramentum. Alia est 
+          <lb ed="#C" n="30"/>qua vnguntur cathecumini: &amp; illa non est 
+          sa<lb ed="#C" n="31" break="no"/>cramentum sed sacramentalis id est est 
+          dispositio<lb ed="#C" n="32" break="no"/>ad sacramentum suscipiendum. Altera est vnctio 
+          <lb ed="#C" n="33"/>extrema / &amp; illa est sacramentum honins infirmi &amp; 
+          <lb ed="#C" n="34"/>penitentis.
+        </p>
+        <p xml:id="jacs34-w86424-d1e182">
+          ¶ Et per hoc ponuntur due conditiones 
+          <lb ed="#C" n="35"/>requisite antequam aliquis possit recipere hoc 
+          sacra<lb ed="#C" n="36" break="no"/>mentum. Prima / quod suscipiens sit infirmus etiam 
+          <lb ed="#C" n="37"/>infirmitate secundum probabilem comuniecturam 
+          tenden<lb ed="#C" n="38" break="no"/>te ad mortem. &amp; sic patet quod ingredientes bel 
+          <lb ed="#C" n="39"/>lum licet secundum probabilem comniecturam statim 
+          <lb ed="#C" n="40"/>sint morituri: hoc tamen non est ex infirmitate / 
+          <lb ed="#C" n="41"/>similiter damnati ad mortem talibus non est 
+          <lb ed="#C" n="42"/>hoc sacramentum ministrandum sed solum illis quod 
+          <lb ed="#C" n="43"/>ex infirmitate quam patiuntur statim secundum 
+          <lb ed="#C" n="44"/>probabilem coniecturam sunt morituri &amp; 
+          pro<lb ed="#C" n="45" break="no"/>pterea vocatur extrema vnctio / quia inter omnia 
+          <lb ed="#C" n="46"/>sacramenta debet dari postremum. Secunda con¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>ditio est quod sit homis penitentis: &amp; sic non debet 
+          <lb ed="#C" n="48"/>dari nisi illis quam secundum probabilem coniecturam sunt in 
+          <lb ed="#C" n="49"/>gram.
+        </p>
+        <p xml:id="jacs34-w86424-d1e219">
+          ¶ Hic esst difficultas / vtrum iste due 
+          con<lb ed="#C" n="50" break="no"/>ditiones requrantur ad essentiam sacramenti ita quod 
+          <lb ed="#C" n="51"/>si detur sano vel non penitenti de facto non 
+          <lb ed="#C" n="52"/>erit sacramentum / vel vtrum illa duo requruntur 
+          <lb ed="#C" n="53"/>solum de necessitate praecepti. Dico quod requritur 
+          <lb ed="#C" n="54"/>infirmitas solum de necessitate praecepti vt dicit 
+          <lb ed="#C" n="55"/>Depalude / &amp; non de necessitate sacramenti. 
+          <lb ed="#C" n="56"/>Multa enim de precepto diuino requirun 
+          <lb ed="#C" n="57"/>tur ad susceptionem sacramentorum que non 
+          <lb ed="#C" n="58"/>sunt de necessitate sacramenti vt est 
+          propo<lb ed="#C" n="59" break="no"/>situm non peccandi. &amp; tamen non est de 
+          neces<lb ed="#C" n="60" break="no"/>sitate sacramenti. Ad hoc sacramentum de 
+          ne<lb ed="#C" n="61" break="no"/>cessitate requiritur consecratio ab episcopoin oleo 
+          <lb ed="#C" n="62"/>oliuarum solum antequam sit materia sufficiens / &amp; 
+          <lb ed="#C" n="63"/>hoc sacramentum ministratur in certis ptibus 
+          <lb ed="#C" n="64"/>que solent esse organa peccatorum venialium &amp; 
+          <lb ed="#C" n="65"/>quinque sensuum / ita quod ista vnctio non debet 
+          <lb ed="#C" n="66"/>fieri per totum corpus: sed in quinque sensibus 
+          <lb ed="#C" n="67"/>&amp; lumbis &amp; pedibus. &amp; quia aliquando idem 
+          sen<lb ed="#C" n="68" break="no"/>sus habet duo organa vt visus / &amp; auditus 
+          <lb ed="#C" n="69"/>debet fieri in vtroque illorum. &amp; sialiquis careat 
+          <lb ed="#C" n="70"/>aliquo istorum membrorum debet fieri in 
+          par<lb ed="#C" n="71" break="no"/>tibus propinquioribus. Cum certa forma 
+          <lb ed="#C" n="72"/>&amp; illa est deprecatiua: Vnde sacramentum 
+          <lb ed="#C" n="73"/>istud non supponit nisi pro aggregato ex 
+          <lb ed="#C" n="74"/>illa vnctione ex oleo oliuarum. &amp; illa 
+          for<lb ed="#C" n="75" break="no"/>ma verborum prolata a sacerdote. Huius 
+          sa<lb ed="#C" n="76" break="no"/>cramenti minister est presbiter &amp; de 
+          neces<lb ed="#C" n="77" break="no"/>sitate precepti presbiter curatus &amp; de 
+          neces<lb ed="#C" n="78" break="no"/>sitate sacramenti praesbiter quicumque / quia ad minstran 
+          <lb ed="#C" n="79"/>dum hoc sacramentum non requiritur iurisditio. &amp; 
+          <lb ed="#C" n="80"/>suscipiens debet esse penitens &amp; infirmus.
+        </p>
+        <p xml:id="jacs34-w86424-d1e289">
+          ¶ Sunt 
+          <lb ed="#C" n="81"/>hic alique difficultates. prima cum sint 
+          mul<lb ed="#C" n="82" break="no"/>te vnctiones particulares successiue vtrum 
+          <lb ed="#C" n="83"/>quelibet particularis vnctio / puta vnctio 
+          <lb ed="#C" n="84"/>oculorumcum platione verborum sit vnum 
+          sa<lb ed="#C" n="85" break="no"/>cramentum. &amp; vtrum virtute illius remittantur 
+          <lb ed="#C" n="86"/>venialia commissa per oculos / vel vtrum expectetur 
+          <lb ed="#C" n="87"/>quousque totum sit copletum. Quantum ad hoc non 
+          <lb ed="#C" n="88"/>est magnum pariculum dicere hoc vel illud. nam 
+          <lb ed="#C" n="89"/>vnum ueniale potest remitti sine alio cum copatia 
+          <lb ed="#C" n="90"/>tur secun charitatem ido potest aliquis dicere quod per 
+          il<lb ed="#C" n="91" break="no"/>lam vactionem oculorum remittuntur venialia 
+          con<lb ed="#C" n="92" break="no"/>missa per oculos &amp; non commissa pernares &amp; non 
+          <pb ed="#P" n="590"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#C" n="1"/>est magna difficultas: &amp; hoc videntur 
+          senti<lb ed="#C" n="2" break="no"/>re aliqui doct. quod quelibet partialis vnctio 
+          <lb ed="#C" n="3"/>cum forma sibi respondente est partiale 
+          sacra<lb ed="#C" n="4" break="no"/>mentum. &amp; habet suum effectum. Si dicatur 
+          secun<lb ed="#C" n="5" break="no"/>dum / puta quod non in vltimo remittuntur tunc 
+          <lb ed="#C" n="6"/>omnes ille partiales sunt vnum totale 
+          sacramen<lb ed="#C" n="7" break="no"/>tum &amp; hoc est etiam probabile.
+        </p>
+        <p xml:id="jacs34-w86424-d1e337">
+          ¶ Secunda 
+          diffi<lb ed="#C" n="8" break="no"/>cultas: sortes commisit aliqua venialia &amp; 
+          per<lb ed="#C" n="9" break="no"/>nullum istorum organorum: sed per solam cogita 
+          <lb ed="#C" n="10"/>tionem: vtrum per episcopalem vnctionem illa remit 
+          <lb ed="#C" n="11"/>tantur. videtur quod non: quia hoc sac ramentum 
+          <lb ed="#C" n="12"/>est institutum contra venialia commissa per aliquod 
+          <lb ed="#C" n="13"/>istorum sensuum exteriorum. ergo non se extendit 
+          <lb ed="#C" n="14"/>ad venialia mentalia. Dico quod nullum est venia 
+          <lb ed="#C" n="15"/>le quin sit commissum saltem obiectiue per aliquod 
+          <lb ed="#C" n="16"/>istorum organorum. &amp; fortestat esse veniale quod 
+          <lb ed="#C" n="17"/>non habet operationem pro obiecto vt odium 
+          <lb ed="#C" n="18"/>dei subrepticium vel actus infidelitatis subre 
+          <lb ed="#C" n="19"/>pticius dicerem quod illa remittuntur virtute tota 
+          <lb ed="#C" n="20"/>lis inunctionis cum prolatione verborum. 
+        </p>
+        <p xml:id="jacs34-w86424-d1e368">
+          <lb ed="#C" n="21"/>¶ Tertia difficultas / sortes non est confessus quia 
+          <lb ed="#C" n="22"/>perdidit loquelam: sed apparet signum penitentie 
+          <lb ed="#C" n="23"/>an debeatur ei tale sacramentum conferri: &amp; 
+          <lb ed="#C" n="24"/>ponatur quod talis non habeat displicentiam 
+          suf<lb ed="#C" n="25" break="no"/>ficientem ad recipiendum sacramentum 
+          peniten<lb ed="#C" n="26" break="no"/>tie: ita quod poneret obicem confessioni. &amp; illa 
+          dis<lb ed="#C" n="27" break="no"/>positio esset sufficiens ad hoc sacramentum 
+          <lb ed="#C" n="28"/>suscipiendum. Dicit Depalude quod virtute 
+          ope<lb ed="#C" n="29" break="no"/>ris operati remittitur mortale non remissum 
+          <lb ed="#C" n="30"/>per penitentiam. quia non requiritur tanta 
+          dispo<lb ed="#C" n="31" break="no"/>sitio in sacramento cxtreme vnctionis. Ex 
+          <lb ed="#C" n="32"/>quo sequitur correlarium. Stat aliquos duos 
+          <lb ed="#C" n="33"/>in equali dispositione &amp; displicentia 
+          peccato<lb ed="#C" n="34" break="no"/>rum suorum quantum est ex parte eorum 
+          de<lb ed="#C" n="35" break="no"/>cedere. &amp; vnus damnabitur &amp; alter 
+          saluabi<lb ed="#C" n="36" break="no"/>tur: quia vnus recipit hoc sacramentum 
+          vir<lb ed="#C" n="37" break="no"/>tute cuius ex vi operis operati remittitur 
+          pec<lb ed="#C" n="38" break="no"/>catum. &amp; alius non suscipit &amp; non remittitur 
+          <lb ed="#C" n="39"/>&amp; dannatur. Ideo hoc sacramentum p accidens 
+          <lb ed="#C" n="40"/>extenditur ad remissionem mortalium &amp; de per 
+          se<lb ed="#C" n="41" break="no"/>ad remissionem venialium. lamquaeritur an sit 
+          sacra<lb ed="#C" n="42" break="no"/>mentum necessitatis. Dico quod est necessitatis / 
+          <lb ed="#C" n="43"/>quod non contemnatur: sed non est simpliciter 
+          necessi<lb ed="#C" n="44" break="no"/>tatis quin possit homo saluari sine illo: quia 
+          <lb ed="#C" n="45"/>alias deberet ministrari illi qui suspenditur 
+          <lb ed="#C" n="46"/>sed habens copiam sacerdotis &amp; continens pec¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#C" n="47"/>cat mortaliter si probabiliter comniecturat 
+          de<lb ed="#C" n="48" break="no"/>morte ex infirmitate quam patitur / communiter 
+          di<lb ed="#C" n="49" break="no"/>cunt theologi quod duo sunt sacramenta 
+          neces<lb ed="#C" n="50" break="no"/>sitatis / scilicet baptismus &amp; penitentia &amp; quin 
+          <lb ed="#C" n="51"/>quoe consilii: sed dico quod quinque sunt necessitatis 
+          <lb ed="#C" n="52"/>sic quod non debent contemni. Ordo autem &amp; matri 
+          <lb ed="#C" n="53"/>monium sunt necessitatis quantum ad comnitatem 
+          <lb ed="#C" n="54"/>ita quod tota communitas obligatur: sed non quantum ad 
+          <lb ed="#C" n="55"/>hoc vel illud suppositum. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>
