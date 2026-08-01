@@ -1,0 +1,1094 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 1</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 1</title>
+          <date when="2026-07-30">July 30, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-30" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="en">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="340"/>
+        <cb ed="#P" n="b"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w32446"><!-- sent-l3d24q1 -->
+        <head xml:id="jacs34-w32446-Hd1e101">Quaestio 1</head>
+        <head xml:id="jacs34-w32446-Hd1e103" type="question-title">
+          de 
+          compatibilitate fidei cum scientia</head>
+        <p xml:id="jacs34-w32446-d1e106">
+          <lb ed="#P" n="50"/>¶ Distinctio. xxiiii. 
+        </p>
+        <p xml:id="jacs34-w32446-d1e111">
+          We have seen what pertains to faith with respect to its essence
+          and to its inclination and corruption. Now I inquire about the
+          compatibility of faith with knowledge. Knowledge can be taken
+          in one way as it is distinguished against faith and opinion,
+          applying to any certain and evident assent, whether the
+          proposition is self-evident, contingent, or necessary. And it
+          ought to be taken in this way in the present context, although
+          many propositions that are believed are contingent in the broad
+          sense — that is, knowable evidently. But strictly speaking,
+          knowledge is nothing other than an adhesive cognition of a
+          necessary proposition acquired through demonstration. It is
+          called <mentioned>adhesive</mentioned> to exclude apprehensive cognition. It is
+          called <mentioned>of a necessary proposition</mentioned> to exclude contingent
+          propositions acquired through demonstration. Ockham says
+          <mentioned>acquired</mentioned>, that is, <mentioned>acquirable</mentioned>, because he holds that what
+          is acquired through experience is of the same species as what
+          is acquired through demonstration. For the act of believing and
+          the evident act differ from one another with respect to the
+          same proposition; for the act of believing is firmer with
+          respect to that proposition than evident cognition is. But the
+          act of believing and the act of evidence are formally repugnant
+          to one another. Hence, doctors regularly define evidence and
+          take the definition from <ref>Ockham in the first question of the
+          Prologue</ref>.
+        </p>
+        <p xml:id="jacs34-w32446-d1e176">
+          ¶ Evidence is a true, certain assent apt to be produced from
+          simple cognition of terms alone, mediately or immediately.
+          And as Ockham holds in the second book of the Sentences,
+          questions twenty-four and twenty-five, near the end:
+          it cannot be imagined that any assent is produced except
+          in one of these general ways. First, from apprehensive or
+          incomplex cognition of the proposition's terms alone,
+          with attention to the complex. Second, not from cognition
+          of terms alone, but also from cognition of terms together
+          with apprehension. For apprehension is one partial cause
+          together with some prior assents, or [an assent is caused]
+          from apprehensive cognition of terms together with the
+          command of the will. [In the second way,] having only
+          cognition of terms: together with apprehensive cognition
+          an assent is not [so] caused, but is caused from that
+          incomplex cognition of terms together with composition
+          and some prior assents of propositions applied in a valid
+          inference. Third, [an assent is caused] neither in the
+          first nor the second way, but from cognition of terms
+          together with the command of the will.
+          In the first way, judicative cognition is caused from
+          simple cognition of terms. And this in two ways: either
+          from whatever cognition of terms, namely both intuitive
+          and abstractive — and thus the proposition is self-evident
+          — or from intuitive cognition alone — and then that
+          proposition is not self-evident. Example of the first:
+          if I form the mental proposition "Socrates is or is not,"
+          whatever cognition of the terms, whether intuitive or
+          abstractive, suffices. But if I form the mental proposition
+          "Socrates is," and I have only abstractive cognition of
+          Socrates, I do not judge it to be so; but if I have
+          intuitive cognition or discursive reasoning, I judge
+          Socrates to exist. Example of the second: such are the
+          adhesive cognitions of geometrical conclusions that are
+          knowable. For when the proposition "every triangle has
+          three angles equal to two right angles" is presented to
+          Socrates, Socrates is neutral — he neither assents nor
+          dissents — because apprehensive cognition of the terms
+          does not suffice to cause his assent; but when the
+          assents of other propositions are applied, from which
+          he sees that conclusion follow, cognition of that
+          conclusion is naturally caused from those assents.
+          Second, it must be supposed that every evident adhesive
+          cognition caused in the second way is caused mediately
+          or immediately from some adhesive cognition caused in
+          the first way. The reason is: since there is no infinite
+          regress among adhesive cognitions, it is caused from some
+          adhesive cognition. It is then asked how that adhesive
+          cognition from which this one is caused is itself caused
+          — either in the first way or the second way. If in the
+          first way, I have what I proposed. If in the second way,
+          then it is caused from some other prior judicative
+          cognition, at least in nature. For I ask again about
+          that prior cognition: it is caused either in the first
+          way or the second way — and so either we have an infinite
+          regress, or it will ultimately resolve into one caused
+          through simple cognition of terms. For every evident
+          cognition that is caused from prior adhesive cognitions
+          is ultimately resolved into one caused from simple
+          incomplex cognition of terms.
+          Ockham therefore says: evidence is a firm assent apt to
+          be caused mediately or immediately from incomplex
+          cognition of terms alone. Evidence, therefore, is nothing
+          other than certain and firm cognition apt to be caused,
+          etc. But non-evidence is certain cognition — and so it
+          agrees with evidence in being certain cognition — but
+          because it is not apt to be caused sufficiently, either
+          mediately or immediately, from incomplex cognition of
+          terms alone, its causation necessarily requires the
+          command of the will. And thus the difference between
+          evidence and non-evidence is clear, as is [the conclusion]
+          that the act of believing always requires the command
+          of the will.
+        </p>
+        <p xml:id="jacs34-w32446-d1e355">
+          ¶ Holcot says that the assent of faith is naturally caused,
+          such that a person cannot fail to assent when motives are
+          presented — but I do not hold this. And Hugolinus says that
+          this view savors of heresy. Ockham seems to say that the
+          assent of faith is caused through the command of the will
+          alone together with apprehension of the terms, and this is
+          challenged by Gabriel. For when a proposition neutral from
+          its terms is presented, I neither assent nor dissent. It is
+          not in my power to form an opinion unless a motive is
+          applied; therefore, a fortiori, it is not in my power to
+          assent formally. For it takes much more to assent
+          firmly than to form an opinion: for we can imagine whatever
+          we wish, but we cannot form opinions at will. It is not in
+          my power to judge that the stars are even in number, or that
+          the king is walking; therefore neither [is it in my power]
+          to assent firmly, because the proposition is neutral in
+          itself and I have no motive for it. Indeed, granting the
+          opposite, the following conclusion follows: that it is in
+          my power, given any proposition that is doubtful to me,
+          to assert it without lying. It is clear: it is in my power
+          to judge that it is so, and by so judging and asserting
+          I do not lie on that basis — but this is false. Therefore
+          it seems difficult [to hold] that the act of believing is
+          caused through the command of the will alone together with
+          simple apprehension and without a motive.
+        </p>
+        <p xml:id="jacs34-w32446-d1e414">
+          ¶ Therefore others say: for the act of believing
+          or of faith, [first], simple apprehension does not suffice because
+          if this sufficed, then the proposition would be self-evident and
+          thus would not be believed; nor [second] does a motive suffice
+          because the antecedent of that motive is only opined, and
+          then it cannot suffice to cause more than an opinion. For
+          a conclusion always follows the weaker quality of its
+          premises: if the antecedent is evident, then the motive
+          causes evidence. If you say that the antecedent is
+          believed, I ask by what means it is believed — and so one
+          must necessarily say that for the first act of believing,
+          neither a motive nor simple apprehension suffices. Thus concerning the
+          the third [mode]: the command of the will does suffice.
+        </p>
+        <p xml:id="jacs34-w32446-d1e451">
+          ¶ But in the fourth place others say that together with a topical
+          motive the command of the will is required. And I believe
+          this opinion is the better one. And so it must necessarily
+          be that the first act of faith is caused by two things:
+          namely, by a motive which would of itself cause opinion of
+          the proposition first believed — which does not suffice to
+          cause certainty, and therefore something else is necessarily
+          required, namely pious affection or the command of the will,
+          which is the same thing. Resolution: whenever a topical
+          motive is had, if together with it there supervenes the
+          command by which I will to assent firmly, from these two
+          a firm assent of faith is caused; and thus the act of faith
+          is caused by the command of the will and by a topical motive
+          which of itself would cause only opinion.
+        </p>
+        <p xml:id="jacs34-w32446-d1e486">
+          ¶ There are difficulties here. For it is contradictory to
+          assent to the same proposition both firmly and with
+          hesitation; but opinionative assent is the natural cause
+          of hesitant assent, and therefore it is in no way the
+          cause of certain assent. For natural powers are not
+          capable of opposites: no purely natural cause that
+          immediately produces heat can produce cold; but that
+          motive naturally produces opinion, and therefore it
+          cannot produce certainty.
+        </p>
+        <p xml:id="jacs34-w32446-d1e508">
+          I draw a distinction regarding this [objection]:
+          <mentioned>a natural cause cannot [produce] opposites</mentioned>.
+          With assistance — this I deny; without assistance —
+          this I concede. For it is not inconvenient that the
+          same natural cause, with different kinds of assistance,
+          produces contrary effects — as intuitive cognition
+          together with the presence of an object causes a
+          judgment and naturally produces assent to "this exists";
+          whereas if the object were not present, it would cause
+          the contrary assent. Therefore it is not inconvenient
+          that the same purely natural cause concurs toward one
+          effect, and together with other causes toward the
+          contrary. Against this: therefore some
+          cause per se concurs toward the corruption of its own
+          natural effect, but this seems false, since every
+          natural cause per se preserves its own effect.
+          It is clear: let Socrates be presented with a neutral
+          proposition; when a topical motive is adduced, he
+          assents with hesitation. For if he does not have the
+          command [of the will], the opinionative assent is
+          naturally caused from it; and if he wills to believe
+          firmly, [the opinionative assent] is corrupted and
+          certain assent is introduced. Then it is argued: that
+          assent is corrupted by the same [causes] by which the
+          contrary assent was caused; but from that motive the
+          contrary assent is partially caused, therefore from
+          that motive per se [the prior assent] is corrupted;
+          but the prior assent was the per se effect of the
+          topical motive, therefore a natural cause per se
+          corrupts the very effect it produces per se.
+        </p>
+        <p xml:id="jacs34-w32446-d1e560">
+          ¶ I say that it is not inconvenient that an effect be
+          corrupted by its own cause when another cause supervenes.
+          Since, therefore, the will-command together with the
+          motive is the total cause of certain assent, they will
+          be the cause of the corruption of the contrary assent.
+          You say: from that topical argument together with the
+          will-command firm assent is caused, and therefore it
+          will be in the power of the will neither to assent nor
+          to dissent. It is clear: let Socrates be presented with
+          a proposition neutral in itself; when a motive is
+          adduced, if he does not place an impediment, he
+          naturally forms an opinion about what was previously
+          neutral. It is in his power to prevent the opinionative
+          act of the conclusion from being produced by that
+          natural cause; and with such an impediment in place,
+          it is in his power not to place firm assent, since he
+          places it freely. Therefore it is in his power to bring
+          it about that he in no way assents to the conclusion,
+          and so he can bring it about that he neither forms an
+          opinion nor believes. It is clear thus: Socrates can
+          will not to form an opinion even if he does not will
+          to believe — this is certain. But thus it is that this
+          willing-not (since through the command of the will he
+          can impede the natural effect of the topical argument)
+          seems to be a sufficient cause to prevent the production
+          of the effect of the topical argument, that is, the
+          opinionative assent; and so he could still remain
+          neutral. And yet this seems false, because Aristotle
+          says one cannot have assent to the major and minor
+          without the assent of the conclusion being caused. It
+          is contradictory to assent to the antecedent and to
+          the validity of the consequence while not assenting
+          to the consequent. For it follows correctly: if one
+          assents that the antecedent is true, and that the
+          consequence is good, and that the antecedent cannot
+          be true in a good consequence without the consequent,
+          then one assents to the consequent.
+        </p>
+        <p xml:id="jacs34-w32446-d1e646">
+          ¶ A difficulty remains: granted that [the will] can
+          prevent the act of forming an opinion from being
+          produced, can it bring about this prevention
+          specifically by withholding the act of believing?
+        </p>
+        <p xml:id="jacs34-w32446-d1e655">
+          ¶ And it has always seemed to me, whatever d'Ailly may
+          say, that one cannot assent to the antecedent and to
+          the validity of the consequence without assenting to
+          the consequent. In response to the proof that one can
+          have a willing-not [as a sufficient impediment], I say
+          that this willing-not is not a sufficient impediment,
+          because it is not a sufficient cause to produce the
+          contrary effect; nor is it a sufficient impediment to
+          impede the effect that this natural cause will produce.
+          And so, even if one does not will to believe, one will
+          nevertheless form an opinion.
+        </p>
+        <p xml:id="jacs34-w32446-d1e679">
+          ¶ Further, it is asked whether such an act of forming
+          an opinion is a sin. Example: when the proposition
+          <mentioned>this man is God</mentioned> was presented to the Jews, it was
+          neutral for them in itself; but having reasons
+          that he was God, because he could not do such things
+          unless he were God, [Christ] tried through topical
+          arguments to lead them to faith. These arguments would
+          have naturally produced an opinion [in them], and thus they
+          would have believed. It is asked therefore, whether
+          this kind of opinion, which would have been produced by these arguments,
+          would have been a sin. It seems that it would because
+          every act contrary to the act to which one is at that
+          time obliged (since one cannot simultaneously hold
+          contraries) is a sin; but this act [of opining] is of that kind,
+          since one is obliged to the act of believing,
+          therefore [it is a sin].
+        </p>
+        <p xml:id="jacs34-w32446-d1e712">
+          ¶ The opposite is nevertheless argued. No act that is
+          purely naturally caused by a purely natural cause to
+          which the will in no way concurs is a sin; but the
+          will does not concur to the opinionative act; indeed,
+          it is produced by the motive alone together with the
+          intellect, which are purely natural causes. Therefore
+          it seems that this kind of act of forming an opinion
+          is not a sin. I say that it is a sin: for it is doubt
+          in faith, not privative but positive. For opinion is
+          called doubt, and every such [form of doubt] is a sin.
+        </p>
+        <p xml:id="jacs34-w32446-d1e738">
+          ¶ And when it is argued: that effect is purely naturally
+          caused by the motive and the intellect, therefore it is
+          not a sin, this is true intrinsically, but
+          not extrinsically. For the will is obliged to impede
+          the production of that act through its own act, since
+          it is obliged to will to believe; and through that act
+          by which it would will to believe, it would impede the
+          production of such an act [of opinion]. The omission
+          of that act of the will, which is free, is immediately
+          a sin; and that act [of opinion] is evil and a sin by
+          extrinsic denomination, that is, through the omission
+          of the will. And so it is a sin insofar as the will
+          omits to impede its production.
+        </p>
+        <p xml:id="jacs34-w32446-d1e771">
+          ¶ Next, when the object of faith is asked about, the
+          question can concern acquired faith or infused faith.
+          Speaking of acquired faith, the object of the act and
+          of the habit is the same; and the different articles
+          [of faith] are the different objects of different
+          acquired habits.
+        </p>
+        <p xml:id="jacs34-w32446-d1e785">
+          ¶ If we speak of the object of infused faith, I respond
+          according to a twofold opinion: when holding that it immediately
+          inclines toward one [act], it has one object; and
+          when holding that it immediately inclines toward all acts,
+          it has many objects.
+        </p>
+        <p xml:id="jacs34-w32446-d1e801">
+          ¶ Third, it must be noted that we are not obliged to
+          believe only necessary propositions but also contingent
+          ones. Hence, <quote xml:id="jacs34-w32446-Qd1e835">one who draws near to God must believe</quote>
+          that the proposition <mentioned>God exists</mentioned> is necessary; and yet
+          one must also believe that <mentioned>God exists as remunerator</mentioned>;
+          but this is contingent. Every proposition about God in
+          relation to his external acts and effects is contingent.
+          Hence, under faith falls not only a necessary proposition
+          but also a contingent one; and so under faith fall many
+          propositions that cannot be known [by demonstration].
+          And when it is asked whether, with respect to the same
+          object with respect to which there is faith, there can
+          also be knowledge — taking knowledge broadly, namely
+          both for evident knowledge and for that acquired through
+          demonstration — therefore [the following conclusions]:
+        </p>
+        <p xml:id="jacs34-w32446-d1e834">
+          ¶ The first conclusion is: with respect to some
+          believable things there can be knowledge, both in the blessed
+          and in pilgrims; of some things, however, only in
+          the blessed; of some things, neither in the former
+          nor in the latter. It is clear: the proposition
+          <mentioned>God exists</mentioned> is one credibile, as is shown through
+          Paul, who says <quote xml:id="jacs34-w32446-Qd1e890">one who draws near to God must believe
+          that <mentioned>God exists</mentioned></quote>; and yet with respect to this
+          proposition both pilgrims and the blessed can have
+          knowledge. Concerning the blessed this is well known.
+          Concerning pilgrims it is clear: <mentioned>God exists</mentioned> can
+          be demonstrated. For the Philosopher strove to
+          demonstrate this. There is a difficulty among the
+          doctors as to whether the Philosopher's procedure was
+          demonstrative when he strove to prove that there is
+          one unmoved moving cause — but of this elsewhere.
+        </p>
+        <p xml:id="jacs34-w32446-d1e873">
+          ¶ A difficulty concerning this. Whether the proposition
+          <mentioned>God exists</mentioned> is an article of faith, holding at least that
+          infused faith has one primary object, as was
+          defended probably above, and that it does not incline toward acts
+          concerning other objects except through the act of the
+          primary object. That complex proposition <mentioned>God exists</mentioned> is
+          not the primary object, because for them the primary object
+          is "Everything revealed by God is true." Nor is it the
+          secondary object, because the assent to <mentioned>God exists</mentioned> is
+          presupposed and is prior to the assent to the primary
+          object. It is evident: no one can assent that everything
+          revealed by God is true unless one has already believed
+          that <mentioned>God exists</mentioned> as a presupposition. Therefore, since that
+          assent is prior to the assent to that proposition which is
+          taken as the primary object, infused faith does not incline
+          toward that assent. Therefore, on that opinion, <mentioned>God exists</mentioned>
+          would in no way be an article of faith.
+        </p>
+        <p xml:id="jacs34-w32446-d1e915">
+          ¶ Briefly, it should be said that
+          <mentioned>God exists</mentioned> is not one article of faith,
+          but is one presupposition in faith and a principal axiom
+          that is presupposed before faith is had. Thomas says:
+          there are many presuppositions in some science that do
+          not pertain to it but are rather presupposed. Thus one
+          must say that <mentioned>God exists</mentioned> is one
+          presupposition, because no one can assent that
+          <mentioned>God exists</mentioned> on the basis of assenting
+          that <mentioned>God is truthful</mentioned>, since one must
+          first necessarily assent that <mentioned>God exists</mentioned>
+          before believing that <mentioned>God is truthful</mentioned>
+          or that <mentioned>everything revealed by God is true</mentioned>.
+          The second part of the conclusion is evident. I take the
+          proposition <mentioned>God is triune and one</mentioned> which
+          a pilgrim forms; and it must be supposed that every concept
+          which we form about God, a comprehensor (the blessed) can likewise form.
+          But beyond those concepts which we form, the comprehensor
+          forms a simple and distinct concept of God which we
+          cannot form.
+        </p>
+        <p xml:id="jacs34-w32446-d1e961">
+          ¶ With this supposed, the argument proceeds as follows.
+          The proposition <mentioned>God exists</mentioned> is necessary
+          — that is certain — and is not self-evident; therefore it
+          is knowable from some other prior proposition, because every
+          necessary proposition is either immediate or mediate: if
+          immediate, it is a first principle; if mediate, it is always
+          knowable and deducible from another immediate proposition,
+          as is evident from
+          <ref xml:id="jacs34-w32446-Rd1e1060">Aristotle, Posterior Analytics I</ref>.
+          Since it is not immediate, therefore it is demonstrable.
+          But the situation is this: every ultimate mental proposition
+          which the blessed form about <mentioned>God exists</mentioned>
+          is self-evident, such that to assent with certainty that
+          <mentioned>God exists</mentioned> it suffices to have a distinct cognition of God,
+          whether intuitive, such as the blessed have, or abstractive,
+          such as Paul had after his rapture and Adam in the state of
+          innocence (since he had innate species). It is also evident
+          and self-evident to demons that
+          <mentioned>God exists</mentioned>, for that proposition
+          <mentioned>God exists</mentioned> is self-evident to the
+          blessed from its terms. And I would say the same about the
+          proposition which the blessed form:
+          <mentioned>God is triune and one</mentioned>. That
+          proposition, therefore, is self-evident; and under its
+          subject the minor extreme could be subsumed; and the
+          demonstrative syllogism would then be as follows.
+          <mentioned>Everything that is <c>a</c> is triune and one</mentioned>,
+          is self-evident where <c>a</c> is the
+          distinct cognition of God. It is likewise self-evident that <c>b</c> is the highest
+          being among beings, and thus this minor
+          is also known: <mentioned>everything that is <c>b</c> is
+          <c>a</c></mentioned>, although not self-evident in the same way. It
+          follows syllogistically: <mentioned>therefore everything that is
+          / <c>b</c> / is triune and one</mentioned>. And so this conclusion is
+          necessary, deducible from propositions more immediate than
+          <mentioned>God exists</mentioned>; therefore it is
+          demonstrable for the blessed, but not for pilgrims, since
+          they cannot have the middle term through which it is
+          demonstrated, namely, a simple and incomplex cognition of
+          God. Therefore the second part of the conclusion is true.
+          If, however, God were to communicate that middle term
+          supernaturally to a pilgrim, then it would be demonstrable
+          for him just as for one of the blessed.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1051">
+          ¶ Second conclusion. The habit of infused faith can coexist
+          in the same subject with respect to the same credible object
+          together with an act of knowledge and clear vision. This is
+          evident: Paul had the habit of faith; and after the rapture
+          it was evident to Paul that God exists — by intuitive
+          cognition during the rapture, and by abstractive cognition
+          after the rapture — and yet he did not lose his infused
+          faith. And many articles were also evident to the apostles,
+          such as the articles about [Christ's] death. Therefore
+          habitual faith with respect to the same object is
+          compossible with actual clear vision, whether of knowledge
+          or of evidence.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1082">
+          ¶ Third conclusion. In the same subject, infused faith can
+          coexist with knowledge acquired through demonstration. This
+          is evident: in the same subject, infused faith can coexist
+          with the scientific habit, for infused faith is repugnant
+          neither to the act nor to the scientific habit.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1095">
+          ¶ Fourth conclusion. With respect to the same object, the
+          scientific habit cannot coexist with acquired habitual faith.
+          This is evident: all acquired habits, whether naturally
+          produced, that are so disposed that their acts are repugnant
+          — those habits are also repugnant. But the act of scientific
+          knowing and the act of faith are repugnant with respect to
+          the same object; therefore the habits caused by those acts
+          are repugnant. The major is evident: the repugnance of the
+          habits of justice and injustice cannot be proved any other
+          way except because their acts are repugnant. But the act of
+          believing and the act of knowing concerning the same thing
+          are repugnant. This is evident from what follows. <mentioned>I have
+          an act of knowing with respect to object <c>a</c>; therefore
+          that is evidently known to me</mentioned>. And it follows well: <mentioned>I have
+          an act of believing; therefore that is non-evidently known
+          to me</mentioned>. And these are repugnant.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1130">
+          ¶ Concerning this point, some say that the act of knowing
+          and the act of believing can stand simultaneously. It is
+          true that it is impossible for the same object to be
+          evidently known and non-evidently known to me through the
+          same middle term. But it is not impossible for the same
+          object to be evidently known through one medium and
+          non-evidently through another, for two middle terms can
+          be adduced for the same object, demonstration for one
+          and the authority of God for the other. And this position
+          would be difficult to refute. Nevertheless, we hold the
+          opposite: if an evident middle term were adduced, the
+          non-evident one causes nothing. Thomas and Bonaventure
+          hold this. We therefore conclude: infused faith is
+          repugnant neither to the act nor to the scientific habit,
+          but actual acquired faith is repugnant.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1163">
+          ¶ But there are appearances to the contrary, concerning
+          habits, arguing that they are not repugnant. Let Socrates
+          have a highly intense acquired faith in some article. That
+          article now becomes newly evident to him through intuitive
+          cognition of the thing of which it is the article, or
+          through a demonstrative middle term. It is supposed that
+          it becomes evident through intuitive cognition of the
+          object, as when Paul, after the rapture, believed by
+          acquired habit that <mentioned>God is triune and one</mentioned>; and during the
+          rapture he saw God clearly and knew evidently that God is
+          triune and one. The argument then runs as follows. After
+          the intuition has passed and the same article is asked
+          about, he no longer merely believes; indeed he judges
+          evidently. Therefore, left over from the act by which he
+          judged evidently, there is a habit inclining toward
+          evident judging. The inference is clear. Before Socrates
+          beheld that object intuitively, he was not evidently
+          assenting to <mentioned>God is triune and one</mentioned>, since cognition
+          that God is triune and one did not suffice to cause an
+          evident assent. But as the intuition passes, with the
+          object having been presented, evidence is caused, even
+          though it is not intuitive. Therefore something has been
+          left behind that is a partial cause of that evidence which
+          is caused, not something left over from the intuition
+          itself, since intuition does not cause a habit. Therefore
+          there must be something left over from the evident assent.
+          And nothing other than a habit seems to be that thing.
+          Therefore in Socrates, simultaneously and at once, there
+          is a habit of faith and evidence concerning the same
+          proposition.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1228">
+          ¶ Item 
+          ca<lb ed="#P" n="63" break="no"/>pio sortem qui credit firmiter .d a. propoeem / 
+          ha<lb ed="#P" n="64" break="no"/>bet habitum intensum: adducitur ei 
+          demonstra<lb ed="#P" n="65" break="no"/>tio: assentit euidenter: secunda vice facilius 
+          <lb ed="#P" n="66"/>assentit quam prima: ergo est aliquid relictum in 
+          sor<lb ed="#P" n="67" break="no"/>te prooptificans ipistum quod non erat in prima 
+          vi<lb ed="#P" n="68" break="no"/>ce: &amp; illud est habitus: ergo illi hbintus se 
+          compa<lb ed="#P" n="69" break="no"/>tiuntur. quantum ad actus quod se copatiuntur patet. 
+          <lb ed="#P" n="70"/>Oninia se compatiuntur in eodem subiecto quorum 
+          <lb ed="#P" n="71"/>cause sufficienter productiue se copatiuntur: sed 
+          <lb ed="#P" n="72"/>demonstratio ad vnam propotisem &amp; auctoritas 
+          <lb ed="#P" n="73"/>ad eandem se copatiuntur in habitu: ergo actus 
+          <lb ed="#P" n="74"/>vel effectus istarum causarum se copatiuntur in 
+          il<lb ed="#P" n="75" break="no"/>lo subiecto.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1260">
+          ¶ In response to this first point, I say that if Socrates
+          were to evidently recall the knowledge he once had, such
+          that it is now evident to him: <mentioned>I knew this proposition</mentioned>,
+          if he afterward recalls that same assent through reminiscent
+          cognition, it will be evident to him: <mentioned>I knew this</mentioned>, just
+          as it is now evident to me: <mentioned>I saw my father</mentioned>. If Socrates
+          therefore evidently knows that he knew what he now evidently
+          knows and judges to be true, it follows well: <mentioned>I knew this;
+          therefore this was necessary; therefore it is still true</mentioned>.
+          If Socrates therefore evidently recalls having known
+          evidently, he can assent evidently. But if he does not
+          evidently recall the act by which he knew, and that
+          proposition is presented to Socrates after the first
+          evidence without a demonstrative or intuitive reason, he
+          will not assent evidently but only by faith because he
+          in no way has sufficient causes for evidence. And evidence
+          cannot be caused except through cognition, or through a
+          habit, or through a sufficient reason. And so I deny that
+          he assents evidently unless he has a demonstration or
+          intuitive cognition.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1310">
+          ¶ As for the second [argument]: Socrates, who has intense
+          acquired faith, is presented with a demonstration and
+          assents evidently. If the demonstration is presented a
+          second time, he assents more readily. Therefore something
+          is left behind; and that is a habit, since whatever is
+          left behind from an act is called a habit.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1323">
+          ¶ Ockham solves this in the second book. And so I say
+          that Socrates is not more prompt to assent than before
+          except negatively because he is less prompt to assent
+          to the contrary. And thus he is less prompt negatively,
+          but not positively, that is, not through a partial habit
+          caused in him.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1339">
+          ¶ As for the third [argument]: the sufficient causes for
+          producing faith coexist with demonstration; therefore the
+          effect also coexists. I deny the inference. I can have two
+          premises: to the first premise I assent evidently, to the
+          second opinionatively; and I know that the same proposition
+          follows from the last. And thus the following inference is
+          denied: the sufficient causes for producing evidence and
+          opinion about proposition <c>a</c> coexist simultaneously;
+          therefore the effects also coexist simultaneously — this
+          does not follow. For I say that there are some effects
+          that are formally repugnant while their causes are not
+          formally repugnant. [Objection:] Then it will stand that
+          those causes coexist simultaneously, and neither is infinite
+          or of infinite activity. I would have it that one is of
+          greater activity, or that they are of equal activity: in
+          that case nothing will be caused, since causes in
+          equilibrium produce nothing; and if they do produce
+          something, they produce an intermediate quality. Therefore
+          it would sometimes follow that one evidently assents to the
+          premises and to the validity of the consequence, but not to
+          the consequent.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1381">
+          ¶ On this point, it has always seemed better to me to say
+          that when causes are applied to the intellect, it is
+          naturally inclined toward every true assent, and more
+          strongly toward an evident and certain assent than toward
+          a non-evident and uncertain one, because the former is the
+          greater perfection. On account of this, whenever an evident
+          cause is applied, the intellect acts together with it; and
+          the intellect is not by nature disposed to co-act with the
+          other cause that produces opinion. And so I say that when
+          those two causes are applied — one evident and one
+          opinative — evident cognition is caused, because the intellect
+          co-acts with that evident cause and not with the other.
+          And even if that cause were weaker on its own side, the
+          intellect would still act with it and not with the other,
+          because the intellect concurs with that cause by its nature
+          when it is applied; and when it is not applied, the
+          intellect does not concur with those that would of
+          themselves cause non-evident cognition or opinion.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1420">
+          ¶ Fifth conclusion. A learned Catholic reading the biblical
+          canon acquires many habits of faith and no scientific habit.
+          This is evident: he firmly believes in general that
+          everything contained in his canon is true. Therefore,
+          reading a proposition he has not previously heard and not
+          grasping its literal sense, he nonetheless assents to it;
+          and from that assent a habit is caused. And so for the
+          rest. The second part — that he acquires no scientific
+          habit — is evident: the canon is not organized in the
+          manner of demonstrative science, because no demonstrable
+          propositions, nor propositions self-evident through
+          experience from which others could be demonstrated, are
+          set out in the canon.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1450">
+          ¶ Sixth conclusion. A Catholic reading the biblical canon
+          acquires, beyond the acquired habits of faith, many
+          apprehensive and adhesive habits concerning credibilia.
+          This is evident: he acquires habits by which he knows how
+          to deduce one passage of scripture from another, and to
+          expound one by means of another and more readily, along
+          with the habit of expounding one passage that is
+          prerequisite. Such a habit is not a faith-habit, because
+          an unbeliever would do it just as well as a Catholic.
+          Therefore beyond the acquired habits of faith he acquires
+          many other habits. This is deduced by
+          <ref>Ockham in the Prologue to the Sentences</ref>
+          and by <ref>Gregory in question 7</ref>.
+          Hence it should be noted that the prophets and apostles,
+          who were the foundations of our faith, had certain and
+          evident cognitions about some revealed things, and
+          attained certainty through a topical argument — just as
+          the Jews did through miracles. For this was the topical
+          argument: <mentioned>this cannot be done by a mere human being</mentioned>.
+          But the prophets were also illuminated by God interiorly
+          without miracles and appearances; and so they did not
+          attain this through a topical argument but through
+          infusion. For to be illuminated by God is nothing other
+          than God causing a cognition in that person, or receiving
+          light from God; and the light of the intellect is
+          cognition.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1502">
+          ¶ The question is therefore raised about this: whether they had
+          evident cognition. It seems that they did, because God alone can
+          cause every kind of cognition: namely, evident cognition, faith,
+          etc. And so the question is whether he caused evident cognition
+          in the prophets whom God illuminated immediately and interiorly
+          without any exterior sign. I believe that he caused evident
+          cognition in them. And thus Jeremiah assented to
+          <mentioned>Jerusalem will be destroyed</mentioned>, not because
+          it was revealed to him externally, since no signs were performed,
+          but because God caused such an assent in him. I say more probably
+          that such an assent is evident cognition because it seems that
+          when God works alone he produces the most perfect work; for he
+          never healed anyone other than perfectly. I say therefore
+          probably, as Ockham says, that they had evident cognition.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1541">
+          ¶ You will say: if they had evident cognition, then they had
+          a cognition that is apt to be caused from simple incomplex
+          cognition of terms alone. Ockham in various Quodlibets says
+          that naturally no evident cognition of any future contingent
+          can be caused, except through intuitive cognition of God;
+          because if this judgment <mentioned>the Antichrist will be</mentioned>
+          is naturally caused, then even if he were not going to be, it
+          would equally be caused, since the cause would be the same.
+          But I say: let Socrates be one to whom intuitive cognition of
+          God is caused; from that he can judge that God judges the
+          Antichrist to be future. And then that cognition is evident,
+          because it is caused immediately from intuitive cognition. And
+          it further follows: <mentioned>God evidently judges the
+          Antichrist to be future; therefore he will be.</mentioned>
+          I say that the cognition that is the evident cognition of
+          <mentioned>the Antichrist will be</mentioned> is apt to be
+          caused mediately or immediately from intuitive cognition of
+          God alone.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1576">
+          ¶ It is certain that it cannot be evidently proved that they
+          had evident cognition; but it is probable that those who were
+          illuminated interiorly had evident cognition. And thus it is
+          clear what can be said about the compatibility of faith with
+          other acts of the intellect, namely with knowledge and opinion.
+          And the resolution was that act is not compatible with act,
+          nor is an acquired habit compatible with an acquired habit
+          with respect to the same object; but infused [faith] is
+          compatible with the habit of knowledge, etc.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1598">
+          ¶ A second doubt is now raised: whether one who hears an
+          article of faith preached and sees miracles performed for
+          the confirmation of that article acquires some assent or
+          habit distinct from the habit of faith. It seems that he
+          does: one who hears an article preached without miracles
+          acquires faith; but one who additionally sees a miracle
+          acquires a greater assent — therefore [he acquires
+          something distinct].
+          <ref>Ockham responds in the Fourth Quodlibet, q. 7</ref>
+          that one who hears an article preached and sees miracles
+          does not acquire any assent other than faith, although he
+          may acquire a more intense one. This is clear as follows.
+          Evident cognition is never acquired through a medium that
+          can of itself generate a false assent as readily as a true
+          one. But these miracles together with the preaching can
+          equally generate a false assent as a true one. This is
+          clear as follows: one who preached the law of Mohammed and
+          performed apparent miracles, as the magi of Pharaoh did,
+          would generate assent just as well as one who preaches a
+          true article and performs true miracles. Therefore of
+          itself that medium can generate a false assent as readily
+          as a true one. I say that evident cognition is never
+          acquired except through simple incomplex cognition of terms
+          or through evident cognitions. Yet the prior assent to the
+          article which is preached is not caused from simple
+          cognition of terms, nor from this assent alone —
+          <mentioned>these are true miracles</mentioned> — but is
+          caused from this assent: <mentioned>these are true
+          miracles, and these are directed toward proving the truth
+          of that article.</mentioned>
+        </p>
+        <p xml:id="jacs34-w32446-d1e1659">
+          ¶ I now say that each of these two propositions is
+          non-evident. [First],
+          <mentioned>these are true miracles.</mentioned>
+          For it is not evident, nor can an assent be caused from
+          simple apprehension of terms, such that I would firmly
+          judge that these are true miracles. Similarly, this
+          proposition is not evident: <mentioned>these are performed
+          for the purpose of confirming that truth</mentioned>; for
+          even if someone says this to me, it remains possible that
+          he is lying. Therefore no assent to a non-evident article
+          is caused by whatever miracles [may occur], because it is
+          not evident that they are true miracles, nor that they are
+          performed for the purpose of proving the truth of the
+          article. And thus no assent other than faith is caused.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1686">
+          ¶ Second doubt: whether the first assent of faith can be
+          meritorious. Ockham's resolution: it cannot. The reason is:
+          an assent is never meritorious unless it is commanded by the
+          will. But it is impossible that the act of the will commanding
+          the first act of faith be meritorious in the composite sense.
+          This is clear. Suppose the opposite, and let it be granted
+          that the act of the will by which the first act of faith is
+          commanded is meritorious, and let it be called <c>.a.</c>.
+          Then <c>.a.</c> is meritorious, and therefore (according to
+          Ockham) it is conformable to an upright dictate actually
+          existing. Then the argument runs thus: <c>.a.</c> is
+          conformable to an upright dictate; therefore that dictate is
+          prior at least in nature to act <c>a.</c>, because [the act
+          is derived] from the dictate, according to the doctor. But it
+          is the case that the dictate which is prior in nature to act
+          <c>.a.</c> is an assent of faith, as is clear: just as this
+          is non-evident: <mentioned>God is triune and one</mentioned>,
+          so this too is non-evident:
+          <mentioned>it is to be believed that God is triune and
+          one.</mentioned> If [the latter] is non-evident, then the
+          assent to it is an act of faith. Therefore, just as the
+          assent that is commanded by another is non-evident, so also
+          the dictate is non-evident; and consequently the dictate
+          governing <c>.a.</c> will be a prior act of faith.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1734">
+          As to this, you might perhaps say: I hold that the first
+          assent of faith can be meritorious. Let this be the case:
+          <mentioned>God is triune and one</mentioned> is meritorious;
+          therefore the act by which it is meritorious is elicited
+          conformably to a true dictate, and that [dictate] is
+          non-evident. That is true, but it need not be certain.
+          Let Socrates, who has never had an act of believing, be
+          presented with an article, and having heard the preaching,
+          let him be able to form the opinion:
+          <mentioned>it is to be believed that God is triune and
+          one.</mentioned> For governing a morally good act, an
+          opinion-dictate suffices. For that dictate which precedes
+          the act of faith is an act of faith, and the volition by
+          which it is commanded is good, and thus it is not
+          incongruous that the first act of faith be meritorious.
+          According to <name>Gabriel</name>, however, it is not
+          possible that the first dictate be meritorious because
+          by necessity the first dictate is caused by an unreflective
+          will that was not elicited from certain knowledge or from
+          a prudential act. And for being meritorious it is by
+          necessity required that [the act] be commanded by a volition
+          that is elicited from a prudential dictate. Consequently it
+          is not possible that the first dictate be meritorious,
+          but it is possible that the first act of faith be meritorious.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1791">
+          ¶ Third doubt: whether one who hears the preaching of an
+          article of faith and arguments for the article is of
+          necessity compelled to believe. Ockham says: either that
+          person knows how to refute [the arguments, showing that they
+          are not truly demonstrative], and then he is not of necessity
+          compelled to believe; or if he does not know how to refute
+          them, [and believes the argument to be demonstrative], he is compelled to believe, 
+          not by reason of the arguments, but by reason of his own ignorance.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1807">
+          ¶ As to this I say that there can be an act of faith that
+          will be naturally caused, such that all its causes produce
+          it just as naturally as fire causes heat. For if I assent
+          to the major and minor [premises] and the inference is
+          certain to me, then the assent to the conclusion is of
+          necessity caused from those causes. And it suffices that
+          the assent to either the major, the minor, or the validity
+          of the consequence be an act of faith, in that case the
+          assent to the conclusion [will also be] an act of faith.
+          But that assent depends mediately on an act of the will;
+          and therefore it is not possible that anyone believe in a
+          simply unwilling manner. One can well be necessitated by
+          certain [prior assents] toward a [further] assent, but
+          those assents by which one is necessitated are themselves
+          caused by an act of the will.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1840">
+          ¶ Hence, for this doubt, it must be noted that
+          <mentioned>article</mentioned> is taken in two ways. In one
+          way, for the thing about which the article is, as when we
+          say <mentioned>the article of the passion of Christ</mentioned>
+          or <mentioned>the article of death</mentioned>, such that
+          death itself is called an article. In the second way, it is
+          taken for propositions contained in the sacred canon, or
+          deducible from these, which have been compiled by the
+          authority of the Church in some creed, whether the
+          Apostles' [Creed] or the Athanasian [Creed]. And so not
+          every proposition of the Bible is an article, but only those
+          that have been compiled by the authority of the Church into
+          a fixed number contained in a creed.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1866">
+          ¶ Fourth doubt, raised by arguments: whether anyone can be
+          absolutely necessitated to believe in such a way that the
+          act of believing in no way depends on an act of the will,
+          neither mediately nor immediately. It appears to me that one
+          cannot be necessitated in any way whatsoever by any arguments
+          and miracles. And my reason is this: let Socrates be one who
+          is thus necessitated. [He would be necessitated] either
+          through simple apprehension — but this cannot be, for then
+          the proposition would be self-evident to him — or through
+          other prior cognitions. In the latter case, either those [prior
+          cognitions] depend on an act of the will or they do not.
+          If they do, then he is not [absolutely] necessitated; if
+          they do not depend [on the will], then he is necessitated
+          by them, and then the same question arises as before: is
+          he [necessitated] through simple apprehension or not? And
+          so on. And thus I say that there cannot be any assent of
+          faith, whatever it may be, that does not depend in its
+          causes — mediately or immediately — on an act of the will.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1904">
+          ¶ Fifth doubt: whether God can cause evident cognition of
+          articles of faith without intuitive cognition of God.
+          For the solution: some articles of faith are necessary,
+          ones that do not imply a relation to creatures; and of
+          these God can cause cognition without intuitive cognition
+          of God, hence it is said that this is self-evident:
+          <mentioned>God exists</mentioned>. But concerning contingent
+          [articles], such as <mentioned>God is the rewarder of those
+          dying in grace</mentioned>, [the question is] whether
+          evident cognition of that [article] could be caused without
+          intuitive cognition of God. I distinguish: either it could
+          be caused immediately by God, or mediately, that is, God
+          would cause some cognition of the terms which would
+          immediately cause that evident cognition. In the first
+          sense: God can cause evident cognition without intuitive [cognition]
+          because whatever God can do with a secondary cause he can do alone.
+          And although God might supply the causality of the intuitive
+          [cognition], he would not supply the causality of the
+          intellect — and so the assent is [still] caused [in the
+          intellect]. [As for the second sense:] whether God could
+          cause an abstractive cognition that would cause evident
+          cognition (note that abstractive cognition does not
+          suffice to cause judgment of contingents, whereas intuitive
+          cognition does suffice; and that is the difference between
+          them), I say that God cannot cause such an abstractive
+          cognition that would cause evident cognition of a
+          contingent.
+        </p>
+        <p xml:id="jacs34-w32446-d1e1952">
+          ¶ Sixth doubt: whether the Roman Church can err in faith.
+          For its clarification it must be noted that
+          <mentioned>Roman Church</mentioned> is taken in several
+          ways. In one way, for the universal Church itself. In
+          another way, for the collection of all Christians, whether
+          clergy or laity. Third, for the Supreme Pontiff and the
+          college [of cardinals].
+        </p>
+        <p xml:id="jacs34-w32446-d1e1985">
+          Let this be the first proposition. The Roman Church in
+          the first sense cannot err in faith, that is, the universal
+          Church cannot err in faith. This is clear as follows: one
+          who must necessarily be believed cannot go astray; but the
+          universal Church must necessarily be believed; therefore
+          [it cannot go astray]. The major is clear: for Augustine
+          says <quote xml:id="jacs34-w32446-Qd1e2182" type="paraphrase">if there were any falsity in
+          the holy scriptures, there would be no firmness remaining
+          in the whole.</quote> If
+          therefore anything asserted by the universal Church were
+          false and presented as true, there would be no firmness in
+          anything else asserted by the Church on the grounds that
+          it is asserted by the Church. Therefore the universal Church
+          is infallible in those things which it has commanded to be
+          believed and teaches. But we are obliged to believe in one,
+          holy, Catholic, that is, universal [Church]; therefore
+          by the necessity of salvation one must believe all things
+          asserted by the Church. This proposition is further
+          confirmed by another argument.
+        </p>
+        <p xml:id="jacs34-w32446-d1e2009">
+          It is certain that we are obliged to believe all things
+          contained in the sacred canon, because the Church believes
+          them for that reason alone. Therefore we are prior to and
+          more obliged to believe the Church than the Gospel. This
+          is clear: Augustine says <quote xml:id="jacs34-w32446-Qd1e2221">I would
+          not believe the Gospel unless the authority of the Church
+          compelled me to it</quote>. But we are not obliged to
+          believe the apocryphal gospels, because the Church does
+          not present them as things to be believed. Therefore the
+          entire reason why we are obliged to believe the Gospel,
+          the epistles of the apostles and the prophets, is that
+          they are put forward by the Church. Therefore a fortiori
+          we are obliged to believe the truth of the Church rather
+          than the Gospel.
+        </p>
+        <p xml:id="jacs34-w32446-d1e2035">
+          ¶ Similarly, from Christ's saying <quote xml:id="jacs34-w32446-Qd1e2244">I am with you until the end of
+          the age</quote>, this is not understood with respect to
+          [specific] persons, but with respect to persons and their
+          successors: in them faith remains until the consummation of the
+          universal age. Therefore the Church cannot err in faith.
+        </p>
+        <p xml:id="jacs34-w32446-d1e2051">
+          As to whether [the Church] can err in speculative matters:
+          I say that it can; likewise in practical matters. But in faith,
+          the whole [Church] cannot err.
+        </p>
+        <p xml:id="jacs34-w32446-d1e2058">
+          ¶ Second proposition. — A general council legitimately assembled
+          representing [the Church] cannot err in faith. This is clear as
+          before. Under another middle term: one whose assertion or
+          determination cannot be called into doubt cannot err in faith.
+          But the determination of a general council in matters of faith
+          can never be called into doubt; therefore it cannot err. The
+          major is true; the minor is clear from
+          <ref xml:id="jacs34-w32446-Rd1e2058">the chapter "Maiores," Causa 3</ref>,
+          where it is said that the holy fathers declared that what has
+          been determined by a universal synod can never afterwards simply
+          be revoked — what has once been defined by the council can never
+          to demonstrate that the council cannot err.
+          Second, it is clear: one who is specially guided by the Holy
+          Spirit in those matters in which he is specially guided can
+          never err. But the universal council in matters of faith is
+          specially guided by the Holy Spirit; therefore [it cannot err].
+          Hence the apostles could err outside of preaching, but not in
+          preaching or while preaching; for it was said to them:
+          <quote xml:id="jacs34-w32446-Qd1e2250">for it will be given to you what you are to say</quote>, 
+          etc. For they were specially guided in their
+          preaching by the Holy Spirit. For when the council was assembled
+          among the apostles, it is said in the definition:
+          <quote xml:id="jacs34-w32446-Qd1e2260">it seemed good to the Holy Spirit and to us</quote>,
+          the Holy Spirit is placed before them as their
+          guide in rendering judgment. Therefore a council is specially
+          guided in matters of faith by the Holy Spirit.
+        </p>
+        <p xml:id="jacs34-w32446-d1e2120">
+          But [the council] can err in matters of fact; and if an error
+          of fact is afterwards established, the judgment given through an
+          error of fact is revocable. But in matters of faith and morals
+          it is irrevocable.
+        </p>
+        <p xml:id="jacs34-w32446-d1e2131">
+          Third proposition. — The Roman Church, taken in the second
+          sense as standing for the supreme pontiff, can err in faith.
+          For Pope Leo erred in faith — indeed he was an Arian — and
+          Anastasius was deposed from the apostolic see for heresy.
+        </p>
+        <p xml:id="jacs34-w32446-d1e2142">
+          Concerning this, some say (from which I depart) that [the
+          pope] can err in particular matters but not in definitive
+          matters of judgment. Against [this]: one must believe the
+          supreme pontiff in those things which pertain to faith and
+          which he defines. Therefore by the same arguments by which
+          you prove that the universal Church and the universal council
+          cannot err in faith, the same is proved equally of the pontiff.
+          I say therefore that one is not necessarily obliged to believe
+          what is determined by the supreme pontiff.
+        </p>
+        <p xml:id="jacs34-w32446-d1e2164">
+          For there are many heretical decretals, as Ockham says —
+          and I firmly believe this — but it is not permitted to teach
+          the opposite [view] when [those decretals] have been
+          determined, unless [the heresy] is manifestly established.
+        </p>
+        <p xml:id="jacs34-w32446-d1e2175">
+          ¶ For when a question concerns a matter of faith, the matter
+          must be referred to the supreme pontiff — not so that he may
+          render judgment, but so that he may convene a council; and
+          the council will judge infallibly.
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>

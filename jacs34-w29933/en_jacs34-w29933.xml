@@ -1,0 +1,1307 @@
+<?xml version="1.0" encoding="UTF-8"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?><?xml-model href="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?><TEI xmlns="http://www.tei-c.org/ns/1.0">
+  <teiHeader>
+    <fileDesc>
+      <titleStmt>
+        <title>Quaestio 3</title>
+        <author ref="#JacquesAlmain">Jacques Almain</author>
+        <respStmt>
+          <name ref="#jeffreycwitt">Jeffrey C. Witt</name>
+          <resp>Transcription Editor</resp>
+          <resp>TEI Encoder</resp>
+        </respStmt>
+      </titleStmt>
+      <editionStmt>
+        <edition n="0.0.0-dev">
+          <title>Quaestio 3</title>
+          <date when="2026-07-30">July 30, 2026</date>
+        </edition>
+      </editionStmt>
+      <publicationStmt>
+        <authority>SCTA</authority>
+        <availability status="free">
+          <p>Published under a <ref target="https://creativecommons.org/licenses/by-nc-sa/4.0/">Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)</ref>
+          </p>
+        </availability>
+      </publicationStmt>
+      <sourceDesc>
+        <listWit>
+          <witness xml:id="P" n="cod-jay12a">Paris 1512</witness>
+        </listWit>
+      </sourceDesc>
+    </fileDesc>
+    <encodingDesc>
+      <schemaRef n="lbp-diplomatic-1.0.0" url="https://raw.githubusercontent.com/lombardpress/lombardpress-schema/1.0.0/src/out/diplomatic.rng"/>
+      <editorialDecl>
+        <p>Encoding of this text has followed the recommendations of the LombardPress 1.0.0
+     guidelines for a diplomatic edition.</p>
+      </editorialDecl>
+    </encodingDesc>
+    <revisionDesc status="draft">
+      <listChange>
+        <change when="2026-07-30" status="draft" n="0.0.0">
+          <p>Created file for the first time.</p>
+        </change>
+      </listChange>
+    </revisionDesc>
+  </teiHeader>
+  <text xml:lang="en">
+    <front>
+      <div xml:id="starts-on">
+        <pb ed="#P" n="329"/>
+        <cb ed="#P" n="a"/>
+      </div>
+    </front>
+    <body>
+      <div xml:id="jacs34-w29933"><!-- sent-l3d23q3 -->
+        <head xml:id="jacs34-w29933-Hd1e101">Quaestion 3</head>
+        <head xml:id="jacs34-w29933-Hd1e103" type="question-title">
+          Vtrum ad credendum 
+          omnes articulos sit necessaria fides vna 
+          praecise: vel requirantur plures
+        </head>
+        <p xml:id="jacs34-w29933-d1e106">
+          <lb ed="#P" n="15"/>¶ De fide questio tertia.
+        </p>
+        <p xml:id="jacs34-w29933-d1e111">
+          <lb ed="#P" n="16"/>VIsum est de actibus &amp; 
+          ha<lb ed="#P" n="17" break="no"/>bitibus &amp; in qua 
+          poten<lb ed="#P" n="18" break="no"/>tia ponantur. nunc 
+          descen<lb ed="#P" n="19" break="no"/>ditur specialiter ad 
+          mate<lb ed="#P" n="20" break="no"/>riam istius distinctionis.
+        </p>
+        <p xml:id="jacs34-w29933-d1e124">
+          <lb ed="#P" n="21"/>Et queritur consequenter 
+          <lb ed="#P" n="22"/>¶ Vtrum ad credendum 
+          <lb ed="#P" n="23"/>omnes articulos sit necessaria fides vna 
+          prae<lb ed="#P" n="24" break="no"/>cise: vel requirantur plures. 
+        </p>
+        <p xml:id="jacs34-w29933-d1e136">
+          Pro cuius
+          decla<lb ed="#P" n="25" break="no"/>ratione omnibus fidei acceptionibus 
+          praeter<lb ed="#P" n="26" break="no"/>missis. Noto quod fides capit in proposito pro 
+          <lb ed="#P" n="27"/>actu quo quis credit aliquam propositionem. 
+          Ali<lb ed="#P" n="28" break="no"/>quando pro habitu: aliquando pro obiecto 
+          <lb ed="#P" n="29"/>sicut hec est fides catholica. circa secundam 
+          <lb ed="#P" n="30"/>acceptionem antequam ingrediamur materiam 
+          <lb ed="#P" n="31"/>de fide videndum est de aliquibus 
+          difficul<lb ed="#P" n="32" break="no"/>tatibus. ponenda est primo vna fides 
+          habi<lb ed="#P" n="33" break="no"/>tualis / omnes doc. hoc dicunt: &amp; habemus 
+          <lb ed="#P" n="34"/>hoc ex fide.
+        </p>
+        <p xml:id="jacs34-w29933-d1e160">
+          ¶ Sed queritur. an sicut ex 
+          acti<lb ed="#P" n="35" break="no"/>bus fortitudinis frequenter reiteratis causatur 
+          <lb ed="#P" n="36"/>effectiue habitus fortitudinis. An etiam ex
+          <lb ed="#P" n="37"/>actibus credendi qui procedunt a fide 
+          infu<lb ed="#P" n="38" break="no"/>sa causetur habitus / &amp; hoc supposito: vtrum 
+          <lb ed="#P" n="39"/>ex diuersis actibus diuersorum articulorum 
+          <lb ed="#P" n="40"/>causentur diuersi habitus fidei. 
+        </p>
+        <p xml:id="jacs34-w29933-d1e176">
+          <lb ed="#P" n="41"/>¶ Quantum ad primum est opinio que 
+          impo<lb ed="#P" n="42" break="no"/>nitur Thome: &amp; de facto tenet in <ref>prima 
+          se<lb ed="#P" n="43" break="no"/>cunde</ref> quod ex actibus procedentibus a fide 
+          in<lb ed="#P" n="44" break="no"/>fusa nullus causatur habitus. &amp; motiuum 
+          <lb ed="#P" n="45"/>Thome est / quia quandocunque aliqua 
+          po<lb ed="#P" n="46" break="no"/>tentia naturalis sicut est voluntas potest in 
+          <cb ed="#P" n="b"/>
+          <lb ed="#P" n="47"/>aliquem actum: sed non potest in illum sine 
+          <lb ed="#P" n="48"/>eleuatio ne &amp; adiutorio supernaturali ex
+          <lb ed="#P" n="49"/>illis actibus non causatur habitus: sed 
+          suf<lb ed="#P" n="50" break="no"/>ficit habitus supernaturalis per quem 
+          ele<lb ed="#P" n="51" break="no"/>uetur potentia. Sed si sit aliqua potentia 
+          <lb ed="#P" n="52"/>que possit in aliquos actus ex propria 
+          natu<lb ed="#P" n="53" break="no"/>ra sine eleuatione supernaturali ex illis actibus 
+          <lb ed="#P" n="54"/>producitur habitus.
+        </p>
+        <p xml:id="jacs34-w29933-d1e211">
+          ¶ Sed opinio Thome non 
+          <lb ed="#P" n="55"/>videtur vera nec faciliter sustentabilis 
+          pro<lb ed="#P" n="56" break="no"/>pter duas rationes que me mouent 
+          principa<lb ed="#P" n="57" break="no"/>liter.
+        </p>
+        <p xml:id="jacs34-w29933-d1e220">
+          ¶ Sic arguo. sit sortes christianus qui 
+          <lb ed="#P" n="58"/>cum peruenit primo ad vsum rationis 
+          predi<lb ed="#P" n="59" break="no"/>catur sibi aliquis articulus: si iste articulus 
+          <lb ed="#P" n="60"/>fuisset sibi nude propositus dubitasset. Sed 
+          <lb ed="#P" n="61"/>quando asseritur &amp; videt totam connitatem cuius 
+          <lb ed="#P" n="62"/>est pars ita credere ipse credit. vel sit sortes 
+          cui<lb ed="#P" n="63" break="no"/>proponitur aliqua propoteo quam ignorat in 
+          sa<lb ed="#P" n="64" break="no"/>cro canone / talis est sibi neutra tunc: &amp; cum ondo 
+          <lb ed="#P" n="65"/>ditur ei quod est in sacro canone credit. Arguitur 
+          <lb ed="#P" n="66"/>sic: sit sorti post illam primam credulitatem 
+          propo<lb ed="#P" n="67" break="no"/>sita eadem propoteo quis non proponatur quod sit in 
+          <lb ed="#P" n="68"/>sacro canone assentit illi: &amp; anequam assentiret 
+          illi<lb ed="#P" n="69" break="no"/>pero primum actum non assentieba tali nisi onsa 
+          fuis<lb ed="#P" n="70" break="no"/>set esse in sacro canone / ergo per primum 
+          assen<lb ed="#P" n="71" break="no"/>sum aliquid derelinquitur in sorte quod est 
+          cau<lb ed="#P" n="72" break="no"/>sa partialis ad assensum producendum quem 
+          <lb ed="#P" n="73"/>non produceret illo secluso.
+        </p>
+        <p xml:id="jacs34-w29933-d1e257">
+          ¶ Secundo 
+          ap<lb ed="#P" n="74" break="no"/>parenter arguitur. sit sortes in fidelis circa 
+          ali<lb ed="#P" n="75" break="no"/>quem articulum puta circa istum: deus est trinus et 
+          <lb ed="#P" n="76"/>vnus: tunc arguitur sic / ex illis assensibus 
+          infi<lb ed="#P" n="77" break="no"/>delitatis causatur habitus: ergo ex assensibus 
+          <lb ed="#P" n="78"/>fidelitatis oppositis si haberet istos 
+          causare<lb ed="#P" n="79" break="no"/>tur etiam habitus: patet. ad illos habitus 
+          infi<lb ed="#P" n="80" break="no"/>delitatis non requiritur adiutorium speciale cum 
+          <lb ed="#P" n="81"/>illa sint peccatam / ergo si frequententur causant 
+          ha<lb ed="#P" n="82" break="no"/>bitum / ergo actus fidelitatis oppositi causant 
+          <lb ed="#P" n="83"/>etiam habitum. patet consequantia. postquam iste est 
+          hin<lb ed="#P" n="84" break="no"/>tuatus in infidelitate quam causatur ex actibus 
+          <lb ed="#P" n="85"/>infidelitatis si de nouo crederet illi articulo 
+          <lb ed="#P" n="86"/>cui prius dissentiebat corrumperet assensum 
+          <lb ed="#P" n="87"/>acquisitum ex actibus contrariis. tunc arguitur sic 
+          <lb ed="#P" n="88"/>nunquam aliquod agens corrumpit effectum nisi sit 
+          <lb ed="#P" n="89"/>formaliter contrarium illi effectui vel virtuali 
+          <lb ed="#P" n="90"/>ter effectiue: &amp; illa propote est ipsiusmet 
+          san<lb ed="#P" n="91" break="no"/>cti Thome quando quaerit de causa corruptionis 
+          habi<lb ed="#P" n="92" break="no"/>tuum in prima secunde. Sed talis habitus fideli¬ 
+          <pb ed="#P" n="330"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#P" n="1"/>tatis non est formaliter contrarius illi infideli 
+          <lb ed="#P" n="2"/>tatis: quia nunquam actus repugnat habitui immo 
+          <lb ed="#P" n="3"/>se compatiuntur / ergo si corrumpat effectine 
+          opor<lb ed="#P" n="4" break="no"/>tet quod sit virtualiter contrarium. Sed esse virtua 
+          <lb ed="#P" n="5"/>liter contrarium non est aliud nisi esse 
+          formali<lb ed="#P" n="6" break="no"/>ter productiuum alicuius contrarii vt actus 
+          ten<lb ed="#P" n="7" break="no"/>perantie corrumpit habitum intemperantie 
+          virtua<lb ed="#P" n="8" break="no"/>liter: quia producit habitum temperantie 
+          formali<lb ed="#P" n="9" break="no"/>ter contrarium illi habitui: tunc arguitur sic quod talis 
+          <lb ed="#P" n="10"/>actus non sit formaliter contrarius oportet quod 
+          <lb ed="#P" n="11"/>virtualiter / ergo productiuus formaliter 
+          con<lb ed="#P" n="12" break="no"/>trarii habitui infidelitatis / ergo actus fidei 
+          <lb ed="#P" n="13"/>ita bene causat habitum sicut actus 
+          infidelita<lb ed="#P" n="14" break="no"/>tis causat habitum. &amp; ista propote est ferme 
+          <lb ed="#P" n="15"/>omnium doctorum. Nullum enim agens 
+          inten<lb ed="#P" n="16" break="no"/>dit corrumpere de per se alterius effectum: 
+          <lb ed="#P" n="17"/>sed intendit productionem proprii effectus 
+          <lb ed="#P" n="18"/>quem non potest producere nisi altero prius 
+          cor<lb ed="#P" n="19" break="no"/>rupto / sicut optine deducit Guillermus pa 
+          <lb ed="#P" n="20"/>risiende. in libro de vniuerso: vt ignis per 
+          acci<lb ed="#P" n="21" break="no"/>dens intendit corrumpere frigus. cum ergo 
+          <lb ed="#P" n="22"/>iste actus corrumpat habitum non intendit 
+          de<lb ed="#P" n="23" break="no"/>per se: sed appetit productionem alterius 
+          in<lb ed="#P" n="24" break="no"/>compossibilis tali habitui infidelitatis. &amp; 
+          <lb ed="#P" n="25"/>sic resolutio ista est probabilior: quod sicut 
+          a<lb ed="#P" n="26" break="no"/>ctus temperantie &amp; actus fortitudinis 
+          cau<lb ed="#P" n="27" break="no"/>sant habitum: ita actus fidei causant habitum 
+        </p>
+        <p xml:id="jacs34-w29933-d1e365">
+          <lb ed="#P" n="28"/>¶ Et preter habitum fidei infusum 
+          poni<lb ed="#P" n="29" break="no"/>tur habitus acquisitus. &amp; credo quod sit rei 
+          ve<lb ed="#P" n="30" break="no"/>ritas. Etiam est opi. Tho. in prima secunde 
+          <lb ed="#P" n="31"/>quod est ponendus habitus acquisitus.
+        </p>
+        <p xml:id="jacs34-w29933-d1e376">
+          ¶ Vtrum 
+          <lb ed="#P" n="32"/>autem ex actibus diuersorum articulorum 
+          <lb ed="#P" n="33"/>causetur vnus habitus infusus vel diuersus 
+          <lb ed="#P" n="34"/>Tnomiste dicunt quod omnim articulorum est 
+          vni<lb ed="#P" n="35" break="no"/>cus. fundamentum eorum est doctrina sancti 
+          <lb ed="#P" n="36"/>Thome. non enim est distinctio specifica actuum 
+          <lb ed="#P" n="37"/>ex parte obiecti materialis sed formalis: &amp; 
+          <lb ed="#P" n="38"/>obiectum formale secundum Tho. est ratio quam 
+          <lb ed="#P" n="39"/>mouet voluntatem vel intellectum si sit actus 
+          in<lb ed="#P" n="40" break="no"/>tellectus vt feratur in illud obiectum 
+          mate<lb ed="#P" n="41" break="no"/>riale. Sortes qui vult aggredi inimicos: illud 
+          <lb ed="#P" n="42"/>est obiectum materiale: scilicet aggredi 
+          ini<lb ed="#P" n="43" break="no"/>micos / quod mouet ad agendum. non moue 
+          <lb ed="#P" n="44"/>murenim ad agendum ex obiecto precise puta 
+          <lb ed="#P" n="45"/>propter aggressum. Sed conseruatio reip. mouet 
+          <lb ed="#P" n="46"/>sortem: vt aggrediatur. Dicit ergo Tho. Ones 
+          <cb ed="#P" n="b"/>
+          <lb ed="#P" n="47"/>illi actus qui habent idem motiuum: id est ones 
+          <lb ed="#P" n="48"/>actus qui feruntur in sua obiecta 
+          quantuncun<lb ed="#P" n="49" break="no"/>que distinguuntur specie ex eodem motiuo / 
+          ha<lb ed="#P" n="50" break="no"/>bent idem obiectum formale: &amp; sunt penitus 
+          <lb ed="#P" n="51"/>eiusdem speciei specialissime: iam in 
+          proposi<lb ed="#P" n="52" break="no"/>to intellectus fertur assentiendo in istum 
+          ar<lb ed="#P" n="53" break="no"/>ticulum: deus est trinus &amp; vnus: &amp; in istum 
+          <lb ed="#P" n="54"/>antichristus erit / non fertur in aliquem 
+          isto<lb ed="#P" n="55" break="no"/>rum propter se: quia non fertur intellectus 
+          <lb ed="#P" n="56"/>propter se nisi in prima principia. Nam 
+          ap<lb ed="#P" n="57" break="no"/>prehensiones illorum non sufficiunt vt 
+          fe<lb ed="#P" n="58" break="no"/>ratur in illos: sed fertur in illos: quia 
+          reuela<lb ed="#P" n="59" break="no"/>ti sunt: &amp; reuelatum esse est obiectum formale. 
+          <lb ed="#P" n="60"/>Dicit ergo Tho. sicut aggredi / sustinetur / 
+          fu<lb ed="#P" n="61" break="no"/>gere. &amp; sic de aliis actibus fortitudinis 
+          pro<lb ed="#P" n="62" break="no"/>pter bonum fortitudinis actus illi propter 
+          fi<lb ed="#P" n="63" break="no"/>nem proximum fortitudinis non causant nisi 
+          <lb ed="#P" n="64"/>vnum habitum. eodem modo omnes actus qui 
+          fe<lb ed="#P" n="65" break="no"/>runtur in varios articulos: sed propter hoe 
+          <lb ed="#P" n="66"/>precise: quia sunt reuelati. omnes illi 
+          preci<lb ed="#P" n="67" break="no"/>se causant vnum habitum &amp; sic adhuc 
+          ponere<lb ed="#P" n="68" break="no"/>retur vnicus habitus acquisitus secundum 
+          <lb ed="#P" n="69"/>eos.
+        </p>
+        <p xml:id="jacs34-w29933-d1e463">
+          ¶ Ocham in prologo primi: &amp; Grego 
+          <lb ed="#P" n="70"/>rius in prologo videntur mihi 
+          probabili<lb ed="#P" n="71" break="no"/>us dicere quod sunt ponendi diuersi habitus 
+          di<lb ed="#P" n="72" break="no"/>uersorum articulorum. ratio: si sortes assentiat 
+          <lb ed="#P" n="73"/>frequenter isti: deus est trinus &amp; vnus: &amp; non 
+          <lb ed="#P" n="74"/>cogitet de ista propositione dies iudicii erit 
+          <lb ed="#P" n="75"/>vel antichristus erit: habet habitum valde 
+          in<lb ed="#P" n="76" break="no"/>tensum ex illis actibus frequentatis 
+          assentien<lb ed="#P" n="77" break="no"/>di isti: deus est trinus &amp; vnus. post illam 
+          pro<lb ed="#P" n="78" break="no"/>ponatur illa dies iudicii erit / vel antichristus 
+          <lb ed="#P" n="79"/>erit nullo modo sensiet se inclinatum ad assentien / 
+          <lb ed="#P" n="80"/>dum illi &amp; assentiet ei valde remisse. ex illo 
+          assen<lb ed="#P" n="81" break="no"/>su remisso non poterit intendi habitus primus 
+          <lb ed="#P" n="82"/>genitus qui est intensus. Ratio. sicut actus 
+          val<lb ed="#P" n="83" break="no"/>de remissus qui elicitur ex habitu intenso non 
+          <lb ed="#P" n="84"/>intendit illum quia reperit totum quod 
+          produ<lb ed="#P" n="85" break="no"/>cere potest &amp; maius: tunc nihil producit &amp; 
+          <lb ed="#P" n="86"/>postea si presentetur eadem Sorti secundo 
+          <lb ed="#P" n="87"/>reperiet se magis inclinatum &amp; dispositum ad 
+          <lb ed="#P" n="88"/>assentiendum quam prius / ergo ex illo primo 
+          as<lb ed="#P" n="89" break="no"/>sensu est aliquid derelictum in sorte. Tunc 
+          <lb ed="#P" n="90"/>arguitur sic: est aliquid derelictum in sorte 
+          <lb ed="#P" n="91"/>ex primo: &amp; illud non intendit habitum primo 
+          <lb ed="#P" n="92"/>rem: quia secundum tales actus remissos nunqam 
+          <pb ed="#P" n="331"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#P" n="1"/>intenditur intensior / ergo ex illo actu 
+          secun<lb ed="#P" n="2" break="no"/>do causatur aliquid distinctum specie ab actu 
+          <lb ed="#P" n="3"/>qui causatur ex actibus alterius / ergo 
+          diuer<lb ed="#P" n="4" break="no"/>sorum articulorum diuersisunt habitus 
+          distin<lb ed="#P" n="5" break="no"/>cti: &amp; resolutio doctorum per maiori parte est quod 
+          <lb ed="#P" n="6"/>assensusdiuersorum articulorum distinguuntur 
+          <lb ed="#P" n="7"/>abinuicem specie: quamuis ferantur ex eodem 
+          moti<lb ed="#P" n="8" break="no"/>uo quia sunt reuelati: &amp; ad distinctionem 
+          spe<lb ed="#P" n="9" break="no"/>cificam sufficit distinctio obiecti materialis. 
+        </p>
+        <p xml:id="jacs34-w29933-d1e539">
+          <lb ed="#P" n="10"/>¶ Alia ratio numquam habitus acquisiti inclinant 
+          <lb ed="#P" n="11"/>immediate ad contrarios assensus: nec simul 
+          <lb ed="#P" n="12"/>nec successiue: sed sic est quod successiue assensus 
+          <lb ed="#P" n="13"/>contrarii sunt de fide: ista iam est de fide christus non 
+          <lb ed="#P" n="14"/>incarnabitur: &amp; assensus est fidei: &amp; ante in 
+          <lb ed="#P" n="15"/>carnationem contrarius assensus erat assensus 
+          <lb ed="#P" n="16"/>fidei. capio aliquem antequam christus incarna 
+          <lb ed="#P" n="17"/>retur tunc assentiebat quod Christus erat incarnam 
+          <lb ed="#P" n="18"/>dus: postea incarnato Christo assentit ex 
+          ha<lb ed="#P" n="19" break="no"/>bitu fidei acquisito: Christus non est 
+          incarnan<lb ed="#P" n="20" break="no"/>dus: tunc arguitur sic / non poterit esse idem 
+          <lb ed="#P" n="21"/>habitus qui inclinet immediate ad illosduos 
+          <lb ed="#P" n="22"/>assensus: quia sunt formalitet contrarii: sed ea 
+          <lb ed="#P" n="23"/>dem causa pure naturalis non potest 
+          produ<lb ed="#P" n="24" break="no"/>cere contrarios effectus: quia potentie 
+          irra<lb ed="#P" n="25" break="no"/>tionales non valent ad opposita / ergo 
+          habi<lb ed="#P" n="26" break="no"/>tus acquisitus qui prius erat huius christus 
+          <lb ed="#P" n="27"/>incarnabitur: &amp; habitus acquisitus qui 
+          po<lb ed="#P" n="28" break="no"/>stea fuit contradicunt seu distinguuntur 
+          ad<lb ed="#P" n="29" break="no"/>inuicem non solum numero: sed specie. 
+          resolu<lb ed="#P" n="30" break="no"/>tio. tenemus quod actus fidei causat habitum &amp; 
+          <lb ed="#P" n="31"/>diuersorum articulorum causantur diuersi 
+          ha<lb ed="#P" n="32" break="no"/>bitus &amp; sunt tot habitus acquisiti quot sunt 
+          <lb ed="#P" n="33"/>articuli in illis qui hbent assensum omnim 
+          articu<lb ed="#P" n="34" break="no"/>lorum.
+        </p>
+        <p xml:id="jacs34-w29933-d1e596">
+          ¶ Consequenter ponuntur tres 
+          diffi<lb ed="#P" n="35" break="no"/>nitiones de fide. Diffinitio magistri est. 
+          fi<lb ed="#P" n="36" break="no"/>des est qua creduntur ea quam non videntur: id est 
+          <lb ed="#P" n="37"/>habitus inclinans ad assentiendum 
+          proposi<lb ed="#P" n="38" break="no"/>tioni ineuidenti qua creduntur effectiue non 
+          <lb ed="#P" n="39"/>scienter ea quam non videntur.
+        </p>
+        <p xml:id="jacs34-w29933-d1e609">
+          ¶ Pro cuius 
+          decla<lb ed="#P" n="40" break="no"/>ratione notandum quod aliqui assensus sunt 
+          cer<lb ed="#P" n="41" break="no"/>ti: aliqui formidolosi. Aliquis enim assentit 
+          <lb ed="#P" n="42"/>alicui propositioni dupliciter. vnomodo 
+          si<lb ed="#P" n="43" break="no"/>ne formidine: secundo modo cum aliqua 
+          for<lb ed="#P" n="44" break="no"/>midine: quia habet apparentiam de opposito 
+        </p>
+        <p xml:id="jacs34-w29933-d1e623">
+          <lb ed="#P" n="45"/>¶ Secundo supponendum quod assensuum 
+          cer<lb ed="#P" n="46" break="no"/>torum aliqui causantur pure naturaliter id est 
+          <cb ed="#P" n="b"/>
+          <lb ed="#P" n="47"/>ita causantur quod positis causis a quibus 
+          cau<lb ed="#P" n="48" break="no"/>santur non est in potestate voluntatis quin 
+          cau<lb ed="#P" n="49" break="no"/>sentur id est voluntas non potest impedire quin 
+          <lb ed="#P" n="50"/>causentur: vt apprehenso isto principio quod 
+          <lb ed="#P" n="51"/>libet est vel non est. non est in potestate 
+          volun<lb ed="#P" n="52" break="no"/>tatis impedire quin assentiat. Similiter si 
+          as<lb ed="#P" n="53" break="no"/>sentiat quod omne animal rationale est 
+          risibile<lb ed="#P" n="54" break="no"/>&amp; quod omnis homo est animal rationale: &amp; bonitati 
+          <lb ed="#P" n="55"/>consequentie. non est (inquam) in porestate 
+          volun<lb ed="#P" n="56" break="no"/>tatis: quin tribus illis assensibus positis / 
+          sci<lb ed="#P" n="57" break="no"/>licet maioris minoris &amp; bonitatis 
+          consequen<lb ed="#P" n="58" break="no"/>tie causetur assensus conclusionis. Similiter 
+          <lb ed="#P" n="59"/>sit sortes qu intuetur platonem: &amp; aduertat quod 
+          <lb ed="#P" n="60"/>plato est / non potest voluntas impedire / quin ab 
+          <lb ed="#P" n="61"/>illa noticia platonis &amp; aduertentia causetur 
+          <lb ed="#P" n="62"/>iudicium huius sortes est: &amp; isti causantura 
+          can<lb ed="#P" n="63" break="no"/>sa naturali distinguendo illam contra causam 
+          li<lb ed="#P" n="64" break="no"/>beram: &amp; vocantur assensus euidentie siue 
+          visio<lb ed="#P" n="65" break="no"/>nis. Alii sunt assensus quinon causantur ex 
+          cau<lb ed="#P" n="66" break="no"/>sis necessitantibus intellectum sed per imperium 
+          <lb ed="#P" n="67"/>voluntatis. quia voluntas vult ita assentire. 
+          di<lb ed="#P" n="68" break="no"/>cit Augustinus cetera potest hodo nolens / credere 
+          <lb ed="#P" n="69"/>non nisi volens. talis assensus quamuis non sit 
+          <lb ed="#P" n="70"/>formidolosus: sed certus non vocatur euidem 
+          <lb ed="#P" n="71"/>tia / sed assensus fiuei sicut dicit Ocham in 
+          pro<lb ed="#P" n="72" break="no"/>logo.
+        </p>
+        <p xml:id="jacs34-w29933-d1e688">
+          ¶ Vnde euidentia est assensus causatus 
+          <lb ed="#P" n="73"/>imediate ex solis pure naturalibus 
+          necessi<lb ed="#P" n="74" break="no"/>tantibus intellectum: sed quando praeter causas 
+          <lb ed="#P" n="75"/>naturales requiritur concursus voluntatis 
+          <lb ed="#P" n="76"/>siue imperium vocatur ineuidentia. Vnde 
+          fi<lb ed="#P" n="77" break="no"/>des nihil aliud est quam habitus inclinans ad assem 
+          <lb ed="#P" n="78"/>sum certum ineuidentem. &amp; est diffinitio 
+          ma<lb ed="#P" n="79" break="no"/>gistri: &amp; diffinitio Hugonis est eadem. fides 
+          <lb ed="#P" n="80"/>est certitudo de rebus quam non videntur supra 
+          <lb ed="#P" n="81"/>opinionem &amp; infra scientiam constituta. dicitur 
+          <lb ed="#P" n="82"/>certitudo: &amp; sic differt ab opinione. de rebus 
+          <lb ed="#P" n="83"/>quam non videntur id est quam non cognoscuntur euidenter 
+          <lb ed="#P" n="84"/>&amp; sic differt a scientia. supra opinionem &amp; 
+          in<lb ed="#P" n="85" break="no"/>fra scientiam: quia scientia est euidens: &amp; fides 
+          in<lb ed="#P" n="86" break="no"/>cuidens: &amp; capit fidem pro actu. ¶lam 
+          explican<lb ed="#P" n="87" break="no"/>da est diffinitio Pauli ad hebreos. xi. Fides 
+          <lb ed="#P" n="88"/>est substantia rerum sperandarum argumentum non 
+          <lb ed="#P" n="89"/>apparentium. diffinit Paulus fidem &amp; per actum ad 
+          <lb ed="#P" n="90"/>quem inclinat &amp; per obiectum illius actus: actus 
+          <lb ed="#P" n="91"/>ad quem inclinat fides est actus certus: &amp; 
+          obie<lb ed="#P" n="92" break="no"/>ctum actus ad quem inclinat fides est veritas in¬ 
+          <pb ed="#P" n="332"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#P" n="1"/>euidens. &amp; ibi capitur argumentum pro actu 
+          cre<lb ed="#P" n="2" break="no"/>dendi &amp; non capitur argumentum pro toto 
+          dis<lb ed="#P" n="3" break="no"/>cursu sillogistico vel inductiuo: sed pro 
+          ef<lb ed="#P" n="4" break="no"/>fectu argumenti qui est assensus conclusionis. 
+          <lb ed="#P" n="5"/>fides ergo est argumentum: id est rectitudo non 
+          <lb ed="#P" n="6"/>apparentium: id est veritatum non euidentium: &amp; 
+          <lb ed="#P" n="7"/>ille due particule sunt ille que sunt de essentia 
+          <lb ed="#P" n="8"/>diffinitionis proprie: nam argumentum non 
+          ap<lb ed="#P" n="9" break="no"/>parentium est proprie diffinitio fidei: fides est 
+          <lb ed="#P" n="10"/>argumentum: id est certitudo veritatis ineuidem 
+          <lb ed="#P" n="11"/>tis: sed in ista particula substantia rerum 
+          speran<lb ed="#P" n="12" break="no"/>darum non capitur substantia pro vt est 
+          predica<lb ed="#P" n="13" break="no"/>mentum pro re per se subsistente: vel pro parte rei 
+          per<lb ed="#P" n="14" break="no"/>se subsistentis: quia fides cum sit actus vel 
+          ha<lb ed="#P" n="15" break="no"/>bitus est accidens: sed capitur substantia 
+          pro<lb ed="#P" n="16" break="no"/>fundamento: &amp; sic fides est argumentum non 
+          <lb ed="#P" n="17"/>apparentium: id est certitudo veritatum ineuidem 
+          <lb ed="#P" n="18"/>tium exnes substantia: id est fundamentum rerum 
+          spe<lb ed="#P" n="19" break="no"/>randarum.
+        </p>
+        <p xml:id="jacs34-w29933-d1e779">
+          ¶ Nam certum est quod spes praesupponit 
+          <lb ed="#P" n="20"/>fidem quantum ad actum. non est enim possibile quod 
+          spe<lb ed="#P" n="21" break="no"/>remue beatirudinem nisi credamus 
+          beatitu<lb ed="#P" n="22" break="no"/>dinem nobis esse possibilem: ista credulitas est 
+          <lb ed="#P" n="23"/>assensus fidei. Nam ad causandum actum 
+          spei<lb ed="#P" n="24" break="no"/>requiritur actus fidei &amp; illa expositio est 
+          sa<lb ed="#P" n="25" break="no"/>tis facilis. Nunc ex ista diffinitione ponitur 
+          <lb ed="#P" n="26"/>diffinitio comunis ad habitum tam acquisitum quam in 
+          <lb ed="#P" n="27"/>fusum: ad fidem tam formatam quam informem: &amp; 
+          <lb ed="#P" n="28"/>dicitur quod fides est noticia adhesiua certa &amp; 
+          <lb ed="#P" n="29"/>firma ineuidens tamen veritatis ad religionem 
+          <lb ed="#P" n="30"/>partinentis per reuelationem accepte: vel noticia 
+          <lb ed="#P" n="31"/>accepta per reuelationem in ista diffinitione 
+          di<lb ed="#P" n="32" break="no"/>citur prino noticia adhesiua / &amp; si capiamus 
+          <lb ed="#P" n="33"/>adhesiuam vt se extendit ad adhesionem: &amp; 
+          <lb ed="#P" n="34"/>ad habitum: iam fides capitur pro 
+          habituali<lb ed="#P" n="35" break="no"/>&amp; actuali &amp; sic noticie apprehensiue non sunt 
+          <lb ed="#P" n="36"/>fides. Dicitur vltra certa: nam de ratione fidei est 
+          <lb ed="#P" n="37"/>esse certum: immo videtur quod fides sit certior 
+          scien<lb ed="#P" n="38" break="no"/>tia: patet ex symbolo: hec est fides catholica 
+          <lb ed="#P" n="39"/>quam nisi quis firmiter crediderit saluus esse 
+          <lb ed="#P" n="40"/>non poterit: &amp; August. firmissime tenet &amp;c. 
+          <lb ed="#P" n="41"/>ponitur ergo certa &amp; firma ad differentiam 
+          <lb ed="#P" n="42"/>opinionis: quia nullus actus opinatiuus 
+          seu<lb ed="#P" n="43" break="no"/>suspitionis seu formidolosus debet dici 
+          fi<lb ed="#P" n="44" break="no"/>des immo potius infidelitas: quia dubius in 
+          <lb ed="#P" n="45"/>fide infidelis est: &amp; dico hic post Thomam 
+          <lb ed="#P" n="46"/>quod certiorest fides quam scientia &amp; quod hoc sit verum 
+          <cb ed="#P" n="b"/>
+          <lb ed="#P" n="47"/>dicit Augustinus. xiii. de trinitate nihil est 
+          <lb ed="#P" n="48"/>homini certius sua fide.
+        </p>
+        <p xml:id="jacs34-w29933-d1e847">
+          ¶ Queritur hic 
+          quo<lb ed="#P" n="49" break="no"/>modo intelligitur quod fides sit certior scientia 
+          <lb ed="#P" n="50"/>certum est quod scientia est euidens: &amp; fides est 
+          ineui<lb ed="#P" n="51" break="no"/>dens / ergo videtur esse minor certitudo in 
+          fi<lb ed="#P" n="52" break="no"/>de quam in scientia. duplex est certitudo vna est 
+          eui<lb ed="#P" n="53" break="no"/>dentie &amp; illa non est infide sed in scientia. 
+          <lb ed="#P" n="54"/>Alia est certitudo firmitatis &amp; illa est magis 
+          <lb ed="#P" n="55"/>in fide quam in scientia. Ratio: nos firmius 
+          ad<lb ed="#P" n="56" break="no"/>heremus his quam credimus per fidem quam quam scimus 
+          <lb ed="#P" n="57"/>per scientiam: quia ab his quam credimus per fidem nec 
+          <lb ed="#P" n="58"/>possumus euelli par tormenta vel belanditias: 
+          <lb ed="#P" n="59"/>vt dicit bonauem. &amp; Tho. sed ab his quibus 
+          as<lb ed="#P" n="60" break="no"/>sentimus per sciniam possumus euelli p rationes 
+          <lb ed="#P" n="61"/>sophisticas / ergo quantum ad firmitatem est 
+          maior<lb ed="#P" n="62" break="no"/>certitudo in fide quam in scunina.
+        </p>
+        <p xml:id="jacs34-w29933-d1e880">
+          ¶ Durandus 
+          niti<lb ed="#P" n="63" break="no"/>tur hoc impugnare. arguitur sic: firmitas non 
+          <lb ed="#P" n="64"/>importat certitudinem: ideo eque firmiter 
+          as<lb ed="#P" n="65" break="no"/>sentimus quibusdam falsis sicut quibusdam 
+          ve<lb ed="#P" n="66" break="no"/>ris / ergo non potest inferri firmius / ergo certius 
+          <lb ed="#P" n="67"/>Sed bene sequitur euidenter / ergo 
+          certitudi<lb ed="#P" n="68" break="no"/>naliter. primo dicit quod propter hoc solum est 
+          <lb ed="#P" n="69"/>assensus fidei firmior assensu scientie: quia 
+          dif<lb ed="#P" n="70" break="no"/>ficilius ab eo euelli potest quam ab assensu 
+          scien<lb ed="#P" n="71" break="no"/>tie: videtur contrarium: quia possum desistere 
+          <lb ed="#P" n="72"/>assentire assensu fidei per solum imperium 
+          volun<lb ed="#P" n="73" break="no"/>tatis: &amp; est in potestate mea ponere imperium 
+          <lb ed="#P" n="74"/>contrarium / cum fides causetur ex imperio &amp; 
+          sum<lb ed="#P" n="75" break="no"/>liber contrarie quantum ad hoc: &amp; non possum 
+          de<lb ed="#P" n="76" break="no"/>sistere ab assensu scientifico: ideo necessitor 
+          as<lb ed="#P" n="77" break="no"/>sentire si ponantur premisse: ergo est maior 
+          fir<lb ed="#P" n="78" break="no"/>mitas in assensu scientifico / ergo non est 
+          ma<lb ed="#P" n="79" break="no"/>ior certitudo in fide quam in scientia: quia 
+          firmi<lb ed="#P" n="80" break="no"/>us adhereo: firmitas enim non dicit de se 
+          cer<lb ed="#P" n="81" break="no"/>titudinem. Item falsum est dicere quod assentiamus 
+          <lb ed="#P" n="82"/>firmius articulisfidei quam his quam sunt euidenter 
+          no<lb ed="#P" n="83" break="no"/>ta: quia facilius possum euelli si velim ab his 
+          <lb ed="#P" n="84"/>que sunt de fide quam ab euidentibus &amp; per 
+          se<lb ed="#P" n="85" break="no"/>notis: quia per solum imperium voluntatis. 
+        </p>
+        <p xml:id="jacs34-w29933-d1e932">
+          <lb ed="#P" n="86"/>¶ Sed aliqua sunt euidentia quibus nullo 
+          mo<lb ed="#P" n="87" break="no"/>do possum dissentire vt sunt prima 
+          princi<lb ed="#P" n="88" break="no"/>pia per se nota / ergo adminus in illis 
+          vide<lb ed="#P" n="89" break="no"/>tur maior certitudo firmitatis quam sit in 
+          assen<lb ed="#P" n="90" break="no"/>su fidei. Aliqui dicunt &amp; esset difficile 
+          im<lb ed="#P" n="91" break="no"/>pugnare sed non placet durando quod ea quam sunt 
+          <lb ed="#P" n="92"/>fidei dicuntur certiora: non quo ad nos sed 
+          <pb ed="#P" n="333"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#P" n="1"/>ex parte obiecti. fides enim est certior ex parte 
+          <lb ed="#P" n="2"/>obiecti in se secundum se: sed non quo ad nos. 
+          <lb ed="#P" n="3"/>sicut dicit Aristo. in methaphisica ea que 
+          <lb ed="#P" n="4"/>sunt nobis occulta sunt certissima: sed non 
+          <lb ed="#P" n="5"/>quo ad nos: sed in se &amp; secundum se. quia illa 
+          <lb ed="#P" n="6"/>sunt necessaria: &amp; ista quam nobis patent sunt 
+          con<lb ed="#P" n="7" break="no"/>tingentia. Dicunt pariformiter fides est 
+          cer<lb ed="#P" n="8" break="no"/>tior scientia ratione obiecti non quo ad nos: sed 
+          <lb ed="#P" n="9"/>secundum se: quia obiectum est necessarium? 
+          <lb ed="#P" n="10"/>scilicet deus. &amp; alia obiecta sunt creature 
+          con<lb ed="#P" n="11" break="no"/>tingentes qui vellet ita dicere difficile esset 
+          <lb ed="#P" n="12"/>impugnare. Sed dicit durandus quod hoc 
+          nihil<lb ed="#P" n="13" break="no"/>valet fides non est nisi habitus vel actus 
+          per<lb ed="#P" n="14" break="no"/>quem obiectum est nobis notum: importat enim 
+          <lb ed="#P" n="15"/>obiectum notum nobis &amp; non notum in se: &amp; 
+          nisi<lb ed="#P" n="16" break="no"/>obiectum esset mihi notum non dicerer credere 
+          <lb ed="#P" n="17"/>tale obiectum. importat ergo noticiam 
+          respe<lb ed="#P" n="18" break="no"/>ctu nostri illius obiecti / ergo certitudo fi/ 
+          <lb ed="#P" n="19"/>dei est certitudo obiecti quo ad nos &amp; non 
+          ob<lb ed="#P" n="20" break="no"/>iecti in se / ergo vt dicatur certior requiritur 
+          de<lb ed="#P" n="21" break="no"/>necessitate quod obiectum sit certius quo ad nos 
+          <lb ed="#P" n="22"/>&amp; non est questio de certitudine obiecti: sed 
+          <lb ed="#P" n="23"/>fidei. &amp; fides non dicitur nisi quia est 
+          certitu<lb ed="#P" n="24" break="no"/>do quedam: &amp; reddit animam certam vt ergo in 
+          <lb ed="#P" n="25"/>rigore dicatur certitudo maior oportet quod 
+          <lb ed="#P" n="26"/>reddatur obne certius nobis: &amp; non propter 
+          <lb ed="#P" n="27"/>maiorem certitudinem obiecti in se: &amp; ita dicit 
+          <lb ed="#P" n="28"/>Durandus &amp; bene credo ei: Stat quod scientia sit 
+          <lb ed="#P" n="29"/>certior certitudine euidentie &amp; firmitatis / ita 
+          <lb ed="#P" n="30"/>quod firmius assentiam per actum sciendi quam fidei: quia 
+          <lb ed="#P" n="31"/>quantuncumque remisse adheream assensui fidei 
+          sa<lb ed="#P" n="32" break="no"/>tisfacio.
+        </p>
+        <p xml:id="jacs34-w29933-d1e1024">
+          ¶ Ad Augustinum ergo dicentem 
+          ni<lb ed="#P" n="33" break="no"/>chil est certius sua fide: quia hodo intuetur suam 
+          fi<lb ed="#P" n="34" break="no"/>dem: sicut intueor meam scinam. Sic intelligitur quod 
+          <lb ed="#P" n="35"/>nullam habet maiorem certitudinem quam 
+          de<lb ed="#P" n="36" break="no"/>sua fide quam est in se: quia credit se harte fidem per 
+          ex<lb ed="#P" n="37" break="no"/>parientiam: sicut intuetur suam scuninam: &amp; dato quod 
+          <lb ed="#P" n="38"/>capetur fides pro actu credendi de nullo 
+          ob<lb ed="#P" n="39" break="no"/>iecto habet maiorem firmitatem quam habeat de 
+          il<lb ed="#P" n="40" break="no"/>lo actu credendi. Non. n. habet hoo euidentiam 
+          <lb ed="#P" n="41"/>per ex prientiam de habitu acqusito quod sit in eo: sed 
+          <lb ed="#P" n="42"/>habet euidentiam de actu quod sit in eo: quia habet 
+          <lb ed="#P" n="43"/>per noticiam intuitiuam licet non habeat euidentiam 
+          <lb ed="#P" n="44"/>quod ille actus sit actus fidei. Patet: bene sequitur 
+          <lb ed="#P" n="45"/>ssta consequentia est euidens / hic assensus est 
+          assen<lb ed="#P" n="46" break="no"/>fus fidei / ergo hic assensus est verus: sed sic est 
+          <cb ed="#P" n="b"/>
+          <lb ed="#P" n="47"/>quod sortes credens quod deus esttrinus &amp; vnus: non 
+          <lb ed="#P" n="48"/>habet euidentiam quod ille assensus sit verus: quia 
+          <lb ed="#P" n="49"/>bene sequitur: hic assensus est verus deus est 
+          tri<lb ed="#P" n="50" break="no"/>nus &amp; vnus: ergo deus est trinus &amp; vnus. 
+          <lb ed="#P" n="51"/>Et prima consequentia est bona &amp; mihi euidens: ergo 
+          <lb ed="#P" n="52"/>&amp; consquns: sed consequens est falsum.
+        </p>
+        <p xml:id="jacs34-w29933-d1e1072">
+          ¶ Dico resolutorie 
+          <lb ed="#P" n="53"/>quandodicit Augustinus quod nihil est certius 
+          sua<lb ed="#P" n="54" break="no"/>fide est intelligendum quod nihil est certius 
+          ob<lb ed="#P" n="55" break="no"/>iectine neque intelligitur de fide infusa / neque 
+          de<lb ed="#P" n="56" break="no"/>acquisita habituali. Sed de actuali &amp; non 
+          de<lb ed="#P" n="57" break="no"/>illa quantum ad esseactum fidei sed quantum ad 
+          creduli<lb ed="#P" n="58" break="no"/>tatem quandam / vel noticiam quandam 
+          intelle<lb ed="#P" n="59" break="no"/>ctus: quia habet noticiam quandam de illa qua 
+          <lb ed="#P" n="60"/>litate: &amp; iste modus videtur mihi probabilior. 
+          <lb ed="#P" n="61"/>Dico ergo quod est certitudo &amp; firmitas: immo 
+          <lb ed="#P" n="62"/>de aliquibus est euidentia: ergo&amp; certitudo: 
+          <lb ed="#P" n="63"/>Dete cosequer in diffinitione veritatis ad 
+          religio<lb ed="#P" n="64" break="no"/>nem partinentis: &amp; sic de aliis veritatibus possum 
+          <lb ed="#P" n="65"/>hare iudicia ineuidentia certa / &amp; firma: vt quod 
+          ro<lb ed="#P" n="66" break="no"/>ma sit non habeo euidentiam: sed credo ex 
+          rela<lb ed="#P" n="67" break="no"/>tionibus aliorum &amp; historicorum: attamem non 
+          <lb ed="#P" n="68"/>est fides theologica siue catholica: quia non 
+          <lb ed="#P" n="69"/>est propositio pertinens ad religionem. 
+        </p>
+        <p xml:id="jacs34-w29933-d1e1111">
+          <lb ed="#P" n="70"/>¶ Notandum tamen quodifferentia est inter fidem 
+          <lb ed="#P" n="71"/>acquisitam &amp; infusam: quia respectu omnim 
+          credi<lb ed="#P" n="72" break="no"/>bilium est vnica fides infusa / &amp; non acquisita vt 
+          <lb ed="#P" n="73"/>patebit. Alia differentia: fides infusa non 
+          in<lb ed="#P" n="74" break="no"/>clinat ad actum immediate &amp; per se: sed solum 
+          me<lb ed="#P" n="75" break="no"/>diante fide acquisita: sed fides acquisita sine 
+          me<lb ed="#P" n="76" break="no"/>dio alterius inclinat ad actum consimilem ex quo 
+          <lb ed="#P" n="77"/>genita est. Et hoc idem tenet Ocham in tertio. 
+          <lb ed="#P" n="78"/>Acquisita vero nullo indiget ad actum 
+          cre<lb ed="#P" n="79" break="no"/>dendi. Patet Baptisatus habet infusam: &amp; 
+          <lb ed="#P" n="80"/>si immediate deportetur apud paganos 
+          ef<lb ed="#P" n="81" break="no"/>fectus post ea adultus mediante illa fide 
+          infu<lb ed="#P" n="82" break="no"/>sa non poterit credere articulo: ergo infusa 
+          <lb ed="#P" n="83"/>per se non est sufficiens ad credendum. Sed non 
+          <lb ed="#P" n="84"/>baptisatus nutritus inter christianos per fidem 
+          <lb ed="#P" n="85"/>acquisitam presentato aliquo articulo 
+          cre<lb ed="#P" n="86" break="no"/>dit: ergo.
+        </p>
+        <p xml:id="jacs34-w29933-d1e1150">
+          ¶ Circa hoc est difficultas. Notum 
+          <lb ed="#P" n="87"/>est quod paruulo baptisato paruenienti ad vsum i 
+          <lb ed="#P" n="88"/>rationis dabitur primus actus credendi: tunc 
+          <lb ed="#P" n="89"/>cum elicit illum actum credendi primum: vtrum ad 
+          il<lb ed="#P" n="90" break="no"/>lum actum concausandum cum pia affectione &amp; suo 
+          <lb ed="#P" n="91"/>motiuo partialiter concurrat fides infusa: 
+          si<lb ed="#P" n="92" break="no"/>sic: ergo inclinat: quia habitum inclinare est 
+          <pb ed="#P" n="334"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#P" n="1"/>partialiter causare: ergo inclinat infusa sine 
+          <lb ed="#P" n="2"/>acquisita: quia concausat primum actum fidei: &amp; 
+          <lb ed="#P" n="3"/>nulla est adhuc acquisita. si sic Capio primum 
+          <lb ed="#P" n="4"/>actum diligendi deum: non habet adhuc 
+          ha<lb ed="#P" n="5" break="no"/>bitum charitatis acquisitum: &amp;tamen habitus 
+          chari<lb ed="#P" n="6" break="no"/>tatis infusus concurrit ad illum actum: quia est 
+          me<lb ed="#P" n="7" break="no"/>ritorius: ergo habitus charitatis infusus 
+          con<lb ed="#P" n="8" break="no"/>currit ad actum charitatis sine 
+          habituacquisi<lb ed="#P" n="9" break="no"/>to: ergo similiter est de fide infusa.
+        </p>
+        <p xml:id="jacs34-w29933-d1e1189">
+          ¶ Item 
+          fi<lb ed="#P" n="10" break="no"/>des est causa naturalis vt naturale 
+          distingui<lb ed="#P" n="11" break="no"/>tur contra liberum concurrens: ergo 
+          quando<lb ed="#P" n="12" break="no"/>cunque sunt cause sufficientes ad 
+          producen<lb ed="#P" n="13" break="no"/>dum effectum: si id cuius est partim producere 
+          <lb ed="#P" n="14"/>applicetur cum illis causis sufficientibus ad 
+          pro<lb ed="#P" n="15" break="no"/>ducendum talem effectum necessario necessita / 
+          <lb ed="#P" n="16"/>te nature agit: ita quod non potest fieri quod sit aliqua 
+          <lb ed="#P" n="17"/>causa naturaliter partialiter productiua 
+          ali<lb ed="#P" n="18" break="no"/>cuius effectus quin concurrat ad illum effectum: 
+          <lb ed="#P" n="19"/>si applicentur cause cum ea sufficienter 
+          producti<lb ed="#P" n="20" break="no"/>ue talis effectus: sed quandopoducitur primus actus 
+          <lb ed="#P" n="21"/>fidei in isto applicantur cause sufficientes &amp; 
+          il<lb ed="#P" n="22" break="no"/>le habitus est vna: ergo partim concurrit nisi 
+          <lb ed="#P" n="23"/>deus impedsat.
+        </p>
+        <p xml:id="jacs34-w29933-d1e1222">
+          ¶ Videtur mihi ergo 
+          pro<lb ed="#P" n="24" break="no"/>babilius dicere quod fides infusa sine 
+          quocun<lb ed="#P" n="25" break="no"/>que habitu acquisito potest concurrere ad actum 
+          fi<lb ed="#P" n="26" break="no"/>dei: quia si non / vel hoc est quia habitus 
+          in<lb ed="#P" n="27" break="no"/>fusus non est cum apprehensione obiecti: vel 
+          re<lb ed="#P" n="28" break="no"/>quiritur motiuum: sed habitus acquisitus snmen pne 
+          <lb ed="#P" n="29"/>tia motiui actualis cnm imperio voluntatis 
+          <lb ed="#P" n="30"/>potest producere actum credendi: sicut dictum est 
+          <lb ed="#P" n="31"/>postquam est actus scientificus per demonstratio 
+          <lb ed="#P" n="32"/>nem acquisitus non est opus adducere 
+          demon<lb ed="#P" n="33" break="no"/>strationem: sed potest intellectus per imperium 
+          vo<lb ed="#P" n="34" break="no"/>luntatis cum habitu exire in scientiam. Eodem 
+          <lb ed="#P" n="35"/>modo postquam per motiua acquisiuit multos 
+          <lb ed="#P" n="36"/>actus fidei: ex quibus productus est habitus: 
+          <lb ed="#P" n="37"/>non est opus replicare &amp; adducere illa 
+          moti<lb ed="#P" n="38" break="no"/>ua: sed ex sola apprehensione obiecti: sed 
+          per<lb ed="#P" n="39" break="no"/>habitum infusum non potest. Eodemmodo dico 
+          <lb ed="#P" n="40"/>quod ad actum fidei partialiter concurrit habitus 
+          fi<lb ed="#P" n="41" break="no"/>dei: &amp; sic concurrit sanmen habitu acquisito.
+        </p>
+        <p xml:id="jacs34-w29933-d1e1265">
+          ¶ Alia 
+          <lb ed="#P" n="42"/>differentia. fides acqusita est varia / &amp; diuersa: 
+          <lb ed="#P" n="43"/>&amp; varii &amp; diuersi obiecti: sed est vnica fides 
+          <lb ed="#P" n="44"/>infusa omnim credibilium: nam ditme vnica fides 
+          vni<lb ed="#P" n="45" break="no"/>cum baptisma.
+        </p>
+        <p xml:id="jacs34-w29933-d1e1276">
+          ¶ Circa hoc duplex est modus 
+          <lb ed="#P" n="46"/>dicendi. Primus est quod fidei infuse assignatur 
+          <cb ed="#P" n="b"/>
+          <lb ed="#P" n="47"/>vnum obiectum primarium sic quod immediate 
+          <lb ed="#P" n="48"/>inclinat ad illum assensum: &amp; alia obiecta sunt 
+          <lb ed="#P" n="49"/>secundaria &amp; ad assensum illorum non 
+          indi<lb ed="#P" n="50" break="no"/>nat nisi mediante actu primario obiecti: &amp; 
+          <lb ed="#P" n="51"/>videtur esse opinio Thome. sides infusa ad 
+          <lb ed="#P" n="52"/>omnes inclinat: sed diuersimode ad aliquem 
+          im<lb ed="#P" n="53" break="no"/>mediate: scilicet ad istum Omne reuelatum 
+          a<lb ed="#P" n="54" break="no"/>deo est verum: vel ad istum quo credo deum 
+          <lb ed="#P" n="55"/>esse veracem: talis assensus est immediate ab 
+          <lb ed="#P" n="56"/>habitu infuso: sed assensushuius antixhristus erit 
+          <lb ed="#P" n="57"/>non causatur immediate ab habitu infuso: 
+          <lb ed="#P" n="58"/>sed mediate: quia habitus ille immediate 
+          cau<lb ed="#P" n="59" break="no"/>sat istum assensum omne reuelatum a deo est 
+          ve<lb ed="#P" n="60" break="no"/>rum: &amp; iste assensus cum isto. hoc est reuelatum 
+          <lb ed="#P" n="61"/>causat immediate hunc assensum antixhristus erit 
+          <lb ed="#P" n="62"/>quia assensus maioris &amp; minoris cum 
+          assensu<lb ed="#P" n="63" break="no"/>bonitatis consequentie naturaliter causant 
+          <lb ed="#P" n="64"/>assensum conclusionis.
+        </p>
+        <p xml:id="jacs34-w29933-d1e1322">
+          ¶ Contra hoc sunt 
+          <lb ed="#P" n="65"/>due apparentie satis bone. Prima sequitur 
+          <lb ed="#P" n="66"/>quod habitus infusus equaliter inclinaret ad 
+          as<lb ed="#P" n="67" break="no"/>sensum istius antixprastus non erit: sicut ad istum 
+          <lb ed="#P" n="68"/>antix praeus erit. Patet consequenia: sicut assensus istius 
+          <lb ed="#P" n="69"/>omne reuelatum a deo est verum causat 
+          partiali<lb ed="#P" n="70" break="no"/>ter assensum istius antixhristus erit: ita potest 
+          causa<lb ed="#P" n="71" break="no"/>re partialiter assensum istius antichristus non erit. 
+          <lb ed="#P" n="72"/>Patet: possum credere quod ista sit reuelata 
+          an<lb ed="#P" n="73" break="no"/>tixpristus non erit: quamuis false: tunc sic Omne 
+          re<lb ed="#P" n="74" break="no"/>uelatum a deo est verum: antichrisus non erit est 
+          reue<lb ed="#P" n="75" break="no"/>latum a deo: ergo. consequentia est bona: assentio 
+          pre<lb ed="#P" n="76" break="no"/>missis / &amp; ab illis causatur partialiter 
+          assen<lb ed="#P" n="77" break="no"/>sus conclusionis: &amp; sic mediate inclinat fides 
+          <lb ed="#P" n="78"/>ad assensum falsum. Secundum motiuum. dicis 
+          <lb ed="#P" n="79"/>quod assensus fidei non inclinat ad assensum istius 
+          <lb ed="#P" n="80"/>antixpristus erit nisi mediate. Contra: ergo numquam 
+          <lb ed="#P" n="81"/>potest inclinare ad credendum quod antixhristus erit 
+          ni<lb ed="#P" n="82" break="no"/>si sub ratione quia reuelatum. Iam quaero. 
+          cre<lb ed="#P" n="83" break="no"/>do quod antixpristus erit est reuelatum a deo: vel 
+          ta<lb ed="#P" n="84" break="no"/>lis credulitas est assensus fidei: vel non: si non 
+          <lb ed="#P" n="85"/>ergo assensus conclusionis non erit fidei: quia 
+          <lb ed="#P" n="86"/>causatur ex duobus: quorum alterum non est 
+          <lb ed="#P" n="87"/>fidei: Si sic &amp; non est assensus fidei 
+          immedia<lb ed="#P" n="88" break="no"/>tus sed mediatus: &amp; iterum non assentio nisi quia 
+          <lb ed="#P" n="89"/>reuelatum a deo. Eodemmoo arguam de tertio 
+          as<lb ed="#P" n="90" break="no"/>sensu: certum est quod hoc est reuelatum a deo non 
+          <lb ed="#P" n="91"/>est primarium obiectum fidei. sed istud ome 
+          reue<lb ed="#P" n="92" break="no"/>latum a deo est verum. &amp; sicerit processus in in¬ 
+          <pb ed="#P" n="335"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#P" n="1"/>finitum: vel non dabitur primus assensus. 
+        </p>
+        <p xml:id="jacs34-w29933-d1e1392">
+          <lb ed="#P" n="2"/>¶ Quantum Ad primum / si habitus fidei non in 
+          <lb ed="#P" n="3"/>clinat nisi mediate: ergo inclinat ad falsum 
+          <lb ed="#P" n="4"/>Dico quod de necessitate fatendum est habitus 
+          fi<lb ed="#P" n="5" break="no"/>dei mediate inclinat ad falsum: quia eius 
+          as<lb ed="#P" n="6" break="no"/>se nsus est vna causa partialis assensus falsi: &amp; non 
+          <lb ed="#P" n="7"/>est in conueniens quod mediate inclinet ad 
+          fal<lb ed="#P" n="8" break="no"/>sum.
+        </p>
+        <p xml:id="jacs34-w29933-d1e1410">
+          ¶ Secundo Dico &amp; melius quod assensus 
+          <lb ed="#P" n="9"/>fi dei est causa sufficiens assensus falsi cum alia 
+          <lb ed="#P" n="10"/>causa: ergo concurrit meditate actu suo: que 
+          <lb ed="#P" n="11"/>est causa partialis actus falsi: tamen non 
+          con<lb ed="#P" n="12" break="no"/>currit eodem modo sicut ad assensum verum. 
+        </p>
+        <p xml:id="jacs34-w29933-d1e1421">
+          <lb ed="#P" n="13"/>¶ Quantum ad secundum dico quod assensus 
+          <lb ed="#P" n="14"/>huius credo quod antichristus non erit sit reue 
+          <lb ed="#P" n="15"/>latum a deo / non est assensus fidei 
+          theologi<lb ed="#P" n="16" break="no"/>ce immo non causatur assensus fidei quin 
+          <lb ed="#P" n="17"/>partialiter causetur ab alio assensu qui non 
+          <lb ed="#P" n="18"/>est assensus fidei secundum hanc opinionem: 
+          <lb ed="#P" n="19"/>puta ab isto: hoc est reuelatum: quare credo 
+          <lb ed="#P" n="20"/>hoc esse reuelatum non quia hoc est reuelatum: 
+          <lb ed="#P" n="21"/>quia alias esset processus in infinitum: sed 
+          cre<lb ed="#P" n="22" break="no"/>do quia asseritur ab eo quem credo veracem: 
+          <lb ed="#P" n="23"/>ideo ille assensus non est nisi assensus 
+          tho<lb ed="#P" n="24" break="no"/>picus. apud istam opinionem omnis 
+          assen<lb ed="#P" n="25" break="no"/>sus fidei circa obiectum aliud a primario 
+          <lb ed="#P" n="26"/>causatur partialiter ab alio qui non est 
+          assen<lb ed="#P" n="27" break="no"/>sus fidei theologice: sed thopice.
+        </p>
+        <p xml:id="jacs34-w29933-d1e1457">
+          ¶ Visum 
+          <lb ed="#P" n="28"/>Est ergo quod fides est assensus certus 
+          propo<lb ed="#P" n="29" break="no"/>sitionum ineuidentium exnes fundamentum rerum 
+          <lb ed="#P" n="30"/>sperandarum: &amp; de certitudine actus fidei: &amp; 
+          de<lb ed="#P" n="31" break="no"/>differentia inter infusam &amp; acquisitam: &amp; de 
+          co<lb ed="#P" n="32" break="no"/>cursufidei infuse. &amp; de illo concursu duplex 
+          <lb ed="#P" n="33"/>est opinio: vna quod infusa habet vnum obiectum 
+          <lb ed="#P" n="34"/>immediatum: &amp; immediate concurrit praecise ad actum 
+          <lb ed="#P" n="35"/>circa illud obiectum: &amp; quia ex illa propositoe 
+          <lb ed="#P" n="36"/>quam respicit immediate multe alie inferuntur 
+          <lb ed="#P" n="37"/>saltem partialiter: &amp; assensus cuiuslibet 
+          pramemissa<lb ed="#P" n="38" break="no"/>rum partialiter concurrit ad assensum conclusionis: 
+          <lb ed="#P" n="39"/>hinc est quod infusa mediate concurrit ad assensum 
+          <lb ed="#P" n="40"/>omnim illarum quam sequuntur. &amp; dictum est quod obiectum 
+          <lb ed="#P" n="41"/>immediatum fidei infuse est. omne reuelatum a deo 
+          <lb ed="#P" n="42"/>est verum eo modo quo reuelatum est. Sed sicut 
+          di<lb ed="#P" n="43" break="no"/>ctum est secundum istam opinionem est difficile 
+          sal<lb ed="#P" n="44" break="no"/>uare quin mediate concurrat equaliter ad 
+          fal<lb ed="#P" n="45" break="no"/>sum assensum sicut verum: quia dicter concurrere 
+          <lb ed="#P" n="46"/>mediate ad assensum: quia concurrit immedia 
+          <cb ed="#P" n="b"/>
+          <lb ed="#P" n="47"/>te ad istum quo iudico quod ome reuelatum adeo 
+          <lb ed="#P" n="48"/>est verum: &amp; iste cum assensu minoris causat 
+          as<lb ed="#P" n="49" break="no"/>sensum huius antixhristus erit. Similiter ille 
+          assen<lb ed="#P" n="50" break="no"/>sus quo iudico onne reuelatum: &amp;c. cum 
+          assen<lb ed="#P" n="51" break="no"/>su huius hoc est reuelatum demonstrando 
+          anti<lb ed="#P" n="52" break="no"/>christus non erit: causat assensum huius / antixpraseus 
+          <lb ed="#P" n="53"/>non erit: ergo assensusqui immediate 
+          produci<lb ed="#P" n="54" break="no"/>tur ab infusa est ita bene causa partialis assensus 
+          falsi<lb ed="#P" n="55" break="no"/>sicut veri: &amp; oportet concederr quod pariformiter 
+          <lb ed="#P" n="56"/>ad falsum concurrit mediate: &amp; assensus verus 
+          <lb ed="#P" n="57"/>partialiter est causa assensus falsi. Secundus 
+          <lb ed="#P" n="58"/>modus dicendi quem recipit Ocham in 
+          quoli<lb ed="#P" n="59" break="no"/>betis est quod infusa immediate concurrit ad 
+          omnen<lb ed="#P" n="60" break="no"/>assensum fidei: ita quod fides infusa est sicut 
+          can<lb ed="#P" n="61" break="no"/>vlis: nam cause vles cum diuersis causis pticula 
+          <lb ed="#P" n="62"/>ribus producunt etiam immediate attingendo 
+          <lb ed="#P" n="63"/>effectus diuersos: vt sol cum equo equum: 
+          cum<lb ed="#P" n="64" break="no"/>boue bouem: est attingendo immediate illos 
+          ef<lb ed="#P" n="65" break="no"/>fectus scilicet bouem &amp; equum: ita fides infusa est sicut 
+          <lb ed="#P" n="66"/>vniuersalis causa secunda credendorum: &amp; 
+          cum<lb ed="#P" n="67" break="no"/>diuersis habitibus fidei acquisitis concurrit 
+          im<lb ed="#P" n="68" break="no"/>mediate ad diuersos actus credendi: 
+          immedia<lb ed="#P" n="69" break="no"/>te tam. Dicit ergo ista opinio quod habitus 
+          infu<lb ed="#P" n="70" break="no"/>sus se habet respectu omnim assensuum 
+          creden<lb ed="#P" n="71" break="no"/>dorum per modum cause vniuersalis: &amp; 
+          assen<lb ed="#P" n="72" break="no"/>sus acquisiti se hbent per modum causarum pticula 
+          <lb ed="#P" n="73"/>rium &amp; illa causa vniuersalis cum illis 
+          par<lb ed="#P" n="74" break="no"/>ticularibus naturaliter concurrit ad diuersos 
+          <lb ed="#P" n="75"/>effectus.
+        </p>
+        <p xml:id="jacs34-w29933-d1e1566">
+          ¶ Circa istum modum est praecipua 
+          diffi<lb ed="#P" n="76" break="no"/>cultas. dicis quod habitus ille concurrit immediate 
+          <lb ed="#P" n="77"/>cum acqusito ad assensum alicuius propoteonis 
+          <lb ed="#P" n="78"/>puta antixpristus erit: ergo cum concurrat 
+          natura<lb ed="#P" n="79" break="no"/>liter quandocumque stabunt ille cause particulares 
+          con<lb ed="#P" n="80" break="no"/>currentes tunc vniuersalis concurret. Et hoc 
+          tan<lb ed="#P" n="81" break="no"/>git Ocham in octaua disti. iii. &amp; non soluit. 
+        </p>
+        <p xml:id="jacs34-w29933-d1e1582">
+          <lb ed="#P" n="82"/>¶ Quandocunque sunt cause in ordine ad 
+          ef<lb ed="#P" n="83" break="no"/>fectum vtraque naturalis vna vniuersalis &amp; 
+          <lb ed="#P" n="84"/>alia particularis: si cum particulari applicetur vno 
+          <lb ed="#P" n="85"/>tempore concurrit: alio temprie si applicetur 
+          concur<lb ed="#P" n="86" break="no"/>ret cum illa particulari: vt si sol vno temhrise 
+          applice<lb ed="#P" n="87" break="no"/>tur cum equo &amp; applicetur alio tmrise etiam 
+          concur<lb ed="#P" n="88" break="no"/>ret. ergo effecta ista propotione falsa: antixprastus erit 
+          <lb ed="#P" n="89"/>vel ista falsa antix praes nascetur: habitus 
+          acqusi<lb ed="#P" n="90" break="no"/>tus primus (quuis efficiatur falsa) adhuc 
+          con<lb ed="#P" n="91" break="no"/>curret ad assensum illius &amp; habitus infusus 
+          <lb ed="#P" n="92"/>equaliter applicatur illi cause particulari id est 
+          <pb ed="#P" n="336"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#P" n="1"/>habitui acquisito: ergo si prius concurrebat 
+          <lb ed="#P" n="2"/>imediate ad illum effectum: &amp; etiam nunc &amp; 
+          pro<lb ed="#P" n="3" break="no"/>consequns fides infusa concurrit immediate ad 
+          assen<lb ed="#P" n="4" break="no"/>sum falsum.
+        </p>
+        <p xml:id="jacs34-w29933-d1e1621">
+          ¶ Secundo / Contra istam opinio 
+          <lb ed="#P" n="5"/>nem: quia successiue assensus contrarii sunt de fide: 
+          <lb ed="#P" n="6"/>vt christus non morietur: sed eadem causa naturalis non 
+          <lb ed="#P" n="7"/>priet immediate concurrere ad effectus contrarios: 
+          <lb ed="#P" n="8"/>ergo videtur quod infusa non concurrat immediate 
+        </p>
+        <p xml:id="jacs34-w29933-d1e1632">
+          <lb ed="#P" n="9"/>¶ &amp;uantum ad primum potest euadi dicendo quod 
+          <lb ed="#P" n="10"/>actus procedens ab infusa est distinctus 
+          spe<lb ed="#P" n="11" break="no"/>cie ab actu procedente ab acquisita: &amp; sic non 
+          <lb ed="#P" n="12"/>procedit similis cum priori: tamen tenet 
+          oppo<lb ed="#P" n="13" break="no"/>situm ocham: qumo ergo soluitur ratio: iste hbitus 
+          im<lb ed="#P" n="14" break="no"/>mediate concurrit ad istum actum quo iudico 
+          an<lb ed="#P" n="15" break="no"/>tixhristus nasceturscilicet cum causa particulari scilicet cum 
+          hintuacqui<lb ed="#P" n="16" break="no"/>sito: ergo cum eadem causa particulari: quamuis efficiatur 
+          <lb ed="#P" n="17"/>falsa post natiuitatem antichristi: nego consequniam: 
+          <lb ed="#P" n="18"/>quia fidei infuse non potest subesse falsum. Ad 
+          <lb ed="#P" n="19"/>propositionem quandocunque vna causa naturalis 
+          <lb ed="#P" n="20"/>cum altera si equaliter applicentur altero 
+          temprise<lb ed="#P" n="21" break="no"/>&amp;c. Dico quod est verum in causis omnibus quam non sunt 
+          <lb ed="#P" n="22"/>instrumenta specialis motiois sporiussancti. sed 
+          <lb ed="#P" n="23"/>iste virtutes infusescilicet fides / spes / &amp; charitas 
+          <lb ed="#P" n="24"/>sunt instrumenta quibus mediantibus 
+          speciali<lb ed="#P" n="25" break="no"/>ter spiritus sanctus mouet nos vno ipriste ad 
+          <lb ed="#P" n="26"/>vnum effectum: &amp; alio ad aliud: vel contrarium. 
+          <lb ed="#P" n="27"/>hinc est quod vno temprise concurrit: alio vero non: 
+          <lb ed="#P" n="28"/>&amp; prima opinio videtur multum vera videlicet 
+          <lb ed="#P" n="29"/>quod immediate concurrit ad solum istud / omne 
+          re<lb ed="#P" n="30" break="no"/>uelatum a deo est verum. Dicis quod obneo primarium 
+          <lb ed="#P" n="31"/>est: ome reuelatum a deo est verum.
+        </p>
+        <p xml:id="jacs34-w29933-d1e1684">
+          ¶ Contra: ergo 
+          <lb ed="#P" n="32"/>fides infusa immediatius inclinat ad 
+          assentien<lb ed="#P" n="33" break="no"/>dum quod ista propoeo / Deus est trinus &amp; vnus sit 
+          <lb ed="#P" n="34"/>vera: quam ad assentiendum quod deus est trinus &amp; vnus: 
+          <lb ed="#P" n="35"/>certum est quod illi assensus distinguuntur specie: 
+          <lb ed="#P" n="36"/>vnus enim est contingens: alius est necessarius. Patet 
+          <lb ed="#P" n="37"/>sequaela ex illo principio / ome reuelatum a deo est 
+          <lb ed="#P" n="38"/>verum: immediatius infertur ista / hec est vera deus 
+          <lb ed="#P" n="39"/>est trinus &amp; vnus quam quod inferatur ista deus est 
+          tri<lb ed="#P" n="40" break="no"/>nus &amp; vnus: &amp; sic immediatius assentimus 
+          il<lb ed="#P" n="41" break="no"/>li propotioni per fidem infusam hec est vera deus est 
+          <lb ed="#P" n="42"/>trinus &amp; vnus quam isti deus est trinus &amp; vnus: 
+          <lb ed="#P" n="43"/>&amp; oportet necessario hoc dicere secun dum 
+          il<lb ed="#P" n="44" break="no"/>lam opinionem: &amp; hoc dicit Aureolus in 
+          pro<lb ed="#P" n="45" break="no"/>logo sentem. Dices / Assentimus isti deus est 
+          <lb ed="#P" n="46"/>trinus: &amp;c. quia est reuelatum.
+        </p>
+        <p xml:id="jacs34-w29933-d1e1720">
+          ¶ Contra: ant equam 
+          <cb ed="#P" n="b"/>
+          <lb ed="#P" n="47"/>esset reuelata erat vera: ergo ista est falsa hoc 
+          <lb ed="#P" n="48"/>est verum quia reuelatum: quia ca veritatis non est 
+          <lb ed="#P" n="49"/>reuelatio. Dico quod ly quia reuelatum non debet 
+          <lb ed="#P" n="50"/>determinare ly verum: puta assentimus isti hoc 
+          <lb ed="#P" n="51"/>est verum quia reuelatum: sed debet det erminare 
+          <lb ed="#P" n="52"/>ly assentio: &amp; causa quare assentio est quia 
+          reuela<lb ed="#P" n="53" break="no"/>tum: ita quod assensus quo credo quod hoc sit 
+          reue<lb ed="#P" n="54" break="no"/>latum est causa assensus huius hoc est verum. Et sic 
+          <lb ed="#P" n="55"/>patet de concursu fidei: nunc ponuntur 
+          conclusio<lb ed="#P" n="56" break="no"/>nes.
+        </p>
+        <p xml:id="jacs34-w29933-d1e1746">
+          ¶ Prima conclusio. Fides acquisita est 
+          <lb ed="#P" n="57"/>necessaria ad credendum articulos fidei. Patet 
+          <lb ed="#P" n="58"/>Ad Ro. x. Fides ex auditu est / auditus 
+          ex<lb ed="#P" n="59" break="no"/>praoedicatione: ergo ad credendum articulos de 
+          ne<lb ed="#P" n="60" break="no"/>cessitate requiritur fides: quam acquiritur per auditum: 
+          <lb ed="#P" n="61"/>sed non video magnam apparentiam in probatione 
+          <lb ed="#P" n="62"/>Gab. si intelligat quod acquisita actualis sit 
+          ne<lb ed="#P" n="63" break="no"/>cessaria tanquam causa formalis qua credimus: non 
+          <lb ed="#P" n="64"/>est difficultas: omnis actus est acquisitus: &amp; est 
+          can<lb ed="#P" n="65" break="no"/>formalis denominans formaliter credentem: &amp; 
+          <lb ed="#P" n="66"/>omns talis saltem de primo ex auditu es 
+          regulari<lb ed="#P" n="67" break="no"/>ter. Si vero intelligat de fide acquisita 
+          habi<lb ed="#P" n="68" break="no"/>tuali quod sit necessaria ad exeundum in actus 
+          cre<lb ed="#P" n="69" break="no"/>dendi est falsum: nam bene sequitur: est acquisita: 
+          er<lb ed="#P" n="70" break="no"/>go producta ex actibus credendi: &amp; vltra: 
+          er<lb ed="#P" n="71" break="no"/>go actus credendi precesserunt: &amp; vltra / ergo 
+          <lb ed="#P" n="72"/>similiter necesse est naturaliter loqondo quod 
+          cre<lb ed="#P" n="73" break="no"/>diderit sine habituali: ergo falsum est quod 
+          acqui<lb ed="#P" n="74" break="no"/>sita habitualis sit necessaria ad credendum 
+          ar<lb ed="#P" n="75" break="no"/>ticulos fidei: qumo ergo est intelligendus Gab. 
+          <lb ed="#P" n="76"/>ex probatione quod acquisita est necessaria ad 
+          cre<lb ed="#P" n="77" break="no"/>dendum articulos fidei. Dico quod non intelligit 
+          <lb ed="#P" n="78"/>habitum nec actum credendi: sed aliquem actum 
+          fir<lb ed="#P" n="79" break="no"/>mum: qu non est fidei theologice: sed solum fidei 
+          <lb ed="#P" n="80"/>thopice: vt si pesetentur articuli alicui: qu nunquam 
+          <lb ed="#P" n="81"/>credidit non credet: sed si asserantur crederet / 
+          <lb ed="#P" n="82"/>&amp; ad hoc vt credat oportet quod assentiat isti: 
+          <lb ed="#P" n="83"/>credo asserentem veracem: ido vult hate quod ad 
+          ge<lb ed="#P" n="84" break="no"/>nerandum actum fidei theologice oportet de 
+          ne<lb ed="#P" n="85" break="no"/>cessitate hare prius aliquem actum fidei 
+          chopice<lb ed="#P" n="86" break="no"/>&amp; hoc regulariter ita fit: &amp; non requiritur 
+          a<lb ed="#P" n="87" break="no"/>ctus fidei theologice quia esset prcessus in 
+          infi<lb ed="#P" n="88" break="no"/>nitum.
+        </p>
+        <p xml:id="jacs34-w29933-d1e1818">
+          ¶ Secunda conclusio. Non potest 
+          natura<lb ed="#P" n="89" break="no"/>li ratione probari fidem infusam ad credendum 
+          fi<lb ed="#P" n="90" break="no"/>dei articulos esse necessariam. Patet penet 
+          singu<lb ed="#P" n="91" break="no"/>li articuli credi fine infusa: ergo infusa non 
+          <lb ed="#P" n="92"/>essimpctr necessaria: ergo non potet euidetet 
+          <pb ed="#P" n="337"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#P" n="1"/>probari quod sit necessaria. Patet: sit paruulus 
+          <lb ed="#P" n="2"/>iudeus nutritus inter christianos: credet omnia 
+          <lb ed="#P" n="3"/>que christiani credunt: &amp; tamen non habet 
+          in<lb ed="#P" n="4" break="no"/>fusam: ergo omibus quibus credit cum infusa 
+          <lb ed="#P" n="5"/>potest credere absque infusa: ergo non potest 
+          pro<lb ed="#P" n="6" break="no"/>bari ad credendum articulos quod sit necessaria 
+          <lb ed="#P" n="7"/>infusa. Alii doc. dicunt quod non credet 
+          firmi<lb ed="#P" n="8" break="no"/>ter: &amp; quod non excludit omnm formidinem: &amp; quod 
+          <lb ed="#P" n="9"/>tota firmitss est ab infusa: &amp; non acquisita: sed 
+          <lb ed="#P" n="10"/>experientia videtur quod ita fimiter credet. 
+        </p>
+        <p xml:id="jacs34-w29933-d1e1855">
+          <lb ed="#P" n="11"/>¶ Tertia conclusio. Fidem infusam poni praeter 
+          <lb ed="#P" n="12"/>acquisitam creditum est &amp; exhrisssum perscripturam. 
+          <lb ed="#P" n="13"/>Patet ad Heb. xi. Sine fide impossibile est 
+          pla<lb ed="#P" n="14" break="no"/>cere deo. sed certum est quod sine acquisita est 
+          pos<lb ed="#P" n="15" break="no"/>sibile placere deo: quia paruuli post baptismum 
+          <lb ed="#P" n="16"/>placent deo: &amp; tamen &amp;c. Patet etiam de adulto 
+          <lb ed="#P" n="17"/>in primo conuersionis actu qui non habet fidem 
+          <lb ed="#P" n="18"/>acquisitam: ergo sine fide acquisita: &amp;c.
+        </p>
+        <p xml:id="jacs34-w29933-d1e1875">
+          ¶ Quarta 
+          <lb ed="#P" n="19"/>conclusio contra Tho. respectu omnium 
+          respectu<lb ed="#P" n="20" break="no"/>quorum est infusa potest esse acquisita. Patet 
+          respe<lb ed="#P" n="21" break="no"/>ctu omnim illorum pset elici actus: &amp; ex 
+          frequenta<lb ed="#P" n="22" break="no"/>tatione illorum generabitur habitus: ergo.
+        </p>
+        <p xml:id="jacs34-w29933-d1e1886">
+          ¶ 
+          Quin<lb ed="#P" n="23" break="no"/>ta. Diuersorum articulorum diuerse sunt fides 
+          <lb ed="#P" n="24"/>acquisite non solum numero / immo specie 
+          distin<lb ed="#P" n="25" break="no"/>cte. Patet: omnes articuli sic se babnentes quod aliquid 
+          re<lb ed="#P" n="26" break="no"/>pugnat vni quod non alteridistinguuntur 
+          ad<lb ed="#P" n="27" break="no"/>iuicem: sed articuli sunt huiusmodi: ergo &amp; 
+          <lb ed="#P" n="28"/>ille fides acquisite. Dicit ergo Gabriel &amp; 
+          ca<lb ed="#P" n="29" break="no"/>pit ex OEam contra Tho. apud eos qui dicunt 
+          <lb ed="#P" n="30"/>eum posuisse fidem acquisitam: eo quod illi 
+          habi<lb ed="#P" n="31" break="no"/>tus sic se habenc quod aliquid vni formaliter 
+          repu<lb ed="#P" n="32" break="no"/>gnat: cui non repugnat formaliter aliud. 
+          Vi<lb ed="#P" n="33" break="no"/>detur ergo quod sit distinctio non solum 
+          nume<lb ed="#P" n="34" break="no"/>ralis sed specifica: sed ista ratio non est 
+          effi<lb ed="#P" n="35" break="no"/>cax: nam amor sortis / &amp; Platonis sunt 
+          eius<lb ed="#P" n="36" break="no"/>dem speciei &amp; iudicium quo iudico sortem 
+          <lb ed="#P" n="37"/>currere repugnat isti quo iudico sortem non 
+          <lb ed="#P" n="38"/>currere. Non potest ergo in istis actibus anime 
+          <lb ed="#P" n="39"/>probari per hoc quod aliquid repugnat vni quod 
+          <lb ed="#P" n="40"/>non alteri quod distinguantur specie: quia 
+          repori<lb ed="#P" n="41" break="no"/>tur instantia in qualitatibus intensibilibus 
+          <lb ed="#P" n="42"/>sed non in qualitatibus realibus. 
+        </p>
+        <p xml:id="jacs34-w29933-d1e1933">
+          <lb ed="#P" n="43"/>¶ Vltima conclusio / est vnica fides infusa quam 
+          <lb ed="#P" n="44"/>inclinat secundum diuersitatem diuersarum opinio 
+          <lb ed="#P" n="45"/>num prius tactarum.
+        </p>
+        <p xml:id="jacs34-w29933-d1e1942">
+          ¶ Primum dubium: 
+          di<lb ed="#P" n="46" break="no"/>ctum est quod per fidem acquisitam homo po¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#P" n="47"/>test cuilibet propositioni assentire cui 
+          potesi<lb ed="#P" n="48" break="no"/>per infusam: ad quid ergo ponitur 
+          infusa<lb ed="#P" n="49" break="no"/>Respondetur quod postquam infusa est a deo 
+          no<lb ed="#P" n="50" break="no"/>bis data quod non datur inutiliter aut sine 
+          vtili<lb ed="#P" n="51" break="no"/>tate fidei cui datur. perfecta enim dei sunt opeara: 
+          <lb ed="#P" n="52"/>&amp; deus &amp; natura nihil faciunt frustra. ergo 
+          <lb ed="#P" n="53"/>est vtilitas cum sit habitus multo perfectior 
+          ha<lb ed="#P" n="54" break="no"/>bitu fidei acquisite immo perfectior habitu 
+          scien<lb ed="#P" n="55" break="no"/>tie acquisite: deus ene infundit prfectiores 
+          qui<lb ed="#P" n="56" break="no"/>buscumque acquisitis. est enim actus primus ipsiusa 
+          <lb ed="#P" n="57"/>potentie: si anima dicituractus primus 
+          respectu<lb ed="#P" n="58" break="no"/>actuum quos producit: ita habitus dicitur 
+          <lb ed="#P" n="59"/>actus primus respectu actuum sequentium. 
+          Se<lb ed="#P" n="60" break="no"/>cunda vtilitas. producitur actus intentior &amp; 
+          fir<lb ed="#P" n="61" break="no"/>mior / &amp; certior quam produceretur ex solo 
+          ha<lb ed="#P" n="62" break="no"/>bitu acquisito. Nam quando producitur actus ab 
+          ha<lb ed="#P" n="63" break="no"/>bente habitum infusum simul cum acqusito 
+          pro<lb ed="#P" n="64" break="no"/>ducitur intensior / firmior / &amp; certior: &amp; in 
+          <lb ed="#P" n="65"/>isto nulla est difficultas.
+        </p>
+        <p xml:id="jacs34-w29933-d1e1990">
+          ¶ Secundo dubitatur 
+          <lb ed="#P" n="66"/>per quid corrumpitur fides. Potest primo quaeri 
+          de<lb ed="#P" n="67" break="no"/>perditione acqusite. secundo de infusa / nam 
+          vi<lb ed="#P" n="68" break="no"/>sum est quod infusa a solo deo infunditur in 
+          ba<lb ed="#P" n="69" break="no"/>ptismo &amp; virtute boni motiui. Quantum ad 
+          pri<lb ed="#P" n="70" break="no"/>mum / sicut dictum est de corruptione habituum 
+          <lb ed="#P" n="71"/>acquisitorum in geneali eodem modo dicendum 
+          de<lb ed="#P" n="72" break="no"/>corruptione habitus fidei acquisite. Nam 
+          ha<lb ed="#P" n="73" break="no"/>bitus fidei acquisite dicit Gabriel corrumpitur 
+          <lb ed="#P" n="74"/>per habitum contrarium: hoc tamen est falsum: quia non 
+          <lb ed="#P" n="75"/>corrumpitur per habitum qui non est: quia quod non 
+          <lb ed="#P" n="76"/>est non agit neque corrumpit aliquid / neque 
+          corrum<lb ed="#P" n="77" break="no"/>pitur per habitum contrarium quando est: quia quando 
+          ha<lb ed="#P" n="78" break="no"/>bitus contrarius est: iam corruptus est habitus 
+          <lb ed="#P" n="79"/>acquisitus fidei. falsum est ergo quod corrumpitur 
+          <lb ed="#P" n="80"/>effectiue per habitum contrarium: sed per actus 
+          con<lb ed="#P" n="81" break="no"/>trarios ad quos inclinat.
+        </p>
+        <p xml:id="jacs34-w29933-d1e2027">
+          ¶ Breuiter dico / 
+          <lb ed="#P" n="82"/>nunquam vnus habitus corrumpit effectiue 
+          ha<lb ed="#P" n="83" break="no"/>bitum alterum: sed actus geneatiuus vnius 
+          ha<lb ed="#P" n="84" break="no"/>bitus corrumpit effectiue habitum contrarium. 
+          <lb ed="#P" n="85"/>Dicit vlterius quod per cessationem ab actu: sed 
+          <lb ed="#P" n="86"/>de hoc visum est quid veritatis habeat. Dico 
+          <lb ed="#P" n="87"/>quod corrumpitur per actus contrarios ad quos 
+          <lb ed="#P" n="88"/>inclinat. De infuso certum est quod infusus stat 
+          <lb ed="#P" n="89"/>cum habitu infidelitatis. in primo actu 
+          in<lb ed="#P" n="90" break="no"/>fidelis conuertitur / &amp; non corrumpitur 
+          ha<lb ed="#P" n="91" break="no"/>bitus. habet infusam: ergo compatitur 
+          secum<lb ed="#P" n="92" break="no"/>habitum infidelitatis acquisitum: non corrumpi¬ 
+          <pb ed="#P" n="338"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#P" n="1"/>tur primo per illos habitus: sed quomodo 
+          <lb ed="#P" n="2"/>ergo corrumpitur infusus vtrum effectiue: ita 
+          <lb ed="#P" n="3"/>quod actus ille attingat corruptionem illius 
+          ha<lb ed="#P" n="4" break="no"/>bitus: sicut corrumpitur frigus a calore. 
+          <lb ed="#P" n="5"/>Vtrum similiter corrumpatur habitus 
+          infu<lb ed="#P" n="6" break="no"/>sus. Ocham in tertio quolibeto septima 
+          que<lb ed="#P" n="7" break="no"/>stione dicit quod posset probabiliter 
+          deffeniari<lb ed="#P" n="8" break="no"/>quod sic: scilicet quod infusus corrumpitur 
+          effecti<lb ed="#P" n="9" break="no"/>ue propter formalem repugnantiam quam 
+          ha<lb ed="#P" n="10" break="no"/>bet actus infidelitatis cum habitu infuro. 
+        </p>
+        <p xml:id="jacs34-w29933-d1e2079">
+          <lb ed="#P" n="11"/>¶ Q tum ad hoc dico quod hoc non potest 
+          in<lb ed="#P" n="12" break="no"/>telligi de quolibet actu infidelitatis quod 
+          cor<lb ed="#P" n="13" break="no"/>rumpat habitum infusum. Patet sic: 
+          error<lb ed="#P" n="14" break="no"/>siue pertinacia circa propositionem de fide 
+          <lb ed="#P" n="15"/>non corrumpit habitum infusum: &amp; tamen 
+          er<lb ed="#P" n="16" break="no"/>rorest infidelitas. secundo antequam illa 
+          propo<lb ed="#P" n="17" break="no"/>tio esset de fide error ille non repugnabat 
+          for<lb ed="#P" n="18" break="no"/>maliter antequam esset reuelata: non potest 
+          er<lb ed="#P" n="19" break="no"/>go deffensari quod quilibet actus infidelitatis 
+          <lb ed="#P" n="20"/>habeat formalem repugnantiam ad habitum 
+          <lb ed="#P" n="21"/>infusum. Potest tamen deffensari probabiliter quod 
+          <lb ed="#P" n="22"/>actus infidelitat is circa primarium obiectum 
+          <lb ed="#P" n="23"/>habet repugnantiam formalem ad habitum in 
+          <lb ed="#P" n="24"/>fusum: tenendo ergo sicut probabiliter 
+          de<lb ed="#P" n="25" break="no"/>fensari potest quod inclinat immediate ad istud 
+          <lb ed="#P" n="26"/>obiectum omne reuelatum a deo est verum: ita quod in 
+          <lb ed="#P" n="27"/>clinat ad illos actus mediante actu illius 
+          con<lb ed="#P" n="28" break="no"/>plexi. Et illud est obiectum formale 
+          alio<lb ed="#P" n="29" break="no"/>rum actuum: quia est ratio propter quam aliis 
+          <lb ed="#P" n="30"/>obiectis assentimus. probabile est dicere quod 
+          er<lb ed="#P" n="31" break="no"/>ror oppositus repugnat formaliter fidei: ita 
+          <lb ed="#P" n="32"/>quod iste error non qualitercumque reuelat deus est 
+          <lb ed="#P" n="33"/>verum quod talis assensus repugnat &amp; corrumpit 
+          <lb ed="#P" n="34"/>effectiue. Nihilominus certior opinio estquod 
+          <lb ed="#P" n="35"/>corrumpitur habitus fidei infuse a solo deo 
+          <lb ed="#P" n="36"/>&amp; demeritorie per actus infidelitatis. Et 
+          ra<lb ed="#P" n="37" break="no"/>tio est. Habitus fidei infusus non est 
+          pro<lb ed="#P" n="38" break="no"/>ducibilis ab actu aliquo: nec ab agente 
+          crea<lb ed="#P" n="39" break="no"/>to: sed a solo deo. sicut creat charitatem &amp; 
+          <lb ed="#P" n="40"/>spem ita fidem infusam: ideo a solo deo 
+          ani<lb ed="#P" n="41" break="no"/>chilabilis est quemadmodum &amp; charitas. Nam 
+          <lb ed="#P" n="42"/>corrumpit deus illum: quia meremur quod desinat 
+          <lb ed="#P" n="43"/>conseruare ideo non corrumpitur habitus 
+          <lb ed="#P" n="44"/>infusus effectiue ab actu infidelitatis propter 
+          <lb ed="#P" n="45"/>formalem repugnantiam. &amp; est opinio 
+          pro<lb ed="#P" n="46" break="no"/>babilior. Sed videndum est vtrum quilibet 
+          <cb ed="#P" n="b"/>
+          <lb ed="#P" n="47"/>ectus infidelitatis sit demeritorius talis 
+          co<lb ed="#P" n="48" break="no"/>ruprtionis. videtur quod non: quia est aliquis 
+          ve<lb ed="#P" n="49" break="no"/>nialis &amp; non potest dici quod corrumpatur 
+          fi<lb ed="#P" n="50" break="no"/>des per veniale: quia bene sequitur 
+          corrum<lb ed="#P" n="51" break="no"/>pitur fides in statu vie: &amp; de lege / ergo &amp; 
+          cha<lb ed="#P" n="52" break="no"/>ritas. Patet: sine fide impossibile est placere 
+          <lb ed="#P" n="53"/>deo: ergo non quilibet actus infidelitatis 
+          de<lb ed="#P" n="54" break="no"/>meritorie corrumpit fidem infusam. Dico 
+          <lb ed="#P" n="55"/>secundo / non per quemlibet actum 
+          infidelita<lb ed="#P" n="56" break="no"/>tis mortaliter deperditur habitus infusus: 
+          <lb ed="#P" n="57"/>quia infidelis non pertinax cum non sit here 
+          <lb ed="#P" n="58"/>ticus cum careat partinacia non perdit fidem 
+          in<lb ed="#P" n="59" break="no"/>fusam: sed aliquis sine partinacia peccat 
+          mor<lb ed="#P" n="60" break="no"/>taliter peccato ifidelitatis / ergo non quicumque 
+          <lb ed="#P" n="61"/>est infidelis circa primarium obiectum 
+          fidei<lb ed="#P" n="62" break="no"/>deliberate perdit infusam: quicumque enim 
+          assen<lb ed="#P" n="63" break="no"/>tit quod non quicquid continet vel credit ecclesia 
+          <lb ed="#P" n="64"/>est verum. vel non quicquid est reuelatum 
+          a<lb ed="#P" n="65" break="no"/>deo est verum talis est hereticus: quia nullo 
+          <lb ed="#P" n="66"/>modo potest corrigi per illum modum: sed 
+          <lb ed="#P" n="67"/>si aliquis qui non est infidelis circa obiectum 
+          <lb ed="#P" n="68"/>primarium credat quod omne reuelatum a deo est 
+          <lb ed="#P" n="69"/>verum: &amp; quod continetur in sacris litteris est 
+          ve<lb ed="#P" n="70" break="no"/>rum. tamen est infidelis circa aliquod particula 
+          <lb ed="#P" n="71"/>re reuelatum: credit vtputa huic deliberate 
+          <lb ed="#P" n="72"/>dies iudicii non erit / vincibiliter tamn quia credit 
+          <lb ed="#P" n="73"/>quod non sit reuelatum &amp; credit quod non est 
+          pec<lb ed="#P" n="74" break="no"/>catum mortale peccat / cum ignorantia 
+          vincibi<lb ed="#P" n="75" break="no"/>lis non excuset: &amp; tamen ille non perdit fidem: 
+          er<lb ed="#P" n="76" break="no"/>go non quod libet mortale infidelitatis est 
+          de<lb ed="#P" n="77" break="no"/>meritorium corruptionis habitus fidei. 
+          Di<lb ed="#P" n="78" break="no"/>cunt doc. in ista materia. Solum peccatum in 
+          <lb ed="#P" n="79"/>fidelitatis quod est heresis est demeritorium 
+          <lb ed="#P" n="80"/>perditionis habitus fidei infuse. Patet: qui 
+          <lb ed="#P" n="81"/>cunque peccat peccato heresis habet dissensum 
+          <lb ed="#P" n="82"/>formaliter vel virtualiter obiecti primarii 
+          <lb ed="#P" n="83"/>&amp; formalis fidei infuse: sed per quemcunque 
+          <lb ed="#P" n="84"/>actum infidelitatis circa primarium obiectum 
+          <lb ed="#P" n="85"/>perditur infusa: &amp; probabiliter secundum aliquos 
+          <lb ed="#P" n="86"/>propter formalem repugnantiam: secundum vero 
+          <lb ed="#P" n="87"/>omnes demeritorie / ergo quicunque peccat 
+          <lb ed="#P" n="88"/>per heresim: id est habens pertinaciam ad. 
+          <lb ed="#P" n="89"/>iunctam perdit infusam. Patet maior: actus 
+          <lb ed="#P" n="90"/>heresis duo imporrat. primo errorem intellectus 
+          <lb ed="#P" n="91"/>&amp; secundo actum voluntatis contumacis. 
+          <lb ed="#P" n="92"/>non enim dicor herecicus solum: quia cre¬ 
+          <pb ed="#P" n="339"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#P" n="1"/>do quod anticpristus non erit: sed credo quod non erit &amp; 
+          <lb ed="#P" n="2"/>cum hoc nolem credere / quamuis ostenderetur 
+          mi<lb ed="#P" n="3" break="no"/>chi contentum in sacris litteris: &amp; sic habeo 
+          <lb ed="#P" n="4"/>formaliter vel virtualiter dissensum circa 
+          il<lb ed="#P" n="5" break="no"/>lud quod est opositum primo obiccto 
+          for<lb ed="#P" n="6" break="no"/>mali.
+        </p>
+        <p xml:id="jacs34-w29933-d1e2279">
+          ¶ Quid autem sit pertinacia. Dico quod 
+          ni<lb ed="#P" n="7" break="no"/>chil aliud est quam dissensus. Resolutio per omne 
+          <lb ed="#P" n="8"/>peccatum heresis adminus demeritorie 
+          per<lb ed="#P" n="9" break="no"/>ditur habitus fidei. Vtrum solum per actus 
+          <lb ed="#P" n="10"/>erroneos circa obiecta credibilia prodatur 
+          de<lb ed="#P" n="11" break="no"/>meritorie vt puta per assensum vel dissensum 
+          <lb ed="#P" n="12"/>circa propositiones qua sunt de fide. Patet quod non. 
+          <lb ed="#P" n="13"/>Dicit Augustinus dubius in fide infidelis 
+          <lb ed="#P" n="14"/>est: ergo per dubietatem quam non est assensus 
+          <lb ed="#P" n="15"/>vel dissensus: sed carentia vtriusque perditur fides. 
+        </p>
+        <p xml:id="jacs34-w29933-d1e2302">
+          <lb ed="#P" n="16"/>¶ Q tum ad hoc dico primo. potest perdi 
+          <lb ed="#P" n="17"/>fides sine quocumque assensu propositionis 
+          op<lb ed="#P" n="18" break="no"/>posite propositioni defide vel sine 
+          quocun<lb ed="#P" n="19" break="no"/>que dissensu propositionis de fide: &amp; hoc 
+          pro<lb ed="#P" n="20" break="no"/>pter auctoritatem. dubius in fide infidelis est 
+          <lb ed="#P" n="21"/>Ocham dicit quod hereticus est partinaciter 
+          du<lb ed="#P" n="22" break="no"/>bitans vel errans. Certum est quod sortes non 
+          <lb ed="#P" n="23"/>potest cogiad credendum quod deus est trinus 
+          <lb ed="#P" n="24"/>&amp; vnus: nec necessitari ad ista credendum: sed 
+          <lb ed="#P" n="25"/>cum credit hoc libere credit: potest ergo 
+          su<lb ed="#P" n="26" break="no"/>spendere actum quo credit quod deus est trinus 
+          <lb ed="#P" n="27"/>&amp; vnus. quis non credat oppositum nec 
+          cre<lb ed="#P" n="28" break="no"/>dat nec dissensiat siue discedat dicitur dubius 
+          <lb ed="#P" n="29"/>llli dubitationi potest iungi partinacia 
+          quen<lb ed="#P" n="30" break="no"/>admodum errori &amp; habeat propositum non 
+          cre<lb ed="#P" n="31" break="no"/>dendi: sed semper dubitandi quamuis ei onderetur 
+          <lb ed="#P" n="32"/>reuelatum. illud dubium est ita heresis sicut 
+          as<lb ed="#P" n="33" break="no"/>sensus contradictorii: quia est dubitanscum 
+          per<lb ed="#P" n="34" break="no"/>tinacia: sine ergo quocumque errore quam sit 
+          dissen<lb ed="#P" n="35" break="no"/>sus propositionis de fide vel assensus 
+          contrarii<lb ed="#P" n="36" break="no"/>vel contradictorii per dubium iuncta 
+          contuma<lb ed="#P" n="37" break="no"/>cia perditur fides. per dubium scilcet quod est 
+          ca<lb ed="#P" n="38" break="no"/>rentia cum aduertentia: ergo aliquis potest per 
+          <lb ed="#P" n="39"/>dere infusam &amp; assentire qubuscumque articulis 
+          <lb ed="#P" n="40"/>firmiter &amp; firmissime demeritorie. ratio est 
+          <lb ed="#P" n="41"/>sicut dicit Tho. Nam si adduceretur mihi 
+          de<lb ed="#P" n="42" break="no"/>monstratio ad vnum articulum fidei 
+          euiden<lb ed="#P" n="43" break="no"/>ter: nichisominus remanet in me voluntas 
+          <lb ed="#P" n="44"/>per quam sum paratus assentire: quamuis non ad 
+          <lb ed="#P" n="45"/>duceretur demonstratio remanet meritum 
+          <lb ed="#P" n="46"/>fidei quod non erat in actu intellectus: sed vo¬ 
+          <cb ed="#P" n="b"/>
+          <lb ed="#P" n="47"/>luntatis: ergo eodem modo sit sortes qui 
+          cre<lb ed="#P" n="48" break="no"/>dit firmissime alicui propositioni de fide: sed 
+          <lb ed="#P" n="49"/>per demonstrationem: &amp; habet propositum 
+          <lb ed="#P" n="50"/>quod nunquam vellet assentire tali pro positioni: 
+          <lb ed="#P" n="51"/>quamuis ostenderetur in sacris litteris nisi 
+          co<lb ed="#P" n="52" break="no"/>geretur per demonstrationem / in illo est 
+          de<lb ed="#P" n="53" break="no"/>meritum heresis quia remanet actus 
+          volunta<lb ed="#P" n="54" break="no"/>tis que est in heretico ratione cuius actus 
+          vo<lb ed="#P" n="55" break="no"/>luntatis est omne demeritum / ergo stat quod 
+          <lb ed="#P" n="56"/>assentiat cuilibet articulo &amp;c.
+        </p>
+        <p xml:id="jacs34-w29933-d1e2396">
+          ¶ Resolutio 
+          <lb ed="#P" n="57"/>est. nunquam perditur fides infusa in aliquo 
+          ni<lb ed="#P" n="58" break="no"/>si per demeritum heresis. Nam in quocumque 
+          <lb ed="#P" n="59"/>est demeritum heresis perditur infusa si sit 
+          du<lb ed="#P" n="60" break="no"/>bium vel sit certitudo nisi coartatus ratione 
+          <lb ed="#P" n="61"/>nult credere perditur infusa.
+        </p>
+        <p xml:id="jacs34-w29933-d1e2409">
+          ¶ Difficultas / 
+          <lb ed="#P" n="62"/>dicis quod dubius in fide est infidelis. videtur 
+          er<lb ed="#P" n="63" break="no"/>go quod omnis dubitatio circa propositionem 
+          <lb ed="#P" n="64"/>de fide est peccatum: que est difficultas satis 
+          <lb ed="#P" n="65"/>communis. certum est quod non teneor pro quolibet 
+          <lb ed="#P" n="66"/>tempore credere quod deus est trinus &amp; vnus / 
+          <lb ed="#P" n="67"/>ergo si pro a tempore aduertam quod deus est 
+          tri<lb ed="#P" n="68" break="no"/>nus &amp; vnus / &amp; non assentiam neque dissentiam 
+          <lb ed="#P" n="69"/>sum dubius: ergo non quelibet dubitatio 
+          <lb ed="#P" n="70"/>propotionis de fide est peccatum / quod non peccen nec 
+          <lb ed="#P" n="71"/>assentiendo nec dissentiendo. Patet: quia est 
+          praece<lb ed="#P" n="72" break="no"/>ptum affirmatiuuncredetur: ergo si non credam 
+          <lb ed="#P" n="73"/>pro tempore quo non tenetur non pencco¬ 
+        </p>
+        <p xml:id="jacs34-w29933-d1e2438">
+          <lb ed="#P" n="74"/>¶ Dicunt doc. omnis aduertens &amp; non 
+          assen<lb ed="#P" n="75" break="no"/>tiens dicitur dubius. Contra / non pro quo 
+          <lb ed="#P" n="76"/>libet tempore credere tenetur. verum est: sed 
+          <lb ed="#P" n="77"/>pro omni tempore quo aduertit tenetur 
+          cre<lb ed="#P" n="78" break="no"/>dere: quia cum addo quod aduertam non stat quod sit 
+          <lb ed="#P" n="79"/>tempus in quo non teneor credere sicut dicit 
+          <lb ed="#P" n="80"/>bBonauentura.
+        </p>
+        <p xml:id="jacs34-w29933-d1e2456">
+          ¶ Contra / ergo pro omni 
+          ten<lb ed="#P" n="81" break="no"/>pore quo aduerto circa deum teneor illum 
+          <lb ed="#P" n="82"/>diligere: circa peccatum teneor detestari quod 
+          <lb ed="#P" n="83"/>videtur rigorosum. posset dici quod non 
+          om<lb ed="#P" n="84" break="no"/>nis dubietas est peccatum nisi protempore 
+          <lb ed="#P" n="85"/>quo teneor credere. illa enim dubietas que 
+          <lb ed="#P" n="86"/>non dicit nisi carentiam assensus &amp; dissensus 
+          <lb ed="#P" n="87"/>non est peccatum nisi pro temprise quo teneor 
+          cre<lb ed="#P" n="88" break="no"/>dere. vtrumque tamen posset deffensari. 
+        </p>
+        <p xml:id="jacs34-w29933-d1e2476">
+          <lb ed="#P" n="89"/>¶ Dubitatur tertio. Si fides informis est 
+          do<lb ed="#P" n="90" break="no"/>num dei quare dicitur informis: Dico quod ex i 
+          <lb ed="#P" n="91"/>eo quia caret charitate: quando enim aliquis est in 
+          <lb ed="#P" n="92"/>mortali quod non est infidelitashabet fidem in¬ 
+          <pb ed="#P" n="340"/>
+          <cb ed="#P" n="a"/>
+          <lb ed="#P" n="1"/>formem.
+        </p>
+        <p xml:id="jacs34-w29933-d1e2495">
+          ¶ Dubitatur quarto. Vtrum 
+          acqui<lb ed="#P" n="2" break="no"/>sita sit virtus moralis. respondetur: potest 
+          ca<lb ed="#P" n="3" break="no"/>pi virtus moralis large vt tanumen valet sicut per 
+          <lb ed="#P" n="4"/>morem id est consuetudinem acquisita: illo 
+          mo<lb ed="#P" n="5" break="no"/>do fides est virtus moralis. Secundo potest 
+          vo<lb ed="#P" n="6" break="no"/>cari virtus moralis id est acquisita per actus 
+          libe<lb ed="#P" n="7" break="no"/>ros. &amp; duplices sunt actus liberi. Quidam 
+          eli<lb ed="#P" n="8" break="no"/>ci: quidam vero imperati: &amp; certum est quod 
+          fi<lb ed="#P" n="9" break="no"/>des acquisita non est actus elicitus: quia est 
+          <lb ed="#P" n="10"/>actus intellectus: sed imperatur a 
+          voluntate<lb ed="#P" n="11" break="no"/>quia nullus credere potest nisi volens. 
+          Dis<lb ed="#P" n="12" break="no"/>ficultas est: sic sortes habens infusam: &amp; cu n 
+          <lb ed="#P" n="13"/>hoc acquisitam presentatur sorti aliquod 
+          cre<lb ed="#P" n="14" break="no"/>dibile: scilicet deus est trinus &amp; vnus credit 
+          <lb ed="#P" n="15"/>propter malum finem: vtrum ille assensus ef. 
+          <lb ed="#P" n="16"/>fectiue sit ab infufa. certum est quod est eiusdem 
+          <lb ed="#P" n="17"/>speciei specialissime sicut assessus qui 
+          impe<lb ed="#P" n="18" break="no"/>ratur avolitione bona: quia ille actus habet 
+          <lb ed="#P" n="19"/>pro obiecto solo hoc. deus est trinus &amp; vnus 
+          <lb ed="#P" n="20"/>Si sit eiusdem speciei: ergo infusa concurrit 
+          <lb ed="#P" n="21"/>immediate ad peccatum quod videtur falsum. 
+          <lb ed="#P" n="22"/>quqia deus dicitur specialiter concurrere ad 
+          <lb ed="#P" n="23"/>omnes actus qui procedunt a fide infusa. Non 
+          <lb ed="#P" n="24"/>est difficultas / habitus acquisitus concurrit 
+          <lb ed="#P" n="25"/>ad illum: quia non est inconueniens quod virtus 
+          <lb ed="#P" n="26"/>intellectualis concurrat ad virtutem 
+          mora<lb ed="#P" n="27" break="no"/>lem. Sed de habitu infuso videtur 
+          difficul<lb ed="#P" n="28" break="no"/>tas quod non concurrat ad actum qui est 
+          pecca<lb ed="#P" n="29" break="no"/>tum moraliter: quia non concurrit nisi tanquam 
+          in<lb ed="#P" n="30" break="no"/>strumentum dei: deus non concurrit specialia 
+          <lb ed="#P" n="31"/>liter ad peccata / ergo videtur quod infusa non 
+          <lb ed="#P" n="32"/>concurrat.
+        </p>
+        <p xml:id="jacs34-w29933-d1e2565">
+          ¶ Guantum ad hoc dico quod non 
+          con<lb ed="#P" n="33" break="no"/>currit / &amp; videtur mihi probabilius. Ratio / 
+          <lb ed="#P" n="34"/>quia ad illum actum non concurrit deus cum 
+          <lb ed="#P" n="35"/>speciali motione: &amp; ille actus non concurrit 
+          <lb ed="#P" n="36"/>nisi cum speciali motiuo.
+        </p>
+        <p xml:id="jacs34-w29933-d1e2576">
+          ¶ Dubitatur 
+          vlti<lb ed="#P" n="37" break="no"/>mo. Vtrum fides formata &amp; informis sine 
+          <lb ed="#P" n="38"/>eiusdem speciei. dico quod sic: immo sunt eadem 
+          <lb ed="#P" n="39"/>numero. Posset esse difficultas de 
+          augmen<lb ed="#P" n="40" break="no"/>tatione infuse. certum est quod non per omnem actum 
+          <lb ed="#P" n="41"/>meritorium sicut charitas augetur effectiue sed 
+          <lb ed="#P" n="42"/>meritorie. Dico quod per solos actus iste tres 
+          vir<lb ed="#P" n="43" break="no"/>tutes infuse sic se hbent quod augentur meritorie 
+          <lb ed="#P" n="44"/>videlicet per suos actus. nam nisi eliciam actum 
+          <lb ed="#P" n="45"/>spei non augetur spes. quantuncumque actum meritorium 
+          <lb ed="#P" n="46"/>eliciam si non eliciam actum fidei non augetur hbntus 
+          <cb ed="#P" n="b"/>
+          <lb ed="#P" n="47"/>fidei: sed omnis actus meritorius est actus 
+          cha<lb ed="#P" n="48" break="no"/>ritatis. ideo per omnem actum meritorium 
+          <lb ed="#P" n="49"/>augetur charitas. 
+        </p>
+      </div>
+          </body>
+  </text>
+</TEI>
