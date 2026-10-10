@@ -1,0 +1,110 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-10-10T18:31:44Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-ancestors-v1",
+    "source_commit": "f7b1390",
+    "generation_method": "hierarchical",
+    "scope": "Ancestor (above-item) interpretations for Liber 3, distinctions 23, 24, and 25, with partial entries for Liber 3 and the whole work",
+    "source_structure": "~/Projects/scta/scta-projectfiles/jacs34.xml"
+  },
+  "jacs34-de0519": {
+    "summary": "Distinction 23 begins Almain's treatment of the virtues in Book III with three questions that move from moral virtue in general to faith. The first defines virtue as an elective habit conforming to right reason, neither a power nor a passion. It builds a general theory of habits: habits are partial efficient co-causes of acts and are found in the intellect, the will, and probably the sensitive appetite, but not in the body, and a habit is identical with its inclination. It also sets out the conditions of a morally good act: actual conformity to a prudential dictate (opinion suffices, and invincible ignorance can still yield a good act), free elicitation for its own sake, and perseverance. It argues that only acts of the will can be intrinsically good, the love of God above all being the most plausible case, and that indifferent acts exist. The second question, largely following Ockham against Thomas, treats the generation, subject, and corruption of habits: every act, however weak, produces part of a habit, virtue is primarily in the will and secondarily in the sense, habits are corrupted by contrary acts rather than by contrary habits or mere cessation, and deformity is sometimes a privation and sometimes a positive act against right reason. The third question applies this theory to faith. Against Thomas, acts of faith generate acquired habits, specifically distinct for each article, alongside one infused faith whose immediate object is 'everything revealed by God is true'. Faith is defined as certain, inevident assent caused with the will's command, and it is more certain than scientia only in firmness, if at all. The question closes with how faith is lost (infused faith only through the demerit of heresy, understood as pertinacious error or doubt), unformed faith, and the increase of the infused virtues. Across the distinction, Almain repeatedly sides with Ockham and the moderni against Thomas, Durandus, and Gabriel Biel on particular points while keeping a broadly Aristotelian framework of act, habit, and power.",
+    "claims": [
+      "Virtue is an elective habit conforming to right reason, not a power or passion.",
+      "A habit is a partial efficient cause of its acts together with the power.",
+      "Every act, however weak, produces something of the same species as a habit.",
+      "A morally good act requires actual conformity to a prudential dictate, free elicitation for its own sake, and perseverance; opinion suffices for the dictate.",
+      "Only acts of the will can be intrinsically good, and the love of God above all is plausibly the only such act.",
+      "Moral virtue is primarily in the will and secondarily in the sensitive appetite.",
+      "Habits are corrupted by the acts that produce their contraries, not by contrary habits or mere cessation.",
+      "Acts of faith generate acquired habits of faith, distinct in species for each article.",
+      "Infused faith is one for all credibles and bears immediately on 'everything revealed by God is true'.",
+      "Infused faith is lost only by God's withdrawal for the demerit of heresy."
+    ],
+    "concepts": ["virtue", "habit", "moral virtue", "prudence", "conditions of virtuous action", "intrinsically good act", "subject of virtue", "corruption of habit", "rectitude and deformity", "faith", "infused faith", "acquired faith", "heresy", "certitude"],
+    "_metadata": {
+      "level": "distinctio",
+      "generation_method": "descendant_summaries",
+      "input_ids": ["jacs34-w24064", "jacs34-w28959", "jacs34-w29933"],
+      "partial": false,
+      "source_structure": "~/Projects/scta/scta-projectfiles/jacs34.xml"
+    }
+  },
+  "jacs34-de0566": {
+    "summary": "Distinction 24 consists of one question, on whether faith is compatible with knowledge (scientia). Building on Ockham's account of evidence as assent apt to arise from simple knowledge of terms, Almain holds that every act of belief is inevident and needs a command of the will. The first act of faith is caused jointly by a topical motive, which alone would yield only opinion, and pious affection. The opinion that arises naturally from such motives is sinful only by extrinsic denomination, through the will's omission. 'God exists' is a demonstrable presupposition of faith rather than an article, and the Trinity is demonstrable for the blessed but not for pilgrims. Infused faith can coexist with the act and habit of scientia about the same object (as in Paul's rapture), while acquired faith and scientia cannot, since the intellect co-acts only with an evident cause when one is present. Reading Scripture yields habits of faith and exegesis but not scientia, and inwardly illumined prophets probably had evidence. In the doubts, miracles add no assent beyond faith, the first act of faith can be meritorious (against Ockham), no assent of faith is independent of the will, and God can cause evidence of contingent credibles without intuition. The distinction ends with a conciliarist ecclesiology: the universal Church and a lawful general council cannot err in faith, but the pope can, and doubtful questions of faith should go to a council that the pope convenes.",
+    "claims": [
+      "Every act of belief requires a command of the will.",
+      "The first act of faith is caused by a topical motive together with the will's command.",
+      "'God exists' is a presupposition of faith, not an article.",
+      "Infused faith is compatible with scientia about the same object; acquired faith is not.",
+      "Miracles do not produce an assent distinct from faith.",
+      "The first act of faith can be meritorious.",
+      "The universal Church and a lawful general council cannot err in faith; the pope can."
+    ],
+    "concepts": ["faith", "scientia", "evidence", "command of the will", "topical motive", "presupposition of faith", "infused faith", "acquired faith", "prophecy", "miracles", "merit", "infallibility", "conciliarism"],
+    "_metadata": {
+      "level": "distinctio",
+      "generation_method": "descendant_summaries",
+      "input_ids": ["jacs34-w32446"],
+      "partial": false,
+      "source_structure": "~/Projects/scta/scta-projectfiles/jacs34.xml"
+    }
+  },
+  "jacs34-de0585": {
+    "summary": "Distinction 25 consists of one question, on whether all the faithful must explicitly believe every article of the Apostles' Creed. Almain treats the Creed as a collection of the more necessary parts of Scripture, in fourteen articles. He distinguishes explicit from implicit belief, adopts Ockham's definition of a Catholic, and makes pertinacity the formal element of heresy. Salvation always required infused faith and, for those with reason, some act of faith, including explicit faith in a mediator, with membership in the Church being through faith and not only the external forum. Infused faith is the same in the ancient fathers and in us, while acquired faith differs in species. All are equally bound to implicit belief in every article, but prelates must believe more explicitly than the laity because of their teaching office, and all must avoid pertinacious error. On ecclesiastical authority, revelation added articles after Christ, but neither Church, council, nor pope can create a new article, only settle doubtful Catholic truths such as the Filioque. Propositions one is forbidden to doubt, such as a council's legitimacy, are not thereby of theological faith. Natural reason diminishes the merit of faith only when it comes first and itself causes assent.",
+    "claims": [
+      "The Apostles' Creed sufficiently contains all the articles of faith.",
+      "Pertinacity is the formal element of heresy.",
+      "Explicit faith in the mediator was required in every state of salvation history.",
+      "All are equally bound to implicit faith, but prelates must believe more explicitly than the laity.",
+      "Neither the Church, a council, nor the pope can create a new article of faith.",
+      "Not everything one is forbidden to doubt is of faith.",
+      "A reason that comes first and causes assent removes the merit of faith."
+    ],
+    "concepts": ["Apostles' Creed", "explicit faith", "implicit faith", "heresy", "pertinacity", "mediator", "membership in the Church", "prelates and laity", "new article", "Church determination", "merit of faith"],
+    "_metadata": {
+      "level": "distinctio",
+      "generation_method": "descendant_summaries",
+      "input_ids": ["jacs34-w34533"],
+      "partial": false,
+      "source_structure": "~/Projects/scta/scta-projectfiles/jacs34.xml"
+    }
+  },
+  "jacs34-de0005": {
+    "summary": "PARTIAL: this summary rests only on distinctions 23–25 of Book III (3 of its 36 distinctions) and does not represent the book as a whole. In the covered distinctions, Almain moves from Christology into the virtues. Distinction 23 sets out a general theory of habit and virtue: virtue is an elective habit conforming to right reason, habits are partial efficient causes of acts, the morally good act has strict conditions, and virtue is primarily in the will. It then applies this to faith, positing acquired habits of faith for each article alongside one infused faith whose object is the truth of whatever God reveals. Distinction 24 argues that belief requires the will's command, that infused (but not acquired) faith is compatible with scientia, and, ecclesiologically, that a general council but not the pope is infallible in faith. Distinction 25 treats the explicit and implicit faith owed by laity and prelates, the sufficiency of the Creed, and the limits of the Church's power to define articles. Across this sample, Almain consistently engages Thomas, Scotus, Ockham, Durandus, Gregory of Rimini, and Gabriel Biel, often siding with Ockham's positions and with a conciliarist view of authority in faith.",
+    "claims": [
+      "In distinctions 23–25, virtue is treated as an elective habit conforming to right reason.",
+      "In these distinctions, faith is analyzed as inevident assent requiring the will's command, with acquired habits distinct by article and one infused faith.",
+      "In these distinctions, a general council, not the pope, is held infallible in matters of faith.",
+      "In these distinctions, neither Church nor pope can create a new article of faith."
+    ],
+    "concepts": ["virtue", "habit", "faith", "infused and acquired faith", "scientia", "explicit and implicit faith", "conciliarism", "Church authority"],
+    "_metadata": {
+      "level": "liber",
+      "generation_method": "descendant_summaries",
+      "input_ids": ["jacs34-de0519", "jacs34-de0566", "jacs34-de0585"],
+      "partial": true,
+      "coverage": "3 of 36 direct children have interpretations",
+      "source_structure": "~/Projects/scta/scta-projectfiles/jacs34.xml"
+    }
+  },
+  "jacs34": {
+    "summary": "PARTIAL: this summary rests only on Book III, distinctions 23–25, of Jacques Almain's commentary on the Sentences. It covers one of the work's two books (Book III), and that book entry is itself partial (3 of 36 distinctions); Book IV is not covered at all. It must not be read as a summary of the whole commentary. In the covered portion, Almain develops an Ockhamist-leaning account of habit and virtue (virtue as an elective habit conforming to right reason, habits as partial efficient causes, moral goodness located primarily in free acts of the will). He applies it to faith as inevident assent commanded by the will, with acquired habits for each article and one infused faith. He also takes a conciliarist position that the universal Church and general councils, but not the pope, are infallible in faith and cannot create new articles.",
+    "claims": [
+      "In the covered portion, virtue is an elective habit conforming to right reason.",
+      "In the covered portion, faith is inevident assent requiring a command of the will.",
+      "In the covered portion, general councils but not popes are infallible in faith."
+    ],
+    "concepts": ["virtue", "habit", "faith", "conciliarism", "Sentences commentary"],
+    "_metadata": {
+      "level": "work",
+      "generation_method": "descendant_summaries",
+      "input_ids": ["jacs34-de0005"],
+      "partial": true,
+      "coverage": "1 of 2 direct children have interpretations (and that child is itself partial)",
+      "source_structure": "~/Projects/scta/scta-projectfiles/jacs34.xml"
+    }
+  }
+}

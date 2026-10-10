@@ -1,0 +1,961 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-10-10T18:31:44Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "f7b1390",
+    "generation_method": "hierarchical",
+    "source_file": "cod-jay12a_jacs34-w29933.xml"
+  },
+  "jacs34-w29933-d1e106": {
+    "summary": "A rubric marking the third question of distinction 23, on faith.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-Hd1e101"]
+    }
+  },
+  "jacs34-w29933-d1e111": {
+    "summary": "A transition: having treated acts and habits in general and the power they reside in, the commentary now turns specifically to the subject matter of this distinction, faith.",
+    "claims": [],
+    "concepts": ["acts and habits", "faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959"]
+    }
+  },
+  "jacs34-w29933-d1e124": {
+    "summary": "States the question: whether believing all the articles requires exactly one faith, or several.",
+    "claims": [],
+    "concepts": ["unity of faith", "articles of faith", "habit of faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-Hd1e103"]
+    }
+  },
+  "jacs34-w29933-d1e136": {
+    "summary": "Distinguishes the senses of 'faith' relevant here: the act of believing a proposition, the habit, and the object (as in 'this is the Catholic faith'). Before treating faith as habit, it lays down that there is one habitual faith, which all doctors affirm and which is held by faith.",
+    "claims": [
+      "'Faith' can signify the act of believing, the habit, or the object believed.",
+      "There is one habitual faith; this is affirmed by all doctors and held by faith."
+    ],
+    "concepts": ["act of faith", "habit of faith", "object of faith", "unity of faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e124"]
+    }
+  },
+  "jacs34-w29933-d1e160": {
+    "summary": "Poses two subsidiary questions: whether repeated acts of believing that come from infused faith cause a habit, as repeated acts of fortitude cause the habit of fortitude, and if so, whether acts about different articles cause different habits of faith.",
+    "claims": [],
+    "concepts": ["acquired faith", "infused faith", "generation of habit", "distinction of habits", "articles of faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e136"]
+    }
+  },
+  "jacs34-w29933-d1e176": {
+    "summary": "Reports Thomas's view (Prima secundae) that acts proceeding from infused faith cause no habit. When a natural power can perform an act only with supernatural elevation, no habit arises from those acts, the supernatural habit being enough. Only acts a power can perform by its own nature generate habits.",
+    "claims": [
+      "According to Thomas, acts proceeding from infused faith generate no habit.",
+      "According to Thomas, acts a power can perform only with supernatural elevation generate no habit.",
+      "According to Thomas, acts a power can perform by its own nature do generate habits."
+    ],
+    "concepts": ["infused faith", "supernatural elevation", "generation of habit", "natural power"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e160"]
+    }
+  },
+  "jacs34-w29933-d1e211": {
+    "summary": "Announces that Thomas's view seems neither true nor easy to sustain, for two main reasons.",
+    "claims": [
+      "Thomas's view that acts of faith generate no habit is neither true nor easily defensible."
+    ],
+    "concepts": ["acquired faith", "generation of habit"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e176"]
+    }
+  },
+  "jacs34-w29933-d1e220": {
+    "summary": "First argument against Thomas. A Christian child first assents to an article because the community asserts it, or a person assents to an unknown proposition once shown that it is in Scripture. Later they assent to the same proposition without being shown its source, which they would not have done before. So the first assent left something behind that partially causes the later assent, namely a habit.",
+    "claims": [
+      "A person who first assents to an article on testimony later assents to it without that testimony.",
+      "Therefore the first assent leaves behind something that is a partial cause of later assent."
+    ],
+    "concepts": ["acquired faith", "residual habit", "testimony of the community", "Scripture", "partial cause"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e211"]
+    }
+  },
+  "jacs34-w29933-d1e257": {
+    "summary": "Second argument against Thomas. Acts of unbelief about an article, being sins needing no special help, generate a habit of unbelief. If that person comes to believe, their act of faith corrupts the habit of unbelief. By Thomas's own principle, an agent corrupts an effect only if it is formally or virtually contrary to it. An act is not formally contrary to a habit, so the act of faith must be virtually contrary, that is, productive of a habit formally contrary to unbelief. As William of Paris shows, agents corrupt opposing effects only incidentally, in producing their own. So acts of faith, like acts of temperance and fortitude, cause a habit.",
+    "claims": [
+      "Repeated acts of unbelief generate a habit of unbelief.",
+      "An agent corrupts an effect only if it is formally or virtually contrary to it.",
+      "An act is not formally contrary to a habit.",
+      "Being virtually contrary means producing something formally contrary.",
+      "Agents corrupt opposing effects only incidentally, in producing their own effects.",
+      "Acts of faith cause a habit, just as acts of temperance or fortitude do."
+    ],
+    "concepts": ["acquired faith", "habit of unbelief", "formal vs virtual contrariety", "corruption of habit", "per accidens corruption"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e220", "jacs34-w29933-d1e176"]
+    }
+  },
+  "jacs34-w29933-d1e365": {
+    "summary": "Concludes that, in addition to infused faith, an acquired habit of faith must be posited, which Almain holds to be true and also finds in Thomas (Prima secundae).",
+    "claims": [
+      "Besides infused faith there is an acquired habit of faith."
+    ],
+    "concepts": ["acquired faith", "infused faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e257"]
+    }
+  },
+  "jacs34-w29933-d1e376": {
+    "summary": "Presents the Thomist view that one habit covers all articles. Acts are specified by their formal object, the motive that moves the power, not by their material object, as fortitude's various acts (attacking, enduring, fleeing) share the motive of the common good and form one habit. The intellect assents to articles such as the Trinity or the coming of Antichrist not for their own sake but because they are revealed, and being revealed is the formal object. So all acts of faith form one habit, and the Thomists would posit a single acquired habit as well.",
+    "claims": [
+      "According to Thomas, acts are specified by their formal object, not their material object.",
+      "The formal object is the motive for which a power tends to its material object.",
+      "The intellect assents to articles of faith because they are revealed, not for their own sake.",
+      "According to the Thomists, all acts of faith share one formal object and so produce one habit."
+    ],
+    "concepts": ["formal object", "material object", "specification of acts", "revelation as motive", "unity of habit", "fortitude"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e160"]
+    }
+  },
+  "jacs34-w29933-d1e463": {
+    "summary": "Almain prefers the view of Ockham and Gregory of Rimini that there are different habits for different articles. Someone with an intense habit from often assenting to the Trinity, when first presented with 'Antichrist will come', feels no inclination and assents weakly. That weak assent cannot intensify the strong existing habit, yet the second time they are more inclined, so it left something behind, which must be distinct in species. Most doctors hold that assents to different articles differ in species despite a shared motive, since a distinct material object suffices for specific distinction.",
+    "claims": [
+      "Distinct articles have distinct acquired habits of faith.",
+      "An intense habit for one article does not incline to assent to another.",
+      "A weak act cannot intensify a stronger existing habit.",
+      "Assents to different articles differ in species despite sharing the motive of revelation.",
+      "A distinct material object suffices for specific distinction of acts."
+    ],
+    "concepts": ["distinction of habits", "acquired faith", "material object", "intensification of habit", "specific distinction"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e376"]
+    }
+  },
+  "jacs34-w29933-d1e539": {
+    "summary": "A further argument: acquired habits never incline immediately to contrary assents, but contrary assents are successively of faith. Before the Incarnation, 'Christ will be incarnate' was of faith, and afterward 'Christ will not be incarnate' is. A purely natural cause cannot produce contraries, so the two acquired habits differ in species. Resolution: acts of faith cause habits, and there are as many acquired habits as articles believed.",
+    "claims": [
+      "Acquired habits do not incline immediately to contrary assents.",
+      "Contrary propositions can successively be objects of faith.",
+      "A purely natural cause cannot produce contrary effects.",
+      "There are as many acquired habits of faith as there are articles assented to."
+    ],
+    "concepts": ["acquired faith", "contrary assents", "Incarnation", "temporal change in articles", "natural cause", "distinction of habits"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e463"]
+    }
+  },
+  "jacs34-w29933-d1e596": {
+    "summary": "Introduces three definitions of faith, beginning with the Master's: faith is that by which we believe what is not seen. Almain glosses it as a habit inclining to assent to an inevident proposition, by which things not seen are believed, not known.",
+    "claims": [
+      "Faith is a habit inclining to assent to inevident propositions."
+    ],
+    "concepts": ["definition of faith", "inevidence", "Peter Lombard"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e365"]
+    }
+  },
+  "jacs34-w29933-d1e609": {
+    "summary": "First preliminary note: assents are either certain, without fear, or fearful, held with some fear because there is an appearance of the opposite.",
+    "claims": [
+      "Assent can be certain (without fear) or fearful (with some fear of the opposite)."
+    ],
+    "concepts": ["certain assent", "fearful assent", "formido", "opinion"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e596"]
+    }
+  },
+  "jacs34-w29933-d1e623": {
+    "summary": "Second preliminary note: some certain assents are caused purely naturally, so the will cannot prevent them once their causes are present, as with first principles, syllogistic conclusions, and intuitive judgments of existence. These are assents of evidence or vision. Others are caused not by causes that necessitate the intellect but by the will's command ('a man can do other things unwillingly, but believe only willingly', Augustine). These, though certain, are not evidence but assents of faith (Ockham, Prologue).",
+    "claims": [
+      "Some certain assents are caused purely naturally and cannot be prevented by the will.",
+      "Assent to first principles, to syllogistic conclusions from accepted premises, and to intuited existence is naturally necessitated.",
+      "Naturally caused certain assents are called evidence or vision.",
+      "Other certain assents are caused by the command of the will.",
+      "Certain assents caused by the will are assents of faith, not evidence."
+    ],
+    "concepts": ["evidence", "natural vs free cause", "command of the will", "first principles", "syllogism", "intuitive cognition", "assent of faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e609"]
+    }
+  },
+  "jacs34-w29933-d1e688": {
+    "summary": "Defines evidence as assent caused immediately by purely natural causes that necessitate the intellect. Inevidence is assent requiring also the will's concurrence. So faith is a habit inclining to certain, inevident assent, which matches the Master's definition. Hugh of St Victor's definition, 'certitude about things unseen, above opinion and below scientia', is glossed: certitude distinguishes it from opinion, 'unseen' (not evidently known) from scientia.",
+    "claims": [
+      "Evidence is assent caused immediately by purely natural causes necessitating the intellect.",
+      "Inevidence is assent that requires the concurrence of the will.",
+      "Faith is a habit inclining to certain inevident assent.",
+      "Faith is above opinion because it is certain and below scientia because it is inevident."
+    ],
+    "concepts": ["evidence", "inevidence", "definition of faith", "Hugh of St Victor", "opinion", "scientia"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e623", "jacs34-w29933-d1e596"]
+    }
+  },
+  "jacs34-w29933-d1e696": {
+    "summary": "Explains Paul's definition (Heb. 11): 'faith is the substance of things hoped for, the argument of things not appearing.' Paul defines faith by its act (certain) and that act's object (inevident truth). 'Argument' means not a syllogism but its effect, assent to the conclusion, so faith is the certitude of inevident truths, the definition proper. 'Substance' does not mean the category, since faith is an accident, but foundation: faith is the foundation of things hoped for.",
+    "claims": [
+      "Paul defines faith by its act and the object of that act.",
+      "'Argument' in Heb. 11 signifies the assent to a conclusion, not a syllogistic process.",
+      "'Argument of things not appearing' is the proper definition: certitude of inevident truths.",
+      "'Substance' here means foundation, since faith is an accident."
+    ],
+    "concepts": ["Hebrews 11:1", "definition of faith", "argumentum", "substantia as foundation", "inevidence", "hope"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e688"]
+    }
+  },
+  "jacs34-w29933-d1e779": {
+    "summary": "Explains that hope presupposes faith, since hoping for beatitude requires believing it possible. Gives a common definition covering acquired and infused, formed and unformed faith: certain, firm, yet inevident adhesive knowledge of truth pertaining to religion, received through revelation. 'Adhesive' excludes apprehensive cognition. 'Certain and firm' excludes opinion and doubt ('the doubter in faith is an unbeliever'). With Thomas and Augustine ('nothing is more certain to a man than his faith'), faith is said to be more certain than scientia.",
+    "claims": [
+      "Hope presupposes the act of faith, since one must believe beatitude possible.",
+      "Faith is certain and firm, yet inevident, adhesive knowledge of religious truth received through revelation.",
+      "Apprehensive cognitions are not faith.",
+      "Opinative or doubtful acts are not faith but rather unbelief.",
+      "According to Thomas and Augustine, faith is more certain than scientia."
+    ],
+    "concepts": ["hope", "definition of faith", "adhesive cognition", "certainty", "revelation", "formed and unformed faith", "doubt"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e696"]
+    }
+  },
+  "jacs34-w29933-d1e847": {
+    "summary": "Asks how faith can be more certain than scientia, given that scientia is evident and faith is not. It distinguishes the certitude of evidence, found in scientia, from the certitude of firmness, found more in faith. Following Bonaventure and Thomas, believers cannot be torn from their faith by torments or flattery, while scientific assent can be shaken by sophistical arguments.",
+    "claims": [
+      "There are two kinds of certitude: of evidence and of firmness.",
+      "Certitude of evidence belongs to scientia, not faith.",
+      "Certitude of firmness is greater in faith than in scientia.",
+      "Believers cannot be moved from faith by torments or flattery, while scientific assent can be shaken by sophisms."
+    ],
+    "concepts": ["certitude of evidence", "certitude of firmness", "faith vs scientia", "martyrdom"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e779"]
+    }
+  },
+  "jacs34-w29933-d1e880": {
+    "summary": "Durandus's objection: firmness does not imply certitude, since we can hold falsehoods as firmly as truths. Being harder to dislodge does not make faith firmer. In fact faith can be dropped by a mere contrary command of the will, while scientific assent is necessitated once the premises are present, so scientific assent is firmer, and faith is not more firmly held than self-evident truths.",
+    "claims": [
+      "Firmness of assent does not by itself imply certitude.",
+      "One can hold false propositions as firmly as true ones.",
+      "The assent of faith can be abandoned by a mere command of the will.",
+      "Scientific assent cannot be abandoned while the premises are held."
+    ],
+    "concepts": ["firmness", "certitude", "freedom of belief", "scientific assent", "Durandus"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e847"]
+    }
+  },
+  "jacs34-w29933-d1e932": {
+    "summary": "Continues: some evident truths, such as first principles, cannot be dissented from at all, so they have greater firmness than faith. Some answer that faith is more certain in its object (God is necessary) though not for us, as Aristotle says what is hidden is most certain in itself. Durandus rejects this: faith is the act or habit by which the object is known to us, so its certitude is certitude for us, not of the object in itself. Almain agrees with Durandus: scientia can be more certain in both evidence and firmness, since faith is satisfied by however weak an adherence.",
+    "claims": [
+      "First principles cannot be dissented from, so they have greater firmness than faith.",
+      "Some say faith is more certain with respect to its object in itself, not with respect to us.",
+      "The certitude of faith is certitude of the object as known to us, not of the object in itself.",
+      "Scientia can be more certain than faith in both evidence and firmness.",
+      "However weakly one adheres in faith, one still satisfies its demands."
+    ],
+    "concepts": ["certitude", "quoad nos vs in se", "first principles", "firmness", "faith vs scientia"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e880"]
+    }
+  },
+  "jacs34-w29933-d1e1024": {
+    "summary": "Interprets Augustine's 'nothing is more certain to a man than his faith' as meaning that a person is certain, from experience, of their own faith as present in them, as they intuit their own knowledge. One has intuitive evidence that the act is in one, but not of the acquired habit, and not that the act is an act of faith. If one evidently knew 'this assent is of faith', one would evidently know that it is true and so that God is three and one, which is false.",
+    "claims": [
+      "Augustine means that one is most certain of one's own faith as an experienced inner reality.",
+      "One has intuitive evidence of one's acts, but not of one's acquired habits.",
+      "One lacks evidence that a given assent is an act of faith.",
+      "Otherwise one would have evidence of the truth of the articles, which one does not."
+    ],
+    "concepts": ["self-knowledge", "intuitive cognition of acts", "experience", "evidence", "Augustine"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e779", "jacs34-w29933-d1e932"]
+    }
+  },
+  "jacs34-w29933-d1e1072": {
+    "summary": "Resolves that Augustine's dictum concerns neither the object nor infused or acquired habitual faith, but the actual act, not insofar as it is faith but as something the intellect knows about. Of such acts there is certitude, firmness, and even evidence. The definition's phrase 'pertaining to religion' excludes certain inevident beliefs from testimony, such as that Rome exists, which are not theological faith.",
+    "claims": [
+      "Augustine's dictum refers to the actual act of faith as an object of the mind's awareness.",
+      "One can have certain, firm, inevident beliefs from testimony (e.g. that Rome exists) that are not theological faith.",
+      "Theological faith concerns only truths pertaining to religion."
+    ],
+    "concepts": ["actual faith", "testimony", "historical belief", "theological faith", "religion"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1024", "jacs34-w29933-d1e779"]
+    }
+  },
+  "jacs34-w29933-d1e1111": {
+    "summary": "Notes two differences between acquired and infused faith. There is one infused faith for all credibles, but not one acquired faith. And infused faith does not incline to its act immediately and by itself but only through acquired faith, while acquired faith inclines immediately to acts like those it came from (as Ockham holds in III). A baptized infant raised among pagans cannot believe an article through infused faith alone, while an unbaptized child raised among Christians believes through acquired faith.",
+    "claims": [
+      "There is a single infused faith for all credibles, but not a single acquired faith.",
+      "Infused faith inclines to acts only through acquired faith, not immediately by itself.",
+      "Acquired faith inclines immediately to acts like those that generated it.",
+      "A baptized child raised among pagans cannot believe an article by infused faith alone.",
+      "An unbaptized child raised among Christians believes through acquired faith."
+    ],
+    "concepts": ["infused faith", "acquired faith", "unity of infused faith", "inclination of habit", "baptism", "upbringing"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e365"]
+    }
+  },
+  "jacs34-w29933-d1e1150": {
+    "summary": "Raises a difficulty. When a baptized child first believes, does infused faith concur, with pious affection and the motive, in causing that first act? If so, it inclines without acquired faith, since none exists yet. The parallel with charity supports this: in the first meritorious act of loving God, infused charity concurs without any acquired habit.",
+    "claims": [
+      "For a habit to incline is for it to be a partial cause.",
+      "Infused charity concurs in the first act of loving God without an acquired habit.",
+      "By parity, infused faith may concur in the first act of faith without acquired faith."
+    ],
+    "concepts": ["infused faith", "first act of faith", "pia affectio", "infused charity", "inclination as partial causation"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1111"]
+    }
+  },
+  "jacs34-w29933-d1e1189": {
+    "summary": "Second argument: faith is a natural cause, as opposed to a free one. A natural partial cause must concur whenever it is applied together with causes sufficient for the effect. Such causes are present at the first act of faith and the habit is one of them, so infused faith concurs unless God prevents it.",
+    "claims": [
+      "Infused faith is a natural (not free) cause.",
+      "A natural partial cause necessarily concurs when applied with sufficient co-causes.",
+      "Infused faith concurs in the first act of faith unless God prevents it."
+    ],
+    "concepts": ["natural cause", "partial cause", "infused faith", "first act of faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1150"]
+    }
+  },
+  "jacs34-w29933-d1e1222": {
+    "summary": "Almain finds it more probable that infused faith can concur in the act of faith without any acquired habit. The difference is that an acquired habit, once formed, can with the will's command produce belief from mere apprehension of the object without renewing the motive, just as a demonstrated scientific habit can be used without repeating the demonstration. Infused faith cannot do this alone, but it does concur partially in the act of faith even without acquired faith.",
+    "claims": [
+      "Infused faith can concur partially in an act of faith without any acquired habit.",
+      "An acquired habit of faith can produce belief from apprehension of the object and the will's command, without the original motives.",
+      "A scientific habit can be exercised without repeating the demonstration.",
+      "Infused faith alone cannot produce belief from mere apprehension without a motive."
+    ],
+    "concepts": ["infused faith", "acquired faith", "motive", "command of the will", "scientific habit", "partial cause"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1189", "jacs34-w29933-d1e1111"]
+    }
+  },
+  "jacs34-w29933-d1e1265": {
+    "summary": "A further difference: acquired faith is many and varied, with many objects, while infused faith is one for all credibles, as 'one faith, one baptism' says.",
+    "claims": [
+      "Acquired faith is multiple and diverse in its objects.",
+      "Infused faith is one for all credibles."
+    ],
+    "concepts": ["unity of infused faith", "multiplicity of acquired faith", "Ephesians 4:5"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1111"]
+    }
+  },
+  "jacs34-w29933-d1e1276": {
+    "summary": "Presents the first of two accounts of infused faith's object, seemingly Thomas's. Infused faith has one primary object to which it inclines immediately: 'everything revealed by God is true' (or 'God is truthful'). It inclines to other objects only through that assent, which with the minor premise 'this is revealed' naturally causes assent to conclusions such as 'Antichrist will come'.",
+    "claims": [
+      "On the first account, infused faith inclines immediately only to its primary object, 'everything revealed by God is true'.",
+      "On the first account, assent to other articles arises mediately, from assent to the primary object plus the premise that the article is revealed.",
+      "Assent to major, minor, and consequence naturally causes assent to the conclusion."
+    ],
+    "concepts": ["primary object of faith", "secondary objects", "infused faith", "divine veracity", "syllogistic assent"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1265"]
+    }
+  },
+  "jacs34-w29933-d1e1322": {
+    "summary": "Two objections to the first account. First, infused faith would incline equally to falsehoods: if one wrongly believes 'Antichrist will not come' is revealed, the assent to the primary object partly causes assent to the false conclusion. Second, if faith inclines to 'Antichrist will come' only because it is revealed, then the belief 'this is revealed' is either not of faith, so the conclusion is not of faith, or of faith only mediately through another 'it is revealed', which leads to an infinite regress.",
+    "claims": [
+      "On the first account, infused faith would mediately incline equally to false conclusions.",
+      "A conclusion drawn from a premise not held by faith is not itself an assent of faith.",
+      "If 'this is revealed' must itself be believed by faith, an infinite regress follows."
+    ],
+    "concepts": ["primary object of faith", "false assent", "infinite regress", "revealed premise"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1276"]
+    }
+  },
+  "jacs34-w29933-d1e1392": {
+    "summary": "Reply to the first objection: it must be granted that the habit of faith mediately inclines to falsehood, since its assent is a partial cause of a false assent, and this is not absurd.",
+    "claims": [
+      "The habit of faith can mediately incline to a false assent, and this is not absurd."
+    ],
+    "concepts": ["infused faith", "false assent", "mediate inclination"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1322"]
+    }
+  },
+  "jacs34-w29933-d1e1410": {
+    "summary": "A better form of the reply: the assent of faith, together with another cause, is a sufficient cause of the false assent, so it concurs mediately through its act as a partial cause, though not in the same way as it concurs to a true assent.",
+    "claims": [
+      "The assent of faith, together with another cause, can be a sufficient cause of a false assent.",
+      "Faith does not concur to false assent in the same way as to true assent."
+    ],
+    "concepts": ["partial cause", "false assent", "mode of concurrence"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1392"]
+    }
+  },
+  "jacs34-w29933-d1e1421": {
+    "summary": "Reply to the second objection: the belief that something is revealed is not an assent of theological faith. One believes it is revealed not because it is revealed, which would regress, but because someone one believes truthful asserts it, so it is only a topical assent. On this view, every assent of faith about a non-primary object is partly caused by a topical, non-theological assent.",
+    "claims": [
+      "The belief that a proposition is revealed is not an assent of theological faith.",
+      "One believes something is revealed because a trusted, truthful person asserts it.",
+      "That belief is a topical assent.",
+      "Every assent of faith about secondary objects is partly caused by a topical assent."
+    ],
+    "concepts": ["topical assent", "theological faith", "testimony", "infinite regress", "revealed premise"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1322"]
+    }
+  },
+  "jacs34-w29933-d1e1457": {
+    "summary": "Summarizes so far: faith is certain assent to inevident propositions that is the foundation of things hoped for. The certitude of faith and the difference between infused and acquired faith have been discussed, and on the concurrence of infused faith there are two opinions.",
+    "claims": [
+      "Faith is certain assent to inevident propositions, the foundation of things hoped for."
+    ],
+    "concepts": ["definition of faith", "certitude", "infused and acquired faith", "concurrence of infused faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e696", "jacs34-w29933-d1e1111"]
+    }
+  },
+  "jacs34-w29933-d1e1465": {
+    "summary": "Restates the first opinion: infused faith has one immediate object, 'everything revealed by God is true in the way it is revealed', and concurs mediately in assent to everything that follows from it, since premise-assents partly cause conclusion-assents. The difficulty remains that, on this view, it concurs mediately to false assents just as to true ones, as when combined with a mistaken belief that 'Antichrist will not come' is revealed.",
+    "claims": [
+      "On the first opinion, the immediate object of infused faith is 'everything revealed by God is true as revealed'.",
+      "On the first opinion, infused faith concurs mediately to all assents that follow from its immediate object.",
+      "On this opinion, infused faith must be conceded to concur mediately to false assents as well."
+    ],
+    "concepts": ["primary object of faith", "mediate concurrence", "false assent", "infused faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1457", "jacs34-w29933-d1e1322"]
+    }
+  },
+  "jacs34-w29933-d1e1495": {
+    "summary": "Presents the second opinion, which Ockham accepts in the Quodlibeta: infused faith concurs immediately in every assent of faith as a universal cause. As the sun with a horse produces a horse and with an ox an ox, reaching each effect immediately, infused faith concurs immediately with the various acquired habits (particular causes) in producing the various acts of belief.",
+    "claims": [
+      "On Ockham's view, infused faith concurs immediately in every assent of faith.",
+      "Infused faith acts as a universal secondary cause of all acts of belief.",
+      "Acquired habits act as particular causes alongside it."
+    ],
+    "concepts": ["universal cause", "particular cause", "infused faith", "acquired faith", "immediate concurrence"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1465"]
+    }
+  },
+  "jacs34-w29933-d1e1566": {
+    "summary": "Raises the main difficulty for the second opinion: if infused faith naturally concurs with an acquired habit in assenting to 'Antichrist will come', then whenever those particular causes are present the universal cause will concur. Ockham raises this (d. 8, q. 3) without solving it.",
+    "claims": [
+      "If infused faith concurs naturally, it must concur whenever the particular causes are present."
+    ],
+    "concepts": ["universal cause", "natural concurrence", "infused faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1495"]
+    }
+  },
+  "jacs34-w29933-d1e1582": {
+    "summary": "Develops the difficulty: a natural universal cause concurs with a particular cause whenever it is applied, as the sun always does with a horse. When 'Antichrist will be born' becomes false, the acquired habit would still incline to it and infused faith would be equally applied, so infused faith would concur immediately in a false assent.",
+    "claims": [
+      "A natural universal cause concurs with a particular cause whenever both are applied.",
+      "Once 'Antichrist will be born' becomes false, the acquired habit still inclines to it.",
+      "So, on this opinion, infused faith would concur immediately in a false assent."
+    ],
+    "concepts": ["universal cause", "false assent", "future contingents", "infused faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1566"]
+    }
+  },
+  "jacs34-w29933-d1e1621": {
+    "summary": "Second objection to the second opinion: contrary assents (e.g. about Christ's death, before and after) are successively of faith, but one natural cause cannot concur immediately to contrary effects, so infused faith seems not to concur immediately.",
+    "claims": [
+      "Contrary assents are successively matters of faith.",
+      "The same natural cause cannot concur immediately to contrary effects."
+    ],
+    "concepts": ["contrary assents", "natural cause", "infused faith", "immediate concurrence"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1495", "jacs34-w29933-d1e539"]
+    }
+  },
+  "jacs34-w29933-d1e1632": {
+    "summary": "Replies to the first difficulty. One could say acts from infused faith differ in species from acts from acquired faith, though Ockham denies this. Almain denies the inference: nothing false can fall under infused faith. The principle that a natural cause applied equally at different times concurs equally holds except for instruments of the Holy Spirit's special motion. The infused virtues of faith, hope, and charity are such instruments, through which the Spirit moves us to one effect at one time and to another or contrary effect at another. Almain returns to the first opinion as very true: infused faith concurs immediately only to 'everything revealed by God is true'.",
+    "claims": [
+      "Nothing false can fall under infused faith.",
+      "A natural cause applied equally at different times concurs equally, except when it is an instrument of the Holy Spirit's special motion.",
+      "The infused virtues are instruments through which the Holy Spirit specially moves the soul.",
+      "Infused faith concurs immediately only to the proposition 'everything revealed by God is true'."
+    ],
+    "concepts": ["infused virtues", "special motion of the Holy Spirit", "instrumental causality", "primary object of faith", "infallibility of faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1582", "jacs34-w29933-d1e1621"]
+    }
+  },
+  "jacs34-w29933-d1e1684": {
+    "summary": "Objection to the first opinion: from 'everything revealed by God is true', 'the proposition God is three and one is true' follows more immediately than 'God is three and one'. So infused faith would incline more immediately to the former, a contingent proposition about a proposition, than to the latter, a necessary one, and the two assents differ in species. Aureolus accepts this consequence. The paragraph ends with the reply that we assent to the Trinity because it is revealed.",
+    "claims": [
+      "On the first opinion, faith inclines more immediately to 'this proposition is true' than to the article itself.",
+      "Assent to 'the proposition God is triune is true' is contingent, while assent to 'God is triune' is necessary; they differ in species.",
+      "Aureolus accepts this consequence."
+    ],
+    "concepts": ["primary object of faith", "semantic ascent", "necessary vs contingent propositions", "Peter Aureol"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1632"]
+    }
+  },
+  "jacs34-w29933-d1e1720": {
+    "summary": "Answers the objection that 'this is true because it is revealed' is false, since a proposition was true before it was revealed and revelation is not the cause of truth. 'Because revealed' qualifies 'I assent', not 'true': revelation is the reason for assent, and the belief that something is revealed causes the assent that it is true. This concludes the discussion of faith's concurrence before the conclusions.",
+    "claims": [
+      "Revelation is not the cause of a proposition's truth.",
+      "'Because it is revealed' gives the reason for assent, not for truth.",
+      "Belief that a proposition is revealed causes assent that it is true."
+    ],
+    "concepts": ["revelation", "cause of truth", "reason for assent", "scope of qualification"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1684"]
+    }
+  },
+  "jacs34-w29933-d1e1746": {
+    "summary": "First conclusion: acquired faith is necessary for believing the articles ('faith comes by hearing', Rom. 10). Almain examines Gabriel's proof. Actual acquired faith as the formal cause of believing is obviously necessary. Habitual acquired faith is not necessary to elicit acts, since it is produced by prior acts. Gabriel must mean a firm act of topical (not theological) faith, such as believing the speaker truthful, which must precede the first act of theological faith on pain of infinite regress.",
+    "claims": [
+      "Acquired faith is necessary for believing the articles.",
+      "Every act of faith is acquired and is the formal cause by which one believes.",
+      "Habitual acquired faith is not necessary for eliciting acts of belief, since it presupposes prior acts.",
+      "A firm act of topical faith (trusting the speaker) must precede the first act of theological faith.",
+      "Requiring a prior act of theological faith would lead to an infinite regress."
+    ],
+    "concepts": ["acquired faith", "faith from hearing", "topical faith", "theological faith", "formal cause", "infinite regress"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1720", "jacs34-w29933-d1e1421"]
+    }
+  },
+  "jacs34-w29933-d1e1818": {
+    "summary": "Second conclusion: it cannot be proved by natural reason that infused faith is necessary for believing the articles. Each article can be believed without it, as a Jewish child raised among Christians would believe everything Christians believe without infused faith. Other doctors say such belief would not be fully firm or free of fear, but experience suggests it would be just as firm.",
+    "claims": [
+      "It cannot be proved by natural reason that infused faith is necessary for believing the articles.",
+      "Every article can be believed without infused faith.",
+      "A non-baptized child raised among Christians would believe as Christians do.",
+      "Experience suggests such belief can be as firm as that with infused faith."
+    ],
+    "concepts": ["infused faith", "acquired faith", "natural reason", "firmness of belief", "upbringing"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1746", "jacs34-w29933-d1e1111"]
+    }
+  },
+  "jacs34-w29933-d1e1855": {
+    "summary": "Third conclusion: that infused faith exists besides acquired faith is believed and expressed in Scripture. 'Without faith it is impossible to please God' (Heb. 11), yet baptized infants and adults at their first act of conversion please God without acquired faith, so the faith meant must be infused.",
+    "claims": [
+      "The existence of infused faith is known through Scripture and faith.",
+      "Baptized infants please God without acquired faith.",
+      "An adult at the first act of conversion lacks acquired faith yet pleases God."
+    ],
+    "concepts": ["infused faith", "Hebrews 11:6", "infant baptism", "conversion"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1818"]
+    }
+  },
+  "jacs34-w29933-d1e1875": {
+    "summary": "Fourth conclusion, against Thomas: there can be acquired faith about everything infused faith covers, since acts can be elicited about all of them and repeated acts generate a habit.",
+    "claims": [
+      "There can be acquired faith regarding everything infused faith concerns.",
+      "Repeated acts about an object generate a habit."
+    ],
+    "concepts": ["acquired faith", "infused faith", "generation of habit"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1855", "jacs34-w29933-d1e257"]
+    }
+  },
+  "jacs34-w29933-d1e1886": {
+    "summary": "Fifth conclusion: different articles have acquired faiths that differ not only in number but in species. Gabriel, following Ockham, argues that the habits differ in species because something is incompatible with one and not the other. Almain finds this argument ineffective: love of Socrates and love of Plato are of one species, and judgments that Socrates runs and that he does not run conflict, so such incompatibility does not prove specific difference among acts of the soul.",
+    "claims": [
+      "Acquired faiths of different articles differ in species.",
+      "That something is incompatible with one habit and not another does not by itself prove specific distinction among mental acts.",
+      "Love of Socrates and love of Plato are of the same species."
+    ],
+    "concepts": ["specific distinction", "acquired faith", "incompatibility", "mental acts"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e463", "jacs34-w29933-d1e539"]
+    }
+  },
+  "jacs34-w29933-d1e1933": {
+    "summary": "Last conclusion: there is one infused faith, which inclines to its acts in a way that depends on which of the opinions discussed above is adopted.",
+    "claims": [
+      "There is one single infused faith."
+    ],
+    "concepts": ["unity of infused faith", "inclination of infused faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1465", "jacs34-w29933-d1e1495"]
+    }
+  },
+  "jacs34-w29933-d1e1942": {
+    "summary": "First doubt: if acquired faith can assent to whatever infused faith can, why posit infused faith? God's works are perfect and God and nature do nothing in vain. Infused faith is a much more perfect habit than acquired faith or even acquired scientia, a first act of the power. And acts produced with infused faith are more intense, firm, and certain than those from acquired faith alone.",
+    "claims": [
+      "God does not give infused faith uselessly; God and nature do nothing in vain.",
+      "Infused faith is more perfect than any acquired habit, including acquired scientia.",
+      "A habit is a first act relative to the acts it produces.",
+      "Acts produced with infused faith are more intense, firm, and certain."
+    ],
+    "concepts": ["utility of infused faith", "first act", "perfection of habits", "divine wisdom"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1818"]
+    }
+  },
+  "jacs34-w29933-d1e1990": {
+    "summary": "Second doubt: how is faith lost? Infused faith is infused by God alone, in baptism and by virtue of a good motive. Acquired faith is lost like other acquired habits. Against Gabriel, it is not corrupted by the contrary habit, since a non-existent habit cannot act and, once the contrary habit exists, acquired faith is already gone. It is corrupted by the contrary acts that its opposite inclines to.",
+    "claims": [
+      "Infused faith is infused by God alone.",
+      "Acquired faith is corrupted in the same way as other acquired habits.",
+      "Acquired faith is not effectively corrupted by the contrary habit.",
+      "Acquired faith is corrupted by contrary acts."
+    ],
+    "concepts": ["corruption of faith", "acquired faith", "infused faith", "contrary habit", "contrary act"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e776"]
+    }
+  },
+  "jacs34-w29933-d1e2027": {
+    "summary": "Generalizes: no habit effectively corrupts another, but the generating act of one habit corrupts the contrary habit. Cessation was treated earlier. Infused faith coexists with a habit of unbelief, since a convert's first act does not destroy it. Ockham (Quodlibet III q. 7) suggests infused faith could be effectively corrupted by an act of unbelief because of formal incompatibility.",
+    "claims": [
+      "No habit effectively corrupts another habit; the generating act of one corrupts the contrary.",
+      "Infused faith can coexist with an acquired habit of unbelief.",
+      "Ockham holds it probable that infused faith is effectively corrupted by an act of unbelief formally incompatible with it."
+    ],
+    "concepts": ["corruption of habit", "infused faith", "habit of unbelief", "formal incompatibility", "conversion"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1990"]
+    }
+  },
+  "jacs34-w29933-d1e2079": {
+    "summary": "Limits Ockham's suggestion: not every act of unbelief corrupts infused faith, since error about a proposition of faith does not, and before a proposition was revealed its denial was not incompatible with faith. It can, though, be defended as probable that unbelief about the primary object, 'everything revealed by God is true', which is the formal object of the other acts, is formally incompatible with infused faith and destroys it.",
+    "claims": [
+      "Not every act of unbelief corrupts infused faith.",
+      "Error about a proposition of faith does not by itself corrupt infused faith.",
+      "Before revelation, denying a proposition was not incompatible with faith.",
+      "Unbelief about the primary object of faith is plausibly formally incompatible with infused faith.",
+      "'Everything revealed by God is true' is the formal object of the other acts of faith."
+    ],
+    "concepts": ["corruption of infused faith", "primary object of faith", "formal object", "error", "unbelief"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e2027"]
+    }
+  },
+  "jacs34-w29933-d1e2110": {
+    "summary": "Prefers the more certain opinion: infused faith is destroyed by God alone, meritoriously (by way of demerit) through acts of unbelief. Since it is produced only by God, as charity and hope are created, it can be annihilated only by God, who stops conserving it because we deserve this. It is not corrupted effectively through formal incompatibility.",
+    "claims": [
+      "Infused faith is corrupted by God alone, by way of demerit, through acts of unbelief.",
+      "Infused faith cannot be produced by any act or created agent, only by God.",
+      "What only God produces only God can annihilate.",
+      "God corrupts infused faith by ceasing to conserve it because of our demerit."
+    ],
+    "concepts": ["corruption of infused faith", "demerit", "divine conservation", "annihilation", "infused virtues"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e2079"]
+    }
+  },
+  "jacs34-w29933-d1e2151": {
+    "summary": "Asks which acts of unbelief merit the loss of faith. Not venial ones, or charity too would be lost. Not every mortal sin of unbelief either: a non-pertinacious unbeliever is not a heretic, and someone who believes everything revealed and in Scripture is true but deliberately, with vincible ignorance, denies a particular article sins mortally yet keeps faith. With the doctors, only the sin of heresy merits the loss of infused faith. Heresy involves error of the intellect plus a contumacious will that would refuse to believe even if shown the teaching in Scripture, which is formal or virtual dissent from faith's primary object.",
+    "claims": [
+      "Not every act of unbelief merits the loss of infused faith.",
+      "Venial unbelief does not destroy infused faith.",
+      "A non-pertinacious unbeliever is not a heretic and does not lose infused faith.",
+      "Vincible ignorance does not excuse from mortal sin but does not cause loss of faith.",
+      "Only the sin of heresy merits the loss of infused faith.",
+      "Heresy consists of intellectual error plus a contumacious will.",
+      "Whoever denies that whatever the Church holds or God reveals is true is a heretic."
+    ],
+    "concepts": ["heresy", "pertinacity", "demerit", "loss of faith", "vincible ignorance", "venial vs mortal sin", "primary object of faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e2110"]
+    }
+  },
+  "jacs34-w29933-d1e2279": {
+    "summary": "Defines pertinacity as dissent. Concludes that every sin of heresy at least demeritoriously destroys infused faith. Asks whether faith is lost only through erroneous assent or dissent about propositions of faith, and answers no: by Augustine's 'the doubter in faith is an unbeliever', faith can be lost through doubt, which lacks both assent and dissent.",
+    "claims": [
+      "Pertinacity is dissent.",
+      "Every sin of heresy demeritoriously destroys infused faith.",
+      "Faith can be lost through doubt, which is the absence of both assent and dissent."
+    ],
+    "concepts": ["pertinacity", "heresy", "doubt", "loss of faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e2151"]
+    }
+  },
+  "jacs34-w29933-d1e2302": {
+    "summary": "Argues that faith can be lost without assenting to anything contrary or dissenting from an article. Ockham calls a heretic one who doubts or errs pertinaciously. Since belief is free, one can suspend assent to the Trinity and neither believe nor disbelieve. Joined with pertinacity, the resolve to keep doubting even when shown revelation, such doubt is heresy. One can even firmly assent to every article and still lose faith demeritoriously: as Thomas says, merit lies in the will, so someone who believes only because of a demonstration, and resolves never to assent on Scripture's authority alone, has the heretic's demerit.",
+    "claims": [
+      "Faith can be lost without assent to a contrary or dissent from an article.",
+      "A heretic is one who pertinaciously doubts or errs.",
+      "One can freely suspend assent to an article.",
+      "Doubt joined with pertinacity is heresy.",
+      "The merit and demerit of faith lie in the will, not the intellect.",
+      "One can firmly assent to every article and still lose infused faith through the demerit of heresy."
+    ],
+    "concepts": ["doubt", "pertinacity", "heresy", "freedom of belief", "merit of faith", "demonstration", "authority of Scripture"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e2279"]
+    }
+  },
+  "jacs34-w29933-d1e2396": {
+    "summary": "Resolution: infused faith is never lost except through the demerit of heresy, and it is lost wherever that demerit exists, whether in doubt or even in certitude held only because one is compelled by reason.",
+    "claims": [
+      "Infused faith is lost only through the demerit of heresy.",
+      "Wherever the demerit of heresy is present, infused faith is lost, even alongside certain assent."
+    ],
+    "concepts": ["loss of faith", "heresy", "demerit"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e2302"]
+    }
+  },
+  "jacs34-w29933-d1e2409": {
+    "summary": "Raises a common difficulty: if 'the doubter in faith is an unbeliever', is every doubt about a proposition of faith a sin? It seems not. Belief is an affirmative precept not binding at every moment, so one who, at a time when not obliged, adverts to the Trinity without assenting or dissenting does not sin.",
+    "claims": [
+      "One is not obliged to believe an article at every moment.",
+      "The precept to believe is affirmative.",
+      "Not believing at a time when one is not obliged is not a sin."
+    ],
+    "concepts": ["doubt", "affirmative precept", "time of obligation", "sin"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e2279"]
+    }
+  },
+  "jacs34-w29933-d1e2438": {
+    "summary": "Gives the doctors' answer: whoever adverts to an article and does not assent counts as a doubter. Though one need not believe at every time, with Bonaventure one is obliged to believe whenever one adverts to the article.",
+    "claims": [
+      "Whoever adverts to an article without assenting is a doubter.",
+      "One is obliged to believe at every time one adverts to an article."
+    ],
+    "concepts": ["doubt", "advertence", "obligation to believe", "Bonaventure"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e2409"]
+    }
+  },
+  "jacs34-w29933-d1e2456": {
+    "summary": "Objects that by parity one would have to love God whenever one thinks of him and detest sin whenever one thinks of it, which seems too strict. Alternatively, doubt that is a mere lack of assent and dissent is a sin only when one is obliged to believe. Almain judges both positions defensible.",
+    "claims": [
+      "Requiring belief at every moment of advertence would, by parity, require loving God whenever one thinks of him, which is overly rigorous.",
+      "Doubt as mere absence of assent and dissent is sinful only when one is obliged to believe.",
+      "Both positions are defensible."
+    ],
+    "concepts": ["doubt", "obligation", "rigorism", "affirmative precepts"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e2438"]
+    }
+  },
+  "jacs34-w29933-d1e2476": {
+    "summary": "Third doubt: if unformed faith is a gift of God, why is it called unformed? Because it lacks charity, as in someone in mortal sin other than unbelief.",
+    "claims": [
+      "Unformed faith is so called because it lacks charity.",
+      "One in mortal sin other than unbelief has unformed faith."
+    ],
+    "concepts": ["unformed faith", "formed faith", "charity", "mortal sin"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933"]
+    }
+  },
+  "jacs34-w29933-d1e2495": {
+    "summary": "Fourth doubt: is acquired faith a moral virtue? Broadly, as acquired by custom (mos), yes. As acquired by free acts, faith is not an elicited act of the will but an act of the intellect commanded by the will, since no one believes unwillingly. A difficulty follows: if someone with infused and acquired faith believes the Trinity for a bad end, the assent is of the same species as a well-intended one. So does infused faith concur immediately in a sin? The acquired habit can, but infused faith acts only as God's instrument, and God does not specially concur in sins.",
+    "claims": [
+      "Acquired faith is a moral virtue in the broad sense of a habit acquired by custom.",
+      "Acts of faith are not elicited by the will but are acts of the intellect commanded by the will.",
+      "An assent made for a bad end is of the same species as one made for a good end.",
+      "An intellectual habit can concur in a morally bad act.",
+      "Infused faith concurs only as God's instrument, and God does not specially concur in sins."
+    ],
+    "concepts": ["moral virtue", "acquired faith", "elicited vs commanded acts", "bad intention", "infused faith as instrument", "concurrence in sin"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e1632"]
+    }
+  },
+  "jacs34-w29933-d1e2565": {
+    "summary": "Answers that infused faith does not concur in such a sinful act, which Almain finds more probable, because God does not concur in it with a special motion and infused faith acts only with that special motion.",
+    "claims": [
+      "Infused faith does not concur in an act of belief elicited for a bad end.",
+      "God does not concur with special motion in a sinful act.",
+      "Infused faith acts only under God's special motion."
+    ],
+    "concepts": ["infused faith", "special divine motion", "concurrence in sin"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e2495", "jacs34-w29933-d1e1632"]
+    }
+  },
+  "jacs34-w29933-d1e2576": {
+    "summary": "Last doubt: are formed and unformed faith of the same species? Yes, and even numerically the same. On the increase of infused faith: the three infused virtues increase meritoriously only through their own acts, so faith grows only through acts of faith and hope through acts of hope. Since every meritorious act is an act of charity, charity increases through every meritorious act.",
+    "claims": [
+      "Formed and unformed faith are the same in species and even in number.",
+      "The infused virtues increase meritoriously, not effectively.",
+      "Faith and hope increase only through their own acts.",
+      "Every meritorious act is an act of charity, so charity increases through every meritorious act."
+    ],
+    "concepts": ["formed and unformed faith", "augmentation of infused virtues", "merit", "charity", "hope"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w29933-d1e2476"]
+    }
+  },
+  "jacs34-w29933": {
+    "summary": "This question asks whether one faith suffices for all the articles or several are required. Against Thomas, Almain argues from residual inclination and from the corruption of habits of unbelief that acts of faith generate an acquired habit alongside infused faith. Following Ockham and Gregory, he holds that there are specifically distinct acquired habits for each article, as many as articles believed, though he rejects Gabriel's incompatibility argument for this. He expounds the definitions of faith (the Master's, Hugh's, Hebrews 11) as certain, inevident assent caused with the will's command and pertaining to religion, and as the foundation of hope. With Durandus, he denies that faith is more certain than scientia except in firmness, reading Augustine's dictum as concerning awareness of one's own act. Infused faith is one for all credibles. Of the two accounts of its concurrence, Almain prefers the one on which it bears immediately on 'everything revealed by God is true', with the premise 'this is revealed' held by topical assent. He answers the universal-cause objections by treating the infused virtues as instruments of the Holy Spirit's special motion. The conclusions hold that acquired (topical) faith is required, that the necessity of infused faith is known only by Scripture, and that acquired faith can cover everything infused faith does. The doubts that follow explain why infused faith is given and how faith is lost: acquired faith through contrary acts, infused faith only by God for the demerit of heresy (pertinacious error or doubt in the will). They also treat the extent of the duty to believe when adverting, unformed faith, acquired faith as a commanded moral virtue, infused faith's non-concurrence in sinful belief, and the increase of the infused virtues.",
+    "claims": [
+      "Acts of faith generate an acquired habit of faith, against Thomas.",
+      "Each article has its own specifically distinct acquired habit of faith.",
+      "Faith is certain, inevident assent caused with a command of the will.",
+      "Faith exceeds scientia in certitude only with respect to firmness, if at all.",
+      "Infused faith is one for all credibles and bears immediately on 'everything revealed by God is true'.",
+      "The premise that a proposition is revealed is held by topical, not theological, assent.",
+      "The infused virtues act as instruments of the Holy Spirit's special motion.",
+      "The necessity of infused faith cannot be proved by natural reason but is known from Scripture.",
+      "Infused faith is lost only by God's withdrawal, for the demerit of heresy.",
+      "Heresy consists in pertinacity of the will and can occur through doubt as well as error.",
+      "Formed and unformed faith are numerically the same."
+    ],
+    "concepts": ["unity of faith", "infused faith", "acquired faith", "distinction of habits", "definition of faith", "certitude", "evidence", "primary object of faith", "topical assent", "universal cause", "special motion of the Holy Spirit", "heresy", "pertinacity", "doubt", "loss of faith", "formed and unformed faith"],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "jacs34-w29933-d1e106", "jacs34-w29933-d1e111", "jacs34-w29933-d1e124", "jacs34-w29933-d1e136",
+        "jacs34-w29933-d1e160", "jacs34-w29933-d1e176", "jacs34-w29933-d1e211", "jacs34-w29933-d1e220",
+        "jacs34-w29933-d1e257", "jacs34-w29933-d1e365", "jacs34-w29933-d1e376", "jacs34-w29933-d1e463",
+        "jacs34-w29933-d1e539", "jacs34-w29933-d1e596", "jacs34-w29933-d1e609", "jacs34-w29933-d1e623",
+        "jacs34-w29933-d1e688", "jacs34-w29933-d1e696", "jacs34-w29933-d1e779", "jacs34-w29933-d1e847",
+        "jacs34-w29933-d1e880", "jacs34-w29933-d1e932", "jacs34-w29933-d1e1024", "jacs34-w29933-d1e1072",
+        "jacs34-w29933-d1e1111", "jacs34-w29933-d1e1150", "jacs34-w29933-d1e1189", "jacs34-w29933-d1e1222",
+        "jacs34-w29933-d1e1265", "jacs34-w29933-d1e1276", "jacs34-w29933-d1e1322", "jacs34-w29933-d1e1392",
+        "jacs34-w29933-d1e1410", "jacs34-w29933-d1e1421", "jacs34-w29933-d1e1457", "jacs34-w29933-d1e1465",
+        "jacs34-w29933-d1e1495", "jacs34-w29933-d1e1566", "jacs34-w29933-d1e1582", "jacs34-w29933-d1e1621",
+        "jacs34-w29933-d1e1632", "jacs34-w29933-d1e1684", "jacs34-w29933-d1e1720", "jacs34-w29933-d1e1746",
+        "jacs34-w29933-d1e1818", "jacs34-w29933-d1e1855", "jacs34-w29933-d1e1875", "jacs34-w29933-d1e1886",
+        "jacs34-w29933-d1e1933", "jacs34-w29933-d1e1942", "jacs34-w29933-d1e1990", "jacs34-w29933-d1e2027",
+        "jacs34-w29933-d1e2079", "jacs34-w29933-d1e2110", "jacs34-w29933-d1e2151", "jacs34-w29933-d1e2279",
+        "jacs34-w29933-d1e2302", "jacs34-w29933-d1e2396", "jacs34-w29933-d1e2409", "jacs34-w29933-d1e2438",
+        "jacs34-w29933-d1e2456", "jacs34-w29933-d1e2476", "jacs34-w29933-d1e2495", "jacs34-w29933-d1e2565",
+        "jacs34-w29933-d1e2576"
+      ]
+    }
+  }
+}

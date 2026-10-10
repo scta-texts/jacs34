@@ -1,0 +1,1387 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-10-10T18:31:44Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "f7b1390",
+    "generation_method": "hierarchical",
+    "source_file": "cod-jay12a_jacs34-w24064.xml"
+  },
+  "jacs34-w24064-d1e106": {
+    "summary": "A rubric marking the start of the twenty-third distinction.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-Hd1e101"]
+    }
+  },
+  "jacs34-w24064-d1e111": {
+    "summary": "Places the question in the Sentences: after the Incarnation and Passion, the Master treats the theological virtues, gifts, and commandments to the end of Book III, but Almain first treats moral virtue, asking whether virtue is a habit, a power, or a passion. He distinguishes the scriptural senses of 'virtue' (power, bodily strength, armor, external operation, fruit) from the sense used here: an accidental quality inhering in an active principle that perfects both it and its work. Such qualities, especially in rational powers, are called habits.",
+    "claims": [
+      "The remainder of Book III treats the theological virtues, gifts, and commandments.",
+      "'Virtue' is used equivocally in Scripture.",
+      "In the present sense, virtue is an accidental quality perfecting an agent and its work.",
+      "Qualities that perfect an agent and its operation are called habits, especially in rational powers."
+    ],
+    "concepts": ["virtue", "moral virtue", "habit", "equivocation", "perfection of agent and work", "structure of the Sentences"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-Hd1e103"]
+    }
+  },
+  "jacs34-w24064-d1e181": {
+    "summary": "Defines virtue as a good quality of mind that perfects its possessor and makes their work good. To the objection that a free act would be good even without the habit, Almain answers that the habit makes it easier to elicit and especially to continue virtuous action for as long as right reason dictates, which is one requirement of a good act. He notes that Aristotle (Ethics II) assumes virtue is something in the soul, among power, passion, and habit, and that it resides in formally rational powers, though Thomas also places some in the sense. So the three terms must be clarified.",
+    "claims": [
+      "Virtue is a good quality of mind that perfects its possessor and renders their work good.",
+      "A free act might be good without the habit, but the habit facilitates eliciting and continuing it.",
+      "Continuing an act as long as right reason dictates is a requirement of good action.",
+      "According to Aristotle, the soul contains only powers, passions, and habits, and virtue is one of these."
+    ],
+    "concepts": ["definition of virtue", "habit", "facility", "perseverance", "right reason", "power, passion, habit"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e111"]
+    }
+  },
+  "jacs34-w24064-d1e252": {
+    "summary": "Gives the first, broad sense of 'passion': a quality in the appetite (intellective or sensitive) that necessarily requires prior cognition, in time or nature. This excludes qualities of inanimate things, the cognitions themselves, habits that persist without cognition, and the operations of the vegetative and natural appetites such as hunger and thirst. In this sense all operations of will and sensitive appetite, such as volition, nolition, pursuit, and flight, are passions. The lists of passions in Augustine and Aristotle include love and desire, and virtue moderates acts of both appetites, so these acts are counted as passions.",
+    "claims": [
+      "Broadly, a passion is a quality in an appetite that requires prior cognition.",
+      "Hunger and thirst belong to natural appetite, not to the sensitive appetite.",
+      "In the broad sense, volitions and nolitions, as well as sensitive pursuit and flight, are passions.",
+      "Virtue moderates acts of both the will and the sensitive appetite, which are therefore called passions."
+    ],
+    "concepts": ["passion", "appetite", "intellective appetite", "sensitive appetite", "natural appetite", "prior cognition", "moderation of passions"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e181"]
+    }
+  },
+  "jacs34-w24064-d1e374": {
+    "summary": "Takes up a narrower sense of 'passion'. When the soul is said to contain operation, passion, and habit, it is hard to distinguish passion from operation, since one cannot have a passion (e.g. delight) without an operation. Almain finds probable the account that a passion is a quality toward which the soul is purely passive and which passes with the act, while an operation is a quality the soul causes totally or partially. So volitions, nolitions, and cognitions are operations, though, as Ockham notes, the soul's concurrence in cognition cannot be evidently proved, while its concurrence in volition is evident from freedom.",
+    "claims": [
+      "Passion and operation are nearly inseparable in the soul.",
+      "A passion is a quality toward which the soul is purely passive and which passes with the act.",
+      "An operation is a quality the soul causes totally or partially.",
+      "Volitions, nolitions, and cognitions are operations of the soul.",
+      "The soul's active concurrence in cognition cannot be evidently proved, but its concurrence in volition is evident from freedom."
+    ],
+    "concepts": ["passion", "operation", "activity and passivity of the soul", "freedom of will", "cognition"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e252"]
+    }
+  },
+  "jacs34-w24064-d1e431": {
+    "summary": "Explains habit and passion as two effects of the soul's operations, caused immediately by the operation and mediately by the soul. One effect remains after the operation (habit) and the other does not (passion). That afterwards a person finds themselves readier to act, and can do what they could not before, evidently proves that something new concurs, a habit, since given sufficient causes the effect follows. Passions such as sorrow, hope, and fear arise from the operation and pass with it. So habit remains when the act is corrupted and passion does not.",
+    "claims": [
+      "Operations of the soul immediately produce two kinds of effects: one that remains (habit) and one that passes (passion).",
+      "Increased readiness after acting evidently proves that something new, a habit, concurs.",
+      "Given sufficient causes, the effect follows.",
+      "Passions such as sorrow, hope, and fear pass when their producing operation passes.",
+      "Habit remains after the act is corrupted; passion does not."
+    ],
+    "concepts": ["habit", "passion", "operation", "argument for habits", "readiness", "sufficient cause"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e374"]
+    }
+  },
+  "jacs34-w24064-d1e516": {
+    "summary": "Defines power as the principal principle of acting or being acted upon: a thing able to produce or receive some effect, as the soul is a power for producing intellections and volitions.",
+    "claims": [
+      "A power is the principal principle of acting or being acted upon.",
+      "The soul is a power insofar as it can produce intellections and volitions."
+    ],
+    "concepts": ["power (potentia)", "principle of action", "soul"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e431"]
+    }
+  },
+  "jacs34-w24064-d1e532": {
+    "summary": "Identifies habit as the main difficulty. Virtue is a habit, not an act, power, or operation in the strict sense, because a person is called virtuous even when not acting.",
+    "claims": [
+      "Virtue is a habit, not an act, power, or operation.",
+      "A person is called virtuous even when not acting."
+    ],
+    "concepts": ["virtue", "habit", "denomination"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e516"]
+    }
+  },
+  "jacs34-w24064-d1e543": {
+    "summary": "Defines habit, following Aristotle: a quality of the soul, hard to remove, generated from vital acts, inclining the power to similar acts, so that it acts easily, readily, and with pleasure. This leads to the question of the subject of habits and which powers can have them.",
+    "claims": [
+      "A habit is a quality of the soul that is hard to remove, is generated by vital acts, and inclines to similar acts.",
+      "A habit inclines its subject to act easily, readily, and pleasurably."
+    ],
+    "concepts": ["definition of habit", "difficulter mobilis", "vital acts", "inclination", "subject of habit"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e532"]
+    }
+  },
+  "jacs34-w24064-d1e568": {
+    "summary": "Shows that inanimate things have no habits: fire heating often does not heat more easily or strongly, and a stone that has fallen a thousand times does not fall more easily.",
+    "claims": [
+      "Inanimate things do not acquire habits.",
+      "Repeated operation of fire or a falling stone produces no increased facility."
+    ],
+    "concepts": ["subject of habit", "inanimate things", "repeated operation"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e543"]
+    }
+  },
+  "jacs34-w24064-d1e586": {
+    "summary": "Reports a view that habits are never caused in a power fixed to one act, like fire to heating, but only in a power indifferent between an act and its contrary, in which a habit arises at once when it acts.",
+    "claims": [
+      "On this view, habits arise only in powers indifferent to contrary acts, not in powers fixed to one act."
+    ],
+    "concepts": ["determination to one", "indifference to contraries", "subject of habit"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e568"]
+    }
+  },
+  "jacs34-w24064-d1e615": {
+    "summary": "Objection: then assent to first principles would never cause a habit, since the intellect is fixed to them. As Aristotle says, some deny them with the mouth but not the mind. So no one could be habituated regarding first principles.",
+    "claims": [
+      "The intellect is determined to assent to first principles.",
+      "On the reported view, there would be no habit concerning first principles."
+    ],
+    "concepts": ["first principles", "determination of the intellect", "habit of principles"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e586"]
+    }
+  },
+  "jacs34-w24064-d1e644": {
+    "summary": "Adds that this seems false, since understanding (intellectus) is one of the five intellectual habits, so being fixed to an operation is not enough reason to deny a habit.",
+    "claims": [
+      "Understanding of principles is one of the five intellectual habits.",
+      "Determination to one operation is not a sufficient reason to deny a habit."
+    ],
+    "concepts": ["intellectual virtues", "intellectus principiorum", "determination to one"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e615"]
+    }
+  },
+  "jacs34-w24064-d1e657": {
+    "summary": "Gives Thomas's reply (Prima secundae): no habit is caused concerning first principles, because the power is already fixed by nature and habits exist only to fix a power to one thing. To the Aristotelian objection, there are many principles that are not first principles, such as 'every rational animal is risible', where the intellect is not fixed and induction or experience is needed. The habit of understanding concerns these principles, not the first principles.",
+    "claims": [
+      "According to Thomas, no habit concerns first principles, since the intellect is naturally determined to them.",
+      "Habits are posited to determine a power to one thing.",
+      "Some principles are not first principles and require induction or experience.",
+      "The habit of understanding concerns non-first principles."
+    ],
+    "concepts": ["first principles", "intellectus principiorum", "induction", "experience", "function of habit"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e644"]
+    }
+  },
+  "jacs34-w24064-d1e688": {
+    "summary": "Notes Thomas's further inference that there is no habit inclining to the act of beatitude: although one is not necessitated to elicit it, one cannot act against it. Thomas makes two points.",
+    "claims": [
+      "According to Thomas, there is no habit inclining to the act of beatitude.",
+      "One is not necessitated to elicit the act of beatitude, but cannot do its contrary."
+    ],
+    "concepts": ["beatitude", "habit", "determination of the will", "last end"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e657"]
+    }
+  },
+  "jacs34-w24064-d1e705": {
+    "summary": "Thomas's first point: when a power is fixed to an act so that it cannot do the contrary, no habit is caused, since no further determination is needed. So there is no habit concerning first principles or the last end. The intellect is fixed regarding first principles as the will is regarding the last end, even if it does not necessarily act.",
+    "claims": [
+      "No habit is caused in a power determined to one act so that it cannot do its contrary.",
+      "There is no habit concerning first principles or the last end.",
+      "The will is determined regarding the last end as the intellect is regarding first principles."
+    ],
+    "concepts": ["determination to one", "first principles", "last end", "will", "intellect"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e688"]
+    }
+  },
+  "jacs34-w24064-d1e740": {
+    "summary": "Thomas's second point (Secunda secundae): if a power can perform an act only when supernaturally elevated, not by its natural activity and God's general influence, no habit arises from that act, even if the power is not fixed to it. So Thomas posits no acquired faith corresponding to acts of infused faith. Almain says he will later reject this regarding acquired faith.",
+    "claims": [
+      "According to Thomas, acts a power can perform only with supernatural elevation generate no habit.",
+      "Thomas therefore denies an acquired faith corresponding to acts of infused faith.",
+      "Almain will later reject Thomas's position on acquired faith."
+    ],
+    "concepts": ["supernatural elevation", "infused faith", "acquired faith", "general influence", "generation of habit"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e705"]
+    }
+  },
+  "jacs34-w24064-d1e788": {
+    "summary": "Objection: Thomas places all moral virtues except justice in the sensitive appetite, yet its acts are produced naturally (even when freely commanded), and he posits no habit in executive powers. So it seems there should be no habit in the sensitive appetite either. Thomas answers that the sensitive appetite is free by participation: by nature it tends to pursuit and can move to the contrary only by the will's command, and with difficulty. So a habit is needed to fix it to the contrary.",
+    "claims": [
+      "Thomas places all moral virtues except justice in the sensitive appetite.",
+      "Acts of the sensitive appetite are naturally produced, though they may be freely commanded.",
+      "According to Thomas, the sensitive appetite is free by participation.",
+      "Since the sensitive appetite moves to the contrary only with difficulty, a habit is needed to determine it."
+    ],
+    "concepts": ["sensitive appetite", "free by participation", "executive power", "moral virtue", "command of the will"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e740"]
+    }
+  },
+  "jacs34-w24064-d1e856": {
+    "summary": "Further objection: then executive powers, also free by participation, should have habits. Thomas denies the inference: executive powers obey without resistance, while the sense obeys with resistance, so reason rules the sense 'royally', not 'despotically'. Where a participatively free power is subject without rebellion, the habit is placed in the ruling power. Where it resists, a habit is needed so it obeys more easily. So Thomas puts habits in the sense but not in executive powers.",
+    "claims": [
+      "According to Thomas, executive powers obey the will without resistance; the sensitive powers obey with resistance.",
+      "Reason rules the sensitive powers royally, not despotically.",
+      "Where a subordinate power does not rebel, no habit is needed in it.",
+      "Where a subordinate power resists, a habit is needed to make it obey readily."
+    ],
+    "concepts": ["despotic vs royal rule", "executive power", "sensitive appetite", "rebellion of the passions", "habit"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e788"]
+    }
+  },
+  "jacs34-w24064-d1e902": {
+    "summary": "A heading introducing Thomas's resolution.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e856"]
+    }
+  },
+  "jacs34-w24064-d1e904": {
+    "summary": "States Thomas's resolution. Habits are placed in powers not fixed to one act. For powers free only by participation, there is no habit if reason rules them despotically without rebellion, but there is one if it rules them royally. Habits concern only acts possible without supernatural elevation. Almain agrees with Thomas that there are no habits regarding acts to which a power is fixed, such as first principles. He then turns to the rest of the definition of habit: 'hard to remove' distinguishes it from disposition (whether they are of one species will be considered later), and 'inclining to act easily, pleasurably, and readily'.",
+    "claims": [
+      "Habits are placed in powers not determined to one act.",
+      "A participatively free power ruled despotically without rebellion has no habit; one ruled royally does.",
+      "Habits are posited for acts possible without supernatural elevation.",
+      "No habit concerns acts to which a power is naturally determined, such as first principles.",
+      "Habit differs from disposition in being difficult to remove."
+    ],
+    "concepts": ["subject of habit", "despotic vs royal rule", "supernatural elevation", "disposition", "first principles"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e902", "jacs34-w24064-d1e856", "jacs34-w24064-d1e543"]
+    }
+  },
+  "jacs34-w24064-d1e957": {
+    "summary": "Ockham asks whether it belongs to a habit to incline to acting pleasurably, and argues not: a habit inclining to nolition does not, since nolition causes sorrow.",
+    "claims": [
+      "According to Ockham, inclining to pleasurable action is not part of the notion of habit.",
+      "Nolition causes sorrow."
+    ],
+    "concepts": ["pleasure", "nolition", "sorrow", "definition of habit"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e904"]
+    }
+  },
+  "jacs34-w24064-d1e975": {
+    "summary": "Almain agrees that a habit certainly inclines to acting easily, as experience shows. Against Ockham, he holds that it also inclines to acting pleasurably. Nolition does not always cause sorrow, only when the unwanted thing happens and one knows it will. If it does not happen, one rather delights. Then he introduces the clause 'acquired from vital acts and inclining to similar acts'.",
+    "claims": [
+      "Habits incline to acting with facility, as experience shows.",
+      "Habits also incline to acting pleasurably.",
+      "Nolition causes sorrow only when the unwanted thing occurs; otherwise it brings delight."
+    ],
+    "concepts": ["facility", "pleasure", "nolition", "sorrow", "definition of habit"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e957"]
+    }
+  },
+  "jacs34-w24064-d1e1021": {
+    "summary": "Explains 'acquired from vital acts'. It excludes inborn temperamental inclinations that Aristotle calls natural virtues or vices (the choleric to anger, the sanguine to mildness). It also excludes sensible and intelligible species produced by objects before any act, even though they remain when the object is absent. Strictly, being produced by acts is not essential to habit, since God alone can produce the same quality, as with infused habits. But taking 'act' strictly and staying within natural causality, a habit is always produced from acts.",
+    "claims": [
+      "Inborn temperamental inclinations are not habits in the proper sense.",
+      "Species produced by objects prior to acts are not habits.",
+      "God alone can produce a quality that is ordinarily produced by acts, as with infused habits.",
+      "Being produced from acts is not strictly essential to a habit.",
+      "Within purely natural causality, habits are produced only from acts."
+    ],
+    "concepts": ["natural virtues", "temperament", "species", "infused habits", "divine power", "acquired habit"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e975"]
+    }
+  },
+  "jacs34-w24064-d1e1091": {
+    "summary": "Explains that for a habit to incline to similar acts is for it to co-cause them partially with the power. Whatever is such that without it an act, or an act of that intensity, cannot occur is a partial cause, which is the only way to prove causation, and otherwise the remainder would be a sufficient total cause. In the intellect, after seeing an object intuitively, one can form a distinct, simple abstractive cognition of it when it is absent, which was impossible before. Something has remained, neither act nor passion, so by Aristotle's division it is a habit.",
+    "claims": [
+      "For a habit to incline is for it to co-cause similar acts partially with the power.",
+      "Whatever is such that without it the act, or an act of that intensity, cannot occur is a partial cause of the act.",
+      "Without prior intuition, one cannot have a distinct simple abstractive cognition of an object.",
+      "After intuition, something remains that enables abstractive cognition of the absent object.",
+      "What remains is neither act nor passion, so it is a habit."
+    ],
+    "concepts": ["inclination of habit", "partial cause", "intuitive cognition", "abstractive cognition", "intellectual habit", "causal test"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e1021"]
+    }
+  },
+  "jacs34-w24064-d1e1202": {
+    "summary": "Completes the proof: with the habit an act can be more intense than without it, which proves the second part of the minor premise.",
+    "claims": [
+      "With a habit, an act can be produced at a more intense degree than without it."
+    ],
+    "concepts": ["intensity of act", "habit", "partial cause"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e1091"]
+    }
+  },
+  "jacs34-w24064-d1e1213": {
+    "summary": "Applies the argument to the will: given the habit, a more intense act results than without it, so the habit is a cause of the act. It is not a material, formal, or final cause, so it is an efficient cause. So for a habit to incline is for it to co-effect similar acts partially with the power.",
+    "claims": [
+      "In the will, a habit enables a more intense act than would otherwise occur.",
+      "A habit is neither the material, formal, nor final cause of its act.",
+      "A habit is an efficient cause of its act."
+    ],
+    "concepts": ["efficient causality of habit", "four causes", "will", "intensity of act"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e1202"]
+    }
+  },
+  "jacs34-w24064-d1e1240": {
+    "summary": "Summarizes two results: a habit causes acts efficiently, and it causes efficiently and partially the acts that follow it.",
+    "claims": [
+      "A habit efficiently causes acts.",
+      "A habit partially and efficiently causes the acts that follow it."
+    ],
+    "concepts": ["efficient causality of habit", "partial cause"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e1213"]
+    }
+  },
+  "jacs34-w24064-d1e1253": {
+    "summary": "Reports Durandus's contrary view (III d. 23 q. 2) that a habit contributes nothing to the substance of the act and only makes the power produce it more quickly. His main argument: if power and habit produce a more intense act than the power alone, the extra part comes from the habit alone, so the habit, a natural cause, could produce something without the power, which is false. Almain calls this Durandus's strongest argument but not very convincing.",
+    "claims": [
+      "According to Durandus, a habit contributes nothing to the substance of the act but only facilitates the power.",
+      "Durandus argues that if a habit added intensity, it could produce part of an act without the power.",
+      "A habit cannot produce anything without the power."
+    ],
+    "concepts": ["Durandus", "causality of habit", "facilitation", "intensity of act"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e1240"]
+    }
+  },
+  "jacs34-w24064-d1e1303": {
+    "summary": "Rejects Durandus's inference: that something concurs partially does not mean it can produce part of the effect alone. Color with light produces a species, but light alone does not. Cognition with the will produces volition, but neither alone produces part of it. So a habit produces the act, but not without the power. A circularity of efficient causes within a species (act produces habit, habit produces act) is acceptable, but not with respect to the same individual, which would make a thing naturally prior to itself.",
+    "claims": [
+      "That a cause concurs partially does not imply it can produce part of the effect alone.",
+      "Color with the light of the medium produces a species, but light alone does not.",
+      "Cognition and will together produce volition, but neither alone produces part of it.",
+      "A habit produces acts, but only together with the power.",
+      "Circular efficient causation is acceptable within a species but not for numerically the same items."
+    ],
+    "concepts": ["partial cause", "co-causality", "circular causation", "natural priority", "species in medio"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e1253"]
+    }
+  },
+  "jacs34-w24064-d1e1375": {
+    "summary": "Reports Adam (Wodeham)'s difficulty: act and habit would intensify each other to infinity. Act A produces some habit B, which helps the power and intensifies A by part C. C intensifies B by part D, which again intensifies A, and so on. Adam gives three solutions (I d. 3 and d. 17), of which the first two are more plausible.",
+    "claims": [
+      "Objection: if act and habit mutually intensify, both would increase to infinity.",
+      "Whenever help is added to an agent for the same effect, the effect is intensified.",
+      "Every act intensifies its habit."
+    ],
+    "concepts": ["mutual intensification", "infinite regress", "Adam Wodeham", "augmentation of habit"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e1303"]
+    }
+  },
+  "jacs34-w24064-d1e1440": {
+    "summary": "First solution: grant the infinite series of mutual increments, but each increment is smaller than the one before, so the series need not sum to anything infinite, as with the decreasing parts of a continuum. Neither habit nor act becomes infinite. Almain thinks this solution the truer one.",
+    "claims": [
+      "Each successive increment in the act-habit interaction is smaller than the previous.",
+      "An infinite series of decreasing quantities need not yield an infinite total.",
+      "Neither the habit nor the act becomes infinite."
+    ],
+    "concepts": ["convergent series", "continuum", "mutual intensification", "infinity"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e1375"]
+    }
+  },
+  "jacs34-w24064-d1e1505": {
+    "summary": "Second solution: deny that the habit produced by an act makes that act more intense. A habit intensifies an act only if it is prior, in time or nature, to the power's concurrence in the act, as a habit from many earlier acts is. A habit produced by the act itself is naturally posterior to the power's concurrence and does not intensify the act unless the power increases its concurrence.",
+    "claims": [
+      "A habit intensifies an act only if it is prior, in time or nature, to the power's concurrence.",
+      "A habit produced by an act is naturally posterior to the power's concurrence in that act.",
+      "Such a habit does not intensify the act unless the power increases its concurrence."
+    ],
+    "concepts": ["natural priority", "concurrence of the power", "intensification", "mutual causation"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e1440"]
+    }
+  },
+  "jacs34-w24064-d1e1556": {
+    "summary": "Restates the second solution's two theses: every habit prior (in time or nature) to the power's concurrence makes the act more intense, and a habit posterior to that concurrence does not, unless the power increases its concurrence. Almain finds this solution also very probable and true.",
+    "claims": [
+      "Every habit prior to the power's concurrence makes the act more intense.",
+      "A habit posterior to the power's concurrence does not intensify the act unless the power increases its concurrence."
+    ],
+    "concepts": ["natural priority", "concurrence of the power", "intensification"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e1505"]
+    }
+  },
+  "jacs34-w24064-d1e1580": {
+    "summary": "A long paragraph covering several points. (1) Every act, however weak, finding no contrary, produces something of the same species as a habit, which grows by intensification until it is properly called a habit. Two causes of one species differing in degree produce effects of one species, as strong and weak heat do. (2) Following Ockham (Quodlibet IV), virtue is properly a habit, but 'virtuous' applies first to acts and to habits only by relation to the good acts they incline to. (3) Following Aristotle (Ethics II.4), a virtuous act requires acting knowingly, from choice and for its own sake, and steadfastly. (4) Acting knowingly means conforming the will to an actual prudential dictate. Mere aptitudinal conformity is not enough: the insane may give alms, and one who fasts against an erroneous conscience acts badly. Ockham (III q. 13) holds actual prudence is as essential to the virtuous act as the will itself.",
+    "claims": [
+      "Every act, however weak, produces something of the same species as a habit, provided it meets no contrary.",
+      "Weak preliminary dispositions are of the same species as habits but are not called habits.",
+      "Moral goodness belongs primarily to acts and to habits only through their relation to acts.",
+      "Virtue is a habit inclining to good acts.",
+      "A virtuous act must be done knowingly, from choice and for its own sake, and steadfastly.",
+      "Acting knowingly means conforming the will to an actual prudential dictate.",
+      "Aptitudinal conformity to prudence does not suffice for a morally good act.",
+      "Those without the use of reason perform no moral acts.",
+      "Acting against an erroneous conscience is wrong even when the act is apt to conform to right reason.",
+      "According to Ockham, actual prudence is an essential partial cause of the virtuous act."
+    ],
+    "concepts": ["generation of habit", "disposition vs habit", "virtue", "moral goodness of acts", "conditions of virtuous action", "prudence", "actual vs aptitudinal conformity", "erroneous conscience"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e1556", "jacs34-w24064-d1e181", "jacs34-w28959-d1e167"]
+    }
+  },
+  "jacs34-w24064-d1e1806": {
+    "summary": "Second: habitual conformity to prudence is not enough either. Someone with a prudential habit who acts without reason or advertence (e.g. while insane or inattentive) does a work conforming to habitual prudence, yet no one would say they act morally well.",
+    "claims": [
+      "Habitual conformity to prudence does not suffice for a morally good act."
+    ],
+    "concepts": ["habitual prudence", "moral goodness", "advertence"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e1580"]
+    }
+  },
+  "jacs34-w24064-d1e1830": {
+    "summary": "Third: even actual conformity is insufficient if one acts not because reason dictates but for some other cause, such as pleasure, utility, or fear (e.g. almsgiving under threat of death). The agent must know the act is good and do it for that reason, by choice. 'Acting knowingly' (scienter) means the actual practical dictate actively causes the act, which differs from merely acting while knowing (sciens). The dictate is a partial object of the intrinsically good act. 'Choice' is taken broadly as free elicitation, not strictly as choosing a means rather than intending an end, since some virtuous acts concern the end.",
+    "claims": [
+      "Actual conformity to prudence is insufficient if the act is done for another reason than that reason dictates it.",
+      "An act done only from fear is not morally good.",
+      "A good act must be done because it is known to be good.",
+      "Acting knowingly (scienter) differs from acting while knowing (sciens).",
+      "The actual practical dictate actively causes the virtuous act.",
+      "Strictly, choice concerns means and intention concerns ends.",
+      "In the conditions of virtue, 'choice' means free elicitation of the act."
+    ],
+    "concepts": ["moral motive", "propter hoc", "scienter vs sciens", "electio", "intention", "free elicitation", "practical dictate"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e1806", "jacs34-w24064-d1e1580"]
+    }
+  },
+  "jacs34-w24064-d1e1965": {
+    "summary": "Infers that all primary moral goodness lies in the free act of the will. Explains the third condition: acting steadfastly does not mean never ceasing, or every virtuous act would be perpetual, but persevering as long as right reason dictates, as in fighting enemies for the full hour reason requires.",
+    "claims": [
+      "All primary moral goodness is in the free act of the will.",
+      "Acting steadfastly means persevering as long as right reason dictates, not acting perpetually."
+    ],
+    "concepts": ["primary goodness", "free act of will", "perseverance", "right reason"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e1830"]
+    }
+  },
+  "jacs34-w24064-d1e1998": {
+    "summary": "First difficulty with the condition of acting from prudence: opinion seems to suffice. Doctors disagree whether an act is good or usurious, yet one who acts on the opinion that it is good acts lawfully, and apparently virtuously and meritoriously, without certainty.",
+    "claims": [
+      "Opinion involves fear of the opposite and is not scientia.",
+      "One who acts on the opinion that something is good seems to act lawfully and even virtuously."
+    ],
+    "concepts": ["opinion", "certainty", "moral action", "usury", "disagreement among doctors"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e1965", "jacs34-w24064-d1e1580"]
+    }
+  },
+  "jacs34-w24064-d1e2038": {
+    "summary": "Second difficulty: invincible ignorance seems compatible with a good act. A man who invincibly believes Bertha is his wife and renders her the marital debt appears to act well and justly, though from error.",
+    "claims": [
+      "One acting from invincible ignorance seems to act morally well.",
+      "Invincible error is opposed to scientia."
+    ],
+    "concepts": ["invincible ignorance", "marital debt", "error", "justice"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e1998"]
+    }
+  },
+  "jacs34-w24064-d1e2064": {
+    "summary": "A difficulty about steadfastness: if reason dictates fighting for an hour and one stops halfway, the act was virtuous for the first half. Otherwise it would be in one's power to make a past virtuous act not virtuous, a power over the past that is impossible. So steadfastness is not required.",
+    "claims": [
+      "An act continued for part of the required time is virtuous during that part.",
+      "There is no natural power over the past.",
+      "So perseverance seems not to be required for a virtuous act."
+    ],
+    "concepts": ["perseverance", "power over the past", "temporal parts of acts", "virtuous act"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e1965"]
+    }
+  },
+  "jacs34-w24064-d1e2097": {
+    "summary": "A difficulty about choice: if choice means free elicitation, then an act free by contradiction but following necessarily from an effective volition of the end, such as the volition of a necessary means, would be good only extrinsically, since it is not freely elicited.",
+    "claims": [
+      "A volition of means that necessarily follows from an effective volition of the end is not freely elicited.",
+      "Such a volition would then be good only extrinsically."
+    ],
+    "concepts": ["free elicitation", "volition of means", "liberty of contradiction", "extrinsic goodness"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e1830"]
+    }
+  },
+  "jacs34-w24064-d1e2123": {
+    "summary": "Replies about acting knowingly. 'Scientia' here is not taken strictly as implying necessity, or one could never act well about contingents such as 'this debt must be paid' or 'alms must be given to this poor man', who is poor only contingently.",
+    "claims": [
+      "The scientia required for virtuous action does not imply necessity.",
+      "Practical judgments about contingents (e.g. almsgiving) are not necessary propositions."
+    ],
+    "concepts": ["scientia", "necessity", "contingent practical judgments", "acting knowingly"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e1998"]
+    }
+  },
+  "jacs34-w24064-d1e2154": {
+    "summary": "Second, 'scientia' does not mean evidence plus necessity. Many dictates by which we merit are believed, not evident: 'God must be loved above all' is held by many to be only believed, and 'this beatitude of clear vision must be desired' is held by faith, though 'beatitude in general is desirable' is evident. Acting in conformity with them is still good.",
+    "claims": [
+      "The scientia required for virtuous action does not imply evidence.",
+      "Many meritorious dictates are matters of faith, not evidence.",
+      "That God is to be loved above all is, for many, believed rather than evident.",
+      "Desire for beatitude in general is evident; desire for the beatitude of clear vision rests on faith."
+    ],
+    "concepts": ["evidence", "faith", "love of God above all", "beatitude", "merit", "practical dictate"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e2123"]
+    }
+  },
+  "jacs34-w24064-d1e2211": {
+    "summary": "Asks whether conformity to scientia at least implies certainty. Almain finds it more probable that it does not: conformity to opinion, assenting that something is good while fearing the opposite, suffices. So 'acting knowingly' is glossed as acting from a judgment, and scientia here means any true judgment, evident or not, certain or fearful.",
+    "claims": [
+      "Certainty is not required for a morally good act; opinion suffices.",
+      "An act conforming to an opinion that something is good is a good act.",
+      "Here, scientia means any true judgment, evident or inevident, certain or fearful."
+    ],
+    "concepts": ["opinion", "certainty", "moral judgment", "acting knowingly"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e2154"]
+    }
+  },
+  "jacs34-w24064-d1e2249": {
+    "summary": "Objection: acting against conscience is a sin, and so is acting against doubt. One who acts on an opinion fears the opposite, every fear is a doubt, and so they act against doubt and sin as if against conscience.",
+    "claims": [
+      "Acting against conscience is sinful.",
+      "Acting against doubt is sinful.",
+      "Objection: acting on opinion involves acting against fear of the opposite, which is doubt."
+    ],
+    "concepts": ["conscience", "doubt", "opinion", "fear of the opposite", "sin"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e2211"]
+    }
+  },
+  "jacs34-w24064-d1e2275": {
+    "summary": "Reply: all doctors agree that acting against doubt is a sin, though less than acting against conscience. Almain denies that acting on opinion is acting against doubt. Opining implies fear of the opposite, but from 'fears' to 'doubts' the consequence fails.",
+    "claims": [
+      "Acting against doubt is sinful, though less so than acting against conscience.",
+      "Acting on opinion is not acting against doubt.",
+      "Fearing the opposite does not entail doubting."
+    ],
+    "concepts": ["doubt", "opinion", "conscience", "formido"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e2249"]
+    }
+  },
+  "jacs34-w24064-d1e2299": {
+    "summary": "Distinguishes two kinds of doubt. One means opining, assenting with fear. One who assents that this should be done does not assent that it should not, since one cannot opine both contradictories. The other means considering a proposition while neither assenting nor dissenting, as with whether the stars are even. With Gregory, assent to one contradictory is, given advertence, dissent from the other, so the one who opines does not doubt in the second sense.",
+    "claims": [
+      "One sense of 'doubt' is opinion, i.e. assent with fear.",
+      "One cannot hold opinative assent to both contradictories.",
+      "In the second sense, doubt is the lack of both assent and dissent while considering a proposition.",
+      "Assent to one contradictory, with advertence to the other, entails dissent from it.",
+      "One who acts on opinion does not doubt in the second sense."
+    ],
+    "concepts": ["doubt", "opinion", "contradictories", "assent and dissent", "Gregory of Rimini"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e2275"]
+    }
+  },
+  "jacs34-w24064-d1e2349": {
+    "summary": "Takes up the case of invincible ignorance. Martin (Magistri?) holds that an act conforming to invincible ignorance is morally bad though not punishable: of the three dictates ('the debt must be paid to one's wife', 'this is my wife', and so 'the debt must be paid to this woman'), only conformity to the first is good, and the third falls on unsuitable matter, the object being a principal circumstance (Thomas). Almain disagrees: the volition follows necessarily from causes with no moral malice, so it has none. With Durandus: if the dictate cannot be overcome, one is obliged to pay, since not paying would be a sin, so the practical dictate 'the debt must be paid to this woman' is true. No invincible purely practical dictate is erroneous. Only the speculative judgment 'this is my wife' is false.",
+    "claims": [
+      "Martin holds that an act conforming to invincible error is morally bad though not culpable.",
+      "Object and end are the principal circumstances of moral goodness.",
+      "An effect that necessarily follows from causes without moral malice has no moral malice.",
+      "If a practical dictate is invincible, one is obliged to act on it.",
+      "According to Durandus, no invincible purely practical dictate is erroneous.",
+      "In such cases only the speculative judgment ('this is my wife') is false, while the practical dictate is true."
+    ],
+    "concepts": ["invincible ignorance", "erroneous conscience", "practical vs speculative judgment", "moral malice", "imputability", "object as circumstance", "marital debt"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e2038"]
+    }
+  },
+  "jacs34-w24064-d1e2549": {
+    "summary": "Applies the same reasoning to almsgiving: when the practical judgment 'alms must be given to this poor person' is invincible, it is true.",
+    "claims": [
+      "An invincible practical judgment that alms must be given to this person is true."
+    ],
+    "concepts": ["invincible ignorance", "practical judgment", "almsgiving"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e2349"]
+    }
+  },
+  "jacs34-w24064-d1e2558": {
+    "summary": "Objection: suppose the only judgment is 'the debt must be paid to this my wife', which is false, since it implies 'this is my wife'. Reply: it virtually contains a purely practical part ('pay this woman'), which is true, and a purely speculative part ('this is my wife'), which is false. For an act to be good it suffices that it conform to a true practical judgment, whether or not the speculative one is true. A practical judgment is true when things are as it signifies.",
+    "claims": [
+      "A compound practical judgment virtually includes a practical and a speculative component.",
+      "Falsity of the speculative component does not make the practical component false.",
+      "For an act to be good it suffices that it conform to a true practical judgment.",
+      "A practical judgment is true when things are as it signifies."
+    ],
+    "concepts": ["practical vs speculative judgment", "truth of practical judgment", "moral goodness", "invincible ignorance"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e2549", "jacs34-w24064-d1e2349"]
+    }
+  },
+  "jacs34-w24064-d1e2598": {
+    "summary": "Notes an alternative from Ockham and Gerson: the act conforms to the true judgment 'the debt must be paid to the woman I invincibly believe is my wife', and Ockham says conformity to the universal judgment suffices without the particular. But Almain judges that Durandus speaks more probably.",
+    "claims": [
+      "According to Ockham and Gerson, the act conforms to the true judgment about paying the woman one invincibly believes is one's wife.",
+      "According to Ockham, conformity to the universal judgment suffices.",
+      "Durandus's position is more probable."
+    ],
+    "concepts": ["invincible ignorance", "universal vs particular judgment", "Jean Gerson", "Ockham", "Durandus"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e2558"]
+    }
+  },
+  "jacs34-w24064-d1e2616": {
+    "summary": "On steadfastness: if one continues an act for half an hour, judging wrongly that it need not last a full hour, the act is certainly good in that half hour, since it conforms to right reason then. Its goodness does not depend on the future, so steadfastness and perseverance seem not to be required.",
+    "claims": [
+      "An act conforming to right reason during a period is good during that period.",
+      "The goodness of an act at one time does not depend on the future."
+    ],
+    "concepts": ["perseverance", "goodness of acts", "temporal independence", "right reason"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e2064"]
+    }
+  },
+  "jacs34-w24064-d1e2642": {
+    "summary": "Explains what the doctors mean by requiring steadfastness and perseverance: it is required to avoid all sin in that matter, since stopping before reason dictates would be sinful. But the act is good for the part already done. Perseverance is needed to avoid all fault, not for the earlier part's goodness.",
+    "claims": [
+      "Steadfastness is required to avoid all sin regarding a matter.",
+      "Stopping an act before reason dictates is sinful.",
+      "Perseverance is not required for the goodness of the earlier part of an act."
+    ],
+    "concepts": ["perseverance", "avoidance of sin", "right reason", "Aristotle"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e2616"]
+    }
+  },
+  "jacs34-w24064-d1e2679": {
+    "summary": "On free elicitation: an act following from other acts has a goodness distinct from theirs. Ockham, however, says the volition to suffer death to keep chastity has no goodness distinct from the volition to keep virginity. So Martin says that volition is an act of temperance, not fortitude, and that there is an act of martyrdom in every kind of virtue.",
+    "claims": [
+      "An act that follows from other powers' acts has its own distinct goodness.",
+      "According to Ockham, willing death to preserve chastity has no goodness distinct from willing chastity.",
+      "Martin holds that willing death for chastity is an act of temperance, not fortitude.",
+      "Martin holds that there is an act of martyrdom in every kind of virtue."
+    ],
+    "concepts": ["free elicitation", "distinct goodness", "martyrdom", "temperance", "fortitude", "chastity"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e2097"]
+    }
+  },
+  "jacs34-w24064-d1e2708": {
+    "summary": "Turns to the distinction of virtuous acts. An 'intrinsically good' act is not one that is necessarily virtuous, since no virtuous act exists necessarily. Taking 'intrinsically' as 'necessarily', no act is intrinsically virtuous.",
+    "claims": [
+      "No virtuous act exists necessarily.",
+      "If 'intrinsically' means 'necessarily', no act is intrinsically virtuous."
+    ],
+    "concepts": ["intrinsically good act", "necessity", "virtuous act"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064"]
+    }
+  },
+  "jacs34-w24064-d1e2724": {
+    "summary": "Some say no act is intrinsically virtuous because God alone could cause it without the will. Rather, an act is called intrinsically good because it cannot be vicious and cannot be elicited freely without being virtuous. Ockham argues from regress that some intrinsically virtuous act must exist and identifies it as an act having all the circumstances (end, prudence, etc.) as its object, which can never lack a circumstance (Dionysius: good comes from an integral cause). Following Thomas, critics object that a circumstance can become bad while the act stays the same: if God forbids almsgiving to Plato and Socrates still vincibly believes it right, the same act is now bad. Almain agrees such an act is not intrinsically good, since it becomes bad by reason of its object, the forbidden matter. Non-intrinsically good acts are good or bad only through an accompanying act.",
+    "claims": [
+      "An intrinsically good act cannot be vicious and cannot be freely elicited without being virtuous.",
+      "Ockham argues that, on pain of infinite regress, some act must be intrinsically virtuous.",
+      "According to Ockham, an intrinsically good act has all its circumstances as partial objects.",
+      "Good comes from an integral cause, when all circumstances concur.",
+      "An act with all circumstances as object can still become bad if its matter is forbidden.",
+      "Such an act becomes bad by reason of its object, not of a circumstance.",
+      "Non-intrinsically good acts are good or bad by the accompaniment of another act."
+    ],
+    "concepts": ["intrinsically good act", "circumstances as object", "infinite regress", "divine prohibition", "vincible error", "extrinsic goodness", "bonum ex integra causa"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e2708"]
+    }
+  },
+  "jacs34-w24064-d1e2905": {
+    "summary": "Asks, assuming there is an intrinsically good act, to which power it belongs: intellect, will, sense, or the executive (external) power.",
+    "claims": [],
+    "concepts": ["intrinsically good act", "powers of the soul", "executive power"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e2724"]
+    }
+  },
+  "jacs34-w24064-d1e2916": {
+    "summary": "Answers that only an act of the will is intrinsically good. An external act such as giving alms is the same whether commanded for God or for vainglory. A sensitive act cannot have God or right reason as its object, since sense cannot know them, so the same sensitive flight from pleasure can be commanded for God or for vainglory. So neither external nor sensitive acts are intrinsically good.",
+    "claims": [
+      "Only an act of the will can be intrinsically good.",
+      "The same external act can be commanded by a good or a bad volition.",
+      "The sensitive power cannot know God or right reason, so its acts cannot have them as objects.",
+      "The same sensitive act can be commanded for God or for vainglory."
+    ],
+    "concepts": ["intrinsically good act", "external act", "sensitive appetite", "commanded act", "vainglory"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e2905", "jacs34-w28959-d1e665"]
+    }
+  },
+  "jacs34-w24064-d1e2975": {
+    "summary": "Likewise, no act of the intellect is intrinsically good, since any cognition commanded by a good volition can be commanded by a bad one. So only acts of the will are intrinsically good.",
+    "claims": [
+      "No act of the intellect is intrinsically good.",
+      "Any cognition can be commanded by a bad volition."
+    ],
+    "concepts": ["intrinsically good act", "intellect", "commanded act"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e2916"]
+    }
+  },
+  "jacs34-w24064-d1e2993": {
+    "summary": "Objection, 'worn in the schools': by the same argument no act of the will is intrinsically good. The will can command its own acts by a reflex act, so Socrates could will to continue his love of God above all for vainglory, making it bad by a bad commanding act.",
+    "claims": [
+      "The will can command its own direct acts by reflex acts.",
+      "Objection: any act of the will can be made bad by a bad commanding act."
+    ],
+    "concepts": ["reflex act of will", "commanded act", "love of God above all", "vainglory", "intrinsically good act"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e2975"]
+    }
+  },
+  "jacs34-w24064-d1e3035": {
+    "summary": "Almain replies that it is contradictory to will to love God for vainglory and to love God above all. A love commanded for vainglory proceeds from the desire for vainglory, as a volition of means from that of the end, so God is then loved for something else and that thing is loved more ('propter quod unumquodque, et illud magis'). So the love of God above all cannot be bad, either as commanded or as elicited.",
+    "claims": [
+      "It is contradictory to love God above all and to love God for the sake of vainglory.",
+      "What is loved for the sake of something else is loved less than that other thing.",
+      "The love of God above all cannot be made bad by a commanding act or as elicited."
+    ],
+    "concepts": ["love of God above all", "vainglory", "means and end", "propter quod unumquodque", "intrinsically good act"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e2993"]
+    }
+  },
+  "jacs34-w24064-d1e3090": {
+    "summary": "Asks why the circumstances are called circumstances of the act if they are its objects. They are circumstances of the external act and objects of the internal act: in giving alms for God because reason dictates, God is the final circumstance of the giving and the object of the volition. Also, the object itself is a circumstance of the internal act, so being both circumstance and partial object is not incoherent.",
+    "claims": [
+      "Circumstances such as end and prudence are circumstances of the external act and objects of the internal act.",
+      "God is the final circumstance of the external act but an object of the internal volition.",
+      "The object is itself one of the circumstances of the internal act."
+    ],
+    "concepts": ["circumstances", "object of the act", "internal vs external act", "end"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e2724"]
+    }
+  },
+  "jacs34-w24064-d1e3135": {
+    "summary": "Raises a difficulty: if an intrinsically good act must have all circumstances, including prudence, as object, then a reflexive cognition of prudence must precede it, since the will does not tend to the unknown. But it seems absurd that no one acts well without reflecting on their dictate, since simple people, and usually the learned, only consider 'this is to be done'.",
+    "claims": [
+      "The will cannot tend to what is unknown.",
+      "Simple people, and usually the learned, act without reflecting on their own prudential dictate.",
+      "So it seems a virtuous act need not have prudence as its object."
+    ],
+    "concepts": ["prudence as object", "reflexive cognition", "intrinsically good act", "moral psychology"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e3090"]
+    }
+  },
+  "jacs34-w24064-d1e3172": {
+    "summary": "Almain holds with Scotus (IV, on matrimony) that there is an intrinsically good act: love of God above all, since 'God is to be loved above all' is necessary and God could not forbid his own love. Second, a good act does not require having prudence as object, or a coexisting act that does. Someone who sees Plato's need, dictates that Plato should be helped for God's sake without reflecting on the dictate, and deliberately helps acts well, as Ockham seems not to allow. The act is good by its own goodness.",
+    "claims": [
+      "Love of God above all is an intrinsically good act.",
+      "'God is to be loved above all' is a necessary dictate.",
+      "God cannot forbid love of himself.",
+      "A good act need not have prudence as its object.",
+      "A good act need not be accompanied by an act having prudence as object."
+    ],
+    "concepts": ["love of God above all", "intrinsically good act", "divine prohibition", "prudence as object", "Scotus"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e3135"]
+    }
+  },
+  "jacs34-w24064-d1e3246": {
+    "summary": "Third, it is nonetheless possible for some act to have prudence as its object.",
+    "claims": [
+      "Some acts can have prudence as their object."
+    ],
+    "concepts": ["prudence as object"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e3172"]
+    }
+  },
+  "jacs34-w24064-d1e3253": {
+    "summary": "Explains how: one cognition can be a confused, or as many say a distinct complex, cognition of itself, as with insolubles, though not an incomplex one. The dictate 'alms must be given to Plato for God's sake because right reason dictates it' can bear on itself, so a volition conforming to it has the dictate as a partial object. Such a volition is good, though this is not required.",
+    "claims": [
+      "A cognition can be a confused, or distinct complex, cognition of itself.",
+      "A cognition cannot be an incomplex cognition of itself.",
+      "A self-referential prudential dictate can make prudence a partial object of the volition conforming to it.",
+      "Having prudence as partial object is possible but not required for a good act."
+    ],
+    "concepts": ["self-reference", "insolubles", "confused vs distinct cognition", "complex vs incomplex cognition", "prudence as object"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e3246"]
+    }
+  },
+  "jacs34-w24064-d1e3292": {
+    "summary": "Concludes that such a volition does not need a cognition distinct from prudence by which the intellect reflects on prudence, as the schools argue. Prudence reflects on itself, since one cognition can be distinctly complex and confusedly incomplex of itself. With only 'alms must be given for God's sake', the act lacks prudence as object; with '...because right reason dictates it', it has prudence as object without another cognition.",
+    "claims": [
+      "No cognition distinct from prudence is needed for the intellect to reflect on prudence.",
+      "Prudence can reflect upon itself.",
+      "Whether an act has prudence as object depends on the content of the dictate."
+    ],
+    "concepts": ["self-reflection of cognition", "prudence", "reflexive cognition"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e3253"]
+    }
+  },
+  "jacs34-w24064-d1e3329": {
+    "summary": "Gives Almain's reason that a morally good act need not have prudence as object. Otherwise no one could enjoy God (fruitio) by a good act without also using a creature. The act bearing on prudence would be either use, which proves the point, or enjoyment of a creature, which is bad. Yet many merit regarding God without thinking of any creature. It suffices that prudence be a partial, assisting cause, and being a partial cause does not make it a partial object, as cognition causes volition without being its object.",
+    "claims": [
+      "If good acts had to bear on prudence, no one could enjoy God without also using a creature.",
+      "Enjoyment of a creature is a bad act.",
+      "There can be enjoyment of God without use of creatures.",
+      "Prudence need only be a partial and assisting cause of a virtuous act.",
+      "Being a partial cause of a volition does not make something its partial object."
+    ],
+    "concepts": ["fruitio", "usus", "prudence as cause vs object", "merit", "partial cause", "partial object"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e3292"]
+    }
+  },
+  "jacs34-w24064-d1e3389": {
+    "summary": "Argues that not every act having all the circumstances as object is intrinsically good. Some objects are suitable only contingently. A Saracen's wife is suitable for marital relations by right reason, but the marriage can be dissolved if one spouse converts. If he still vincibly believes she is his wife, his judgment and conforming volition stay the same and still have all circumstances as object, yet the act has become bad. So an act with all circumstances as object can become bad, since one circumstance can become bad.",
+    "claims": [
+      "Some objects suit right reason only contingently.",
+      "A marriage between unbelievers can be dissolved by one spouse's conversion.",
+      "The same judgment and volition can be first right and later erroneous as circumstances change.",
+      "An act having all circumstances as object can become bad.",
+      "Not every act with all circumstances as object is intrinsically good."
+    ],
+    "concepts": ["intrinsically good act", "contingent suitability", "Pauline privilege", "vincible error", "circumstances", "marriage"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e2724", "jacs34-w24064-d1e3329"]
+    }
+  },
+  "jacs34-w24064-d1e3483": {
+    "summary": "Concludes as more probable that having all the circumstances as object does not make an act intrinsically good, and that the only intrinsically good act is the love of God above all, since God could not forbid love of himself.",
+    "claims": [
+      "Having all circumstances as object does not make an act intrinsically good.",
+      "The only intrinsically good act is love of God above all.",
+      "God cannot forbid love of himself."
+    ],
+    "concepts": ["intrinsically good act", "love of God above all", "divine prohibition"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e3389", "jacs34-w24064-d1e3172"]
+    }
+  },
+  "jacs34-w24064-d1e3499": {
+    "summary": "Reports de Castro's view that no act is intrinsically good, because any act can be continued against an erroneous dictate, or because of a supervening prohibition. Almain finds this very probable but holds that one can defend love of God above all as the only intrinsically good act, if God cannot forbid his own love.",
+    "claims": [
+      "De Castro holds that no act is intrinsically good.",
+      "Any act can be continued against an erroneous dictate.",
+      "It can be defended that love of God above all is the only intrinsically good act."
+    ],
+    "concepts": ["intrinsically good act", "erroneous dictate", "divine prohibition", "love of God above all"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e3483"]
+    }
+  },
+  "jacs34-w24064-d1e3528": {
+    "summary": "Raises a difficulty about acts conforming to necessary dictates. Some prudential dictates are contingent ('alms should be given to the poor for God's sake', since God could forbid it or even command the poor man's death). Others are necessary and negative ('God's command is not to be transgressed', 'an innocent is not to be killed on one's own authority'). So the nolition 'I do not will to transgress God's command, because reason dictates it' seems necessarily good: it cannot exist without that necessarily true dictate.",
+    "claims": [
+      "Some prudential dictates are contingent, since God could forbid or command otherwise.",
+      "Some negative prudential dictates are necessary, such as 'God's command is not to be transgressed'.",
+      "An act conforming to a true dictate is good.",
+      "Objection: a nolition that cannot exist without a necessary true dictate is necessarily good."
+    ],
+    "concepts": ["necessary vs contingent dictates", "negative precepts", "divine command", "intrinsically good act", "nolition"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e3499"]
+    }
+  },
+  "jacs34-w24064-d1e3598": {
+    "summary": "Denies that a nolition conforming to a necessary dictate is itself necessary, that is, necessarily good.",
+    "claims": [
+      "A nolition conforming to a necessary dictate is not thereby necessarily good."
+    ],
+    "concepts": ["necessary dictate", "nolition", "intrinsically good act"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e3528"]
+    }
+  },
+  "jacs34-w24064-d1e3605": {
+    "summary": "Distinguishes two ways of conforming to a dictate. Immediately and properly, one makes things as dictated: conforming to 'God is not to be hated' is simply not hating God. The omission of hatred of God can never be bad, since such hatred cannot be commanded. In the other way, one positively wills or nills what is dictated. Such an act (e.g. nilling to transgress God's command) is not necessarily good, because it may conflict with another true dictate, since God could forbid that nolition. So it is only contingently good. Both positions, that there is and that there is no intrinsically good act, are easily defended.",
+    "claims": [
+      "One can conform to a dictate either by doing (or not doing) what it dictates, or by positively willing or nilling accordingly.",
+      "Not hating God conforms immediately to 'God is not to be hated', and this omission can never be bad.",
+      "God can forbid a particular nolition even when the dictate it conforms to is necessary.",
+      "A good act requires conformity to a true dictate and no conflict with any other true dictate.",
+      "A positive nolition conforming to a necessary dictate is only contingently good.",
+      "Both the existence and non-existence of intrinsically good acts can be defended."
+    ],
+    "concepts": ["conformity to dictate", "omission", "hatred of God", "divine prohibition", "contingent goodness", "intrinsically good act"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e3598"]
+    }
+  },
+  "jacs34-w24064-d1e3704": {
+    "summary": "Asks whether there are indifferent acts. Ockham and all doctors except Thomas and Gregory say yes. A free act elicited from bare apprehension without a dictate, in matter not evil, is neither good nor bad. And since the precept to refer all acts to God is affirmative and does not bind at every moment, someone moved by natural pity to give alms without thinking of God does not sin, yet (if at least virtual referral is required) does not act well either. Omitting a circumstance that is not under precept at the time does not make an act bad but does keep it from being good. Almain thinks this view, that indifferent acts exist, more probable.",
+    "claims": [
+      "Ockham and most doctors, except Thomas and Gregory, admit indifferent acts.",
+      "An act freely elicited without a dictate, in non-evil matter, is neither good nor bad.",
+      "The precept to refer acts to God is affirmative and does not bind at every moment.",
+      "Almsgiving from natural pity without reference to God, when not obliged, is not sinful.",
+      "Omitting a circumstance not then under precept does not make an act bad but prevents it from being good.",
+      "Indifferent acts exist."
+    ],
+    "concepts": ["indifferent acts", "affirmative precept", "referral to God", "natural pity", "moral goodness"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e3605"]
+    }
+  },
+  "jacs34-w24064-d1e3782": {
+    "summary": "Holds that an intrinsically virtuous act produces an intrinsically virtuous habit that inclines to such acts, and a habit inclining to indifferent acts is indifferent. Objection: habits follow acts by natural necessity, not freely, so they cannot be praised or blamed. Reply: acts are in our power, so habits from vicious acts are blamed on that account. But no habit is meritorious or demeritorious in itself. We merit only through acts, effectively through the habit as efficient cause but not formally. So lacking a habit is not formally a demerit, and lacking grace is not formally a sin, though lacking the disposition can be.",
+    "claims": [
+      "An intrinsically virtuous act produces an intrinsically virtuous habit.",
+      "A habit inclining to indifferent acts is indifferent.",
+      "Habits follow acts by natural necessity.",
+      "Habits are blamed or praised because of the acts that produce them, which are in our power.",
+      "No habit is formally meritorious or demeritorious; only acts are.",
+      "We merit through habits only effectively, as efficient causes of acts.",
+      "The lack of grace is not formally a sin, though the lack of the disposition for it can be demeritorious."
+    ],
+    "concepts": ["virtuous habit", "indifferent habit", "merit and demerit", "praise and blame", "lack of grace", "disposition"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e3704", "jacs34-w24064-d1e2724"]
+    }
+  },
+  "jacs34-w24064-d1e3850": {
+    "summary": "Second article, the main conclusion: virtue is neither a power nor a passion but a habit (Aristotle, Ethics II.5). It is not a power, because we are called good by virtue but not formally by our powers, which come from nature and are neither praised nor blamed. It is not a passion, because we are not praised or blamed for passions in themselves.",
+    "claims": [
+      "Virtue is neither a power nor a passion but a habit.",
+      "No one is formally good or bad through their powers.",
+      "Powers are from nature, and we are not praised or blamed for them.",
+      "We are not praised or blamed for passions in themselves."
+    ],
+    "concepts": ["definition of virtue", "power", "passion", "habit", "praise and blame"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e532", "jacs34-w24064-d1e431", "jacs34-w24064-d1e516"]
+    }
+  },
+  "jacs34-w24064-d1e3887": {
+    "summary": "Asks whether some passions are good and some bad (anger bad, hope good). Passions in the strictest sense, toward which the soul is purely passive, have no formal goodness or malice, since they are neither free nor produced immediately by the will but by the act. The acts producing them are good or bad, and when 'passion' is taken for the act, we are praised or blamed by it. Virtue is from choice, passion is not. The third part follows by elimination: the soul contains only passion, power, and habit, so virtue is a habit, an elective habit conforming to right reason. 'Elective' means inclining to free production of the act, not to choice in the strict sense.",
+    "claims": [
+      "Passions in the strict sense are neither formally good nor bad.",
+      "Strict passions are produced immediately by acts, not by the will.",
+      "The acts that produce passions are good or bad.",
+      "Virtue arises from choice; passion does not.",
+      "Since the soul contains only passion, power, and habit, and virtue is neither of the first two, virtue is a habit.",
+      "Virtue is an elective habit conforming to right reason.",
+      "'Elective' here means inclining to free production of the act."
+    ],
+    "concepts": ["passion", "moral goodness", "choice", "elective habit", "right reason", "definition of virtue"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e3850", "jacs34-w24064-d1e431"]
+    }
+  },
+  "jacs34-w24064-d1e3950": {
+    "summary": "Asks whether, as a virtuous act must conform to actual prudence, a virtuous habit must conform to habitual prudence. Ockham (IV) says no: God can suspend the activity of one of two agents and not the other, so he can suspend the act of right reason while letting the will act in conformity. Habits of temperance would then form without a habit of prudence. Such a habit is a virtue, since it comes from virtuous acts and inclines to them. So habitual prudence need not coexist with virtue, though actual prudence must.",
+    "claims": [
+      "God can suspend the activity of one of two co-agents without suspending the other.",
+      "A habit of temperance could be generated without a corresponding habit of prudence.",
+      "Such a habit is still a virtue.",
+      "Habitual prudence need not coexist with moral virtue.",
+      "Actual prudence must coexist with the virtuous act."
+    ],
+    "concepts": ["connection of virtues", "habitual prudence", "actual prudence", "divine power", "temperance", "Ockham"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e3887", "jacs34-w24064-d1e1580"]
+    }
+  },
+  "jacs34-w24064-d1e4013": {
+    "summary": "Third article, first doubt: in which powers are habits found (will, intellect, sensitive appetite, cognitive sense, executive or bodily powers)? Gabriel, from Ockham, gives conclusions. The first, against Thomas, is that there is a habit in the bodily or executive power, in the sense of a disposition to operation (not to nature, like beauty). Experience shows that after practice a harpist plays more easily and readily, so a quality remains from those operations that inclines to similar acts, which is a habit. Since the acts of plucking belong to an executive bodily power, so does the habit.",
+    "claims": [
+      "According to Gabriel, against Thomas, habits exist in executive bodily powers.",
+      "A habit can be a disposition to operation, unlike beauty, which is a disposition to nature.",
+      "A harpist's improved facility shows a quality remaining from practice.",
+      "If the acts are of a bodily power, so is the resulting habit."
+    ],
+    "concepts": ["subject of habit", "executive power", "bodily habit", "disposition", "skill", "harpist"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e856"]
+    }
+  },
+  "jacs34-w24064-d1e4086": {
+    "summary": "Gives Thomas's reply, which Almain accepts: the harpist's habit is not in the body but is produced by the soul's acts that move the body. Animal motion always involves an act of the soul, and the soul's act, not the bodily movement, causes the habit. So the art of harp-playing is in the soul. Almain finds Thomas's opinion more probable: there are no habits in the body, only in the soul.",
+    "claims": [
+      "The habit of a skilled harpist is in the soul, not the body.",
+      "Every animal motion involves an act of the soul.",
+      "Bodily motion does not cause habits; the soul's acts do.",
+      "There are no habits in the body, only in the soul."
+    ],
+    "concepts": ["subject of habit", "bodily habit", "art", "animal motion", "soul"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e4013"]
+    }
+  },
+  "jacs34-w24064-d1e4121": {
+    "summary": "Second conclusion: habits must be posited in both the intellective and sensitive cognitive powers. In the intellect, habits are needed for the very possibility of the act, unlike in the will. After intuiting an object one can form a distinct, incomplex abstractive cognition of it when it is absent, which one could not do before, so something remains that is a habit. Ockham calls it a habit, not a species, and posits an abstractive cognition alongside the intuitive one to cause it. The sense likewise recognizes absent objects, though this is less certain than intellectual memory. Also, after assenting to a conclusion through demonstration, one later assents without the demonstration, which requires a residual habit. So in cognitive powers habits are needed for the act itself, not only for its intensity.",
+    "claims": [
+      "Habits exist in both the intellective and the sensitive cognitive powers.",
+      "In cognitive powers, habits are needed for the very possibility of certain acts.",
+      "In the will, habits are not needed for the possibility of the act.",
+      "After intuition, a habit enables distinct abstractive cognition of an absent object.",
+      "According to Ockham, what remains is a habit, not a species, caused by an abstractive cognition coexisting with intuition.",
+      "Later assent to a demonstrated conclusion without the demonstration requires a residual habit."
+    ],
+    "concepts": ["cognitive habit", "intuitive cognition", "abstractive cognition", "species", "memory", "demonstration", "necessity of habit for act"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e4086", "jacs34-w24064-d1e1091"]
+    }
+  },
+  "jacs34-w24064-d1e4290": {
+    "summary": "Third conclusion: it cannot be evidently proved that habits must be posited in the sensitive appetite. After repeated acts the appetite is more inclined, but that inclination could come from bodily change alone (medicine, drink, illness, health), so it cannot be evidently shown to come from acts, as the definition of habit requires.",
+    "claims": [
+      "It cannot be evidently proved that habits exist in the sensitive appetite.",
+      "Increased sensitive inclination might be caused by bodily change alone.",
+      "Bodily changes such as medicine or illness can alter sensitive inclinations."
+    ],
+    "concepts": ["sensitive appetite", "habit", "bodily change", "evidence", "complexion"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e4121"]
+    }
+  },
+  "jacs34-w24064-d1e4347": {
+    "summary": "Fourth conclusion, the crux: it is more probable and reasonable that there are habits in the sensitive appetite. When the will repeatedly makes the sense flee a pleasant object contrary to reason, the sense later flees more easily without any bodily change, and the person becomes temperate. The sensitive appetite is purely natural (it exists in brutes), yet under different dispositions it produces contrary acts. Augustine notes that wild beasts are tamed by fear of blows, and a dog refrains from meat when threatened. A power not fixed to one operation can take habits. The will's command is an immediate efficient cause of sensitive flight, so the sensitive act is extrinsically good or bad according to the will's command.",
+    "claims": [
+      "It is more probable that habits exist in the sensitive appetite.",
+      "Repeated sensitive flight commanded by the will produces greater facility without bodily change.",
+      "The sensitive appetite is purely natural, as shown by its presence in brutes.",
+      "The sensitive appetite can produce contrary acts under different dispositions.",
+      "Brutes can be trained by fear to refrain from desirable objects.",
+      "A power able to do contrary operations under different dispositions can have habits.",
+      "The will's command is an immediate efficient cause of sensitive flight.",
+      "Sensitive acts are extrinsically good or bad according to the will's command."
+    ],
+    "concepts": ["sensitive appetite", "habit", "temperance", "command of the will", "training of animals", "extrinsic goodness", "contrary dispositions"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e4290", "jacs34-w24064-d1e788"]
+    }
+  },
+  "jacs34-w24064-d1e4562": {
+    "summary": "Fifth conclusion: habits must be posited in the will. Though the will, being free, can perform its act without prior acts, it cannot do so as easily or perhaps as intensely, so something left by prior acts makes it readier, which is a habit. So habits are found in all powers that are cognitive or presuppose cognition.",
+    "claims": [
+      "Habits exist in the will.",
+      "The will can act without a habit but not as easily or intensely.",
+      "Habits exist in all powers that are cognitive or presuppose cognition."
+    ],
+    "concepts": ["will", "habit", "freedom", "facility", "intensity"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e4347"]
+    }
+  },
+  "jacs34-w24064-d1e4601": {
+    "summary": "Second doubt: what are habits for? Moralists commonly say for acting pleasurably, readily, and easily. Gabriel argues this is not true of all habits. A habit does not itself cause delight, since it immediately causes only similar acts, and not every habit inclines to an act causing delight: speculative delight comes from complacency, not the speculation, and habits of nolition or hatred cause sorrow. So habits exist sometimes for the substance of the act (intellectual habits), sometimes for its greater intensity, and to determine the power, not for delight.",
+    "claims": [
+      "Moralists commonly hold that habits make one act pleasurably, readily, and easily.",
+      "According to Gabriel, a habit does not immediately cause delight.",
+      "Not every habit inclines to an act that causes delight.",
+      "Delight in speculation comes from complacency, not from speculation itself.",
+      "Habits exist sometimes for the substance of the act, sometimes for its intensity, and to determine the power."
+    ],
+    "concepts": ["function of habit", "delight", "facility", "speculation", "complacency", "intensity", "determination of power"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e4562", "jacs34-w24064-d1e975"]
+    }
+  },
+  "jacs34-w24064-d1e4683": {
+    "summary": "Third doubt: is a habit's inclination the habit itself or something distinct? Gabriel cites Ockham's hard-to-understand view that it is distinct. A sleeping person with a bad habit is not inclined to bad acts, but on waking is, so something new must account for the change, and it is not the habit, which was always there. Likewise a heavy body in its natural place is not inclined there but is when removed, so something new is caused. Almain says he can hardly understand what this inclination would be.",
+    "claims": [
+      "Ockham holds that the inclination of a habit is distinct from the habit.",
+      "A sleeping person with a habit is not actually inclined to its act.",
+      "A heavy body is inclined to its natural place only when outside it.",
+      "It is hard to understand what such a distinct inclination would be."
+    ],
+    "concepts": ["inclination of habit", "Ockham", "Gabriel Biel", "natural place", "sleep"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e4601"]
+    }
+  },
+  "jacs34-w24064-d1e4755": {
+    "summary": "Distinguishes two senses of inclination: as potency to receive, as matter is inclined to any substantial form, and as potency both to receive and to act, in which sense matter is not inclined to form, since it cannot act.",
+    "claims": [
+      "Something can be inclined as being in potency to receive.",
+      "Something can be inclined as being in potency to act as well as receive.",
+      "Matter is inclined to form only in the first sense."
+    ],
+    "concepts": ["inclination", "passive potency", "active potency", "prime matter", "substantial form"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e4683"]
+    }
+  },
+  "jacs34-w24064-d1e4775": {
+    "summary": "Argues against Ockham's distinct inclination. When a temperate person wakes, what newly arises is either the act or something else. It is not the act, since inclination is naturally prior to acting. If something else, it must be caused by the habit, but a habit causes only acts like those that generated it, so it would have to be the act. And since the soul contains only powers, passions, and habits, the inclination would have to be a passion or operation, which was shown false. It might be a natural first movement preceding the free act, which would be hard to refute, but habits immediately produce only free acts, and there is no such movement in the sensitive appetite or in scientific habits distinct from assent.",
+    "claims": [
+      "Inclination is naturally prior to the act.",
+      "A habit produces only acts of the same species as those that generated it.",
+      "A distinct inclination would have to be a passion or operation, which is untenable.",
+      "Identifying inclination with a natural first movement before the free act is hard to refute but problematic.",
+      "Habits immediately produce only free acts."
+    ],
+    "concepts": ["inclination of habit", "first movements", "natural priority", "power, passion, habit", "scientific habit"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e4755", "jacs34-w24064-d1e4683"]
+    }
+  },
+  "jacs34-w24064-d1e4890": {
+    "summary": "Against Ockham, Almain holds that a habit's inclination is nothing but the habit. A sleeping person has the habit but is not inclined because the habit inclines only when all the causes required for the act are present, even if they do not necessitate it. Cognition of the object is one of them, so just as the habit's acting depends on cognition, so does its inclining. To incline is to strive (so to speak) to produce the act, as a stone strives to fall even when it does not. A habit does not strive when a required cause is missing or when a free cause does not concur.",
+    "claims": [
+      "The inclination of a habit is nothing but the habit itself.",
+      "A habit inclines only when all required causes of its act are present.",
+      "Cognition of the object is a required cause, so a habit does not incline without it.",
+      "To incline is to strive to produce the act, even if the act does not occur.",
+      "A habit does not incline when a required cause is absent."
+    ],
+    "concepts": ["inclination of habit", "required causes", "cognition", "conatus", "sleep"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e4775"]
+    }
+  },
+  "jacs34-w24064-d1e4971": {
+    "summary": "Resolution: a habit is its own inclination. It does not actually incline when a required cause is missing, but when all causes are present it is said to incline even if the act does not follow, because of an impediment or because a free cause does not concur.",
+    "claims": [
+      "A habit is identical with its inclination.",
+      "A habit does not actually incline when a required cause is missing.",
+      "When all causes are present, the habit inclines even if an impediment or a non-concurring free cause prevents the act."
+    ],
+    "concepts": ["inclination of habit", "impediment", "free cause"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w24064-d1e4890"]
+    }
+  },
+  "jacs34-w24064": {
+    "summary": "Opening the treatment of the virtues in Book III, this question asks whether virtue is a habit, a power, or a passion, and becomes a broad treatise on habits and morally good action. Almain defines passion (broadly, any appetitive act presupposing cognition; strictly, what the soul undergoes purely passively and what passes with the act), operation, power, and habit: a hard-to-remove quality generated by vital acts that partially and efficiently co-causes similar acts with the power. Against Durandus, he defends the habit's efficient causality and resolves Wodeham's infinite-intensification puzzle. He examines Thomas's account of the subjects of habit (none where a power is fixed to one act or acts only by supernatural elevation; royal vs despotic rule over the sense). He sets out the conditions of a virtuous act: acting knowingly (actual, not merely aptitudinal or habitual, conformity to prudence, where opinion suffices), from free choice and for that reason, and with perseverance. Following Durandus, he holds that acts conforming to invincible ignorance are good because the invincible practical dictate is true. He argues that only acts of the will can be intrinsically good and finds the love of God above all the only plausible candidate. He also holds that good acts need not take prudence as object, that indifferent acts exist, and that habits are neither meritorious nor demeritorious in themselves. The main conclusion is that virtue is an elective habit conforming to right reason, not a power or passion, and habitual prudence is not essential to it. Finally he locates habits in the intellect, the will, and (probably) the sensitive appetite but not in the body, says they exist for the substance or intensity of the act rather than delight, and, against Ockham, identifies a habit's inclination with the habit itself.",
+    "claims": [
+      "Virtue is a habit, not a power or passion.",
+      "Virtue is an elective habit conforming to right reason.",
+      "A habit is a partial efficient cause of its acts together with the power.",
+      "Every act, however weak, produces something of the same species as a habit.",
+      "A virtuous act requires actual conformity to a prudential dictate, free elicitation for its own sake, and perseverance as long as reason dictates.",
+      "Opinion, not certainty, suffices for the dictate a good act conforms to.",
+      "Acts conforming to invincibly erroneous judgments can be morally good, because the invincible practical dictate is true.",
+      "Only acts of the will can be intrinsically good; the love of God above all is plausibly the only one.",
+      "Indifferent acts exist.",
+      "Habits are not formally meritorious or demeritorious.",
+      "Habits exist in the intellect, the will, and probably the sensitive appetite, but not in the body.",
+      "The inclination of a habit is identical with the habit."
+    ],
+    "concepts": ["virtue", "habit", "passion", "power", "operation", "efficient causality of habit", "conditions of virtuous action", "prudence", "invincible ignorance", "intrinsically good act", "indifferent acts", "love of God above all", "subject of habit", "inclination of habit", "sensitive appetite"],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "jacs34-w24064-d1e106", "jacs34-w24064-d1e111", "jacs34-w24064-d1e181", "jacs34-w24064-d1e252",
+        "jacs34-w24064-d1e374", "jacs34-w24064-d1e431", "jacs34-w24064-d1e516", "jacs34-w24064-d1e532",
+        "jacs34-w24064-d1e543", "jacs34-w24064-d1e568", "jacs34-w24064-d1e586", "jacs34-w24064-d1e615",
+        "jacs34-w24064-d1e644", "jacs34-w24064-d1e657", "jacs34-w24064-d1e688", "jacs34-w24064-d1e705",
+        "jacs34-w24064-d1e740", "jacs34-w24064-d1e788", "jacs34-w24064-d1e856", "jacs34-w24064-d1e902",
+        "jacs34-w24064-d1e904", "jacs34-w24064-d1e957", "jacs34-w24064-d1e975", "jacs34-w24064-d1e1021",
+        "jacs34-w24064-d1e1091", "jacs34-w24064-d1e1202", "jacs34-w24064-d1e1213", "jacs34-w24064-d1e1240",
+        "jacs34-w24064-d1e1253", "jacs34-w24064-d1e1303", "jacs34-w24064-d1e1375", "jacs34-w24064-d1e1440",
+        "jacs34-w24064-d1e1505", "jacs34-w24064-d1e1556", "jacs34-w24064-d1e1580", "jacs34-w24064-d1e1806",
+        "jacs34-w24064-d1e1830", "jacs34-w24064-d1e1965", "jacs34-w24064-d1e1998", "jacs34-w24064-d1e2038",
+        "jacs34-w24064-d1e2064", "jacs34-w24064-d1e2097", "jacs34-w24064-d1e2123", "jacs34-w24064-d1e2154",
+        "jacs34-w24064-d1e2211", "jacs34-w24064-d1e2249", "jacs34-w24064-d1e2275", "jacs34-w24064-d1e2299",
+        "jacs34-w24064-d1e2349", "jacs34-w24064-d1e2549", "jacs34-w24064-d1e2558", "jacs34-w24064-d1e2598",
+        "jacs34-w24064-d1e2616", "jacs34-w24064-d1e2642", "jacs34-w24064-d1e2679", "jacs34-w24064-d1e2708",
+        "jacs34-w24064-d1e2724", "jacs34-w24064-d1e2905", "jacs34-w24064-d1e2916", "jacs34-w24064-d1e2975",
+        "jacs34-w24064-d1e2993", "jacs34-w24064-d1e3035", "jacs34-w24064-d1e3090", "jacs34-w24064-d1e3135",
+        "jacs34-w24064-d1e3172", "jacs34-w24064-d1e3246", "jacs34-w24064-d1e3253", "jacs34-w24064-d1e3292",
+        "jacs34-w24064-d1e3329", "jacs34-w24064-d1e3389", "jacs34-w24064-d1e3483", "jacs34-w24064-d1e3499",
+        "jacs34-w24064-d1e3528", "jacs34-w24064-d1e3598", "jacs34-w24064-d1e3605", "jacs34-w24064-d1e3704",
+        "jacs34-w24064-d1e3782", "jacs34-w24064-d1e3850", "jacs34-w24064-d1e3887", "jacs34-w24064-d1e3950",
+        "jacs34-w24064-d1e4013", "jacs34-w24064-d1e4086", "jacs34-w24064-d1e4121", "jacs34-w24064-d1e4290",
+        "jacs34-w24064-d1e4347", "jacs34-w24064-d1e4562", "jacs34-w24064-d1e4601", "jacs34-w24064-d1e4683",
+        "jacs34-w24064-d1e4755", "jacs34-w24064-d1e4775", "jacs34-w24064-d1e4890", "jacs34-w24064-d1e4971"
+      ]
+    }
+  }
+}

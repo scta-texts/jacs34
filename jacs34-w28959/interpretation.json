@@ -1,0 +1,440 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-10-10T18:31:44Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "f7b1390",
+    "generation_method": "hierarchical",
+    "source_file": "cod-jay12a_jacs34-w28959.xml"
+  },
+  "jacs34-w28959-d1e110": {
+    "summary": "A rubric marking the start of the second question of distinction 23.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-Hd1e101"]
+    }
+  },
+  "jacs34-w28959-d1e115": {
+    "summary": "States the question on the production of habit: whether every act produces a habit, and whether every virtuous act, however intense or weak, is enough to produce the quality that is a habit, or a part of it, or something of the same species as it.",
+    "claims": [],
+    "concepts": ["habit", "generation of habit", "virtuous act", "intensity and remission"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-Hd1e103"]
+    }
+  },
+  "jacs34-w28959-d1e144": {
+    "summary": "Reports the older view (Thomas and others) that the first acts produce nothing unless very intense, and that a habit is produced only by a later act (the twentieth or hundredth) acting in virtue of the many earlier ones, like the water-drop that eventually hollows a stone.",
+    "claims": [
+      "According to the older view, early weak acts produce nothing toward a habit.",
+      "On that view, a habit is produced by a later act in virtue of many preceding acts."
+    ],
+    "concepts": ["generation of habit", "cumulative causation", "intensity of act"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e115"]
+    }
+  },
+  "jacs34-w28959-d1e167": {
+    "summary": "Almain gives his own position, supported by Ockham's argument: every act, however weak, produces something of the same species as the habit, provided the subject offers no resistance, with intensity of effect proportional to intensity of act. He argues from the principle that things differing only in degree can produce effects of the same species, and adds a dilemma: if a first act left nothing behind, equal later acts would leave nothing either, so no habit would ever arise; and what remains cannot be act, passion, or a complete habit, so it must be a partial habit of the same species.",
+    "claims": [
+      "Every act, however weak, suffices to produce part of a habit, provided there is no resistance in the subject.",
+      "More intense acts produce more intense parts of a habit; weaker acts produce weaker parts.",
+      "If two things differ only in degree and the stronger can produce an effect, the weaker can produce a weaker effect of the same species.",
+      "If the first act produced nothing lasting, a series of equal acts would never produce a habit.",
+      "Since the soul contains only acts, passions, and habits, what a first act leaves behind must be of the same species as the habit."
+    ],
+    "concepts": ["generation of habit", "partial habit", "gradual difference", "resistance of the patient", "species specialissima", "act, passion, habit"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e144"]
+    }
+  },
+  "jacs34-w28959-d1e267": {
+    "summary": "First objection to the principle on gradual difference: intuitive cognition of Socrates up close causes the judgment 'this is a man', while weaker intuitive cognition from afar of the same species cannot cause that judgment (only 'this is a being'). So two things of the same species differing in degree do not always produce effects of the same species. Almain notes the argument is very plausible.",
+    "claims": [
+      "Close intuitive cognition causes the judgment that Socrates is a man, while distant intuitive cognition does not.",
+      "The principle that the weaker of two things of one species can produce a weaker effect of the same kind therefore appears false."
+    ],
+    "concepts": ["intuitive cognition", "judgment", "distance", "gradual difference"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e167"]
+    }
+  },
+  "jacs34-w28959-d1e298": {
+    "summary": "Second objection: intense heat can bring about the substantial form of fire, but weak heat cannot, even without resistance, because it cannot produce the required disposition. So the principle about things of the same species again fails.",
+    "claims": [
+      "Intense heat suffices to produce the substantial form of fire, but weak heat does not, even without resistance."
+    ],
+    "concepts": ["heat", "substantial form", "disposition", "gradual difference"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e167", "jacs34-w28959-d1e267"]
+    }
+  },
+  "jacs34-w28959-d1e316": {
+    "summary": "Ockham's reply to the first objection: a contingent judgment about a cognized thing is caused not by intuitive cognition and intellect alone but also by the object, which is a partial cause. A partial cause can reach one effect at a given distance and not another, as fire illuminates farther than it heats. So the failure of distant cognition to cause 'this is a man' comes from the absence of a co-cause, not from weaker cognition being unable to cause a weaker effect of the same kind.",
+    "claims": [
+      "The object concurs as a partial cause, with intuitive cognition and the intellect, in causing a contingent judgment about it.",
+      "A partial cause can concur in one effect at a distance and not in another.",
+      "The distant cognition fails to cause the judgment 'this is a man' because one of the concurring causes is missing."
+    ],
+    "concepts": ["partial cause", "contingent judgment", "intuitive cognition", "object as cause", "distance"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e267"]
+    }
+  },
+  "jacs34-w28959-d1e364": {
+    "summary": "Draws a corollary from Ockham's reply: if Socrates were seen as weakly up close as from afar, the judgment 'this is a man' would still be formed, and not if he were seen from afar as intensely as up close, because the variable factor is the object's concurrence, not the intensity of the cognition.",
+    "claims": [
+      "Weak intuitive cognition of a nearby Socrates would still yield the judgment that he is a man.",
+      "Intense cognition of a distant Socrates would not suffice, because one required cause is insufficient."
+    ],
+    "concepts": ["intuitive cognition", "partial cause", "judgment"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e316"]
+    }
+  },
+  "jacs34-w28959-d1e382": {
+    "summary": "Reply to the second objection. Noting that Scotus denies heat any active role in producing substantial form, Almain grants it with Ockham for argument's sake, but answers that substantial form does not admit of more and less. The principle about gradual agents holds only for effects that can vary in degree. He concludes that every act suffices to produce something of the same species as the habit.",
+    "claims": [
+      "Substantial form cannot be intensified or diminished.",
+      "The principle that a weaker agent can produce a weaker effect applies only to effects that admit of degrees.",
+      "Every act suffices to produce something of the same species as the habit."
+    ],
+    "concepts": ["substantial form", "intension and remission", "gradual difference", "generation of habit"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e298", "jacs34-w28959-d1e167"]
+    }
+  },
+  "jacs34-w28959-d1e418": {
+    "summary": "Asks whether what a single act produces should be called a habit, and treats the question as terminological: such a small quality is easily destroyed by a contrary act, so it is not called a habit or virtue. Hence 'habit' and 'virtue' signify these qualities connotatively rather than absolutely, applying to them by an extrinsic denomination.",
+    "claims": [
+      "Whether the product of a single act is called a habit is a question about the name.",
+      "The small quality produced by one act is easily corrupted and so is not called a habit or virtue.",
+      "'Habit' and 'virtue' are connotative, not absolute, terms."
+    ],
+    "concepts": ["habit", "virtue", "connotative term", "extrinsic denomination", "stability of habit"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e382"]
+    }
+  },
+  "jacs34-w28959-d1e442": {
+    "summary": "Moves to whether every act can intensify an existing habit. With Thomas (Prima secundae), Almain answers no: an agent that finds in its patient as much effect as it can produce does nothing further, as fire adds no heat to iron already as hot as that fire can make it. So a weak act elicited by someone who already has the habit adds nothing unless it exceeds the habit it comes from. He judges this certain and more probable.",
+    "claims": [
+      "An agent that finds in its patient as much effect as it can produce produces nothing new there.",
+      "A virtuous act has finite power to produce a certain amount of habit.",
+      "An act intensifies a habit only if it exceeds the habit it proceeds from."
+    ],
+    "concepts": ["intensification of habit", "finite activity", "agent and patient", "augmentation of virtue"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e167"]
+    }
+  },
+  "jacs34-w28959-d1e507": {
+    "summary": "Opens the inquiry into the subject of moral virtue. Thomas (Secunda secundae q. 56) places in the will only the virtues directed to another (charity toward God, justice toward neighbor), and places the virtues that restrain the passions in the sensitive appetite. His argument: when one power acts as moved by another, a perfect effect requires that both mover and moved be well disposed, as a good product needs a good craftsman and a good tool.",
+    "claims": [
+      "Thomas places charity and justice in the will.",
+      "Thomas places the passion-moderating virtues in the sensitive appetite, not in the will.",
+      "When one power acts as moved by another, a perfect effect requires both powers to be well disposed."
+    ],
+    "concepts": ["subject of virtue", "moral virtue", "will", "sensitive appetite", "instrumental causality"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959"]
+    }
+  },
+  "jacs34-w28959-d1e549": {
+    "summary": "Completes Thomas's argument: temperance and fortitude come from the sensitive appetite as moved by reason, so both reason and the sensitive power (irascible or concupiscible) must be perfected. What perfects the sensitive power is virtue, so virtue must be placed in the sensitive appetite.",
+    "claims": [
+      "Acts of temperance and fortitude come from the sensitive appetite as moved by reason.",
+      "What perfects the irascible or concupiscible power is a virtue, so virtue must be located in the sensitive power."
+    ],
+    "concepts": ["temperance", "fortitude", "irascible", "concupiscible", "subject of virtue"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e507"]
+    }
+  },
+  "jacs34-w28959-d1e569": {
+    "summary": "Presents Ockham's contrary view. Ockham admits habits in the sense, since sense can produce contrary acts (flight and pursuit) and is not fixed to one. But such a habit is extrinsic relative to the will and is called a virtue only on account of the virtue in the will, which directly opposes Thomas.",
+    "claims": [
+      "Habits must be posited in the sensitive power because it can produce contrary acts.",
+      "A habit in the sensitive power is called a virtue only on account of a virtue in the will."
+    ],
+    "concepts": ["habit", "sensitive appetite", "will", "denomination", "subject of virtue"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e507", "jacs34-w28959-d1e549"]
+    }
+  },
+  "jacs34-w28959-d1e600": {
+    "summary": "First argument for Ockham's view: as the act of the sensitive power relates to the act of the will, so does habit to habit. A sensitive act is good and praiseworthy only by conformity to the will's act, because sense is a purely natural power and is free only through the will, while virtue requires free choice. So a sensitive habit is called a virtue or vice only because of a habit of the will.",
+    "claims": [
+      "A sensitive act is good and praiseworthy only by conformity to an act of the will.",
+      "The sensitive power is purely natural and has freedom only from the will.",
+      "An act of virtue requires free choice (electio).",
+      "A sensitive habit is called a virtue or vice only by derivation from a habit of the will."
+    ],
+    "concepts": ["freedom", "electio", "denomination by derivation", "sensitive appetite", "will", "virtue"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e569"]
+    }
+  },
+  "jacs34-w28959-d1e636": {
+    "summary": "Second argument: the sensitive appetite cannot grasp the end of virtue, which is not a sensible object, so it can refer its act to that end only through the will. Since goodness or malice arises from such referral, all goodness in a sensitive act comes from the goodness of an act of the will.",
+    "claims": [
+      "The end of virtue is not an object of the senses.",
+      "Sensitive acts are directed to the end of virtue only through acts of the will.",
+      "Moral goodness or malice arises from referral to an end.",
+      "All goodness in a sensitive act derives from the goodness of an act of the will."
+    ],
+    "concepts": ["end of virtue", "referral to an end", "moral goodness", "sensitive appetite", "will"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e600"]
+    }
+  },
+  "jacs34-w28959-d1e665": {
+    "summary": "Infers that any good sensitive act could become bad. If Socrates avoids a pleasure for God's sake, the sensitive avoidance does not have God as its object, since God is not sensible. If he avoids the same pleasure for vainglory, the sensitive act stays the same while the act of will changes. So no sensitive act is good in itself; each is good only by conformity to the will.",
+    "claims": [
+      "God cannot be an object of the senses.",
+      "The same sensitive act can accompany a good or a bad act of the will.",
+      "No act of the sensitive appetite is good except by conformity to an act of the will."
+    ],
+    "concepts": ["moral goodness", "object of an act", "intention", "vainglory", "sensitive appetite"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e636"]
+    }
+  },
+  "jacs34-w28959-d1e707": {
+    "summary": "Extends the conclusion from acts to habits: a sensitive habit is good only through the presence of a good habit of the will and its conformity to it. So in every kind of virtue the primary and principal virtue is in the will. Almain finds Thomas's position very hard to defend.",
+    "claims": [
+      "A habit of the sensitive power is good only through conformity with a good habit of the will.",
+      "In every kind of virtue, the primary and principal virtue is located in the will."
+    ],
+    "concepts": ["subject of virtue", "primary virtue", "will", "habit"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e665", "jacs34-w28959-d1e507"]
+    }
+  },
+  "jacs34-w28959-d1e723": {
+    "summary": "States the resolution on the subject of virtue: virtue is located primarily in the will and secondarily in the sense.",
+    "claims": [
+      "Virtue is primarily in the will and secondarily in the sensitive power."
+    ],
+    "concepts": ["subject of virtue", "will", "sensitive appetite"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e707"]
+    }
+  },
+  "jacs34-w28959-d1e732": {
+    "summary": "Offers a consideration in Thomas's favor: the will is already inclined to its own good and needs a habit only for goods concerning another, while the sense is not well enough disposed to its own good and sometimes inclines to evil, so it needs a habit. This closes the discussion of how virtue is generated and increased by virtuous acts.",
+    "claims": [
+      "The will is sufficiently inclined to its own good and needs a habit only regarding another's good.",
+      "The sensitive power is not sufficiently disposed to its proper good and therefore needs a habit."
+    ],
+    "concepts": ["natural inclination", "will", "sensitive appetite", "need for habit"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e507", "jacs34-w28959-d1e723"]
+    }
+  },
+  "jacs34-w28959-d1e752": {
+    "summary": "Raises the sixth doubt: how virtue, and habit generally, is corrupted, whether by mere cessation from acting or only by a contrary act.",
+    "claims": [],
+    "concepts": ["corruption of habit", "cessation from acting", "contrary act"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959"]
+    }
+  },
+  "jacs34-w28959-d1e760": {
+    "summary": "Rejects Gabriel Biel's answer that a virtuous habit is corrupted efficiently by the opposite vicious habit. In successive corruption, one thing is never corrupted by another unless both exist at the same time.",
+    "claims": [
+      "A virtuous habit is not efficiently corrupted by the opposing vicious habit.",
+      "In successive corruption, the corrupting and the corrupted must coexist at the same time."
+    ],
+    "concepts": ["corruption of habit", "contrary habit", "successive corruption"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e752"]
+    }
+  },
+  "jacs34-w28959-d1e776": {
+    "summary": "Gives Almain's own account. A habit that does not yet exist cannot act. What happens is that an act is caused that naturally produces the contrary habit; finding the opposite habit, it first destroys it and then introduces its own, as with the production of substantial form. So a habit is corrupted not by the contrary habit but by the acts that produce that habit, which are formally (not virtually) contrary.",
+    "claims": [
+      "A non-existent habit cannot concur in corrupting another.",
+      "An act that naturally produces a habit first destroys the contrary habit and then introduces its own.",
+      "A habit is corrupted by the productive causes of the contrary habit, not by the contrary habit itself."
+    ],
+    "concepts": ["corruption of habit", "contrary act", "formal vs virtual contrariety", "generation and corruption"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e760"]
+    }
+  },
+  "jacs34-w28959-d1e809": {
+    "summary": "Narrows the main difficulty to whether a habit in the purely rational soul (intellect or will) can be corrupted by mere cessation without a contrary act, since in brute animals habits are corrupted when their subject is corrupted.",
+    "claims": [
+      "In brutes, habits are corrupted through the corruption of their subject."
+    ],
+    "concepts": ["corruption of habit", "cessation", "rational soul", "intellect", "will"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e752"]
+    }
+  },
+  "jacs34-w28959-d1e829": {
+    "summary": "Gives Ockham's and Thomas's answer: a habit is not corrupted by mere cessation. An effect is corrupted only by a contrary cause, by the removal of something needed to conserve it, or by the corruption of its subject. None applies to an unused habit. Acts are not needed to conserve it, as it survives their passing, and an induction over successive hours shows that what conserves it at one time conserves it at the next. Thomas's statement that habits are corrupted by cessation is read as accidental: ceasing to act often brings in contrary acts.",
+    "claims": [
+      "An effect is corrupted only by a contrary cause, removal of a necessary conserving cause, or corruption of its subject.",
+      "A habit is not corrupted by corruption of its subject or by removal of a necessary conserver.",
+      "Acts are not required to conserve a habit, since the habit remains when they pass.",
+      "Without a contrary, a habit would never be corrupted.",
+      "Thomas's claim that cessation corrupts a habit holds only accidentally, because cessation usually brings in contrary acts."
+    ],
+    "concepts": ["corruption of habit", "conservation", "contrary cause", "cessation", "per accidens"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e809"]
+    }
+  },
+  "jacs34-w28959-d1e903": {
+    "summary": "Objection from forgetting: after a long time one cannot recall a conclusion, so the habit seems corrupted by mere lapse. Ockham answers that what is lost is something in the imagination that is needed for considering the conclusion, corrupted by something else, not the intellectual habit itself. Gabriel holds the opposite. Almain sides with Ockham: a habit is never corrupted by cessation unless a contrary supervenes.",
+    "claims": [
+      "Forgetting is due to the loss of something in the imagination required for consideration, not to the corruption of the intellectual habit.",
+      "A habit is never corrupted by cessation unless a contrary supervenes."
+    ],
+    "concepts": ["memory", "forgetting", "imagination", "intellectual habit", "corruption of habit"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e829"]
+    }
+  },
+  "jacs34-w28959-d1e927": {
+    "summary": "Raises the seventh doubt: whether the rightness and deformity of an act differ from the act's substance. Scotus holds that deformity is the lack of the rightness due to an act, and that rightness is distinct from the act, a respect of conformity to right reason and the other circumstances inhering in it (II and IV Sentences). Ockham attacks this.",
+    "claims": [
+      "According to Scotus, rightness is a respect inhering in the act: its conformity to right reason and the due circumstances.",
+      "According to Scotus, deformity is the privation of the rightness due to an act.",
+      "According to Scotus, an act is not its own rightness."
+    ],
+    "concepts": ["rectitude", "deformity", "privation", "substance of the act", "right reason", "circumstances", "relation"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959"]
+    }
+  },
+  "jacs34-w28959-d1e957": {
+    "summary": "Ockham's first argument against Scotus, using hatred of God: if its deformity is the lack of rightness due to this very act, then rightness is owed to it. But it is impossible for this act to have rightness, and no one is bound to the impossible, so rightness is not owed to it.",
+    "claims": [
+      "It is impossible for an act of hatred of God to have rectitude.",
+      "No one is obliged to the impossible.",
+      "So rectitude is not owed to an act of hatred of God, and its deformity cannot be the lack of rectitude owed to that act."
+    ],
+    "concepts": ["hatred of God", "deformity", "rectitude", "obligation", "ought implies can"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e927"]
+    }
+  },
+  "jacs34-w28959-d1e979": {
+    "summary": "Rejects the fallback that the rightness is owed to acts of that kind (e.g. the contrary act) or to the will. One can elicit a bad act at a time when one is not obliged to elicit its contrary or any act at all, yet the act lacks rightness. The Scotist conditional ('if I act, I must act rightly') fails given Scotus's own indifferent acts. So deformity is sometimes a privation of rightness (sins of omission) and sometimes just a positive act elicited against right reason.",
+    "claims": [
+      "One can elicit a bad act at a time when one is not obliged to elicit the contrary act.",
+      "Scotus's admission of indifferent acts undermines the conditional 'if I elicit an act, I must elicit it with rectitude'.",
+      "Deformity is not the lack of rectitude owed to the act or to the will.",
+      "In sins of omission, deformity is a lack of rectitude.",
+      "In other sins, deformity is the positive act itself elicited contrary to right reason."
+    ],
+    "concepts": ["deformity", "rectitude", "indifferent act", "sin of omission", "right reason", "obligation"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e957", "jacs34-w28959-d1e927"]
+    }
+  },
+  "jacs34-w28959-d1e1049": {
+    "summary": "Gives Holcot's alternative: the will's rightness is just its state of conformity with the divine will, at least as preceptive. This state is sometimes a positive act and sometimes a mere privation, and deformity, its opposite, is likewise sometimes a positive act and sometimes a mere privation.",
+    "claims": [
+      "The rectitude of the will is its state of conformity with the divine will, at least the preceptive will.",
+      "Rectitude is sometimes a positive act and sometimes a mere privation.",
+      "Deformity is likewise sometimes a positive act and sometimes a mere privation."
+    ],
+    "concepts": ["rectitude", "deformity", "divine will", "voluntas signi / preceptive will", "privation"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w28959-d1e979"]
+    }
+  },
+  "jacs34-w28959": {
+    "summary": "This question on the generation, subject, and corruption of habits and virtue rejects the Thomist view that early weak acts produce nothing. With Ockham, Almain holds that every act, however weak, produces part of a habit when the subject does not resist. He answers objections from intuitive cognition and substantial form by appeal to partial causes and to effects that do not admit degrees, and treats whether this partial quality counts as a 'habit' as a question about connotative names. With Thomas, he denies that an act weaker than an existing habit can intensify it. On the subject of moral virtue, he presents Thomas's location of passion-moderating virtues in the sensitive appetite but follows Ockham: sensitive acts and habits are good only by conformity to the will, so virtue is primarily in the will and secondarily in the sense. He then argues, against Gabriel Biel, that habits are corrupted not by contrary habits or mere cessation but by the acts that produce the contrary habit, explaining forgetting by changes in the imagination. Finally, he examines Scotus's account of rectitude and deformity as relations distinct from the act. Following Ockham, he rejects it: deformity is sometimes a privation (in omission) and sometimes the positive act contrary to right reason. Holcot's definition of rectitude as conformity to the preceptive divine will is noted as an alternative.",
+    "claims": [
+      "Every act, however weak, produces something of the same species as a habit, provided there is no resistance.",
+      "An act intensifies a habit only if it exceeds the habit from which it proceeds.",
+      "'Habit' and 'virtue' are connotative terms.",
+      "Moral virtue is primarily in the will and secondarily in the sensitive appetite.",
+      "Sensitive acts and habits are morally good only by conformity with the will.",
+      "A habit is corrupted by the causes that produce its contrary, not by the contrary habit itself.",
+      "A habit in the rational soul is never corrupted by mere cessation unless a contrary supervenes.",
+      "Deformity is not always a privation of owed rectitude; sometimes it is the positive act elicited against right reason."
+    ],
+    "concepts": ["generation of habit", "intensification of habit", "subject of virtue", "will", "sensitive appetite", "corruption of habit", "rectitude", "deformity", "connotative term", "partial cause"],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "jacs34-w28959-d1e110", "jacs34-w28959-d1e115", "jacs34-w28959-d1e144", "jacs34-w28959-d1e167",
+        "jacs34-w28959-d1e267", "jacs34-w28959-d1e298", "jacs34-w28959-d1e316", "jacs34-w28959-d1e364",
+        "jacs34-w28959-d1e382", "jacs34-w28959-d1e418", "jacs34-w28959-d1e442", "jacs34-w28959-d1e507",
+        "jacs34-w28959-d1e549", "jacs34-w28959-d1e569", "jacs34-w28959-d1e600", "jacs34-w28959-d1e636",
+        "jacs34-w28959-d1e665", "jacs34-w28959-d1e707", "jacs34-w28959-d1e723", "jacs34-w28959-d1e732",
+        "jacs34-w28959-d1e752", "jacs34-w28959-d1e760", "jacs34-w28959-d1e776", "jacs34-w28959-d1e809",
+        "jacs34-w28959-d1e829", "jacs34-w28959-d1e903", "jacs34-w28959-d1e927", "jacs34-w28959-d1e957",
+        "jacs34-w28959-d1e979", "jacs34-w28959-d1e1049"
+      ]
+    }
+  }
+}

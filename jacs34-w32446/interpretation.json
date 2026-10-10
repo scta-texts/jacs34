@@ -1,0 +1,846 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-10-10T18:31:44Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "f7b1390",
+    "generation_method": "hierarchical",
+    "source_file": "cod-jay12a_jacs34-w32446.xml"
+  },
+  "jacs34-w32446-d1e106": {
+    "summary": "A rubric marking the start of the twenty-fourth distinction.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-Hd1e101"]
+    }
+  },
+  "jacs34-w32446-d1e111": {
+    "summary": "Moving on from the essence, inclination, and corruption of faith, Almain introduces the question of whether faith is compatible with knowledge (scientia). He distinguishes a broad sense of scientia, any certain and evident assent to a self-evident, contingent, or necessary proposition, which is the sense used here, from a strict sense: adhesive knowledge of a necessary proposition acquired (Ockham: acquirable) by demonstration. Acts of belief and evident acts about the same proposition differ (belief is firmer) and are formally incompatible.",
+    "claims": [
+      "Broadly, scientia is any certain and evident assent, whether of self-evident, contingent, or necessary propositions.",
+      "Strictly, scientia is adhesive knowledge of a necessary proposition acquired by demonstration.",
+      "According to Ockham, knowledge acquired by experience is of the same species as knowledge acquired by demonstration.",
+      "An act of belief is firmer than evident knowledge of the same proposition.",
+      "Acts of belief and acts of evidence about the same proposition are formally incompatible."
+    ],
+    "concepts": ["faith", "scientia", "evidence", "adhesive vs apprehensive cognition", "demonstration", "necessary vs contingent propositions"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-Hd1e103"]
+    }
+  },
+  "jacs34-w32446-d1e176": {
+    "summary": "Sets out Ockham's definition of evidence: a true, certain assent apt to be caused, mediately or immediately, solely by simple (incomplex) knowledge of the terms. Assent arises in three ways: from knowledge of the terms alone, which gives self-evident propositions or, with intuitive cognition, evident contingent ones; from knowledge of the terms together with prior assents applied in a good consequence, as in geometrical conclusions; or from knowledge of the terms with a command of the will. Every evident assent of the second kind resolves, on pain of infinite regress, into one of the first kind. Inevident assent is also certain, but it is not apt to be caused by term-knowledge and requires the will's command. So the act of believing always requires the will.",
+    "claims": [
+      "Evidence is a certain assent apt to be caused mediately or immediately by incomplex knowledge of the terms alone.",
+      "Assent is caused either from terms alone, from terms with prior assents in a good consequence, or from terms with a command of the will.",
+      "Some propositions are evident from any knowledge of their terms (self-evident), others only from intuitive knowledge.",
+      "Every evident assent derived from prior assents ultimately resolves into one caused by simple knowledge of the terms.",
+      "Inevident assent can be certain but requires a command of the will.",
+      "The act of believing always requires a command of the will."
+    ],
+    "concepts": ["evidence", "inevidence", "incomplex cognition", "intuitive cognition", "abstractive cognition", "self-evident proposition", "command of the will", "infinite regress"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e111"]
+    }
+  },
+  "jacs34-w32446-d1e355": {
+    "summary": "Reviews accounts of what causes the assent of faith. Holcot holds it is caused naturally, so that once motives are given one cannot fail to assent. Almain does not accept this, and Hugolinus says it smacks of heresy. Ockham seems to hold that the will's command plus apprehension of terms suffices. Gabriel argues against this: we cannot even form an opinion about a neutral proposition at will without a motive, much less assent firmly. Otherwise one could assert any doubtful proposition without lying, which is false.",
+    "claims": [
+      "Holcot holds that the assent of faith is caused naturally by motives.",
+      "Almain rejects Holcot's position.",
+      "We cannot form an opinion on a neutral proposition at will without some motive.",
+      "Firm assent is more than opinion, so it too cannot arise from the will alone without a motive.",
+      "If the will alone sufficed, one could assert any doubtful proposition without lying, which is absurd."
+    ],
+    "concepts": ["assent of faith", "command of the will", "motive", "opinion", "neutral proposition", "lying", "doxastic voluntarism"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e176"]
+    }
+  },
+  "jacs34-w32446-d1e414": {
+    "summary": "Gives the common view against the alternatives. Simple apprehension cannot cause the first act of faith, or the proposition would be self-evident and not believed. A motive alone cannot cause it either: a merely probable premise yields only opinion, since the conclusion follows the weaker premise, and an evident premise yields evidence. On the third view, the will's command alone suffices.",
+    "claims": [
+      "Simple apprehension does not suffice for the act of faith, or the proposition would be self-evident.",
+      "A motive alone does not suffice, since a probable premise yields only opinion.",
+      "The conclusion follows the weaker quality of the premises."
+    ],
+    "concepts": ["act of faith", "simple apprehension", "motive", "opinion", "peiorem sequitur conclusio"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e355"]
+    }
+  },
+  "jacs34-w32446-d1e451": {
+    "summary": "Almain adopts a fourth view as better: the first act of faith is caused jointly by a topical (probable) motive, which of itself would cause only opinion, and the will's command or pious affection, which supplies certainty. When a topical motive is joined by a command to assent firmly, the two together cause the firm assent of faith.",
+    "claims": [
+      "The first act of faith is caused jointly by a topical motive and a command of the will.",
+      "A topical motive alone would cause only opinion, not certainty.",
+      "Pious affection and the command of the will are the same thing.",
+      "The firm assent of faith results when a command to assent firmly supervenes on a topical motive."
+    ],
+    "concepts": ["act of faith", "topical motive", "pia affectio", "command of the will", "certainty", "opinion"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e414", "jacs34-w32446-d1e355"]
+    }
+  },
+  "jacs34-w32446-d1e486": {
+    "summary": "Objection to Almain's view: one cannot assent to the same thing both firmly and fearfully. A probable motive is the natural cause of fearful (opinative) assent, and a purely natural cause cannot produce opposite effects, as what produces heat cannot produce cold. So it cannot cause certain assent.",
+    "claims": [
+      "Firm and fearful assent to the same proposition are incompatible.",
+      "A purely natural cause cannot produce opposite effects."
+    ],
+    "concepts": ["natural cause", "opinion", "certainty", "assent cum formidine", "contrary effects"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e451"]
+    }
+  },
+  "jacs34-w32446-d1e508": {
+    "summary": "Almain answers by distinguishing: a natural cause cannot produce opposites on its own, but it can with different co-causes, as intuitive cognition causes a judgment of existence when the object is present and the contrary judgment when it is absent. A counter-objection follows: then the topical motive would itself corrupt its own natural effect. Left alone it causes opinion, but when the will commands firm belief the opinion is corrupted and replaced by certainty, and what causes a contrary corrupts its opposite. Yet natural causes conserve their own effects.",
+    "claims": [
+      "A natural cause cannot produce contrary effects by itself but can do so with different co-causes.",
+      "Intuitive cognition causes contrary judgments depending on whether its object is present.",
+      "Objection: on this view, a natural cause would corrupt its own natural effect."
+    ],
+    "concepts": ["natural cause", "co-causes", "intuitive cognition", "corruption of an effect", "conservation"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e486"]
+    }
+  },
+  "jacs34-w32446-d1e560": {
+    "summary": "Almain replies that it is not absurd for an effect to be corrupted by its cause when another cause comes in; command and motive together are the total cause of certain assent and so of the contrary's corruption. A further objection follows: if the will can block the motive's natural effect, it seems the will could keep someone wholly neutral, preventing both opinion and belief by a 'nolle'. This conflicts with Aristotle's principle that one cannot assent to premises and the goodness of the consequence without assenting to the conclusion.",
+    "claims": [
+      "An effect can be corrupted by its own cause when another cause supervenes.",
+      "The command of the will and the topical motive together are the total cause of certain assent.",
+      "One cannot assent to an antecedent and to the validity of a consequence without assenting to the consequent."
+    ],
+    "concepts": ["total cause", "command of the will", "nolle", "neutrality", "logical consequence", "assent to premises"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e508"]
+    }
+  },
+  "jacs34-w32446-d1e646": {
+    "summary": "States the difficulty: once the will can prevent opinion from arising, can it prevent opinion while not producing belief, leaving the subject neutral?",
+    "claims": [],
+    "concepts": ["command of the will", "opinion", "neutrality"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e560"]
+    }
+  },
+  "jacs34-w32446-d1e655": {
+    "summary": "Against Pierre d'Ailly, Almain holds that one cannot assent to an antecedent and to the goodness of a consequence without assenting to the consequent. A mere unwillingness ('nolle') to believe is not enough to block the natural effect, since it is not a sufficient cause of the contrary. So even if one refuses to believe, one will still form an opinion.",
+    "claims": [
+      "One cannot assent to an antecedent and to a consequence's validity without assenting to the consequent.",
+      "A nolle is not a sufficient impediment to the natural effect of a topical argument.",
+      "Even one who refuses to believe will still form an opinion when given a topical motive."
+    ],
+    "concepts": ["logical consequence", "nolle", "impediment", "opinion", "natural causation of assent"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e646", "jacs34-w32446-d1e560"]
+    }
+  },
+  "jacs34-w32446-d1e679": {
+    "summary": "Asks whether such an act of opinion is a sin. Christ's arguments to the Jews that he was God (no mere man could do such works) were topical and would naturally produce opinion. It seems sinful, because any act contrary to one we are presently obliged to perform is a sin, and we are obliged to believe.",
+    "claims": [
+      "Topical arguments for Christ's divinity, such as his miracles, would naturally generate opinion.",
+      "Any act contrary to an act one is currently obliged to perform seems to be a sin."
+    ],
+    "concepts": ["opinion", "sin", "obligation to believe", "topical argument", "miracles"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e655"]
+    }
+  },
+  "jacs34-w32446-d1e712": {
+    "summary": "On the other side: no act caused purely naturally, without any role for the will, is a sin, and opinion is produced by motive and intellect alone. Almain nevertheless answers that it is a sin, because opinion in matters of faith is a positive (not merely privative) doubt, and every such doubt is a sin.",
+    "claims": [
+      "An act caused purely naturally without the will seems not to be a sin.",
+      "Opinion about matters of faith is a positive doubt in faith.",
+      "Such opinion is a sin."
+    ],
+    "concepts": ["opinion", "doubt in faith", "positive vs privative doubt", "sin", "natural causation"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e679"]
+    }
+  },
+  "jacs34-w32446-d1e738": {
+    "summary": "Resolves the objection. The opinative act is naturally caused and so not sinful intrinsically, but it is sinful by extrinsic denomination. The will is obliged to will to believe, and that volition would block the opinion. The free omission of that volition is immediately a sin, and the opinion is called sinful from that omission.",
+    "claims": [
+      "The opinative act is not intrinsically sinful, being naturally caused.",
+      "The will is obliged to will to believe and thereby to block opinion.",
+      "The free omission of that volition is itself a sin.",
+      "The opinion is sinful by extrinsic denomination from the will's omission."
+    ],
+    "concepts": ["extrinsic denomination", "sin of omission", "obligation to believe", "opinion", "will"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e712"]
+    }
+  },
+  "jacs34-w32446-d1e771": {
+    "summary": "Turns to the object of faith. For acquired faith, act and habit share the same object, and different articles are objects of different acquired habits.",
+    "claims": [
+      "For acquired faith, the object of the act and of the habit is the same.",
+      "Different articles are objects of different acquired habits of faith."
+    ],
+    "concepts": ["object of faith", "acquired faith", "habit", "articles of faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446"]
+    }
+  },
+  "jacs34-w32446-d1e785": {
+    "summary": "For infused faith, the answer depends on the opinion held. If it inclines immediately to one thing, it has one object; if it inclines immediately to all the acts, it has many.",
+    "claims": [
+      "If infused faith inclines immediately to one object, it has one object; if to all acts, many objects."
+    ],
+    "concepts": ["infused faith", "object of faith", "immediate inclination"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e771"]
+    }
+  },
+  "jacs34-w32446-d1e801": {
+    "summary": "Notes that we must believe contingent as well as necessary propositions. 'God exists' is necessary, but every proposition about God's external acts and effects is contingent, so many propositions under faith cannot be objects of scientia. It then frames the question of whether there can be scientia, in the broad sense covering evident knowledge and demonstrative knowledge, about what is believed.",
+    "claims": [
+      "We are obliged to believe contingent as well as necessary propositions.",
+      "'God exists' is a necessary proposition.",
+      "Every proposition about God in relation to external acts and effects is contingent.",
+      "Many propositions of faith cannot be objects of scientia."
+    ],
+    "concepts": ["necessary vs contingent propositions", "object of faith", "scientia", "God's external acts"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e111"]
+    }
+  },
+  "jacs34-w32446-d1e834": {
+    "summary": "First conclusion: about some objects of belief there can be scientia both in the blessed and in pilgrims; about others only in the blessed; about others in neither. 'God exists' is a credible (Heb. 11: 'whoever approaches God must believe that he exists'), yet both can know it: the blessed obviously, and pilgrims by demonstration, as Aristotle attempted. Whether his argument for an unmoved mover was truly demonstrative is left for elsewhere.",
+    "claims": [
+      "Some credibles can be known scientifically by both the blessed and pilgrims, some only by the blessed, some by neither.",
+      "'God exists' is a credible that can be demonstrated by pilgrims.",
+      "Whether Aristotle's unmoved-mover argument is demonstrative is disputed."
+    ],
+    "concepts": ["scientia", "credibles", "comprehensor (the blessed)", "pilgrim (viator)", "demonstration of God's existence", "unmoved mover"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e801"]
+    }
+  },
+  "jacs34-w32446-d1e873": {
+    "summary": "Raises a difficulty: is 'God exists' of faith, on the view that infused faith has one primary object ('everything revealed by God is true') and inclines to other acts only through it? 'God exists' is not the primary object, and it is not a secondary object either, since assent to it is presupposed by and prior to assent to the primary object. So on that view it would not be of faith at all.",
+    "claims": [
+      "On the single-object view, the primary object of infused faith is 'everything revealed by God is true'.",
+      "Assent to 'God exists' is presupposed by assent to the primary object of infused faith.",
+      "On that view, 'God exists' would not be of faith."
+    ],
+    "concepts": ["infused faith", "primary object", "secondary object", "presupposition of faith", "existence of God"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e834", "jacs34-w32446-d1e785"]
+    }
+  },
+  "jacs34-w32446-d1e915": {
+    "summary": "Answers that 'God exists' is not an article of faith but a presupposition of faith, a maxim held before faith, just as Thomas says sciences have presuppositions that do not belong to them. One must assent that God exists before believing that God is truthful or that what he reveals is true. Turning to the second part of the conclusion, it takes 'God is three and one' and assumes that the comprehensor (the blessed) can form every concept of God that we form, plus a distinct incomplex concept of God that we cannot.",
+    "claims": [
+      "'God exists' is not an article of faith but a presupposition of faith.",
+      "One must assent that God exists before believing that God is truthful.",
+      "The blessed can form every concept of God that pilgrims form.",
+      "The blessed form a distinct incomplex concept of God that pilgrims cannot form."
+    ],
+    "concepts": ["preambles of faith", "presupposition", "existence of God", "Trinity", "comprehensor (the blessed)", "distinct concept of God"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e873", "jacs34-w32446-d1e834"]
+    }
+  },
+  "jacs34-w32446-d1e961": {
+    "summary": "Argues that 'God exists' is necessary but not self-evident for us, so it can be demonstrated from something prior (Posterior Analytics I). For the blessed, with distinct intuitive knowledge of God (and for Paul after his rapture, Adam with concreated species, and demons, with abstractive knowledge), 'God exists' and 'God is three and one', formed with a distinct concept, are self-evident. A syllogism follows: every A (distinct concept of God) is three and one; every B (highest being) is A; so every B is three and one. So the Trinity is demonstrable for the blessed but not for pilgrims, who lack the middle term, unless God supernaturally gave it to them.",
+    "claims": [
+      "'God exists' is necessary but not self-evident to us, hence demonstrable.",
+      "Every necessary proposition is either immediate (a principle) or deducible from immediate ones.",
+      "For the blessed, 'God exists' and 'God is three and one' are self-evident through a distinct concept of God.",
+      "Paul after his rapture, Adam in innocence, and demons have evident knowledge that God exists.",
+      "The Trinity is demonstrable for the blessed but not for pilgrims, who lack the necessary middle term.",
+      "If God supernaturally gave a pilgrim that middle term, the Trinity would be demonstrable to them."
+    ],
+    "concepts": ["demonstration", "self-evident proposition", "Trinity", "intuitive cognition of God", "abstractive cognition", "middle term", "rapture of Paul", "comprehensor (the blessed)", "pilgrim (viator)"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e915", "jacs34-w32446-d1e834"]
+    }
+  },
+  "jacs34-w32446-d1e1051": {
+    "summary": "Second conclusion: the infused habit of faith can coexist with an act of scientia or clear vision about the same credible. Paul kept infused faith while God's existence was evident to him, intuitively in the rapture and abstractively afterward, and many articles (e.g. Christ's death) were evident to the apostles.",
+    "claims": [
+      "The infused habit of faith can coexist with an act of scientia or clear vision about the same object.",
+      "Paul retained infused faith during and after his rapture, when God's existence was evident to him.",
+      "Many articles, such as Christ's death, were evident to the apostles."
+    ],
+    "concepts": ["infused faith", "clear vision", "evidence", "compatibility of faith and knowledge", "rapture of Paul"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e961"]
+    }
+  },
+  "jacs34-w32446-d1e1082": {
+    "summary": "Third conclusion: infused faith can coexist in the same person with demonstratively acquired scientia, since it is incompatible with neither the act nor the habit of scientia.",
+    "claims": [
+      "Infused faith can coexist with demonstrative scientia in the same subject.",
+      "Infused faith is incompatible with neither the act nor the habit of scientia."
+    ],
+    "concepts": ["infused faith", "scientific habit", "demonstration", "compatibility of faith and knowledge"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1051"]
+    }
+  },
+  "jacs34-w32446-d1e1095": {
+    "summary": "Fourth conclusion: an acquired habit of faith and a scientific habit cannot coexist about the same object. Acquired habits whose acts are incompatible are themselves incompatible, which is the only way to show that justice and injustice are incompatible. The acts of knowing and believing are incompatible about the same object, since one makes it evidently known and the other inevidently known.",
+    "claims": [
+      "An acquired habit of faith and a scientific habit cannot coexist with respect to the same object.",
+      "Acquired habits whose acts are incompatible are themselves incompatible.",
+      "Knowing and believing the same object are incompatible, since one is evident and the other inevident."
+    ],
+    "concepts": ["acquired faith", "scientific habit", "incompatibility of habits", "evidence", "inevidence"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1082"]
+    }
+  },
+  "jacs34-w32446-d1e1130": {
+    "summary": "Notes an opposing view that knowing and believing can coexist when the same object is known evidently through one means (demonstration) and inevidently through another (divine authority), which Almain grants is hard to refute. He nonetheless holds, with Thomas and Bonaventure, that when an evident means is present the inevident one causes nothing. So infused faith is compatible with the act and habit of scientia, but actual acquired faith is not.",
+    "claims": [
+      "Some hold that the same object can be known evidently by one means and inevidently by another.",
+      "When an evident means is present, the inevident means causes nothing.",
+      "Infused faith is compatible with the act and habit of scientia; actual acquired faith is not."
+    ],
+    "concepts": ["evident vs inevident means", "divine authority", "demonstration", "infused faith", "acquired faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1095"]
+    }
+  },
+  "jacs34-w32446-d1e1163": {
+    "summary": "Objection that acquired habits of faith and evidence can coexist. Someone with intense acquired faith in an article, such as Paul believing in the Trinity, then sees its object intuitively in rapture. Afterward they no longer merely believe but judge evidently, so something must have been left behind by the evident act as a partial cause. Since intuition leaves no habit, it is a habit left by the evident assent, and so a habit of faith and evidence coexist about the same proposition.",
+    "claims": [
+      "Objection: after an intuitive vision passes, evident judgment remains, implying a habit left by the evident assent.",
+      "Objection: intuitive cognition itself does not cause a habit.",
+      "Objection: a habit of faith and evidence would then coexist about the same proposition."
+    ],
+    "concepts": ["acquired faith", "evident habit", "intuitive cognition", "rapture of Paul", "residual habit"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1130"]
+    }
+  },
+  "jacs34-w32446-d1e1228": {
+    "summary": "Two further objections. A firm believer given a demonstration assents evidently and the second time assents more readily, so something (a habit) was left behind, which coexists with the habit of faith. And things whose sufficient causes coexist in a subject can coexist there: a demonstration and an authority for the same proposition can coexist, so their effects can coexist.",
+    "claims": [
+      "Objection: increased readiness to assent the second time shows a residual habit.",
+      "Objection: things whose sufficient causes coexist can themselves coexist in the subject.",
+      "Objection: demonstration and authority for the same proposition can coexist, so their effects can."
+    ],
+    "concepts": ["acquired faith", "demonstration", "authority", "residual habit", "compatibility of causes and effects"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1163"]
+    }
+  },
+  "jacs34-w32446-d1e1260": {
+    "summary": "Reply to the first objection. If the person evidently remembers having known the proposition, they can assent evidently: 'I knew this, so it was necessary, so it is still true.' If they do not evidently remember it, then without a demonstration or intuition they assent only by faith, since evidence can be caused only by cognition, habit, or a sufficient reason. So evident assent without demonstration or intuition is denied.",
+    "claims": [
+      "One who evidently remembers having known a necessary proposition can still assent to it evidently.",
+      "Without such memory, demonstration, or intuition, assent after the initial evidence is only by faith.",
+      "Evidence can be caused only by cognition, habit, or sufficient reason."
+    ],
+    "concepts": ["memory", "recordative cognition", "evidence", "faith", "necessary proposition"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1163"]
+    }
+  },
+  "jacs34-w32446-d1e1310": {
+    "summary": "Restates the second objection: a believer with intense acquired faith who assents evidently to a demonstration assents more readily the second time, so something is left behind, which is called a habit since whatever an act leaves behind is a habit.",
+    "claims": [
+      "Whatever an act leaves behind is called a habit."
+    ],
+    "concepts": ["habit", "readiness", "acquired faith", "demonstration"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1228"]
+    }
+  },
+  "jacs34-w32446-d1e1323": {
+    "summary": "Gives Ockham's solution (in II Sent.): the person is more ready to assent only negatively, being less ready to assent to the contrary, not positively through a partial habit caused in them.",
+    "claims": [
+      "The increased readiness is only negative (less readiness for the contrary), not a positive habit."
+    ],
+    "concepts": ["negative vs positive readiness", "habit", "contrary assent"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1310"]
+    }
+  },
+  "jacs34-w32446-d1e1339": {
+    "summary": "Reply to the third objection: it does not follow that because sufficient causes of faith coexist with a demonstration, their effects coexist. One can assent evidently to one antecedent and opinatively to another implying the same conclusion. Some effects are formally incompatible while their causes are not. A counter-objection: if neither cause is infinite, either the stronger prevails or equal causes produce nothing or a middle quality, so one could assent evidently to premises and consequence but not to the conclusion.",
+    "claims": [
+      "That sufficient causes of two effects coexist does not entail that the effects coexist.",
+      "Some effects are formally incompatible though their causes are not.",
+      "Counter-objection: balanced finite causes would produce nothing or a middle quality."
+    ],
+    "concepts": ["sufficient cause", "formal incompatibility", "evidence", "opinion", "equilibrium of causes"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1228"]
+    }
+  },
+  "jacs34-w32446-d1e1381": {
+    "summary": "Almain's answer: the intellect naturally inclines to every true assent, and more strongly to evident and certain assent than to inevident, since that is its greater perfection. When an evident and an opinative cause are both applied, the intellect co-acts with the evident one and not the other, even if the evident cause is weaker in itself, so evidence results.",
+    "claims": [
+      "The intellect naturally inclines to all true assent, and more strongly to evident than to inevident assent.",
+      "When both an evident and an opinative cause are present, the intellect co-acts only with the evident cause.",
+      "Evidence results even if the evident cause is in itself weaker."
+    ],
+    "concepts": ["intellect", "natural inclination", "evidence", "opinion", "co-causality", "perfection of intellect"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1339"]
+    }
+  },
+  "jacs34-w32446-d1e1420": {
+    "summary": "Fifth conclusion: a learned Catholic reading the Bible acquires many habits of faith but no scientific habit. Believing in general that all its contents are true, they assent to new propositions as they read, even without grasping their literal sense, generating habits of faith. But the canon is not arranged as a demonstrative science and does not set out self-evident or experiential premises from which others are demonstrated.",
+    "claims": [
+      "A Catholic reading Scripture acquires many acquired habits of faith.",
+      "Such a reader assents to new scriptural propositions because of a general belief that all of Scripture is true.",
+      "Reading the canon produces no scientific habit, since it is not arranged demonstratively."
+    ],
+    "concepts": ["acquired faith", "Scripture", "canon", "scientific habit", "demonstrative science", "literal sense"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1130"]
+    }
+  },
+  "jacs34-w32446-d1e1450": {
+    "summary": "Sixth conclusion: besides acquired habits of faith, the Catholic reader acquires many apprehensive and adhesive habits about the credibles, such as deducing and explaining one passage by another. These are not habits of faith, since an unbeliever could do the same (Ockham, Prologue; Gregory). The prophets and apostles, the foundations of faith, had some certain and evident knowledge of revealed things. Some had certainty through topical arguments such as miracles, as the Jews did, while prophets illumined inwardly had it by infusion, divine illumination being God's causing cognition in someone.",
+    "claims": [
+      "Scripture reading generates exegetical habits that are not habits of faith.",
+      "An unbeliever could acquire the same exegetical habits.",
+      "Prophets and apostles had certain and evident knowledge of some revealed truths.",
+      "Miracles provide a topical argument for faith.",
+      "Inward prophetic illumination is God's causing cognition, not a topical argument.",
+      "The light of the intellect is cognition."
+    ],
+    "concepts": ["exegetical habit", "apprehensive and adhesive habits", "prophecy", "illumination", "miracles", "topical argument", "foundations of faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1420"]
+    }
+  },
+  "jacs34-w32446-d1e1502": {
+    "summary": "Asks whether the inwardly illumined prophets had evident knowledge. God alone can cause any kind of cognition, and Almain thinks, probably and with Ockham, that God caused evidence in them. Jeremiah assented that Jerusalem would be destroyed with no external sign, and when God acts alone he acts most perfectly, as he never heals except completely.",
+    "claims": [
+      "God alone can cause any kind of cognition, including evidence and faith.",
+      "Prophets illumined inwardly without external signs probably had evident knowledge.",
+      "When God acts alone, he acts most perfectly."
+    ],
+    "concepts": ["prophecy", "evidence", "divine causation", "illumination", "perfection of divine action"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1450"]
+    }
+  },
+  "jacs34-w32446-d1e1541": {
+    "summary": "Objection: evidence must be apt to arise from simple knowledge of the terms, and Ockham says no evidence of a future contingent can arise naturally except through intuitive knowledge of God. Almain answers that someone with intuitive knowledge of God could evidently judge that God judges Antichrist will come, and infer that he will. So the prophetic evidence of 'Antichrist will come' is apt to arise, mediately or immediately, from intuitive knowledge of God alone.",
+    "claims": [
+      "No evidence of a future contingent can arise naturally except through intuitive cognition of God.",
+      "From intuitive cognition of God one can evidently know God's judgment about future contingents and infer them.",
+      "Evidence about future contingents is apt to be caused by intuitive knowledge of God."
+    ],
+    "concepts": ["future contingents", "intuitive cognition of God", "evidence", "prophecy", "divine foreknowledge", "Antichrist"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1502", "jacs34-w32446-d1e176"]
+    }
+  },
+  "jacs34-w32446-d1e1576": {
+    "summary": "Concedes that it cannot be evidently proved that the prophets had evidence, only that it is probable. Sums up the main question: an act does not coexist with an incompatible act, nor an acquired habit with an acquired habit, about the same object, but infused faith can coexist with the habit of scientia.",
+    "claims": [
+      "It cannot be evidently proven that the prophets had evident knowledge, only probably.",
+      "Acts of faith and scientia, and acquired habits of each, are incompatible about the same object.",
+      "Infused faith is compatible with the habit of scientia."
+    ],
+    "concepts": ["compatibility of faith and knowledge", "infused faith", "acquired faith", "scientia", "opinion"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1502", "jacs34-w32446-d1e1130", "jacs34-w32446-d1e1095"]
+    }
+  },
+  "jacs34-w32446-d1e1598": {
+    "summary": "First doubt: does one who hears an article preached and sees miracles confirming it acquire an assent or habit distinct from faith? Following Ockham (Quodlibet IV q. 7), Almain answers no, though faith may be more intense. Evidence is never acquired through a means that can produce false assent as easily as true, and preaching with miracles can, as a preacher of Mohammed's law with apparent miracles like Pharaoh's magicians would produce assent as well. Assent here depends on further premises: that these are true miracles and that they are done to prove the article.",
+    "claims": [
+      "Hearing preaching and seeing miracles produces no assent distinct from faith, though it may intensify faith.",
+      "Evidence is never acquired through a means that could equally produce false assent.",
+      "Preaching with apparent miracles can produce false assent as readily as true.",
+      "Evidence arises only from simple knowledge of terms or from evident cognitions."
+    ],
+    "concepts": ["miracles", "preaching", "evidence", "faith", "false miracles", "Pharaoh's magicians"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1576", "jacs34-w32446-d1e176"]
+    }
+  },
+  "jacs34-w32446-d1e1659": {
+    "summary": "Completes the argument: both 'these are true miracles' and 'these are done to confirm this truth' are inevident, since neither follows from simple apprehension of terms and the preacher might be lying. So miracles do not cause an evident assent to the article, and no assent other than faith arises.",
+    "claims": [
+      "That these are true miracles is not evident.",
+      "That they are done to confirm a given truth is not evident, since the preacher might be lying.",
+      "Miracles do not produce an assent other than faith."
+    ],
+    "concepts": ["miracles", "inevidence", "testimony", "faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1598"]
+    }
+  },
+  "jacs34-w32446-d1e1686": {
+    "summary": "Second doubt: can the first assent of faith be meritorious? Ockham says no. An assent is meritorious only if commanded by the will, and the will's act commanding the first act of faith cannot itself be meritorious. If it were, it would conform to a right dictate prior to it, and that dictate ('it must be believed that God is three and one') is inevident and so itself an assent of faith, which would then precede the supposed first.",
+    "claims": [
+      "An assent is meritorious only if commanded by the will.",
+      "A meritorious volition must conform to a right dictate that is naturally prior to it.",
+      "The dictate that one should believe an article is itself inevident and thus an act of faith.",
+      "So, according to Ockham, the first act of faith cannot be meritorious."
+    ],
+    "concepts": ["merit", "first act of faith", "command of the will", "right dictate", "inevidence"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e451"]
+    }
+  },
+  "jacs34-w32446-d1e1734": {
+    "summary": "Against Ockham, Almain allows that the first act of faith can be meritorious. The dictate it conforms to need not be certain. A first-time hearer can opine 'it must be believed that God is three and one', and an opinative dictate suffices to regulate a morally good act. Gabriel holds that the first dictate cannot be meritorious, since it comes from an undeliberate will and not from a prudential act, while merit requires a volition elicited from a prudential dictate. Even so, the first act of faith itself can be meritorious.",
+    "claims": [
+      "The first act of faith can be meritorious.",
+      "An opinative dictate suffices to regulate a morally good act.",
+      "According to Gabriel, the first dictate cannot be meritorious, since it arises from an undeliberate will.",
+      "Merit requires that the act be commanded by a volition elicited from a prudential dictate."
+    ],
+    "concepts": ["merit", "first act of faith", "opinative dictate", "prudence", "undeliberate will", "right reason"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1686"]
+    }
+  },
+  "jacs34-w32446-d1e1791": {
+    "summary": "Third doubt: is someone who hears an article preached with arguments for it compelled to believe? Ockham: if they know how to answer the arguments, they are not compelled. If they do not, they are compelled, not by the arguments but by their own ignorance.",
+    "claims": [
+      "One who can refute the arguments for an article is not compelled to believe it.",
+      "One who cannot refute them is necessitated to believe by ignorance, not by the arguments."
+    ],
+    "concepts": ["necessitation of belief", "arguments for faith", "ignorance", "preaching"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446"]
+    }
+  },
+  "jacs34-w32446-d1e1807": {
+    "summary": "Almain answers that some acts of faith are caused naturally, as fire causes heat: if one believes the premises and is certain of the consequence, assent to the conclusion follows necessarily, and it is an act of faith if any premise is held by faith. But such assent depends mediately on an act of the will, so no one believes wholly against their will. One can be necessitated to an assent only by assents that themselves come from the will.",
+    "claims": [
+      "Some acts of faith are naturally caused from believed premises and a certain consequence.",
+      "If any premise is held by faith, assent to the conclusion is an act of faith.",
+      "Every such assent depends mediately on an act of the will.",
+      "No one can believe entirely unwillingly."
+    ],
+    "concepts": ["natural causation of assent", "act of faith", "will", "necessitation", "syllogism"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1791"]
+    }
+  },
+  "jacs34-w32446-d1e1840": {
+    "summary": "Distinguishes two senses of 'article': the thing the article concerns (e.g. Christ's death), or the propositions in Scripture or deducible from it that the Church's authority has gathered into a creed (Apostles' or Athanasian). In the second sense not every biblical proposition is an article, only those fixed by the Church in the Creed.",
+    "claims": [
+      "'Article' can mean the reality believed or a proposition set out in a creed.",
+      "Not every proposition of the Bible is an article of faith.",
+      "Articles in the strict sense are those propositions the Church has gathered into a creed."
+    ],
+    "concepts": ["article of faith", "creed", "Scripture", "Church authority"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1791"]
+    }
+  },
+  "jacs34-w32446-d1e1866": {
+    "summary": "Fourth doubt: can anyone be necessitated to believe by arguments, so that the act depends in no way on the will, mediately or immediately? Almain says no, whatever the reasons or miracles. Necessitation by simple apprehension would make the proposition self-evident. Necessitation by prior cognitions either traces back to the will or regresses. So every assent of faith depends in its causes, mediately or immediately, on an act of the will.",
+    "claims": [
+      "No arguments or miracles can necessitate belief independently of the will.",
+      "If simple apprehension necessitated assent, the proposition would be self-evident.",
+      "Every assent of faith depends mediately or immediately on an act of the will."
+    ],
+    "concepts": ["necessitation of belief", "will", "miracles", "self-evidence", "regress"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1807"]
+    }
+  },
+  "jacs34-w32446-d1e1904": {
+    "summary": "Fifth doubt: can God cause evidence about credibles without intuitive knowledge of God? For necessary credibles not involving creatures, yes ('God exists' is self-evident). For contingent credibles, such as that God rewards those who die in grace, God can cause the evidence immediately, since what he can do with a secondary cause he can do alone, supplying intuition's causality while the intellect still concurs. But he cannot cause an abstractive cognition that would itself cause evidence of a contingent truth, since abstractive cognition is inadequate for contingent judgments.",
+    "claims": [
+      "God can cause evidence of necessary credibles not involving creatures without intuitive cognition of himself.",
+      "Whatever God can do with a secondary cause he can do by himself alone.",
+      "God can immediately cause evidence of a contingent credible without intuition, supplying its causality.",
+      "Abstractive cognition does not suffice to cause judgment about contingents; intuitive cognition does.",
+      "God cannot cause an abstractive cognition that would cause evidence of a contingent proposition."
+    ],
+    "concepts": ["divine omnipotence", "secondary causes", "intuitive cognition", "abstractive cognition", "evidence", "contingent propositions"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1541", "jacs34-w32446-d1e176"]
+    }
+  },
+  "jacs34-w32446-d1e1952": {
+    "summary": "Sixth doubt: can the Roman Church err in faith? Distinguishes senses of 'Roman Church': the universal Church, the collection of all Christians (clergy and laity), and the pope with the college of cardinals.",
+    "claims": [
+      "'Roman Church' can mean the universal Church, all Christians, or the pope with the college."
+    ],
+    "concepts": ["Roman Church", "universal Church", "papacy", "college of cardinals", "indefectibility"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446"]
+    }
+  },
+  "jacs34-w32446-d1e1985": {
+    "summary": "First proposition: the universal Church cannot err in faith. What must necessarily be believed cannot err. As Augustine says of Scripture, if anything asserted by the universal Church were false, nothing else it teaches would be firm. Since we must believe in one holy catholic (universal) Church, all the Church asserts must be believed for salvation, so it is infallible in what it teaches.",
+    "claims": [
+      "The universal Church cannot err in faith.",
+      "That which must necessarily be believed cannot err.",
+      "If the universal Church asserted something false as true, none of its other teachings would be firm.",
+      "Belief in all the universal Church's assertions is necessary for salvation."
+    ],
+    "concepts": ["infallibility", "universal Church", "authority of the Church", "credal belief in the Church"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1952"]
+    }
+  },
+  "jacs34-w32446-d1e2009": {
+    "summary": "Second argument: we must believe Scripture only because the Church believes and presents it, as Augustine says ('I would not believe the Gospel unless the authority of the Church compelled me'), and we do not believe the apocryphal gospels because the Church does not present them. So we are bound to believe the Church first and more than the Gospel.",
+    "claims": [
+      "We are bound to believe the canon of Scripture because the Church presents it.",
+      "We do not believe apocryphal gospels because the Church does not present them.",
+      "We are bound to believe the Church first and more than the Gospel."
+    ],
+    "concepts": ["authority of the Church", "canon of Scripture", "apocrypha", "Augustine"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1985"]
+    }
+  },
+  "jacs34-w32446-d1e2035": {
+    "summary": "Third argument, from Christ's promise 'I am with you until the end of the age', understood of the apostles and their successors: faith remains in the universal Church until the end of the world, so the Church cannot err in faith.",
+    "claims": [
+      "Christ's promise to be with the apostles extends to their successors.",
+      "Faith will remain in the universal Church until the end of the world."
+    ],
+    "concepts": ["indefectibility", "apostolic succession", "divine promise", "universal Church"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1985"]
+    }
+  },
+  "jacs34-w32446-d1e2051": {
+    "summary": "Limits infallibility: the Church can err in speculative matters and in practical matters of fact, but the whole Church cannot err in faith.",
+    "claims": [
+      "The Church can err in speculative and in practical, factual matters.",
+      "The whole Church cannot err in faith."
+    ],
+    "concepts": ["scope of infallibility", "matters of fact", "speculative matters", "faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1985"]
+    }
+  },
+  "jacs34-w32446-d1e2058": {
+    "summary": "Second proposition: a lawfully assembled general council representing the Church cannot err in faith. What a council determines in faith can never be called into doubt or retracted (canon Maiores, C. 3). And whoever is specially directed by the Holy Spirit cannot err in that matter. The apostles could err outside their preaching but not in it ('it will be given you what to say'), and the Council of Jerusalem's decree, 'it seemed good to the Holy Spirit and to us', shows the Spirit directing synods in matters of faith.",
+    "claims": [
+      "A lawfully assembled general council representing the Church cannot err in faith.",
+      "A council's determinations in matters of faith can never be revoked or doubted.",
+      "Whoever is specially directed by the Holy Spirit in a matter cannot err in it.",
+      "The apostles could err outside their preaching but not in it.",
+      "General councils are specially directed by the Holy Spirit in matters of faith."
+    ],
+    "concepts": ["general council", "conciliarism", "infallibility", "Holy Spirit", "irrevocability", "Council of Jerusalem", "canon law"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1985"]
+    }
+  },
+  "jacs34-w32446-d1e2120": {
+    "summary": "Qualifies the second proposition: a council can err in matters of fact, and a sentence given through such an error is revocable once the error is clear, but its sentences in faith and morals are irrevocable.",
+    "claims": [
+      "A general council can err in matters of fact.",
+      "Conciliar sentences based on factual error are revocable.",
+      "Conciliar sentences in faith and morals are irrevocable."
+    ],
+    "concepts": ["general council", "error of fact", "faith and morals", "irrevocability"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e2058"]
+    }
+  },
+  "jacs34-w32446-d1e2131": {
+    "summary": "Third proposition: the Roman Church taken as the supreme pontiff can err in faith. Pope Leo erred and was even an Arian, and Anastasius was deposed by the apostolic see for heresy.",
+    "claims": [
+      "The pope can err in faith.",
+      "Historical popes (Leo, Anastasius) erred in faith or were deposed for heresy."
+    ],
+    "concepts": ["papal fallibility", "heresy", "deposition of a pope", "conciliarism"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e1952"]
+    }
+  },
+  "jacs34-w32446-d1e2142": {
+    "summary": "Rejects the view that the pope can err personally but not in a definitive sentence: if the pope's definitions had to be believed, the arguments for the infallibility of the Church and the council would apply to him equally. Almain concludes that papal determinations need not necessarily be believed.",
+    "claims": [
+      "The distinction between a pope's personal error and his definitive sentence does not secure papal infallibility.",
+      "Papal determinations need not necessarily be believed."
+    ],
+    "concepts": ["papal fallibility", "definitive sentence", "authority of the pope"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e2131"]
+    }
+  },
+  "jacs34-w32446-d1e2164": {
+    "summary": "Agrees firmly with Ockham that many decretals are heretical, but adds that once a matter has been determined, one may not teach the opposite unless the error is manifest.",
+    "claims": [
+      "Many papal decretals are heretical.",
+      "One may not teach the opposite of a papal determination unless its error is manifest."
+    ],
+    "concepts": ["decretals", "papal fallibility", "heresy", "public teaching"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e2142"]
+    }
+  },
+  "jacs34-w32446-d1e2175": {
+    "summary": "Concludes that a question of faith should be brought to the pope not for him to judge it but for him to convene a council, which will judge without failing.",
+    "claims": [
+      "Questions of faith are referred to the pope so that he may convene a council, not so that he may decide them.",
+      "A general council will judge questions of faith without failing."
+    ],
+    "concepts": ["conciliarism", "papal role", "general council", "indefectibility"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w32446-d1e2058", "jacs34-w32446-d1e2142"]
+    }
+  },
+  "jacs34-w32446": {
+    "summary": "This question on whether faith is compatible with knowledge (scientia) begins with Ockham's account of evidence as assent apt to arise from simple knowledge of terms. Inevident assent, including belief, requires a command of the will. Rejecting Holcot's natural causation of faith and Ockham's will-alone account, Almain holds that the first act of faith is caused jointly by a topical motive, which alone would yield opinion, and pious affection or the will's command. On this basis the opinion that naturally arises from such motives is sinful by extrinsic denomination, through the will's omission. He holds that 'God exists' is demonstrable and a presupposition rather than an article of faith, and that the Trinity is demonstrable for the blessed but not for pilgrims. Infused faith can coexist with the act and habit of scientia (as in Paul's rapture), while acquired faith and scientia about the same object are incompatible, because the intellect co-acts only with an evident cause when one is present. Reading Scripture yields habits of faith and exegetical habits but no scientia, and inwardly illumined prophets probably had evident knowledge. The doubts that follow hold that miracles produce no assent beyond faith, that the first act of faith can be meritorious (against Ockham), and that no assent of faith is independent of the will. They also hold that God can cause evidence of contingent credibles without intuition. The question ends with a conciliarist ecclesiology: the universal Church and a lawful general council cannot err in faith, while the pope can, and doubtful matters of faith belong to a council that the pope should convene.",
+    "claims": [
+      "Every act of belief requires a command of the will.",
+      "The first act of faith is caused by a topical motive together with the will's command.",
+      "Opinion about matters of faith is sinful by extrinsic denomination from the will's omission.",
+      "'God exists' is a presupposition of faith, not an article.",
+      "The Trinity is demonstrable for the blessed but not for pilgrims.",
+      "Infused faith is compatible with scientia about the same object; acquired faith is not.",
+      "When an evident and an inevident cause are both applied, the intellect produces evidence.",
+      "Miracles do not produce an assent distinct from faith.",
+      "The first act of faith can be meritorious.",
+      "No assent of faith is wholly independent of the will.",
+      "The universal Church and a lawful general council cannot err in faith; the pope can."
+    ],
+    "concepts": ["faith", "scientia", "evidence", "inevidence", "command of the will", "topical motive", "infused faith", "acquired faith", "presupposition of faith", "Trinity", "prophecy", "miracles", "merit", "infallibility", "conciliarism", "papal fallibility"],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "jacs34-w32446-d1e106", "jacs34-w32446-d1e111", "jacs34-w32446-d1e176", "jacs34-w32446-d1e355",
+        "jacs34-w32446-d1e414", "jacs34-w32446-d1e451", "jacs34-w32446-d1e486", "jacs34-w32446-d1e508",
+        "jacs34-w32446-d1e560", "jacs34-w32446-d1e646", "jacs34-w32446-d1e655", "jacs34-w32446-d1e679",
+        "jacs34-w32446-d1e712", "jacs34-w32446-d1e738", "jacs34-w32446-d1e771", "jacs34-w32446-d1e785",
+        "jacs34-w32446-d1e801", "jacs34-w32446-d1e834", "jacs34-w32446-d1e873", "jacs34-w32446-d1e915",
+        "jacs34-w32446-d1e961", "jacs34-w32446-d1e1051", "jacs34-w32446-d1e1082", "jacs34-w32446-d1e1095",
+        "jacs34-w32446-d1e1130", "jacs34-w32446-d1e1163", "jacs34-w32446-d1e1228", "jacs34-w32446-d1e1260",
+        "jacs34-w32446-d1e1310", "jacs34-w32446-d1e1323", "jacs34-w32446-d1e1339", "jacs34-w32446-d1e1381",
+        "jacs34-w32446-d1e1420", "jacs34-w32446-d1e1450", "jacs34-w32446-d1e1502", "jacs34-w32446-d1e1541",
+        "jacs34-w32446-d1e1576", "jacs34-w32446-d1e1598", "jacs34-w32446-d1e1659", "jacs34-w32446-d1e1686",
+        "jacs34-w32446-d1e1734", "jacs34-w32446-d1e1791", "jacs34-w32446-d1e1807", "jacs34-w32446-d1e1840",
+        "jacs34-w32446-d1e1866", "jacs34-w32446-d1e1904", "jacs34-w32446-d1e1952", "jacs34-w32446-d1e1985",
+        "jacs34-w32446-d1e2009", "jacs34-w32446-d1e2035", "jacs34-w32446-d1e2051", "jacs34-w32446-d1e2058",
+        "jacs34-w32446-d1e2120", "jacs34-w32446-d1e2131", "jacs34-w32446-d1e2142", "jacs34-w32446-d1e2164",
+        "jacs34-w32446-d1e2175"
+      ]
+    }
+  }
+}

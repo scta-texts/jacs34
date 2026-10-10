@@ -1,0 +1,478 @@
+{
+  "_metadata": {
+    "schema_version": "1.0",
+    "generated_at": "2026-10-10T18:31:44Z",
+    "model": "claude-opus-5-5",
+    "prompt_version": "interpretation-v1",
+    "source_commit": "f7b1390",
+    "generation_method": "hierarchical",
+    "source_file": "cod-jay12a_jacs34-w34533.xml"
+  },
+  "jacs34-w34533-d1e106": {
+    "summary": "A rubric marking the start of the twenty-fifth distinction.",
+    "claims": [],
+    "concepts": [],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-Hd1e101"]
+    }
+  },
+  "jacs34-w34533-d1e111": {
+    "summary": "States the question: whether all the faithful must explicitly believe all the articles distinguished in the Apostles' Creed. It defines the Creed as a special collection of the more necessary parts of Scripture. All things to be believed are contained in Scripture, formally or virtually (as inferable), unless received through apostolic revelation and tradition. The apostles gathered these parts into one because not every believer could learn the whole of Scripture.",
+    "claims": [
+      "All truths to be believed are contained in Scripture, formally or virtually, unless had through apostolic revelation and tradition.",
+      "The Creed is a collection of the more necessary parts of Scripture, compiled because not all believers could learn Scripture as a whole."
+    ],
+    "concepts": ["Apostles' Creed", "explicit faith", "articles of faith", "Scripture", "apostolic tradition", "formal vs virtual containment"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-Hd1e103"]
+    }
+  },
+  "jacs34-w34533-d1e153": {
+    "summary": "Reports that Bonaventure, Scotus, and others divide the Creed's articles in two ways: by their subject matter, or by the apostles who composed them. The division by subject matter is better and easier, and yields fourteen articles.",
+    "claims": [
+      "The articles of the Creed can be divided by subject matter or by apostolic authorship.",
+      "Divided by subject matter, which is the better method, there are fourteen articles."
+    ],
+    "concepts": ["articles of faith", "division of the Creed"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e111"]
+    }
+  },
+  "jacs34-w34533-d1e170": {
+    "summary": "Derives the seven articles about God's divinity: one on the unity of the essence, three on the three persons, and three on God's proper works toward creatures (creating, justifying, beatifying).",
+    "claims": [
+      "There are seven articles concerning the divinity: one on the divine unity, three on the persons, and three on creation, justification, and beatification."
+    ],
+    "concepts": ["divine essence", "Trinity", "creation", "justification", "beatification", "articles of faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e153"]
+    }
+  },
+  "jacs34-w34533-d1e209": {
+    "summary": "Lists the seven articles about Christ's humanity (conception, nativity, passion, resurrection, descent into hell, ascension, coming to judgment), completing the fourteen. Notes that other creeds, such as the Nicene and Athanasian, added articles against particular heresies.",
+    "claims": [
+      "There are seven articles concerning the humanity of Christ, making fourteen in all.",
+      "Later creeds (Nicene, Athanasian) added articles against specific heresies."
+    ],
+    "concepts": ["humanity of Christ", "articles of faith", "Nicene Creed", "Athanasian Creed", "heresy"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e170"]
+    }
+  },
+  "jacs34-w34533-d1e231": {
+    "summary": "Distinguishes explicit from implicit belief. Explicit belief is assent to the proposition itself (e.g. 'Antichrist will come'). Implicit belief is assent to a universal from which the proposition follows by a good consequence together with some true premise, as one who assents that 'whatever the Church believes is true' implicitly believes 'the day of judgment will come'.",
+    "claims": [
+      "Explicit belief is assent that terminates at the believed proposition itself.",
+      "Implicit belief is assent to a universal proposition from which the particular follows with a true premise.",
+      "Assent to 'whatever the Church believes is true' implicitly includes belief in each thing the Church believes."
+    ],
+    "concepts": ["explicit faith", "implicit faith", "assent", "good consequence", "authority of the Church"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e111"]
+    }
+  },
+  "jacs34-w34533-d1e264": {
+    "summary": "Cites Ockham's definition of a Catholic: one who believes and holds, explicitly or implicitly, everything the Church believes. Implicit belief means believing in general and not dissenting from any particular thing the Church believes.",
+    "claims": [
+      "A Catholic is one who believes everything the Church believes, explicitly or implicitly.",
+      "Implicit belief consists in believing in general and not dissenting from any particular belief of the Church."
+    ],
+    "concepts": ["Catholic", "implicit faith", "dissent", "Church"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e231"]
+    }
+  },
+  "jacs34-w34533-d1e275": {
+    "summary": "Draws out what implicit belief requires: general belief and no pertinacious dissent from any particular belief of the Church. One who firmly holds that whatever the Church believes is true can never be a heretic, though through negligence they may believe the opposite of an article and so be guilty of unbelief. Heresy formally requires pertinacity, an unwillingness to give up an error once shown the Church's teaching, which is incompatible with firm assent to the Church's teaching.",
+    "claims": [
+      "Implicit belief requires general belief and no pertinacious dissent from any particular belief of the Church.",
+      "One who firmly believes whatever the Church believes cannot be a heretic.",
+      "Such a person can still err about an article through negligence, which is unbelief rather than heresy.",
+      "Pertinacity is the formal element of heresy."
+    ],
+    "concepts": ["heresy", "pertinacity", "unbelief (infidelitas)", "implicit faith", "negligence"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e264"]
+    }
+  },
+  "jacs34-w34533-d1e308": {
+    "summary": "Distinguishes greater believers (prelates) from lesser ones (laity) and says they are not bound to believe the same things. The laity must explicitly believe the articles celebrated in the solemn feasts, such as the nativity and the conception, and cannot plead ignorance of them. Prelates, by reason of office, must explicitly believe much more.",
+    "claims": [
+      "Not all the faithful are bound to believe the same things explicitly.",
+      "The laity must explicitly believe the articles commemorated in the Church's solemn feasts.",
+      "Prelates are bound by their office to explicitly believe more."
+    ],
+    "concepts": ["explicit faith", "maiores and minores", "prelates", "laity", "liturgical feasts", "ignorance"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e231"]
+    }
+  },
+  "jacs34-w34533-d1e333": {
+    "summary": "First conclusion: in every state of history, salvation required for those with the use of reason not only infused, habitual faith but also an actual act of faith in some article. For the first part: without faith it is impossible to please God, and God never infused charity without faith, since he heals completely. Infused faith was given under the law of nature through sacraments and sacrifices, under the Mosaic law through circumcision, and under the law of grace through baptism.",
+    "claims": [
+      "In every state, salvation required infused habitual faith.",
+      "God never infuses charity without faith.",
+      "Infused faith was conferred under the law of nature by sacrifices, under the Mosaic law by circumcision, and under the law of grace by baptism."
+    ],
+    "concepts": ["infused faith", "habitual faith", "actual faith", "states of salvation history", "charity", "sacraments", "circumcision", "baptism"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e111"]
+    }
+  },
+  "jacs34-w34533-d1e366": {
+    "summary": "Proves the second part of the first conclusion. Since faith without works is dead, which means faith without charity, the life of every meritorious act, those with the use of reason always needed some act of faith, namely the belief that God exists and that there would be a remedy for regaining beatitude.",
+    "claims": [
+      "Charity is the life of faith and of every meritorious act.",
+      "In every state, those with the use of reason needed some act of faith for salvation.",
+      "At minimum one had to believe that God exists and that a remedy for recovering beatitude would come."
+    ],
+    "concepts": ["act of faith", "charity", "merit", "dead faith", "use of reason", "beatitude"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e333"]
+    }
+  },
+  "jacs34-w34533-d1e390": {
+    "summary": "Asks whether someone with charity could be saved without ever having made an act of faith, and suggests yes. A person might die soon after reaching the use of reason, before they were obliged or even able to think of God or the coming remedy. Belief is an affirmative precept that binds only at a certain time, so such a person, dying in the interval, might die with only original and venial sin and be saved.",
+    "claims": [
+      "At the first instant of reason, one is not obliged (and perhaps not able) to turn to God or the future remedy.",
+      "The precept to believe is affirmative and binds only at an appropriate time.",
+      "It is plausible that one dying in that interval could be saved without an act of faith."
+    ],
+    "concepts": ["use of reason", "affirmative precept", "act of faith", "original sin", "venial sin", "time of obligation"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e366"]
+    }
+  },
+  "jacs34-w34533-d1e423": {
+    "summary": "Second proposition: the infused faith of the ancient fathers and our own is the same, but acquired faith is not. Faith is one, but acquired habits with specifically distinct objects differ in species, and the fathers believed 'Christ will come' while we believe 'Christ has come', which are specifically different and even contradictory objects.",
+    "claims": [
+      "Infused faith is the same in the ancient fathers and in present believers.",
+      "Acquired habits with specifically distinct objects are specifically distinct.",
+      "The acquired faith of the fathers and ours differ because their objects ('Christ will come' vs 'Christ has come') differ."
+    ],
+    "concepts": ["infused faith", "acquired faith", "unity of faith", "object of a habit", "specific distinction", "ancient fathers"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e333"]
+    }
+  },
+  "jacs34-w34533-d1e449": {
+    "summary": "Raises a difficulty about infused faith. If infused faith inclined directly to all the articles, its immediate objects would differ from those of the fathers' faith, so it would differ in species, since God cannot make a habit have an object it did not have (as shown in distinction 9). To keep infused faith one and the same, it must have a single immediate object, which Almain has always found more probable.",
+    "claims": [
+      "If infused faith bore immediately on each article, it would differ specifically between the fathers and us.",
+      "God cannot make a habit be of an object it did not have before.",
+      "Infused faith has a single immediate object."
+    ],
+    "concepts": ["infused faith", "immediate object", "specific identity of habits", "divine power"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e423"]
+    }
+  },
+  "jacs34-w34533-d1e482": {
+    "summary": "Takes up whether the assent 'Christ will come' and the assent 'Christ has come' are the same in species. Bonaventure and the ancients say yes, but Almain finds that untenable: if assent ends at propositions, the propositions differ in species; if it ends at things, one assent cannot first be of one contradictory and then of the other, since the judgments are formally incompatible. So acquired faith differs between us and the fathers because its immediate objects differ, while infused faith is specifically the same because its immediate object is the same.",
+    "claims": [
+      "The assent that Christ will come and the assent that Christ has come are not the same in species.",
+      "One and the same assent cannot be first of one contradictory and then of the other.",
+      "Our acquired faith differs in species from the fathers'.",
+      "Infused faith is specifically the same in us and in the fathers because it has the same immediate object."
+    ],
+    "concepts": ["assent", "object of assent", "propositions vs things", "contradiction", "acquired faith", "infused faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e423", "jacs34-w34533-d1e449"]
+    }
+  },
+  "jacs34-w34533-d1e529": {
+    "summary": "Third proposition: in every state, explicit faith in the mediator was necessary. No one is saved who is not a member of the Church, since outside the Church there is no salvation. So no one is saved who is not a member of Christ, the head of the body that is the Church (Rom. 11).",
+    "claims": [
+      "In every state, explicit faith in the mediator was required for salvation.",
+      "Outside the Church there is no salvation.",
+      "To be saved one must be a member of Christ, who is head of the Church."
+    ],
+    "concepts": ["mediator", "explicit faith", "extra ecclesiam nulla salus", "Church as body of Christ"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e423"]
+    }
+  },
+  "jacs34-w34533-d1e542": {
+    "summary": "Qualifies the third proposition by distinguishing two ways of belonging to the Church. In one sense a person bears the mark of the faithful and belongs to the Church's external forum. In that sense it is false that no one is saved outside the Church, since a repentant unbeliever who wishes baptism and dies is saved while belonging to the Church only through belief.",
+    "claims": [
+      "One may belong to the Church by external sign (the forum of the Church) or by belief.",
+      "It is false that only members of the Church's external forum are saved.",
+      "A repentant unbeliever desiring baptism who dies is saved."
+    ],
+    "concepts": ["membership in the Church", "forum ecclesiae", "baptismal character", "desire for baptism", "credulitas"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e529"]
+    }
+  },
+  "jacs34-w34533-d1e564": {
+    "summary": "Explains the second sense of membership. The Church is one by one faith, and infused faith is the form that gives that body its unity, so no one is a member except by faith. So no one can be saved without explicit belief in one mediator. The ancients were saved by believing in a future mediator and redeemer but did not need explicit faith about the means of mediation (death, ascension, etc.). We must believe these explicitly because we have explicit articles about them.",
+    "claims": [
+      "The Church is one through one faith; infused faith is the form that unifies the Church.",
+      "No one is a member of the Church except through faith.",
+      "The ancients were saved through belief in a future mediator and redeemer.",
+      "The ancients did not need explicit faith in the specific means of mediation, but we do."
+    ],
+    "concepts": ["unity of the Church", "infused faith as form", "mediator", "explicit faith", "redemption", "development of revelation"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e542", "jacs34-w34533-d1e529"]
+    }
+  },
+  "jacs34-w34533-d1e601": {
+    "summary": "Fourth conclusion: all are equally bound to believe all articles implicitly, but not equally explicitly. Everyone must have infused faith, which habitually believes that whatever God reveals is true, and all articles follow from that universal. Fifth conclusion: prelates must believe some things explicitly that the laity need not. Whoever assumes an office must know what is needed to exercise it, since no one may lawfully bind themselves to the impossible. Prelates commit themselves to teach, to give an account of the faith (1 Pet.), and to resist its enemies, which needs far more explicit belief than the laity's.",
+    "claims": [
+      "All the faithful are equally bound to believe all articles implicitly.",
+      "Infused faith includes habitual belief that whatever God reveals is true, from which all articles follow.",
+      "Not all are equally bound to explicit belief.",
+      "One who accepts an office must have what is necessary for its exercise.",
+      "No one may lawfully obligate themselves to the impossible.",
+      "Prelates must explicitly believe more than the laity because of their teaching and defensive duties."
+    ],
+    "concepts": ["implicit faith", "explicit faith", "infused faith", "divine revelation", "office", "prelates", "obligation"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e308", "jacs34-w34533-d1e231"]
+    }
+  },
+  "jacs34-w34533-d1e673": {
+    "summary": "Supports the fifth conclusion with Durandus and Scotus: prelates are bound to feed their flock with God's word, defend them from heretical wolves, and instruct them in faith and morals. Lacking the knowledge to do so, they sin. It is not enough that these duties can be done through others, since a prelate binds themselves to do them personally when no one else can. Even young people given cures or bishoprics would sin unless there is hope they will soon become competent, in which case dispensation is easily given.",
+    "claims": [
+      "Prelates are bound to feed, defend, and instruct their subjects in faith and morals.",
+      "A prelate lacking the capacity for these duties sins.",
+      "Being able to fulfil the duties through others does not excuse a prelate, who must be able to do them personally if necessary.",
+      "Unqualified appointees sin unless there is hope they will soon become competent."
+    ],
+    "concepts": ["pastoral office", "prelates", "competence", "dispensation", "preaching", "defense of the faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e601"]
+    }
+  },
+  "jacs34-w34533-d1e743": {
+    "summary": "Sixth conclusion: although the simple are not bound to explicit faith in every particular, all must avoid adhering to particular errors. With Scotus, Almain holds that everyone must avoid pertinacious error, since that is heresy. On whether one must avoid error even without pertinacity, he considers a layman who hears a trusted preacher or prelate assert the opposite of a Catholic proposition the layman is not explicitly bound to believe. Against William of Auxerre, who says belief here is sinful credulity, Almain holds there is no sin when the speaker is probably truthful and upright (e.g. one's own prelate), though believing an unknown speaker at once would be rash. So one is bound only to avoid pertinacious error.",
+    "claims": [
+      "Even the simple must avoid adhering to particular errors against the faith.",
+      "Every pertinacious error about a proposition of faith is heresy.",
+      "One who believes a probably reliable prelate's erroneous teaching, on a point not explicitly required of them, does not sin.",
+      "Believing an unknown preacher at first hearing would be rash and sinful.",
+      "The obligation is to avoid pertinacious error, nothing more."
+    ],
+    "concepts": ["error", "pertinacity", "heresy", "credulity", "authority of prelates", "probability", "explicit faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e275", "jacs34-w34533-d1e601"]
+    }
+  },
+  "jacs34-w34533-d1e855": {
+    "summary": "Seventh, responsive conclusion: all the articles of faith are sufficiently gathered and distinguished in the Creed.",
+    "claims": [
+      "All articles of faith are sufficiently collected and distinguished in the Creed."
+    ],
+    "concepts": ["Apostles' Creed", "articles of faith", "sufficiency"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e111", "jacs34-w34533-d1e209"]
+    }
+  },
+  "jacs34-w34533-d1e862": {
+    "summary": "First doubt: since not all must believe explicitly everything in Scripture, must one immediately believe one's prelate when they preach such a point (e.g. that Isaac had two sons)? Scotus says that if the teaching is unusual one may ask and inquire, but if it is commonly preached one must believe. The paragraph then raises the next doubt: whether there were more articles after Christ's nativity and passion than before.",
+    "claims": [
+      "According to Scotus, one may inquire before believing unusual preaching, but must believe what is customarily preached."
+    ],
+    "concepts": ["authority of prelates", "preaching", "explicit faith", "number of articles"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e743"]
+    }
+  },
+  "jacs34-w34533-d1e893": {
+    "summary": "Answers that there are more articles now than under the Old Law, since Christ revealed propositions not revealed before, formally or virtually (e.g. about Peter's sin), just as later prophets revealed things earlier ones had not, and the Jews had articles with no counterpart now. Turning to whether the Church can make a new article, Almain follows Ockham's Dialogus: neither Church nor pope can. A proposition is an article because it is revealed, inserted in Scripture, determined by the pope, or received by the Church, and the Church cannot make the unrevealed revealed.",
+    "claims": [
+      "There are more articles of faith after Christ than under the Old Law.",
+      "Christ revealed propositions not previously revealed formally or virtually.",
+      "Some Jewish articles have no counterpart under the New Law.",
+      "Neither the Church nor the pope can make a new article of faith.",
+      "The Church has no power to make what is unrevealed revealed."
+    ],
+    "concepts": ["number of articles", "progress of revelation", "new article", "papal authority", "Church authority", "revelation"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e862"]
+    }
+  },
+  "jacs34-w34533-d1e954": {
+    "summary": "Completes Ockham's argument by going through the alternatives. If a proposition is an article because it is in Scripture, the Church cannot change that. If because the Church determined it, the Church did so either because it is revealed or in Scripture, which makes revelation the real ground, or by its own will. The last contradicts the Apostle (1 Cor.): faith does not rest on persuasive human wisdom. So the Church cannot make a non-article into an article.",
+    "claims": [
+      "The Church cannot control whether a proposition is contained in Scripture.",
+      "If the Church receives a proposition because it is revealed, revelation is the ground of its catholicity.",
+      "Faith cannot rest on the Church's mere will, since faith is not from human persuasion.",
+      "The Church cannot make a non-article an article."
+    ],
+    "concepts": ["new article", "Church authority", "revelation", "Scripture", "ground of faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e893"]
+    }
+  },
+  "jacs34-w34533-d1e996": {
+    "summary": "Gives Ockham's resolution: neither the whole Church, nor a general council, nor the pope can make an article. The Church can, however, settle that doubtful propositions are Catholic, namely those not expressly in Scripture but deducible from it. In doing so it does not make them Catholic, since they already were, but removes the doubt. The determination of the Filioque is an example.",
+    "claims": [
+      "Neither the Church, a general council, nor the pope can create an article of faith.",
+      "The Church can determine that propositions previously in doubt are Catholic.",
+      "Such determination removes doubt but does not make a proposition Catholic.",
+      "Some Catholic truths are not expressly in Scripture but are deduced from it."
+    ],
+    "concepts": ["Church determination", "general council", "papal authority", "Catholic truth", "Filioque", "doctrinal doubt"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e954"]
+    }
+  },
+  "jacs34-w34533-d1e1046": {
+    "summary": "Raises a dilemma about a general council's first determination, that it is lawfully gathered in the Holy Spirit. If that is an article of faith, the Church makes a new article. If not, one could disbelieve it and doubt whether councils erred, even on the Filioque. Almain answers that, without a special revelation, it is not of faith, since nothing is of faith unless revealed, even though it is true.",
+    "claims": [
+      "The proposition 'this council is lawfully assembled in the Holy Spirit' is not of faith without a special revelation.",
+      "Nothing is of faith unless it is revealed.",
+      "A proposition can be true without being of faith."
+    ],
+    "concepts": ["general council", "legitimate assembly", "Holy Spirit", "revelation", "de fide"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e996"]
+    }
+  },
+  "jacs34-w34533-d1e1095": {
+    "summary": "Denies the inference 'it is not lawful to doubt it, so it is of faith.' One may not doubt, and is even bound to believe, that one will be saved, yet 'I will be saved' is neither revealed nor inferable from revelation. Once a council appears lawfully assembled, one must formally believe it, but many things we are bound to believe are not articles of faith.",
+    "claims": [
+      "It does not follow from the unlawfulness of doubting a proposition that it is of faith.",
+      "One is bound to believe one will be saved, though this is not of faith.",
+      "When a council appears lawfully assembled, one must believe it is so.",
+      "There are many things we are bound to believe that are not articles of faith."
+    ],
+    "concepts": ["obligation to believe", "de fide", "hope of salvation", "general council", "revelation"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e1046"]
+    }
+  },
+  "jacs34-w34533-d1e1128": {
+    "summary": "Another difficulty: once the Church declares a doubtful proposition to be of faith, it seems to make it of faith. Before the Filioque was determined, doubting it was lawful and holding the other side was no sin. So the proposition 'it is not lawful to doubt it' was then false, and since a falsehood is not of faith, it was not of faith.",
+    "claims": [
+      "Before the Church's determination it was lawful to doubt the Filioque, and holding the contrary was not sinful.",
+      "What is false cannot be of faith."
+    ],
+    "concepts": ["Church determination", "Filioque", "doctrinal doubt", "de fide"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e996", "jacs34-w34533-d1e1095"]
+    }
+  },
+  "jacs34-w34533-d1e1157": {
+    "summary": "Continues: after the determination, 'it is lawful to doubt the Filioque' becomes erroneous and 'it is not lawful to doubt' becomes true, so the determination seems to make something of faith by turning a falsehood into a truth. Almain answers that one assents to 'it is not lawful to doubt' not because it is revealed but because the Church forbids doubt. It is not of theological faith. Otherwise there would be an infinite regress, and generating an act of faith requires at least one premise (such as the minor 'this is revealed') that is held not by theological faith but on topical, probable grounds.",
+    "claims": [
+      "One assents that it is unlawful to doubt a determined proposition because of the Church's prohibition, not because it is revealed.",
+      "The proposition 'it is not lawful to doubt this' is not of theological faith.",
+      "Making every such proposition of faith would lead to an infinite regress.",
+      "Generating an act of faith requires at least one premise held not by theological faith but on topical (probable) grounds, e.g. that something is revealed."
+    ],
+    "concepts": ["theological faith", "topical assent", "infinite regress", "Church prohibition", "revealed premise", "act of faith"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533-d1e1128"]
+    }
+  },
+  "jacs34-w34533-d1e1205": {
+    "summary": "Last doubt: whether natural reason diminishes the merit of faith. Merit grows with difficulty and freedom. With Durandus, an apparent argument against the faith increases merit when one believes just as firmly despite it. A supporting argument that comes first and alone causes assent removes freedom and so destroys merit, as with the apostle Thomas, who would not believe in the resurrection without seeing. A supporting argument that follows a will already ready to believe leaves merit intact, since merit lies in the act of will. The same holds for the demerit of unbelief.",
+    "claims": [
+      "Merit increases with the difficulty of the object and the freedom of the act.",
+      "An apparent counter-argument increases the merit of faith held firmly despite it.",
+      "A reason that comes first and alone causes assent removes freedom and so destroys merit.",
+      "A reason that follows a will already prepared to believe neither adds nor removes merit.",
+      "Merit consists in the act of the will.",
+      "The apostle Thomas's assent to the resurrection after seeing was not meritorious."
+    ],
+    "concepts": ["merit of faith", "natural reason", "freedom", "difficulty", "prevenient vs subsequent reason", "demerit of unbelief", "act of will"],
+    "_metadata": {
+      "level": "paragraph",
+      "generation_method": "source_text_with_context",
+      "context_ids": ["jacs34-w34533"]
+    }
+  },
+  "jacs34-w34533": {
+    "summary": "This question asks whether all the faithful must explicitly believe every article of the Apostles' Creed. Almain treats the Creed as a collection of the more necessary parts of Scripture, divided into fourteen articles (seven on the divinity, seven on Christ's humanity). He distinguishes explicit from implicit belief, adopting Ockham's definition of a Catholic and identifying pertinacity as the formal element of heresy. His conclusions: in every state of salvation history, salvation required infused faith and, for those with reason, some act of faith (with room for one dying just after reaching reason). Infused faith is the same in the fathers and in us because it has one immediate object, while acquired faith differs in species. Explicit faith in a mediator was always required, membership in the Church being by faith and not necessarily by the external forum. All are equally bound to implicit belief in all articles, but prelates must believe more explicitly than the laity because of their office. Everyone must avoid pertinacious error, though trusting a probably reliable prelate is not sinful. The Creed sufficiently contains all the articles. The doubts that follow hold that revelation added articles after Christ, and, with Ockham, that neither Church, council, nor pope can create an article but can only settle doubtful Catholic truths. They also hold that propositions one may not doubt (such as a council's legitimacy) are not thereby of theological faith, and that natural reason diminishes merit only when it comes first and itself causes assent.",
+    "claims": [
+      "The Apostles' Creed sufficiently contains and distinguishes all the articles of faith.",
+      "Implicit belief means believing in general and not pertinaciously dissenting from any particular belief of the Church.",
+      "Pertinacity is the formal element of heresy.",
+      "In every state, salvation required infused faith and, for those with reason, some act of faith.",
+      "Infused faith is specifically the same in the fathers and in us; acquired faith differs.",
+      "Explicit faith in the mediator was required in every state.",
+      "All are equally bound to implicit faith, but prelates must believe more explicitly than the laity.",
+      "Neither the Church, a council, nor the pope can create a new article of faith.",
+      "Not everything one is forbidden to doubt is of faith.",
+      "A reason that comes first and causes assent removes the merit of faith; one that follows the will's readiness does not."
+    ],
+    "concepts": ["Apostles' Creed", "articles of faith", "explicit faith", "implicit faith", "heresy", "pertinacity", "infused faith", "acquired faith", "mediator", "membership in the Church", "prelates and laity", "Church determination", "new article", "merit of faith"],
+    "_metadata": {
+      "level": "question",
+      "generation_method": "descendant_summaries",
+      "input_ids": [
+        "jacs34-w34533-d1e106", "jacs34-w34533-d1e111", "jacs34-w34533-d1e153", "jacs34-w34533-d1e170",
+        "jacs34-w34533-d1e209", "jacs34-w34533-d1e231", "jacs34-w34533-d1e264", "jacs34-w34533-d1e275",
+        "jacs34-w34533-d1e308", "jacs34-w34533-d1e333", "jacs34-w34533-d1e366", "jacs34-w34533-d1e390",
+        "jacs34-w34533-d1e423", "jacs34-w34533-d1e449", "jacs34-w34533-d1e482", "jacs34-w34533-d1e529",
+        "jacs34-w34533-d1e542", "jacs34-w34533-d1e564", "jacs34-w34533-d1e601", "jacs34-w34533-d1e673",
+        "jacs34-w34533-d1e743", "jacs34-w34533-d1e855", "jacs34-w34533-d1e862", "jacs34-w34533-d1e893",
+        "jacs34-w34533-d1e954", "jacs34-w34533-d1e996", "jacs34-w34533-d1e1046", "jacs34-w34533-d1e1095",
+        "jacs34-w34533-d1e1128", "jacs34-w34533-d1e1157", "jacs34-w34533-d1e1205"
+      ]
+    }
+  }
+}
