@@ -1,10 +1,11 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
     "generated_at": "2026-10-10T18:31:44Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-v1",
-    "source_commit": "f7b1390",
+    "source_commit": "f7b139042770edbf172cbbccc2baad132feda14b",
     "generation_method": "hierarchical",
     "source_file": "cod-jay12a_jacs34-w32446.xml"
   },
@@ -15,7 +16,9 @@
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-Hd1e101"]
+      "context_ids": [
+        "jacs34-w32446-Hd1e101"
+      ]
     }
   },
   "jacs34-w32446-d1e111": {
@@ -27,11 +30,20 @@
       "An act of belief is firmer than evident knowledge of the same proposition.",
       "Acts of belief and acts of evidence about the same proposition are formally incompatible."
     ],
-    "concepts": ["faith", "scientia", "evidence", "adhesive vs apprehensive cognition", "demonstration", "necessary vs contingent propositions"],
+    "concepts": [
+      "faith",
+      "scientia",
+      "evidence",
+      "adhesive vs apprehensive cognition",
+      "demonstration",
+      "necessary vs contingent propositions"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-Hd1e103"]
+      "context_ids": [
+        "jacs34-w32446-Hd1e103"
+      ]
     }
   },
   "jacs34-w32446-d1e176": {
@@ -44,11 +56,22 @@
       "Inevident assent can be certain but requires a command of the will.",
       "The act of believing always requires a command of the will."
     ],
-    "concepts": ["evidence", "inevidence", "incomplex cognition", "intuitive cognition", "abstractive cognition", "self-evident proposition", "command of the will", "infinite regress"],
+    "concepts": [
+      "evidence",
+      "inevidence",
+      "incomplex cognition",
+      "intuitive cognition",
+      "abstractive cognition",
+      "self-evident proposition",
+      "command of the will",
+      "infinite regress"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e111"]
+      "context_ids": [
+        "jacs34-w32446-d1e111"
+      ]
     }
   },
   "jacs34-w32446-d1e355": {
@@ -60,11 +83,21 @@
       "Firm assent is more than opinion, so it too cannot arise from the will alone without a motive.",
       "If the will alone sufficed, one could assert any doubtful proposition without lying, which is absurd."
     ],
-    "concepts": ["assent of faith", "command of the will", "motive", "opinion", "neutral proposition", "lying", "doxastic voluntarism"],
+    "concepts": [
+      "assent of faith",
+      "command of the will",
+      "motive",
+      "opinion",
+      "neutral proposition",
+      "lying",
+      "doxastic voluntarism"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e176"]
+      "context_ids": [
+        "jacs34-w32446-d1e176"
+      ]
     }
   },
   "jacs34-w32446-d1e414": {
@@ -74,11 +107,19 @@
       "A motive alone does not suffice, since a probable premise yields only opinion.",
       "The conclusion follows the weaker quality of the premises."
     ],
-    "concepts": ["act of faith", "simple apprehension", "motive", "opinion", "peiorem sequitur conclusio"],
+    "concepts": [
+      "act of faith",
+      "simple apprehension",
+      "motive",
+      "opinion",
+      "peiorem sequitur conclusio"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e355"]
+      "context_ids": [
+        "jacs34-w32446-d1e355"
+      ]
     }
   },
   "jacs34-w32446-d1e451": {
@@ -89,11 +130,21 @@
       "Pious affection and the command of the will are the same thing.",
       "The firm assent of faith results when a command to assent firmly supervenes on a topical motive."
     ],
-    "concepts": ["act of faith", "topical motive", "pia affectio", "command of the will", "certainty", "opinion"],
+    "concepts": [
+      "act of faith",
+      "topical motive",
+      "pia affectio",
+      "command of the will",
+      "certainty",
+      "opinion"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e414", "jacs34-w32446-d1e355"]
+      "context_ids": [
+        "jacs34-w32446-d1e414",
+        "jacs34-w32446-d1e355"
+      ]
     }
   },
   "jacs34-w32446-d1e486": {
@@ -102,11 +153,19 @@
       "Firm and fearful assent to the same proposition are incompatible.",
       "A purely natural cause cannot produce opposite effects."
     ],
-    "concepts": ["natural cause", "opinion", "certainty", "assent cum formidine", "contrary effects"],
+    "concepts": [
+      "natural cause",
+      "opinion",
+      "certainty",
+      "assent cum formidine",
+      "contrary effects"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e451"]
+      "context_ids": [
+        "jacs34-w32446-d1e451"
+      ]
     }
   },
   "jacs34-w32446-d1e508": {
@@ -116,11 +175,19 @@
       "Intuitive cognition causes contrary judgments depending on whether its object is present.",
       "Objection: on this view, a natural cause would corrupt its own natural effect."
     ],
-    "concepts": ["natural cause", "co-causes", "intuitive cognition", "corruption of an effect", "conservation"],
+    "concepts": [
+      "natural cause",
+      "co-causes",
+      "intuitive cognition",
+      "corruption of an effect",
+      "conservation"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e486"]
+      "context_ids": [
+        "jacs34-w32446-d1e486"
+      ]
     }
   },
   "jacs34-w32446-d1e560": {
@@ -130,21 +197,36 @@
       "The command of the will and the topical motive together are the total cause of certain assent.",
       "One cannot assent to an antecedent and to the validity of a consequence without assenting to the consequent."
     ],
-    "concepts": ["total cause", "command of the will", "nolle", "neutrality", "logical consequence", "assent to premises"],
+    "concepts": [
+      "total cause",
+      "command of the will",
+      "nolle",
+      "neutrality",
+      "logical consequence",
+      "assent to premises"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e508"]
+      "context_ids": [
+        "jacs34-w32446-d1e508"
+      ]
     }
   },
   "jacs34-w32446-d1e646": {
     "summary": "States the difficulty: once the will can prevent opinion from arising, can it prevent opinion while not producing belief, leaving the subject neutral?",
     "claims": [],
-    "concepts": ["command of the will", "opinion", "neutrality"],
+    "concepts": [
+      "command of the will",
+      "opinion",
+      "neutrality"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e560"]
+      "context_ids": [
+        "jacs34-w32446-d1e560"
+      ]
     }
   },
   "jacs34-w32446-d1e655": {
@@ -154,11 +236,20 @@
       "A nolle is not a sufficient impediment to the natural effect of a topical argument.",
       "Even one who refuses to believe will still form an opinion when given a topical motive."
     ],
-    "concepts": ["logical consequence", "nolle", "impediment", "opinion", "natural causation of assent"],
+    "concepts": [
+      "logical consequence",
+      "nolle",
+      "impediment",
+      "opinion",
+      "natural causation of assent"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e646", "jacs34-w32446-d1e560"]
+      "context_ids": [
+        "jacs34-w32446-d1e646",
+        "jacs34-w32446-d1e560"
+      ]
     }
   },
   "jacs34-w32446-d1e679": {
@@ -167,11 +258,19 @@
       "Topical arguments for Christ's divinity, such as his miracles, would naturally generate opinion.",
       "Any act contrary to an act one is currently obliged to perform seems to be a sin."
     ],
-    "concepts": ["opinion", "sin", "obligation to believe", "topical argument", "miracles"],
+    "concepts": [
+      "opinion",
+      "sin",
+      "obligation to believe",
+      "topical argument",
+      "miracles"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e655"]
+      "context_ids": [
+        "jacs34-w32446-d1e655"
+      ]
     }
   },
   "jacs34-w32446-d1e712": {
@@ -181,11 +280,19 @@
       "Opinion about matters of faith is a positive doubt in faith.",
       "Such opinion is a sin."
     ],
-    "concepts": ["opinion", "doubt in faith", "positive vs privative doubt", "sin", "natural causation"],
+    "concepts": [
+      "opinion",
+      "doubt in faith",
+      "positive vs privative doubt",
+      "sin",
+      "natural causation"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e679"]
+      "context_ids": [
+        "jacs34-w32446-d1e679"
+      ]
     }
   },
   "jacs34-w32446-d1e738": {
@@ -196,11 +303,19 @@
       "The free omission of that volition is itself a sin.",
       "The opinion is sinful by extrinsic denomination from the will's omission."
     ],
-    "concepts": ["extrinsic denomination", "sin of omission", "obligation to believe", "opinion", "will"],
+    "concepts": [
+      "extrinsic denomination",
+      "sin of omission",
+      "obligation to believe",
+      "opinion",
+      "will"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e712"]
+      "context_ids": [
+        "jacs34-w32446-d1e712"
+      ]
     }
   },
   "jacs34-w32446-d1e771": {
@@ -209,11 +324,18 @@
       "For acquired faith, the object of the act and of the habit is the same.",
       "Different articles are objects of different acquired habits of faith."
     ],
-    "concepts": ["object of faith", "acquired faith", "habit", "articles of faith"],
+    "concepts": [
+      "object of faith",
+      "acquired faith",
+      "habit",
+      "articles of faith"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446"]
+      "context_ids": [
+        "jacs34-w32446"
+      ]
     }
   },
   "jacs34-w32446-d1e785": {
@@ -221,11 +343,17 @@
     "claims": [
       "If infused faith inclines immediately to one object, it has one object; if to all acts, many objects."
     ],
-    "concepts": ["infused faith", "object of faith", "immediate inclination"],
+    "concepts": [
+      "infused faith",
+      "object of faith",
+      "immediate inclination"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e771"]
+      "context_ids": [
+        "jacs34-w32446-d1e771"
+      ]
     }
   },
   "jacs34-w32446-d1e801": {
@@ -236,11 +364,18 @@
       "Every proposition about God in relation to external acts and effects is contingent.",
       "Many propositions of faith cannot be objects of scientia."
     ],
-    "concepts": ["necessary vs contingent propositions", "object of faith", "scientia", "God's external acts"],
+    "concepts": [
+      "necessary vs contingent propositions",
+      "object of faith",
+      "scientia",
+      "God's external acts"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e111"]
+      "context_ids": [
+        "jacs34-w32446-d1e111"
+      ]
     }
   },
   "jacs34-w32446-d1e834": {
@@ -250,11 +385,20 @@
       "'God exists' is a credible that can be demonstrated by pilgrims.",
       "Whether Aristotle's unmoved-mover argument is demonstrative is disputed."
     ],
-    "concepts": ["scientia", "credibles", "comprehensor (the blessed)", "pilgrim (viator)", "demonstration of God's existence", "unmoved mover"],
+    "concepts": [
+      "scientia",
+      "credibles",
+      "comprehensor (the blessed)",
+      "pilgrim (viator)",
+      "demonstration of God's existence",
+      "unmoved mover"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e801"]
+      "context_ids": [
+        "jacs34-w32446-d1e801"
+      ]
     }
   },
   "jacs34-w32446-d1e873": {
@@ -264,11 +408,20 @@
       "Assent to 'God exists' is presupposed by assent to the primary object of infused faith.",
       "On that view, 'God exists' would not be of faith."
     ],
-    "concepts": ["infused faith", "primary object", "secondary object", "presupposition of faith", "existence of God"],
+    "concepts": [
+      "infused faith",
+      "primary object",
+      "secondary object",
+      "presupposition of faith",
+      "existence of God"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e834", "jacs34-w32446-d1e785"]
+      "context_ids": [
+        "jacs34-w32446-d1e834",
+        "jacs34-w32446-d1e785"
+      ]
     }
   },
   "jacs34-w32446-d1e915": {
@@ -279,11 +432,21 @@
       "The blessed can form every concept of God that pilgrims form.",
       "The blessed form a distinct incomplex concept of God that pilgrims cannot form."
     ],
-    "concepts": ["preambles of faith", "presupposition", "existence of God", "Trinity", "comprehensor (the blessed)", "distinct concept of God"],
+    "concepts": [
+      "preambles of faith",
+      "presupposition",
+      "existence of God",
+      "Trinity",
+      "comprehensor (the blessed)",
+      "distinct concept of God"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e873", "jacs34-w32446-d1e834"]
+      "context_ids": [
+        "jacs34-w32446-d1e873",
+        "jacs34-w32446-d1e834"
+      ]
     }
   },
   "jacs34-w32446-d1e961": {
@@ -296,11 +459,24 @@
       "The Trinity is demonstrable for the blessed but not for pilgrims, who lack the necessary middle term.",
       "If God supernaturally gave a pilgrim that middle term, the Trinity would be demonstrable to them."
     ],
-    "concepts": ["demonstration", "self-evident proposition", "Trinity", "intuitive cognition of God", "abstractive cognition", "middle term", "rapture of Paul", "comprehensor (the blessed)", "pilgrim (viator)"],
+    "concepts": [
+      "demonstration",
+      "self-evident proposition",
+      "Trinity",
+      "intuitive cognition of God",
+      "abstractive cognition",
+      "middle term",
+      "rapture of Paul",
+      "comprehensor (the blessed)",
+      "pilgrim (viator)"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e915", "jacs34-w32446-d1e834"]
+      "context_ids": [
+        "jacs34-w32446-d1e915",
+        "jacs34-w32446-d1e834"
+      ]
     }
   },
   "jacs34-w32446-d1e1051": {
@@ -310,11 +486,19 @@
       "Paul retained infused faith during and after his rapture, when God's existence was evident to him.",
       "Many articles, such as Christ's death, were evident to the apostles."
     ],
-    "concepts": ["infused faith", "clear vision", "evidence", "compatibility of faith and knowledge", "rapture of Paul"],
+    "concepts": [
+      "infused faith",
+      "clear vision",
+      "evidence",
+      "compatibility of faith and knowledge",
+      "rapture of Paul"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e961"]
+      "context_ids": [
+        "jacs34-w32446-d1e961"
+      ]
     }
   },
   "jacs34-w32446-d1e1082": {
@@ -323,11 +507,18 @@
       "Infused faith can coexist with demonstrative scientia in the same subject.",
       "Infused faith is incompatible with neither the act nor the habit of scientia."
     ],
-    "concepts": ["infused faith", "scientific habit", "demonstration", "compatibility of faith and knowledge"],
+    "concepts": [
+      "infused faith",
+      "scientific habit",
+      "demonstration",
+      "compatibility of faith and knowledge"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1051"]
+      "context_ids": [
+        "jacs34-w32446-d1e1051"
+      ]
     }
   },
   "jacs34-w32446-d1e1095": {
@@ -337,11 +528,19 @@
       "Acquired habits whose acts are incompatible are themselves incompatible.",
       "Knowing and believing the same object are incompatible, since one is evident and the other inevident."
     ],
-    "concepts": ["acquired faith", "scientific habit", "incompatibility of habits", "evidence", "inevidence"],
+    "concepts": [
+      "acquired faith",
+      "scientific habit",
+      "incompatibility of habits",
+      "evidence",
+      "inevidence"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1082"]
+      "context_ids": [
+        "jacs34-w32446-d1e1082"
+      ]
     }
   },
   "jacs34-w32446-d1e1130": {
@@ -351,11 +550,19 @@
       "When an evident means is present, the inevident means causes nothing.",
       "Infused faith is compatible with the act and habit of scientia; actual acquired faith is not."
     ],
-    "concepts": ["evident vs inevident means", "divine authority", "demonstration", "infused faith", "acquired faith"],
+    "concepts": [
+      "evident vs inevident means",
+      "divine authority",
+      "demonstration",
+      "infused faith",
+      "acquired faith"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1095"]
+      "context_ids": [
+        "jacs34-w32446-d1e1095"
+      ]
     }
   },
   "jacs34-w32446-d1e1163": {
@@ -365,11 +572,19 @@
       "Objection: intuitive cognition itself does not cause a habit.",
       "Objection: a habit of faith and evidence would then coexist about the same proposition."
     ],
-    "concepts": ["acquired faith", "evident habit", "intuitive cognition", "rapture of Paul", "residual habit"],
+    "concepts": [
+      "acquired faith",
+      "evident habit",
+      "intuitive cognition",
+      "rapture of Paul",
+      "residual habit"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1130"]
+      "context_ids": [
+        "jacs34-w32446-d1e1130"
+      ]
     }
   },
   "jacs34-w32446-d1e1228": {
@@ -379,11 +594,19 @@
       "Objection: things whose sufficient causes coexist can themselves coexist in the subject.",
       "Objection: demonstration and authority for the same proposition can coexist, so their effects can."
     ],
-    "concepts": ["acquired faith", "demonstration", "authority", "residual habit", "compatibility of causes and effects"],
+    "concepts": [
+      "acquired faith",
+      "demonstration",
+      "authority",
+      "residual habit",
+      "compatibility of causes and effects"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1163"]
+      "context_ids": [
+        "jacs34-w32446-d1e1163"
+      ]
     }
   },
   "jacs34-w32446-d1e1260": {
@@ -393,11 +616,19 @@
       "Without such memory, demonstration, or intuition, assent after the initial evidence is only by faith.",
       "Evidence can be caused only by cognition, habit, or sufficient reason."
     ],
-    "concepts": ["memory", "recordative cognition", "evidence", "faith", "necessary proposition"],
+    "concepts": [
+      "memory",
+      "recordative cognition",
+      "evidence",
+      "faith",
+      "necessary proposition"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1163"]
+      "context_ids": [
+        "jacs34-w32446-d1e1163"
+      ]
     }
   },
   "jacs34-w32446-d1e1310": {
@@ -405,11 +636,18 @@
     "claims": [
       "Whatever an act leaves behind is called a habit."
     ],
-    "concepts": ["habit", "readiness", "acquired faith", "demonstration"],
+    "concepts": [
+      "habit",
+      "readiness",
+      "acquired faith",
+      "demonstration"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1228"]
+      "context_ids": [
+        "jacs34-w32446-d1e1228"
+      ]
     }
   },
   "jacs34-w32446-d1e1323": {
@@ -417,11 +655,17 @@
     "claims": [
       "The increased readiness is only negative (less readiness for the contrary), not a positive habit."
     ],
-    "concepts": ["negative vs positive readiness", "habit", "contrary assent"],
+    "concepts": [
+      "negative vs positive readiness",
+      "habit",
+      "contrary assent"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1310"]
+      "context_ids": [
+        "jacs34-w32446-d1e1310"
+      ]
     }
   },
   "jacs34-w32446-d1e1339": {
@@ -431,11 +675,19 @@
       "Some effects are formally incompatible though their causes are not.",
       "Counter-objection: balanced finite causes would produce nothing or a middle quality."
     ],
-    "concepts": ["sufficient cause", "formal incompatibility", "evidence", "opinion", "equilibrium of causes"],
+    "concepts": [
+      "sufficient cause",
+      "formal incompatibility",
+      "evidence",
+      "opinion",
+      "equilibrium of causes"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1228"]
+      "context_ids": [
+        "jacs34-w32446-d1e1228"
+      ]
     }
   },
   "jacs34-w32446-d1e1381": {
@@ -445,11 +697,20 @@
       "When both an evident and an opinative cause are present, the intellect co-acts only with the evident cause.",
       "Evidence results even if the evident cause is in itself weaker."
     ],
-    "concepts": ["intellect", "natural inclination", "evidence", "opinion", "co-causality", "perfection of intellect"],
+    "concepts": [
+      "intellect",
+      "natural inclination",
+      "evidence",
+      "opinion",
+      "co-causality",
+      "perfection of intellect"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1339"]
+      "context_ids": [
+        "jacs34-w32446-d1e1339"
+      ]
     }
   },
   "jacs34-w32446-d1e1420": {
@@ -459,11 +720,20 @@
       "Such a reader assents to new scriptural propositions because of a general belief that all of Scripture is true.",
       "Reading the canon produces no scientific habit, since it is not arranged demonstratively."
     ],
-    "concepts": ["acquired faith", "Scripture", "canon", "scientific habit", "demonstrative science", "literal sense"],
+    "concepts": [
+      "acquired faith",
+      "Scripture",
+      "canon",
+      "scientific habit",
+      "demonstrative science",
+      "literal sense"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1130"]
+      "context_ids": [
+        "jacs34-w32446-d1e1130"
+      ]
     }
   },
   "jacs34-w32446-d1e1450": {
@@ -476,11 +746,21 @@
       "Inward prophetic illumination is God's causing cognition, not a topical argument.",
       "The light of the intellect is cognition."
     ],
-    "concepts": ["exegetical habit", "apprehensive and adhesive habits", "prophecy", "illumination", "miracles", "topical argument", "foundations of faith"],
+    "concepts": [
+      "exegetical habit",
+      "apprehensive and adhesive habits",
+      "prophecy",
+      "illumination",
+      "miracles",
+      "topical argument",
+      "foundations of faith"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1420"]
+      "context_ids": [
+        "jacs34-w32446-d1e1420"
+      ]
     }
   },
   "jacs34-w32446-d1e1502": {
@@ -490,11 +770,19 @@
       "Prophets illumined inwardly without external signs probably had evident knowledge.",
       "When God acts alone, he acts most perfectly."
     ],
-    "concepts": ["prophecy", "evidence", "divine causation", "illumination", "perfection of divine action"],
+    "concepts": [
+      "prophecy",
+      "evidence",
+      "divine causation",
+      "illumination",
+      "perfection of divine action"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1450"]
+      "context_ids": [
+        "jacs34-w32446-d1e1450"
+      ]
     }
   },
   "jacs34-w32446-d1e1541": {
@@ -504,11 +792,21 @@
       "From intuitive cognition of God one can evidently know God's judgment about future contingents and infer them.",
       "Evidence about future contingents is apt to be caused by intuitive knowledge of God."
     ],
-    "concepts": ["future contingents", "intuitive cognition of God", "evidence", "prophecy", "divine foreknowledge", "Antichrist"],
+    "concepts": [
+      "future contingents",
+      "intuitive cognition of God",
+      "evidence",
+      "prophecy",
+      "divine foreknowledge",
+      "Antichrist"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1502", "jacs34-w32446-d1e176"]
+      "context_ids": [
+        "jacs34-w32446-d1e1502",
+        "jacs34-w32446-d1e176"
+      ]
     }
   },
   "jacs34-w32446-d1e1576": {
@@ -518,11 +816,21 @@
       "Acts of faith and scientia, and acquired habits of each, are incompatible about the same object.",
       "Infused faith is compatible with the habit of scientia."
     ],
-    "concepts": ["compatibility of faith and knowledge", "infused faith", "acquired faith", "scientia", "opinion"],
+    "concepts": [
+      "compatibility of faith and knowledge",
+      "infused faith",
+      "acquired faith",
+      "scientia",
+      "opinion"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1502", "jacs34-w32446-d1e1130", "jacs34-w32446-d1e1095"]
+      "context_ids": [
+        "jacs34-w32446-d1e1502",
+        "jacs34-w32446-d1e1130",
+        "jacs34-w32446-d1e1095"
+      ]
     }
   },
   "jacs34-w32446-d1e1598": {
@@ -533,11 +841,21 @@
       "Preaching with apparent miracles can produce false assent as readily as true.",
       "Evidence arises only from simple knowledge of terms or from evident cognitions."
     ],
-    "concepts": ["miracles", "preaching", "evidence", "faith", "false miracles", "Pharaoh's magicians"],
+    "concepts": [
+      "miracles",
+      "preaching",
+      "evidence",
+      "faith",
+      "false miracles",
+      "Pharaoh's magicians"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1576", "jacs34-w32446-d1e176"]
+      "context_ids": [
+        "jacs34-w32446-d1e1576",
+        "jacs34-w32446-d1e176"
+      ]
     }
   },
   "jacs34-w32446-d1e1659": {
@@ -547,11 +865,18 @@
       "That they are done to confirm a given truth is not evident, since the preacher might be lying.",
       "Miracles do not produce an assent other than faith."
     ],
-    "concepts": ["miracles", "inevidence", "testimony", "faith"],
+    "concepts": [
+      "miracles",
+      "inevidence",
+      "testimony",
+      "faith"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1598"]
+      "context_ids": [
+        "jacs34-w32446-d1e1598"
+      ]
     }
   },
   "jacs34-w32446-d1e1686": {
@@ -562,11 +887,19 @@
       "The dictate that one should believe an article is itself inevident and thus an act of faith.",
       "So, according to Ockham, the first act of faith cannot be meritorious."
     ],
-    "concepts": ["merit", "first act of faith", "command of the will", "right dictate", "inevidence"],
+    "concepts": [
+      "merit",
+      "first act of faith",
+      "command of the will",
+      "right dictate",
+      "inevidence"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e451"]
+      "context_ids": [
+        "jacs34-w32446-d1e451"
+      ]
     }
   },
   "jacs34-w32446-d1e1734": {
@@ -577,11 +910,20 @@
       "According to Gabriel, the first dictate cannot be meritorious, since it arises from an undeliberate will.",
       "Merit requires that the act be commanded by a volition elicited from a prudential dictate."
     ],
-    "concepts": ["merit", "first act of faith", "opinative dictate", "prudence", "undeliberate will", "right reason"],
+    "concepts": [
+      "merit",
+      "first act of faith",
+      "opinative dictate",
+      "prudence",
+      "undeliberate will",
+      "right reason"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1686"]
+      "context_ids": [
+        "jacs34-w32446-d1e1686"
+      ]
     }
   },
   "jacs34-w32446-d1e1791": {
@@ -590,11 +932,18 @@
       "One who can refute the arguments for an article is not compelled to believe it.",
       "One who cannot refute them is necessitated to believe by ignorance, not by the arguments."
     ],
-    "concepts": ["necessitation of belief", "arguments for faith", "ignorance", "preaching"],
+    "concepts": [
+      "necessitation of belief",
+      "arguments for faith",
+      "ignorance",
+      "preaching"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446"]
+      "context_ids": [
+        "jacs34-w32446"
+      ]
     }
   },
   "jacs34-w32446-d1e1807": {
@@ -605,11 +954,19 @@
       "Every such assent depends mediately on an act of the will.",
       "No one can believe entirely unwillingly."
     ],
-    "concepts": ["natural causation of assent", "act of faith", "will", "necessitation", "syllogism"],
+    "concepts": [
+      "natural causation of assent",
+      "act of faith",
+      "will",
+      "necessitation",
+      "syllogism"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1791"]
+      "context_ids": [
+        "jacs34-w32446-d1e1791"
+      ]
     }
   },
   "jacs34-w32446-d1e1840": {
@@ -619,11 +976,18 @@
       "Not every proposition of the Bible is an article of faith.",
       "Articles in the strict sense are those propositions the Church has gathered into a creed."
     ],
-    "concepts": ["article of faith", "creed", "Scripture", "Church authority"],
+    "concepts": [
+      "article of faith",
+      "creed",
+      "Scripture",
+      "Church authority"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1791"]
+      "context_ids": [
+        "jacs34-w32446-d1e1791"
+      ]
     }
   },
   "jacs34-w32446-d1e1866": {
@@ -633,11 +997,19 @@
       "If simple apprehension necessitated assent, the proposition would be self-evident.",
       "Every assent of faith depends mediately or immediately on an act of the will."
     ],
-    "concepts": ["necessitation of belief", "will", "miracles", "self-evidence", "regress"],
+    "concepts": [
+      "necessitation of belief",
+      "will",
+      "miracles",
+      "self-evidence",
+      "regress"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1807"]
+      "context_ids": [
+        "jacs34-w32446-d1e1807"
+      ]
     }
   },
   "jacs34-w32446-d1e1904": {
@@ -649,11 +1021,21 @@
       "Abstractive cognition does not suffice to cause judgment about contingents; intuitive cognition does.",
       "God cannot cause an abstractive cognition that would cause evidence of a contingent proposition."
     ],
-    "concepts": ["divine omnipotence", "secondary causes", "intuitive cognition", "abstractive cognition", "evidence", "contingent propositions"],
+    "concepts": [
+      "divine omnipotence",
+      "secondary causes",
+      "intuitive cognition",
+      "abstractive cognition",
+      "evidence",
+      "contingent propositions"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1541", "jacs34-w32446-d1e176"]
+      "context_ids": [
+        "jacs34-w32446-d1e1541",
+        "jacs34-w32446-d1e176"
+      ]
     }
   },
   "jacs34-w32446-d1e1952": {
@@ -661,11 +1043,19 @@
     "claims": [
       "'Roman Church' can mean the universal Church, all Christians, or the pope with the college."
     ],
-    "concepts": ["Roman Church", "universal Church", "papacy", "college of cardinals", "indefectibility"],
+    "concepts": [
+      "Roman Church",
+      "universal Church",
+      "papacy",
+      "college of cardinals",
+      "indefectibility"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446"]
+      "context_ids": [
+        "jacs34-w32446"
+      ]
     }
   },
   "jacs34-w32446-d1e1985": {
@@ -676,11 +1066,18 @@
       "If the universal Church asserted something false as true, none of its other teachings would be firm.",
       "Belief in all the universal Church's assertions is necessary for salvation."
     ],
-    "concepts": ["infallibility", "universal Church", "authority of the Church", "credal belief in the Church"],
+    "concepts": [
+      "infallibility",
+      "universal Church",
+      "authority of the Church",
+      "credal belief in the Church"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1952"]
+      "context_ids": [
+        "jacs34-w32446-d1e1952"
+      ]
     }
   },
   "jacs34-w32446-d1e2009": {
@@ -690,11 +1087,18 @@
       "We do not believe apocryphal gospels because the Church does not present them.",
       "We are bound to believe the Church first and more than the Gospel."
     ],
-    "concepts": ["authority of the Church", "canon of Scripture", "apocrypha", "Augustine"],
+    "concepts": [
+      "authority of the Church",
+      "canon of Scripture",
+      "apocrypha",
+      "Augustine"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1985"]
+      "context_ids": [
+        "jacs34-w32446-d1e1985"
+      ]
     }
   },
   "jacs34-w32446-d1e2035": {
@@ -703,11 +1107,18 @@
       "Christ's promise to be with the apostles extends to their successors.",
       "Faith will remain in the universal Church until the end of the world."
     ],
-    "concepts": ["indefectibility", "apostolic succession", "divine promise", "universal Church"],
+    "concepts": [
+      "indefectibility",
+      "apostolic succession",
+      "divine promise",
+      "universal Church"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1985"]
+      "context_ids": [
+        "jacs34-w32446-d1e1985"
+      ]
     }
   },
   "jacs34-w32446-d1e2051": {
@@ -716,11 +1127,18 @@
       "The Church can err in speculative and in practical, factual matters.",
       "The whole Church cannot err in faith."
     ],
-    "concepts": ["scope of infallibility", "matters of fact", "speculative matters", "faith"],
+    "concepts": [
+      "scope of infallibility",
+      "matters of fact",
+      "speculative matters",
+      "faith"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1985"]
+      "context_ids": [
+        "jacs34-w32446-d1e1985"
+      ]
     }
   },
   "jacs34-w32446-d1e2058": {
@@ -732,11 +1150,21 @@
       "The apostles could err outside their preaching but not in it.",
       "General councils are specially directed by the Holy Spirit in matters of faith."
     ],
-    "concepts": ["general council", "conciliarism", "infallibility", "Holy Spirit", "irrevocability", "Council of Jerusalem", "canon law"],
+    "concepts": [
+      "general council",
+      "conciliarism",
+      "infallibility",
+      "Holy Spirit",
+      "irrevocability",
+      "Council of Jerusalem",
+      "canon law"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1985"]
+      "context_ids": [
+        "jacs34-w32446-d1e1985"
+      ]
     }
   },
   "jacs34-w32446-d1e2120": {
@@ -746,11 +1174,18 @@
       "Conciliar sentences based on factual error are revocable.",
       "Conciliar sentences in faith and morals are irrevocable."
     ],
-    "concepts": ["general council", "error of fact", "faith and morals", "irrevocability"],
+    "concepts": [
+      "general council",
+      "error of fact",
+      "faith and morals",
+      "irrevocability"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e2058"]
+      "context_ids": [
+        "jacs34-w32446-d1e2058"
+      ]
     }
   },
   "jacs34-w32446-d1e2131": {
@@ -759,11 +1194,18 @@
       "The pope can err in faith.",
       "Historical popes (Leo, Anastasius) erred in faith or were deposed for heresy."
     ],
-    "concepts": ["papal fallibility", "heresy", "deposition of a pope", "conciliarism"],
+    "concepts": [
+      "papal fallibility",
+      "heresy",
+      "deposition of a pope",
+      "conciliarism"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e1952"]
+      "context_ids": [
+        "jacs34-w32446-d1e1952"
+      ]
     }
   },
   "jacs34-w32446-d1e2142": {
@@ -772,11 +1214,17 @@
       "The distinction between a pope's personal error and his definitive sentence does not secure papal infallibility.",
       "Papal determinations need not necessarily be believed."
     ],
-    "concepts": ["papal fallibility", "definitive sentence", "authority of the pope"],
+    "concepts": [
+      "papal fallibility",
+      "definitive sentence",
+      "authority of the pope"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e2131"]
+      "context_ids": [
+        "jacs34-w32446-d1e2131"
+      ]
     }
   },
   "jacs34-w32446-d1e2164": {
@@ -785,11 +1233,18 @@
       "Many papal decretals are heretical.",
       "One may not teach the opposite of a papal determination unless its error is manifest."
     ],
-    "concepts": ["decretals", "papal fallibility", "heresy", "public teaching"],
+    "concepts": [
+      "decretals",
+      "papal fallibility",
+      "heresy",
+      "public teaching"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e2142"]
+      "context_ids": [
+        "jacs34-w32446-d1e2142"
+      ]
     }
   },
   "jacs34-w32446-d1e2175": {
@@ -798,11 +1253,19 @@
       "Questions of faith are referred to the pope so that he may convene a council, not so that he may decide them.",
       "A general council will judge questions of faith without failing."
     ],
-    "concepts": ["conciliarism", "papal role", "general council", "indefectibility"],
+    "concepts": [
+      "conciliarism",
+      "papal role",
+      "general council",
+      "indefectibility"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w32446-d1e2058", "jacs34-w32446-d1e2142"]
+      "context_ids": [
+        "jacs34-w32446-d1e2058",
+        "jacs34-w32446-d1e2142"
+      ]
     }
   },
   "jacs34-w32446": {
@@ -820,25 +1283,84 @@
       "No assent of faith is wholly independent of the will.",
       "The universal Church and a lawful general council cannot err in faith; the pope can."
     ],
-    "concepts": ["faith", "scientia", "evidence", "inevidence", "command of the will", "topical motive", "infused faith", "acquired faith", "presupposition of faith", "Trinity", "prophecy", "miracles", "merit", "infallibility", "conciliarism", "papal fallibility"],
+    "concepts": [
+      "faith",
+      "scientia",
+      "evidence",
+      "inevidence",
+      "command of the will",
+      "topical motive",
+      "infused faith",
+      "acquired faith",
+      "presupposition of faith",
+      "Trinity",
+      "prophecy",
+      "miracles",
+      "merit",
+      "infallibility",
+      "conciliarism",
+      "papal fallibility"
+    ],
     "_metadata": {
       "level": "question",
       "generation_method": "descendant_summaries",
       "input_ids": [
-        "jacs34-w32446-d1e106", "jacs34-w32446-d1e111", "jacs34-w32446-d1e176", "jacs34-w32446-d1e355",
-        "jacs34-w32446-d1e414", "jacs34-w32446-d1e451", "jacs34-w32446-d1e486", "jacs34-w32446-d1e508",
-        "jacs34-w32446-d1e560", "jacs34-w32446-d1e646", "jacs34-w32446-d1e655", "jacs34-w32446-d1e679",
-        "jacs34-w32446-d1e712", "jacs34-w32446-d1e738", "jacs34-w32446-d1e771", "jacs34-w32446-d1e785",
-        "jacs34-w32446-d1e801", "jacs34-w32446-d1e834", "jacs34-w32446-d1e873", "jacs34-w32446-d1e915",
-        "jacs34-w32446-d1e961", "jacs34-w32446-d1e1051", "jacs34-w32446-d1e1082", "jacs34-w32446-d1e1095",
-        "jacs34-w32446-d1e1130", "jacs34-w32446-d1e1163", "jacs34-w32446-d1e1228", "jacs34-w32446-d1e1260",
-        "jacs34-w32446-d1e1310", "jacs34-w32446-d1e1323", "jacs34-w32446-d1e1339", "jacs34-w32446-d1e1381",
-        "jacs34-w32446-d1e1420", "jacs34-w32446-d1e1450", "jacs34-w32446-d1e1502", "jacs34-w32446-d1e1541",
-        "jacs34-w32446-d1e1576", "jacs34-w32446-d1e1598", "jacs34-w32446-d1e1659", "jacs34-w32446-d1e1686",
-        "jacs34-w32446-d1e1734", "jacs34-w32446-d1e1791", "jacs34-w32446-d1e1807", "jacs34-w32446-d1e1840",
-        "jacs34-w32446-d1e1866", "jacs34-w32446-d1e1904", "jacs34-w32446-d1e1952", "jacs34-w32446-d1e1985",
-        "jacs34-w32446-d1e2009", "jacs34-w32446-d1e2035", "jacs34-w32446-d1e2051", "jacs34-w32446-d1e2058",
-        "jacs34-w32446-d1e2120", "jacs34-w32446-d1e2131", "jacs34-w32446-d1e2142", "jacs34-w32446-d1e2164",
+        "jacs34-w32446-d1e106",
+        "jacs34-w32446-d1e111",
+        "jacs34-w32446-d1e176",
+        "jacs34-w32446-d1e355",
+        "jacs34-w32446-d1e414",
+        "jacs34-w32446-d1e451",
+        "jacs34-w32446-d1e486",
+        "jacs34-w32446-d1e508",
+        "jacs34-w32446-d1e560",
+        "jacs34-w32446-d1e646",
+        "jacs34-w32446-d1e655",
+        "jacs34-w32446-d1e679",
+        "jacs34-w32446-d1e712",
+        "jacs34-w32446-d1e738",
+        "jacs34-w32446-d1e771",
+        "jacs34-w32446-d1e785",
+        "jacs34-w32446-d1e801",
+        "jacs34-w32446-d1e834",
+        "jacs34-w32446-d1e873",
+        "jacs34-w32446-d1e915",
+        "jacs34-w32446-d1e961",
+        "jacs34-w32446-d1e1051",
+        "jacs34-w32446-d1e1082",
+        "jacs34-w32446-d1e1095",
+        "jacs34-w32446-d1e1130",
+        "jacs34-w32446-d1e1163",
+        "jacs34-w32446-d1e1228",
+        "jacs34-w32446-d1e1260",
+        "jacs34-w32446-d1e1310",
+        "jacs34-w32446-d1e1323",
+        "jacs34-w32446-d1e1339",
+        "jacs34-w32446-d1e1381",
+        "jacs34-w32446-d1e1420",
+        "jacs34-w32446-d1e1450",
+        "jacs34-w32446-d1e1502",
+        "jacs34-w32446-d1e1541",
+        "jacs34-w32446-d1e1576",
+        "jacs34-w32446-d1e1598",
+        "jacs34-w32446-d1e1659",
+        "jacs34-w32446-d1e1686",
+        "jacs34-w32446-d1e1734",
+        "jacs34-w32446-d1e1791",
+        "jacs34-w32446-d1e1807",
+        "jacs34-w32446-d1e1840",
+        "jacs34-w32446-d1e1866",
+        "jacs34-w32446-d1e1904",
+        "jacs34-w32446-d1e1952",
+        "jacs34-w32446-d1e1985",
+        "jacs34-w32446-d1e2009",
+        "jacs34-w32446-d1e2035",
+        "jacs34-w32446-d1e2051",
+        "jacs34-w32446-d1e2058",
+        "jacs34-w32446-d1e2120",
+        "jacs34-w32446-d1e2131",
+        "jacs34-w32446-d1e2142",
+        "jacs34-w32446-d1e2164",
         "jacs34-w32446-d1e2175"
       ]
     }

@@ -1,10 +1,11 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
     "generated_at": "2026-10-10T18:31:44Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-v1",
-    "source_commit": "f7b1390",
+    "source_commit": "f7b139042770edbf172cbbccc2baad132feda14b",
     "generation_method": "hierarchical",
     "source_file": "cod-jay12a_jacs34-w24064.xml"
   },
@@ -15,7 +16,9 @@
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-Hd1e101"]
+      "context_ids": [
+        "jacs34-w24064-Hd1e101"
+      ]
     }
   },
   "jacs34-w24064-d1e111": {
@@ -26,11 +29,20 @@
       "In the present sense, virtue is an accidental quality perfecting an agent and its work.",
       "Qualities that perfect an agent and its operation are called habits, especially in rational powers."
     ],
-    "concepts": ["virtue", "moral virtue", "habit", "equivocation", "perfection of agent and work", "structure of the Sentences"],
+    "concepts": [
+      "virtue",
+      "moral virtue",
+      "habit",
+      "equivocation",
+      "perfection of agent and work",
+      "structure of the Sentences"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-Hd1e103"]
+      "context_ids": [
+        "jacs34-w24064-Hd1e103"
+      ]
     }
   },
   "jacs34-w24064-d1e181": {
@@ -41,11 +53,20 @@
       "Continuing an act as long as right reason dictates is a requirement of good action.",
       "According to Aristotle, the soul contains only powers, passions, and habits, and virtue is one of these."
     ],
-    "concepts": ["definition of virtue", "habit", "facility", "perseverance", "right reason", "power, passion, habit"],
+    "concepts": [
+      "definition of virtue",
+      "habit",
+      "facility",
+      "perseverance",
+      "right reason",
+      "power, passion, habit"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e111"]
+      "context_ids": [
+        "jacs34-w24064-d1e111"
+      ]
     }
   },
   "jacs34-w24064-d1e252": {
@@ -56,11 +77,21 @@
       "In the broad sense, volitions and nolitions, as well as sensitive pursuit and flight, are passions.",
       "Virtue moderates acts of both the will and the sensitive appetite, which are therefore called passions."
     ],
-    "concepts": ["passion", "appetite", "intellective appetite", "sensitive appetite", "natural appetite", "prior cognition", "moderation of passions"],
+    "concepts": [
+      "passion",
+      "appetite",
+      "intellective appetite",
+      "sensitive appetite",
+      "natural appetite",
+      "prior cognition",
+      "moderation of passions"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e181"]
+      "context_ids": [
+        "jacs34-w24064-d1e181"
+      ]
     }
   },
   "jacs34-w24064-d1e374": {
@@ -72,11 +103,19 @@
       "Volitions, nolitions, and cognitions are operations of the soul.",
       "The soul's active concurrence in cognition cannot be evidently proved, but its concurrence in volition is evident from freedom."
     ],
-    "concepts": ["passion", "operation", "activity and passivity of the soul", "freedom of will", "cognition"],
+    "concepts": [
+      "passion",
+      "operation",
+      "activity and passivity of the soul",
+      "freedom of will",
+      "cognition"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e252"]
+      "context_ids": [
+        "jacs34-w24064-d1e252"
+      ]
     }
   },
   "jacs34-w24064-d1e431": {
@@ -88,11 +127,20 @@
       "Passions such as sorrow, hope, and fear pass when their producing operation passes.",
       "Habit remains after the act is corrupted; passion does not."
     ],
-    "concepts": ["habit", "passion", "operation", "argument for habits", "readiness", "sufficient cause"],
+    "concepts": [
+      "habit",
+      "passion",
+      "operation",
+      "argument for habits",
+      "readiness",
+      "sufficient cause"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e374"]
+      "context_ids": [
+        "jacs34-w24064-d1e374"
+      ]
     }
   },
   "jacs34-w24064-d1e516": {
@@ -101,11 +149,17 @@
       "A power is the principal principle of acting or being acted upon.",
       "The soul is a power insofar as it can produce intellections and volitions."
     ],
-    "concepts": ["power (potentia)", "principle of action", "soul"],
+    "concepts": [
+      "power (potentia)",
+      "principle of action",
+      "soul"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e431"]
+      "context_ids": [
+        "jacs34-w24064-d1e431"
+      ]
     }
   },
   "jacs34-w24064-d1e532": {
@@ -114,11 +168,17 @@
       "Virtue is a habit, not an act, power, or operation.",
       "A person is called virtuous even when not acting."
     ],
-    "concepts": ["virtue", "habit", "denomination"],
+    "concepts": [
+      "virtue",
+      "habit",
+      "denomination"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e516"]
+      "context_ids": [
+        "jacs34-w24064-d1e516"
+      ]
     }
   },
   "jacs34-w24064-d1e543": {
@@ -127,11 +187,19 @@
       "A habit is a quality of the soul that is hard to remove, is generated by vital acts, and inclines to similar acts.",
       "A habit inclines its subject to act easily, readily, and pleasurably."
     ],
-    "concepts": ["definition of habit", "difficulter mobilis", "vital acts", "inclination", "subject of habit"],
+    "concepts": [
+      "definition of habit",
+      "difficulter mobilis",
+      "vital acts",
+      "inclination",
+      "subject of habit"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e532"]
+      "context_ids": [
+        "jacs34-w24064-d1e532"
+      ]
     }
   },
   "jacs34-w24064-d1e568": {
@@ -140,11 +208,17 @@
       "Inanimate things do not acquire habits.",
       "Repeated operation of fire or a falling stone produces no increased facility."
     ],
-    "concepts": ["subject of habit", "inanimate things", "repeated operation"],
+    "concepts": [
+      "subject of habit",
+      "inanimate things",
+      "repeated operation"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e543"]
+      "context_ids": [
+        "jacs34-w24064-d1e543"
+      ]
     }
   },
   "jacs34-w24064-d1e586": {
@@ -152,11 +226,17 @@
     "claims": [
       "On this view, habits arise only in powers indifferent to contrary acts, not in powers fixed to one act."
     ],
-    "concepts": ["determination to one", "indifference to contraries", "subject of habit"],
+    "concepts": [
+      "determination to one",
+      "indifference to contraries",
+      "subject of habit"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e568"]
+      "context_ids": [
+        "jacs34-w24064-d1e568"
+      ]
     }
   },
   "jacs34-w24064-d1e615": {
@@ -165,11 +245,17 @@
       "The intellect is determined to assent to first principles.",
       "On the reported view, there would be no habit concerning first principles."
     ],
-    "concepts": ["first principles", "determination of the intellect", "habit of principles"],
+    "concepts": [
+      "first principles",
+      "determination of the intellect",
+      "habit of principles"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e586"]
+      "context_ids": [
+        "jacs34-w24064-d1e586"
+      ]
     }
   },
   "jacs34-w24064-d1e644": {
@@ -178,11 +264,17 @@
       "Understanding of principles is one of the five intellectual habits.",
       "Determination to one operation is not a sufficient reason to deny a habit."
     ],
-    "concepts": ["intellectual virtues", "intellectus principiorum", "determination to one"],
+    "concepts": [
+      "intellectual virtues",
+      "intellectus principiorum",
+      "determination to one"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e615"]
+      "context_ids": [
+        "jacs34-w24064-d1e615"
+      ]
     }
   },
   "jacs34-w24064-d1e657": {
@@ -193,11 +285,19 @@
       "Some principles are not first principles and require induction or experience.",
       "The habit of understanding concerns non-first principles."
     ],
-    "concepts": ["first principles", "intellectus principiorum", "induction", "experience", "function of habit"],
+    "concepts": [
+      "first principles",
+      "intellectus principiorum",
+      "induction",
+      "experience",
+      "function of habit"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e644"]
+      "context_ids": [
+        "jacs34-w24064-d1e644"
+      ]
     }
   },
   "jacs34-w24064-d1e688": {
@@ -206,11 +306,18 @@
       "According to Thomas, there is no habit inclining to the act of beatitude.",
       "One is not necessitated to elicit the act of beatitude, but cannot do its contrary."
     ],
-    "concepts": ["beatitude", "habit", "determination of the will", "last end"],
+    "concepts": [
+      "beatitude",
+      "habit",
+      "determination of the will",
+      "last end"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e657"]
+      "context_ids": [
+        "jacs34-w24064-d1e657"
+      ]
     }
   },
   "jacs34-w24064-d1e705": {
@@ -220,11 +327,19 @@
       "There is no habit concerning first principles or the last end.",
       "The will is determined regarding the last end as the intellect is regarding first principles."
     ],
-    "concepts": ["determination to one", "first principles", "last end", "will", "intellect"],
+    "concepts": [
+      "determination to one",
+      "first principles",
+      "last end",
+      "will",
+      "intellect"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e688"]
+      "context_ids": [
+        "jacs34-w24064-d1e688"
+      ]
     }
   },
   "jacs34-w24064-d1e740": {
@@ -234,11 +349,19 @@
       "Thomas therefore denies an acquired faith corresponding to acts of infused faith.",
       "Almain will later reject Thomas's position on acquired faith."
     ],
-    "concepts": ["supernatural elevation", "infused faith", "acquired faith", "general influence", "generation of habit"],
+    "concepts": [
+      "supernatural elevation",
+      "infused faith",
+      "acquired faith",
+      "general influence",
+      "generation of habit"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e705"]
+      "context_ids": [
+        "jacs34-w24064-d1e705"
+      ]
     }
   },
   "jacs34-w24064-d1e788": {
@@ -249,11 +372,19 @@
       "According to Thomas, the sensitive appetite is free by participation.",
       "Since the sensitive appetite moves to the contrary only with difficulty, a habit is needed to determine it."
     ],
-    "concepts": ["sensitive appetite", "free by participation", "executive power", "moral virtue", "command of the will"],
+    "concepts": [
+      "sensitive appetite",
+      "free by participation",
+      "executive power",
+      "moral virtue",
+      "command of the will"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e740"]
+      "context_ids": [
+        "jacs34-w24064-d1e740"
+      ]
     }
   },
   "jacs34-w24064-d1e856": {
@@ -264,11 +395,19 @@
       "Where a subordinate power does not rebel, no habit is needed in it.",
       "Where a subordinate power resists, a habit is needed to make it obey readily."
     ],
-    "concepts": ["despotic vs royal rule", "executive power", "sensitive appetite", "rebellion of the passions", "habit"],
+    "concepts": [
+      "despotic vs royal rule",
+      "executive power",
+      "sensitive appetite",
+      "rebellion of the passions",
+      "habit"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e788"]
+      "context_ids": [
+        "jacs34-w24064-d1e788"
+      ]
     }
   },
   "jacs34-w24064-d1e902": {
@@ -278,7 +417,9 @@
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e856"]
+      "context_ids": [
+        "jacs34-w24064-d1e856"
+      ]
     }
   },
   "jacs34-w24064-d1e904": {
@@ -290,11 +431,21 @@
       "No habit concerns acts to which a power is naturally determined, such as first principles.",
       "Habit differs from disposition in being difficult to remove."
     ],
-    "concepts": ["subject of habit", "despotic vs royal rule", "supernatural elevation", "disposition", "first principles"],
+    "concepts": [
+      "subject of habit",
+      "despotic vs royal rule",
+      "supernatural elevation",
+      "disposition",
+      "first principles"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e902", "jacs34-w24064-d1e856", "jacs34-w24064-d1e543"]
+      "context_ids": [
+        "jacs34-w24064-d1e902",
+        "jacs34-w24064-d1e856",
+        "jacs34-w24064-d1e543"
+      ]
     }
   },
   "jacs34-w24064-d1e957": {
@@ -303,11 +454,18 @@
       "According to Ockham, inclining to pleasurable action is not part of the notion of habit.",
       "Nolition causes sorrow."
     ],
-    "concepts": ["pleasure", "nolition", "sorrow", "definition of habit"],
+    "concepts": [
+      "pleasure",
+      "nolition",
+      "sorrow",
+      "definition of habit"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e904"]
+      "context_ids": [
+        "jacs34-w24064-d1e904"
+      ]
     }
   },
   "jacs34-w24064-d1e975": {
@@ -317,11 +475,19 @@
       "Habits also incline to acting pleasurably.",
       "Nolition causes sorrow only when the unwanted thing occurs; otherwise it brings delight."
     ],
-    "concepts": ["facility", "pleasure", "nolition", "sorrow", "definition of habit"],
+    "concepts": [
+      "facility",
+      "pleasure",
+      "nolition",
+      "sorrow",
+      "definition of habit"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e957"]
+      "context_ids": [
+        "jacs34-w24064-d1e957"
+      ]
     }
   },
   "jacs34-w24064-d1e1021": {
@@ -333,11 +499,20 @@
       "Being produced from acts is not strictly essential to a habit.",
       "Within purely natural causality, habits are produced only from acts."
     ],
-    "concepts": ["natural virtues", "temperament", "species", "infused habits", "divine power", "acquired habit"],
+    "concepts": [
+      "natural virtues",
+      "temperament",
+      "species",
+      "infused habits",
+      "divine power",
+      "acquired habit"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e975"]
+      "context_ids": [
+        "jacs34-w24064-d1e975"
+      ]
     }
   },
   "jacs34-w24064-d1e1091": {
@@ -349,11 +524,20 @@
       "After intuition, something remains that enables abstractive cognition of the absent object.",
       "What remains is neither act nor passion, so it is a habit."
     ],
-    "concepts": ["inclination of habit", "partial cause", "intuitive cognition", "abstractive cognition", "intellectual habit", "causal test"],
+    "concepts": [
+      "inclination of habit",
+      "partial cause",
+      "intuitive cognition",
+      "abstractive cognition",
+      "intellectual habit",
+      "causal test"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e1021"]
+      "context_ids": [
+        "jacs34-w24064-d1e1021"
+      ]
     }
   },
   "jacs34-w24064-d1e1202": {
@@ -361,11 +545,17 @@
     "claims": [
       "With a habit, an act can be produced at a more intense degree than without it."
     ],
-    "concepts": ["intensity of act", "habit", "partial cause"],
+    "concepts": [
+      "intensity of act",
+      "habit",
+      "partial cause"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e1091"]
+      "context_ids": [
+        "jacs34-w24064-d1e1091"
+      ]
     }
   },
   "jacs34-w24064-d1e1213": {
@@ -375,11 +565,18 @@
       "A habit is neither the material, formal, nor final cause of its act.",
       "A habit is an efficient cause of its act."
     ],
-    "concepts": ["efficient causality of habit", "four causes", "will", "intensity of act"],
+    "concepts": [
+      "efficient causality of habit",
+      "four causes",
+      "will",
+      "intensity of act"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e1202"]
+      "context_ids": [
+        "jacs34-w24064-d1e1202"
+      ]
     }
   },
   "jacs34-w24064-d1e1240": {
@@ -388,11 +585,16 @@
       "A habit efficiently causes acts.",
       "A habit partially and efficiently causes the acts that follow it."
     ],
-    "concepts": ["efficient causality of habit", "partial cause"],
+    "concepts": [
+      "efficient causality of habit",
+      "partial cause"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e1213"]
+      "context_ids": [
+        "jacs34-w24064-d1e1213"
+      ]
     }
   },
   "jacs34-w24064-d1e1253": {
@@ -402,11 +604,18 @@
       "Durandus argues that if a habit added intensity, it could produce part of an act without the power.",
       "A habit cannot produce anything without the power."
     ],
-    "concepts": ["Durandus", "causality of habit", "facilitation", "intensity of act"],
+    "concepts": [
+      "Durandus",
+      "causality of habit",
+      "facilitation",
+      "intensity of act"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e1240"]
+      "context_ids": [
+        "jacs34-w24064-d1e1240"
+      ]
     }
   },
   "jacs34-w24064-d1e1303": {
@@ -418,11 +627,19 @@
       "A habit produces acts, but only together with the power.",
       "Circular efficient causation is acceptable within a species but not for numerically the same items."
     ],
-    "concepts": ["partial cause", "co-causality", "circular causation", "natural priority", "species in medio"],
+    "concepts": [
+      "partial cause",
+      "co-causality",
+      "circular causation",
+      "natural priority",
+      "species in medio"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e1253"]
+      "context_ids": [
+        "jacs34-w24064-d1e1253"
+      ]
     }
   },
   "jacs34-w24064-d1e1375": {
@@ -432,11 +649,18 @@
       "Whenever help is added to an agent for the same effect, the effect is intensified.",
       "Every act intensifies its habit."
     ],
-    "concepts": ["mutual intensification", "infinite regress", "Adam Wodeham", "augmentation of habit"],
+    "concepts": [
+      "mutual intensification",
+      "infinite regress",
+      "Adam Wodeham",
+      "augmentation of habit"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e1303"]
+      "context_ids": [
+        "jacs34-w24064-d1e1303"
+      ]
     }
   },
   "jacs34-w24064-d1e1440": {
@@ -446,11 +670,18 @@
       "An infinite series of decreasing quantities need not yield an infinite total.",
       "Neither the habit nor the act becomes infinite."
     ],
-    "concepts": ["convergent series", "continuum", "mutual intensification", "infinity"],
+    "concepts": [
+      "convergent series",
+      "continuum",
+      "mutual intensification",
+      "infinity"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e1375"]
+      "context_ids": [
+        "jacs34-w24064-d1e1375"
+      ]
     }
   },
   "jacs34-w24064-d1e1505": {
@@ -460,11 +691,18 @@
       "A habit produced by an act is naturally posterior to the power's concurrence in that act.",
       "Such a habit does not intensify the act unless the power increases its concurrence."
     ],
-    "concepts": ["natural priority", "concurrence of the power", "intensification", "mutual causation"],
+    "concepts": [
+      "natural priority",
+      "concurrence of the power",
+      "intensification",
+      "mutual causation"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e1440"]
+      "context_ids": [
+        "jacs34-w24064-d1e1440"
+      ]
     }
   },
   "jacs34-w24064-d1e1556": {
@@ -473,11 +711,17 @@
       "Every habit prior to the power's concurrence makes the act more intense.",
       "A habit posterior to the power's concurrence does not intensify the act unless the power increases its concurrence."
     ],
-    "concepts": ["natural priority", "concurrence of the power", "intensification"],
+    "concepts": [
+      "natural priority",
+      "concurrence of the power",
+      "intensification"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e1505"]
+      "context_ids": [
+        "jacs34-w24064-d1e1505"
+      ]
     }
   },
   "jacs34-w24064-d1e1580": {
@@ -494,11 +738,24 @@
       "Acting against an erroneous conscience is wrong even when the act is apt to conform to right reason.",
       "According to Ockham, actual prudence is an essential partial cause of the virtuous act."
     ],
-    "concepts": ["generation of habit", "disposition vs habit", "virtue", "moral goodness of acts", "conditions of virtuous action", "prudence", "actual vs aptitudinal conformity", "erroneous conscience"],
+    "concepts": [
+      "generation of habit",
+      "disposition vs habit",
+      "virtue",
+      "moral goodness of acts",
+      "conditions of virtuous action",
+      "prudence",
+      "actual vs aptitudinal conformity",
+      "erroneous conscience"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e1556", "jacs34-w24064-d1e181", "jacs34-w28959-d1e167"]
+      "context_ids": [
+        "jacs34-w24064-d1e1556",
+        "jacs34-w24064-d1e181",
+        "jacs34-w28959-d1e167"
+      ]
     }
   },
   "jacs34-w24064-d1e1806": {
@@ -506,11 +763,17 @@
     "claims": [
       "Habitual conformity to prudence does not suffice for a morally good act."
     ],
-    "concepts": ["habitual prudence", "moral goodness", "advertence"],
+    "concepts": [
+      "habitual prudence",
+      "moral goodness",
+      "advertence"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e1580"]
+      "context_ids": [
+        "jacs34-w24064-d1e1580"
+      ]
     }
   },
   "jacs34-w24064-d1e1830": {
@@ -524,11 +787,22 @@
       "Strictly, choice concerns means and intention concerns ends.",
       "In the conditions of virtue, 'choice' means free elicitation of the act."
     ],
-    "concepts": ["moral motive", "propter hoc", "scienter vs sciens", "electio", "intention", "free elicitation", "practical dictate"],
+    "concepts": [
+      "moral motive",
+      "propter hoc",
+      "scienter vs sciens",
+      "electio",
+      "intention",
+      "free elicitation",
+      "practical dictate"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e1806", "jacs34-w24064-d1e1580"]
+      "context_ids": [
+        "jacs34-w24064-d1e1806",
+        "jacs34-w24064-d1e1580"
+      ]
     }
   },
   "jacs34-w24064-d1e1965": {
@@ -537,11 +811,18 @@
       "All primary moral goodness is in the free act of the will.",
       "Acting steadfastly means persevering as long as right reason dictates, not acting perpetually."
     ],
-    "concepts": ["primary goodness", "free act of will", "perseverance", "right reason"],
+    "concepts": [
+      "primary goodness",
+      "free act of will",
+      "perseverance",
+      "right reason"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e1830"]
+      "context_ids": [
+        "jacs34-w24064-d1e1830"
+      ]
     }
   },
   "jacs34-w24064-d1e1998": {
@@ -550,11 +831,20 @@
       "Opinion involves fear of the opposite and is not scientia.",
       "One who acts on the opinion that something is good seems to act lawfully and even virtuously."
     ],
-    "concepts": ["opinion", "certainty", "moral action", "usury", "disagreement among doctors"],
+    "concepts": [
+      "opinion",
+      "certainty",
+      "moral action",
+      "usury",
+      "disagreement among doctors"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e1965", "jacs34-w24064-d1e1580"]
+      "context_ids": [
+        "jacs34-w24064-d1e1965",
+        "jacs34-w24064-d1e1580"
+      ]
     }
   },
   "jacs34-w24064-d1e2038": {
@@ -563,11 +853,18 @@
       "One acting from invincible ignorance seems to act morally well.",
       "Invincible error is opposed to scientia."
     ],
-    "concepts": ["invincible ignorance", "marital debt", "error", "justice"],
+    "concepts": [
+      "invincible ignorance",
+      "marital debt",
+      "error",
+      "justice"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e1998"]
+      "context_ids": [
+        "jacs34-w24064-d1e1998"
+      ]
     }
   },
   "jacs34-w24064-d1e2064": {
@@ -577,11 +874,18 @@
       "There is no natural power over the past.",
       "So perseverance seems not to be required for a virtuous act."
     ],
-    "concepts": ["perseverance", "power over the past", "temporal parts of acts", "virtuous act"],
+    "concepts": [
+      "perseverance",
+      "power over the past",
+      "temporal parts of acts",
+      "virtuous act"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e1965"]
+      "context_ids": [
+        "jacs34-w24064-d1e1965"
+      ]
     }
   },
   "jacs34-w24064-d1e2097": {
@@ -590,11 +894,18 @@
       "A volition of means that necessarily follows from an effective volition of the end is not freely elicited.",
       "Such a volition would then be good only extrinsically."
     ],
-    "concepts": ["free elicitation", "volition of means", "liberty of contradiction", "extrinsic goodness"],
+    "concepts": [
+      "free elicitation",
+      "volition of means",
+      "liberty of contradiction",
+      "extrinsic goodness"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e1830"]
+      "context_ids": [
+        "jacs34-w24064-d1e1830"
+      ]
     }
   },
   "jacs34-w24064-d1e2123": {
@@ -603,11 +914,18 @@
       "The scientia required for virtuous action does not imply necessity.",
       "Practical judgments about contingents (e.g. almsgiving) are not necessary propositions."
     ],
-    "concepts": ["scientia", "necessity", "contingent practical judgments", "acting knowingly"],
+    "concepts": [
+      "scientia",
+      "necessity",
+      "contingent practical judgments",
+      "acting knowingly"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e1998"]
+      "context_ids": [
+        "jacs34-w24064-d1e1998"
+      ]
     }
   },
   "jacs34-w24064-d1e2154": {
@@ -618,11 +936,20 @@
       "That God is to be loved above all is, for many, believed rather than evident.",
       "Desire for beatitude in general is evident; desire for the beatitude of clear vision rests on faith."
     ],
-    "concepts": ["evidence", "faith", "love of God above all", "beatitude", "merit", "practical dictate"],
+    "concepts": [
+      "evidence",
+      "faith",
+      "love of God above all",
+      "beatitude",
+      "merit",
+      "practical dictate"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e2123"]
+      "context_ids": [
+        "jacs34-w24064-d1e2123"
+      ]
     }
   },
   "jacs34-w24064-d1e2211": {
@@ -632,11 +959,18 @@
       "An act conforming to an opinion that something is good is a good act.",
       "Here, scientia means any true judgment, evident or inevident, certain or fearful."
     ],
-    "concepts": ["opinion", "certainty", "moral judgment", "acting knowingly"],
+    "concepts": [
+      "opinion",
+      "certainty",
+      "moral judgment",
+      "acting knowingly"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e2154"]
+      "context_ids": [
+        "jacs34-w24064-d1e2154"
+      ]
     }
   },
   "jacs34-w24064-d1e2249": {
@@ -646,11 +980,19 @@
       "Acting against doubt is sinful.",
       "Objection: acting on opinion involves acting against fear of the opposite, which is doubt."
     ],
-    "concepts": ["conscience", "doubt", "opinion", "fear of the opposite", "sin"],
+    "concepts": [
+      "conscience",
+      "doubt",
+      "opinion",
+      "fear of the opposite",
+      "sin"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e2211"]
+      "context_ids": [
+        "jacs34-w24064-d1e2211"
+      ]
     }
   },
   "jacs34-w24064-d1e2275": {
@@ -660,11 +1002,18 @@
       "Acting on opinion is not acting against doubt.",
       "Fearing the opposite does not entail doubting."
     ],
-    "concepts": ["doubt", "opinion", "conscience", "formido"],
+    "concepts": [
+      "doubt",
+      "opinion",
+      "conscience",
+      "formido"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e2249"]
+      "context_ids": [
+        "jacs34-w24064-d1e2249"
+      ]
     }
   },
   "jacs34-w24064-d1e2299": {
@@ -676,11 +1025,19 @@
       "Assent to one contradictory, with advertence to the other, entails dissent from it.",
       "One who acts on opinion does not doubt in the second sense."
     ],
-    "concepts": ["doubt", "opinion", "contradictories", "assent and dissent", "Gregory of Rimini"],
+    "concepts": [
+      "doubt",
+      "opinion",
+      "contradictories",
+      "assent and dissent",
+      "Gregory of Rimini"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e2275"]
+      "context_ids": [
+        "jacs34-w24064-d1e2275"
+      ]
     }
   },
   "jacs34-w24064-d1e2349": {
@@ -693,11 +1050,21 @@
       "According to Durandus, no invincible purely practical dictate is erroneous.",
       "In such cases only the speculative judgment ('this is my wife') is false, while the practical dictate is true."
     ],
-    "concepts": ["invincible ignorance", "erroneous conscience", "practical vs speculative judgment", "moral malice", "imputability", "object as circumstance", "marital debt"],
+    "concepts": [
+      "invincible ignorance",
+      "erroneous conscience",
+      "practical vs speculative judgment",
+      "moral malice",
+      "imputability",
+      "object as circumstance",
+      "marital debt"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e2038"]
+      "context_ids": [
+        "jacs34-w24064-d1e2038"
+      ]
     }
   },
   "jacs34-w24064-d1e2549": {
@@ -705,11 +1072,17 @@
     "claims": [
       "An invincible practical judgment that alms must be given to this person is true."
     ],
-    "concepts": ["invincible ignorance", "practical judgment", "almsgiving"],
+    "concepts": [
+      "invincible ignorance",
+      "practical judgment",
+      "almsgiving"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e2349"]
+      "context_ids": [
+        "jacs34-w24064-d1e2349"
+      ]
     }
   },
   "jacs34-w24064-d1e2558": {
@@ -720,11 +1093,19 @@
       "For an act to be good it suffices that it conform to a true practical judgment.",
       "A practical judgment is true when things are as it signifies."
     ],
-    "concepts": ["practical vs speculative judgment", "truth of practical judgment", "moral goodness", "invincible ignorance"],
+    "concepts": [
+      "practical vs speculative judgment",
+      "truth of practical judgment",
+      "moral goodness",
+      "invincible ignorance"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e2549", "jacs34-w24064-d1e2349"]
+      "context_ids": [
+        "jacs34-w24064-d1e2549",
+        "jacs34-w24064-d1e2349"
+      ]
     }
   },
   "jacs34-w24064-d1e2598": {
@@ -734,11 +1115,19 @@
       "According to Ockham, conformity to the universal judgment suffices.",
       "Durandus's position is more probable."
     ],
-    "concepts": ["invincible ignorance", "universal vs particular judgment", "Jean Gerson", "Ockham", "Durandus"],
+    "concepts": [
+      "invincible ignorance",
+      "universal vs particular judgment",
+      "Jean Gerson",
+      "Ockham",
+      "Durandus"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e2558"]
+      "context_ids": [
+        "jacs34-w24064-d1e2558"
+      ]
     }
   },
   "jacs34-w24064-d1e2616": {
@@ -747,11 +1136,18 @@
       "An act conforming to right reason during a period is good during that period.",
       "The goodness of an act at one time does not depend on the future."
     ],
-    "concepts": ["perseverance", "goodness of acts", "temporal independence", "right reason"],
+    "concepts": [
+      "perseverance",
+      "goodness of acts",
+      "temporal independence",
+      "right reason"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e2064"]
+      "context_ids": [
+        "jacs34-w24064-d1e2064"
+      ]
     }
   },
   "jacs34-w24064-d1e2642": {
@@ -761,11 +1157,18 @@
       "Stopping an act before reason dictates is sinful.",
       "Perseverance is not required for the goodness of the earlier part of an act."
     ],
-    "concepts": ["perseverance", "avoidance of sin", "right reason", "Aristotle"],
+    "concepts": [
+      "perseverance",
+      "avoidance of sin",
+      "right reason",
+      "Aristotle"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e2616"]
+      "context_ids": [
+        "jacs34-w24064-d1e2616"
+      ]
     }
   },
   "jacs34-w24064-d1e2679": {
@@ -776,11 +1179,20 @@
       "Martin holds that willing death for chastity is an act of temperance, not fortitude.",
       "Martin holds that there is an act of martyrdom in every kind of virtue."
     ],
-    "concepts": ["free elicitation", "distinct goodness", "martyrdom", "temperance", "fortitude", "chastity"],
+    "concepts": [
+      "free elicitation",
+      "distinct goodness",
+      "martyrdom",
+      "temperance",
+      "fortitude",
+      "chastity"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e2097"]
+      "context_ids": [
+        "jacs34-w24064-d1e2097"
+      ]
     }
   },
   "jacs34-w24064-d1e2708": {
@@ -789,11 +1201,17 @@
       "No virtuous act exists necessarily.",
       "If 'intrinsically' means 'necessarily', no act is intrinsically virtuous."
     ],
-    "concepts": ["intrinsically good act", "necessity", "virtuous act"],
+    "concepts": [
+      "intrinsically good act",
+      "necessity",
+      "virtuous act"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064"]
+      "context_ids": [
+        "jacs34-w24064"
+      ]
     }
   },
   "jacs34-w24064-d1e2724": {
@@ -807,21 +1225,37 @@
       "Such an act becomes bad by reason of its object, not of a circumstance.",
       "Non-intrinsically good acts are good or bad by the accompaniment of another act."
     ],
-    "concepts": ["intrinsically good act", "circumstances as object", "infinite regress", "divine prohibition", "vincible error", "extrinsic goodness", "bonum ex integra causa"],
+    "concepts": [
+      "intrinsically good act",
+      "circumstances as object",
+      "infinite regress",
+      "divine prohibition",
+      "vincible error",
+      "extrinsic goodness",
+      "bonum ex integra causa"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e2708"]
+      "context_ids": [
+        "jacs34-w24064-d1e2708"
+      ]
     }
   },
   "jacs34-w24064-d1e2905": {
     "summary": "Asks, assuming there is an intrinsically good act, to which power it belongs: intellect, will, sense, or the executive (external) power.",
     "claims": [],
-    "concepts": ["intrinsically good act", "powers of the soul", "executive power"],
+    "concepts": [
+      "intrinsically good act",
+      "powers of the soul",
+      "executive power"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e2724"]
+      "context_ids": [
+        "jacs34-w24064-d1e2724"
+      ]
     }
   },
   "jacs34-w24064-d1e2916": {
@@ -832,11 +1266,20 @@
       "The sensitive power cannot know God or right reason, so its acts cannot have them as objects.",
       "The same sensitive act can be commanded for God or for vainglory."
     ],
-    "concepts": ["intrinsically good act", "external act", "sensitive appetite", "commanded act", "vainglory"],
+    "concepts": [
+      "intrinsically good act",
+      "external act",
+      "sensitive appetite",
+      "commanded act",
+      "vainglory"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e2905", "jacs34-w28959-d1e665"]
+      "context_ids": [
+        "jacs34-w24064-d1e2905",
+        "jacs34-w28959-d1e665"
+      ]
     }
   },
   "jacs34-w24064-d1e2975": {
@@ -845,11 +1288,17 @@
       "No act of the intellect is intrinsically good.",
       "Any cognition can be commanded by a bad volition."
     ],
-    "concepts": ["intrinsically good act", "intellect", "commanded act"],
+    "concepts": [
+      "intrinsically good act",
+      "intellect",
+      "commanded act"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e2916"]
+      "context_ids": [
+        "jacs34-w24064-d1e2916"
+      ]
     }
   },
   "jacs34-w24064-d1e2993": {
@@ -858,11 +1307,19 @@
       "The will can command its own direct acts by reflex acts.",
       "Objection: any act of the will can be made bad by a bad commanding act."
     ],
-    "concepts": ["reflex act of will", "commanded act", "love of God above all", "vainglory", "intrinsically good act"],
+    "concepts": [
+      "reflex act of will",
+      "commanded act",
+      "love of God above all",
+      "vainglory",
+      "intrinsically good act"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e2975"]
+      "context_ids": [
+        "jacs34-w24064-d1e2975"
+      ]
     }
   },
   "jacs34-w24064-d1e3035": {
@@ -872,11 +1329,19 @@
       "What is loved for the sake of something else is loved less than that other thing.",
       "The love of God above all cannot be made bad by a commanding act or as elicited."
     ],
-    "concepts": ["love of God above all", "vainglory", "means and end", "propter quod unumquodque", "intrinsically good act"],
+    "concepts": [
+      "love of God above all",
+      "vainglory",
+      "means and end",
+      "propter quod unumquodque",
+      "intrinsically good act"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e2993"]
+      "context_ids": [
+        "jacs34-w24064-d1e2993"
+      ]
     }
   },
   "jacs34-w24064-d1e3090": {
@@ -886,11 +1351,18 @@
       "God is the final circumstance of the external act but an object of the internal volition.",
       "The object is itself one of the circumstances of the internal act."
     ],
-    "concepts": ["circumstances", "object of the act", "internal vs external act", "end"],
+    "concepts": [
+      "circumstances",
+      "object of the act",
+      "internal vs external act",
+      "end"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e2724"]
+      "context_ids": [
+        "jacs34-w24064-d1e2724"
+      ]
     }
   },
   "jacs34-w24064-d1e3135": {
@@ -900,11 +1372,18 @@
       "Simple people, and usually the learned, act without reflecting on their own prudential dictate.",
       "So it seems a virtuous act need not have prudence as its object."
     ],
-    "concepts": ["prudence as object", "reflexive cognition", "intrinsically good act", "moral psychology"],
+    "concepts": [
+      "prudence as object",
+      "reflexive cognition",
+      "intrinsically good act",
+      "moral psychology"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e3090"]
+      "context_ids": [
+        "jacs34-w24064-d1e3090"
+      ]
     }
   },
   "jacs34-w24064-d1e3172": {
@@ -916,11 +1395,19 @@
       "A good act need not have prudence as its object.",
       "A good act need not be accompanied by an act having prudence as object."
     ],
-    "concepts": ["love of God above all", "intrinsically good act", "divine prohibition", "prudence as object", "Scotus"],
+    "concepts": [
+      "love of God above all",
+      "intrinsically good act",
+      "divine prohibition",
+      "prudence as object",
+      "Scotus"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e3135"]
+      "context_ids": [
+        "jacs34-w24064-d1e3135"
+      ]
     }
   },
   "jacs34-w24064-d1e3246": {
@@ -928,11 +1415,15 @@
     "claims": [
       "Some acts can have prudence as their object."
     ],
-    "concepts": ["prudence as object"],
+    "concepts": [
+      "prudence as object"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e3172"]
+      "context_ids": [
+        "jacs34-w24064-d1e3172"
+      ]
     }
   },
   "jacs34-w24064-d1e3253": {
@@ -943,11 +1434,19 @@
       "A self-referential prudential dictate can make prudence a partial object of the volition conforming to it.",
       "Having prudence as partial object is possible but not required for a good act."
     ],
-    "concepts": ["self-reference", "insolubles", "confused vs distinct cognition", "complex vs incomplex cognition", "prudence as object"],
+    "concepts": [
+      "self-reference",
+      "insolubles",
+      "confused vs distinct cognition",
+      "complex vs incomplex cognition",
+      "prudence as object"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e3246"]
+      "context_ids": [
+        "jacs34-w24064-d1e3246"
+      ]
     }
   },
   "jacs34-w24064-d1e3292": {
@@ -957,11 +1456,17 @@
       "Prudence can reflect upon itself.",
       "Whether an act has prudence as object depends on the content of the dictate."
     ],
-    "concepts": ["self-reflection of cognition", "prudence", "reflexive cognition"],
+    "concepts": [
+      "self-reflection of cognition",
+      "prudence",
+      "reflexive cognition"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e3253"]
+      "context_ids": [
+        "jacs34-w24064-d1e3253"
+      ]
     }
   },
   "jacs34-w24064-d1e3329": {
@@ -973,11 +1478,20 @@
       "Prudence need only be a partial and assisting cause of a virtuous act.",
       "Being a partial cause of a volition does not make something its partial object."
     ],
-    "concepts": ["fruitio", "usus", "prudence as cause vs object", "merit", "partial cause", "partial object"],
+    "concepts": [
+      "fruitio",
+      "usus",
+      "prudence as cause vs object",
+      "merit",
+      "partial cause",
+      "partial object"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e3292"]
+      "context_ids": [
+        "jacs34-w24064-d1e3292"
+      ]
     }
   },
   "jacs34-w24064-d1e3389": {
@@ -989,11 +1503,21 @@
       "An act having all circumstances as object can become bad.",
       "Not every act with all circumstances as object is intrinsically good."
     ],
-    "concepts": ["intrinsically good act", "contingent suitability", "Pauline privilege", "vincible error", "circumstances", "marriage"],
+    "concepts": [
+      "intrinsically good act",
+      "contingent suitability",
+      "Pauline privilege",
+      "vincible error",
+      "circumstances",
+      "marriage"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e2724", "jacs34-w24064-d1e3329"]
+      "context_ids": [
+        "jacs34-w24064-d1e2724",
+        "jacs34-w24064-d1e3329"
+      ]
     }
   },
   "jacs34-w24064-d1e3483": {
@@ -1003,11 +1527,18 @@
       "The only intrinsically good act is love of God above all.",
       "God cannot forbid love of himself."
     ],
-    "concepts": ["intrinsically good act", "love of God above all", "divine prohibition"],
+    "concepts": [
+      "intrinsically good act",
+      "love of God above all",
+      "divine prohibition"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e3389", "jacs34-w24064-d1e3172"]
+      "context_ids": [
+        "jacs34-w24064-d1e3389",
+        "jacs34-w24064-d1e3172"
+      ]
     }
   },
   "jacs34-w24064-d1e3499": {
@@ -1017,11 +1548,18 @@
       "Any act can be continued against an erroneous dictate.",
       "It can be defended that love of God above all is the only intrinsically good act."
     ],
-    "concepts": ["intrinsically good act", "erroneous dictate", "divine prohibition", "love of God above all"],
+    "concepts": [
+      "intrinsically good act",
+      "erroneous dictate",
+      "divine prohibition",
+      "love of God above all"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e3483"]
+      "context_ids": [
+        "jacs34-w24064-d1e3483"
+      ]
     }
   },
   "jacs34-w24064-d1e3528": {
@@ -1032,11 +1570,19 @@
       "An act conforming to a true dictate is good.",
       "Objection: a nolition that cannot exist without a necessary true dictate is necessarily good."
     ],
-    "concepts": ["necessary vs contingent dictates", "negative precepts", "divine command", "intrinsically good act", "nolition"],
+    "concepts": [
+      "necessary vs contingent dictates",
+      "negative precepts",
+      "divine command",
+      "intrinsically good act",
+      "nolition"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e3499"]
+      "context_ids": [
+        "jacs34-w24064-d1e3499"
+      ]
     }
   },
   "jacs34-w24064-d1e3598": {
@@ -1044,11 +1590,17 @@
     "claims": [
       "A nolition conforming to a necessary dictate is not thereby necessarily good."
     ],
-    "concepts": ["necessary dictate", "nolition", "intrinsically good act"],
+    "concepts": [
+      "necessary dictate",
+      "nolition",
+      "intrinsically good act"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e3528"]
+      "context_ids": [
+        "jacs34-w24064-d1e3528"
+      ]
     }
   },
   "jacs34-w24064-d1e3605": {
@@ -1061,11 +1613,20 @@
       "A positive nolition conforming to a necessary dictate is only contingently good.",
       "Both the existence and non-existence of intrinsically good acts can be defended."
     ],
-    "concepts": ["conformity to dictate", "omission", "hatred of God", "divine prohibition", "contingent goodness", "intrinsically good act"],
+    "concepts": [
+      "conformity to dictate",
+      "omission",
+      "hatred of God",
+      "divine prohibition",
+      "contingent goodness",
+      "intrinsically good act"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e3598"]
+      "context_ids": [
+        "jacs34-w24064-d1e3598"
+      ]
     }
   },
   "jacs34-w24064-d1e3704": {
@@ -1078,11 +1639,19 @@
       "Omitting a circumstance not then under precept does not make an act bad but prevents it from being good.",
       "Indifferent acts exist."
     ],
-    "concepts": ["indifferent acts", "affirmative precept", "referral to God", "natural pity", "moral goodness"],
+    "concepts": [
+      "indifferent acts",
+      "affirmative precept",
+      "referral to God",
+      "natural pity",
+      "moral goodness"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e3605"]
+      "context_ids": [
+        "jacs34-w24064-d1e3605"
+      ]
     }
   },
   "jacs34-w24064-d1e3782": {
@@ -1096,11 +1665,21 @@
       "We merit through habits only effectively, as efficient causes of acts.",
       "The lack of grace is not formally a sin, though the lack of the disposition for it can be demeritorious."
     ],
-    "concepts": ["virtuous habit", "indifferent habit", "merit and demerit", "praise and blame", "lack of grace", "disposition"],
+    "concepts": [
+      "virtuous habit",
+      "indifferent habit",
+      "merit and demerit",
+      "praise and blame",
+      "lack of grace",
+      "disposition"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e3704", "jacs34-w24064-d1e2724"]
+      "context_ids": [
+        "jacs34-w24064-d1e3704",
+        "jacs34-w24064-d1e2724"
+      ]
     }
   },
   "jacs34-w24064-d1e3850": {
@@ -1111,11 +1690,21 @@
       "Powers are from nature, and we are not praised or blamed for them.",
       "We are not praised or blamed for passions in themselves."
     ],
-    "concepts": ["definition of virtue", "power", "passion", "habit", "praise and blame"],
+    "concepts": [
+      "definition of virtue",
+      "power",
+      "passion",
+      "habit",
+      "praise and blame"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e532", "jacs34-w24064-d1e431", "jacs34-w24064-d1e516"]
+      "context_ids": [
+        "jacs34-w24064-d1e532",
+        "jacs34-w24064-d1e431",
+        "jacs34-w24064-d1e516"
+      ]
     }
   },
   "jacs34-w24064-d1e3887": {
@@ -1129,11 +1718,21 @@
       "Virtue is an elective habit conforming to right reason.",
       "'Elective' here means inclining to free production of the act."
     ],
-    "concepts": ["passion", "moral goodness", "choice", "elective habit", "right reason", "definition of virtue"],
+    "concepts": [
+      "passion",
+      "moral goodness",
+      "choice",
+      "elective habit",
+      "right reason",
+      "definition of virtue"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e3850", "jacs34-w24064-d1e431"]
+      "context_ids": [
+        "jacs34-w24064-d1e3850",
+        "jacs34-w24064-d1e431"
+      ]
     }
   },
   "jacs34-w24064-d1e3950": {
@@ -1145,11 +1744,21 @@
       "Habitual prudence need not coexist with moral virtue.",
       "Actual prudence must coexist with the virtuous act."
     ],
-    "concepts": ["connection of virtues", "habitual prudence", "actual prudence", "divine power", "temperance", "Ockham"],
+    "concepts": [
+      "connection of virtues",
+      "habitual prudence",
+      "actual prudence",
+      "divine power",
+      "temperance",
+      "Ockham"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e3887", "jacs34-w24064-d1e1580"]
+      "context_ids": [
+        "jacs34-w24064-d1e3887",
+        "jacs34-w24064-d1e1580"
+      ]
     }
   },
   "jacs34-w24064-d1e4013": {
@@ -1160,11 +1769,20 @@
       "A harpist's improved facility shows a quality remaining from practice.",
       "If the acts are of a bodily power, so is the resulting habit."
     ],
-    "concepts": ["subject of habit", "executive power", "bodily habit", "disposition", "skill", "harpist"],
+    "concepts": [
+      "subject of habit",
+      "executive power",
+      "bodily habit",
+      "disposition",
+      "skill",
+      "harpist"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e856"]
+      "context_ids": [
+        "jacs34-w24064-d1e856"
+      ]
     }
   },
   "jacs34-w24064-d1e4086": {
@@ -1175,11 +1793,19 @@
       "Bodily motion does not cause habits; the soul's acts do.",
       "There are no habits in the body, only in the soul."
     ],
-    "concepts": ["subject of habit", "bodily habit", "art", "animal motion", "soul"],
+    "concepts": [
+      "subject of habit",
+      "bodily habit",
+      "art",
+      "animal motion",
+      "soul"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e4013"]
+      "context_ids": [
+        "jacs34-w24064-d1e4013"
+      ]
     }
   },
   "jacs34-w24064-d1e4121": {
@@ -1192,11 +1818,22 @@
       "According to Ockham, what remains is a habit, not a species, caused by an abstractive cognition coexisting with intuition.",
       "Later assent to a demonstrated conclusion without the demonstration requires a residual habit."
     ],
-    "concepts": ["cognitive habit", "intuitive cognition", "abstractive cognition", "species", "memory", "demonstration", "necessity of habit for act"],
+    "concepts": [
+      "cognitive habit",
+      "intuitive cognition",
+      "abstractive cognition",
+      "species",
+      "memory",
+      "demonstration",
+      "necessity of habit for act"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e4086", "jacs34-w24064-d1e1091"]
+      "context_ids": [
+        "jacs34-w24064-d1e4086",
+        "jacs34-w24064-d1e1091"
+      ]
     }
   },
   "jacs34-w24064-d1e4290": {
@@ -1206,11 +1843,19 @@
       "Increased sensitive inclination might be caused by bodily change alone.",
       "Bodily changes such as medicine or illness can alter sensitive inclinations."
     ],
-    "concepts": ["sensitive appetite", "habit", "bodily change", "evidence", "complexion"],
+    "concepts": [
+      "sensitive appetite",
+      "habit",
+      "bodily change",
+      "evidence",
+      "complexion"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e4121"]
+      "context_ids": [
+        "jacs34-w24064-d1e4121"
+      ]
     }
   },
   "jacs34-w24064-d1e4347": {
@@ -1225,11 +1870,22 @@
       "The will's command is an immediate efficient cause of sensitive flight.",
       "Sensitive acts are extrinsically good or bad according to the will's command."
     ],
-    "concepts": ["sensitive appetite", "habit", "temperance", "command of the will", "training of animals", "extrinsic goodness", "contrary dispositions"],
+    "concepts": [
+      "sensitive appetite",
+      "habit",
+      "temperance",
+      "command of the will",
+      "training of animals",
+      "extrinsic goodness",
+      "contrary dispositions"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e4290", "jacs34-w24064-d1e788"]
+      "context_ids": [
+        "jacs34-w24064-d1e4290",
+        "jacs34-w24064-d1e788"
+      ]
     }
   },
   "jacs34-w24064-d1e4562": {
@@ -1239,11 +1895,19 @@
       "The will can act without a habit but not as easily or intensely.",
       "Habits exist in all powers that are cognitive or presuppose cognition."
     ],
-    "concepts": ["will", "habit", "freedom", "facility", "intensity"],
+    "concepts": [
+      "will",
+      "habit",
+      "freedom",
+      "facility",
+      "intensity"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e4347"]
+      "context_ids": [
+        "jacs34-w24064-d1e4347"
+      ]
     }
   },
   "jacs34-w24064-d1e4601": {
@@ -1255,11 +1919,22 @@
       "Delight in speculation comes from complacency, not from speculation itself.",
       "Habits exist sometimes for the substance of the act, sometimes for its intensity, and to determine the power."
     ],
-    "concepts": ["function of habit", "delight", "facility", "speculation", "complacency", "intensity", "determination of power"],
+    "concepts": [
+      "function of habit",
+      "delight",
+      "facility",
+      "speculation",
+      "complacency",
+      "intensity",
+      "determination of power"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e4562", "jacs34-w24064-d1e975"]
+      "context_ids": [
+        "jacs34-w24064-d1e4562",
+        "jacs34-w24064-d1e975"
+      ]
     }
   },
   "jacs34-w24064-d1e4683": {
@@ -1270,11 +1945,19 @@
       "A heavy body is inclined to its natural place only when outside it.",
       "It is hard to understand what such a distinct inclination would be."
     ],
-    "concepts": ["inclination of habit", "Ockham", "Gabriel Biel", "natural place", "sleep"],
+    "concepts": [
+      "inclination of habit",
+      "Ockham",
+      "Gabriel Biel",
+      "natural place",
+      "sleep"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e4601"]
+      "context_ids": [
+        "jacs34-w24064-d1e4601"
+      ]
     }
   },
   "jacs34-w24064-d1e4755": {
@@ -1284,11 +1967,19 @@
       "Something can be inclined as being in potency to act as well as receive.",
       "Matter is inclined to form only in the first sense."
     ],
-    "concepts": ["inclination", "passive potency", "active potency", "prime matter", "substantial form"],
+    "concepts": [
+      "inclination",
+      "passive potency",
+      "active potency",
+      "prime matter",
+      "substantial form"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e4683"]
+      "context_ids": [
+        "jacs34-w24064-d1e4683"
+      ]
     }
   },
   "jacs34-w24064-d1e4775": {
@@ -1300,11 +1991,20 @@
       "Identifying inclination with a natural first movement before the free act is hard to refute but problematic.",
       "Habits immediately produce only free acts."
     ],
-    "concepts": ["inclination of habit", "first movements", "natural priority", "power, passion, habit", "scientific habit"],
+    "concepts": [
+      "inclination of habit",
+      "first movements",
+      "natural priority",
+      "power, passion, habit",
+      "scientific habit"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e4755", "jacs34-w24064-d1e4683"]
+      "context_ids": [
+        "jacs34-w24064-d1e4755",
+        "jacs34-w24064-d1e4683"
+      ]
     }
   },
   "jacs34-w24064-d1e4890": {
@@ -1316,11 +2016,19 @@
       "To incline is to strive to produce the act, even if the act does not occur.",
       "A habit does not incline when a required cause is absent."
     ],
-    "concepts": ["inclination of habit", "required causes", "cognition", "conatus", "sleep"],
+    "concepts": [
+      "inclination of habit",
+      "required causes",
+      "cognition",
+      "conatus",
+      "sleep"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e4775"]
+      "context_ids": [
+        "jacs34-w24064-d1e4775"
+      ]
     }
   },
   "jacs34-w24064-d1e4971": {
@@ -1330,11 +2038,17 @@
       "A habit does not actually incline when a required cause is missing.",
       "When all causes are present, the habit inclines even if an impediment or a non-concurring free cause prevents the act."
     ],
-    "concepts": ["inclination of habit", "impediment", "free cause"],
+    "concepts": [
+      "inclination of habit",
+      "impediment",
+      "free cause"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w24064-d1e4890"]
+      "context_ids": [
+        "jacs34-w24064-d1e4890"
+      ]
     }
   },
   "jacs34-w24064": {
@@ -1353,34 +2067,119 @@
       "Habits exist in the intellect, the will, and probably the sensitive appetite, but not in the body.",
       "The inclination of a habit is identical with the habit."
     ],
-    "concepts": ["virtue", "habit", "passion", "power", "operation", "efficient causality of habit", "conditions of virtuous action", "prudence", "invincible ignorance", "intrinsically good act", "indifferent acts", "love of God above all", "subject of habit", "inclination of habit", "sensitive appetite"],
+    "concepts": [
+      "virtue",
+      "habit",
+      "passion",
+      "power",
+      "operation",
+      "efficient causality of habit",
+      "conditions of virtuous action",
+      "prudence",
+      "invincible ignorance",
+      "intrinsically good act",
+      "indifferent acts",
+      "love of God above all",
+      "subject of habit",
+      "inclination of habit",
+      "sensitive appetite"
+    ],
     "_metadata": {
       "level": "question",
       "generation_method": "descendant_summaries",
       "input_ids": [
-        "jacs34-w24064-d1e106", "jacs34-w24064-d1e111", "jacs34-w24064-d1e181", "jacs34-w24064-d1e252",
-        "jacs34-w24064-d1e374", "jacs34-w24064-d1e431", "jacs34-w24064-d1e516", "jacs34-w24064-d1e532",
-        "jacs34-w24064-d1e543", "jacs34-w24064-d1e568", "jacs34-w24064-d1e586", "jacs34-w24064-d1e615",
-        "jacs34-w24064-d1e644", "jacs34-w24064-d1e657", "jacs34-w24064-d1e688", "jacs34-w24064-d1e705",
-        "jacs34-w24064-d1e740", "jacs34-w24064-d1e788", "jacs34-w24064-d1e856", "jacs34-w24064-d1e902",
-        "jacs34-w24064-d1e904", "jacs34-w24064-d1e957", "jacs34-w24064-d1e975", "jacs34-w24064-d1e1021",
-        "jacs34-w24064-d1e1091", "jacs34-w24064-d1e1202", "jacs34-w24064-d1e1213", "jacs34-w24064-d1e1240",
-        "jacs34-w24064-d1e1253", "jacs34-w24064-d1e1303", "jacs34-w24064-d1e1375", "jacs34-w24064-d1e1440",
-        "jacs34-w24064-d1e1505", "jacs34-w24064-d1e1556", "jacs34-w24064-d1e1580", "jacs34-w24064-d1e1806",
-        "jacs34-w24064-d1e1830", "jacs34-w24064-d1e1965", "jacs34-w24064-d1e1998", "jacs34-w24064-d1e2038",
-        "jacs34-w24064-d1e2064", "jacs34-w24064-d1e2097", "jacs34-w24064-d1e2123", "jacs34-w24064-d1e2154",
-        "jacs34-w24064-d1e2211", "jacs34-w24064-d1e2249", "jacs34-w24064-d1e2275", "jacs34-w24064-d1e2299",
-        "jacs34-w24064-d1e2349", "jacs34-w24064-d1e2549", "jacs34-w24064-d1e2558", "jacs34-w24064-d1e2598",
-        "jacs34-w24064-d1e2616", "jacs34-w24064-d1e2642", "jacs34-w24064-d1e2679", "jacs34-w24064-d1e2708",
-        "jacs34-w24064-d1e2724", "jacs34-w24064-d1e2905", "jacs34-w24064-d1e2916", "jacs34-w24064-d1e2975",
-        "jacs34-w24064-d1e2993", "jacs34-w24064-d1e3035", "jacs34-w24064-d1e3090", "jacs34-w24064-d1e3135",
-        "jacs34-w24064-d1e3172", "jacs34-w24064-d1e3246", "jacs34-w24064-d1e3253", "jacs34-w24064-d1e3292",
-        "jacs34-w24064-d1e3329", "jacs34-w24064-d1e3389", "jacs34-w24064-d1e3483", "jacs34-w24064-d1e3499",
-        "jacs34-w24064-d1e3528", "jacs34-w24064-d1e3598", "jacs34-w24064-d1e3605", "jacs34-w24064-d1e3704",
-        "jacs34-w24064-d1e3782", "jacs34-w24064-d1e3850", "jacs34-w24064-d1e3887", "jacs34-w24064-d1e3950",
-        "jacs34-w24064-d1e4013", "jacs34-w24064-d1e4086", "jacs34-w24064-d1e4121", "jacs34-w24064-d1e4290",
-        "jacs34-w24064-d1e4347", "jacs34-w24064-d1e4562", "jacs34-w24064-d1e4601", "jacs34-w24064-d1e4683",
-        "jacs34-w24064-d1e4755", "jacs34-w24064-d1e4775", "jacs34-w24064-d1e4890", "jacs34-w24064-d1e4971"
+        "jacs34-w24064-d1e106",
+        "jacs34-w24064-d1e111",
+        "jacs34-w24064-d1e181",
+        "jacs34-w24064-d1e252",
+        "jacs34-w24064-d1e374",
+        "jacs34-w24064-d1e431",
+        "jacs34-w24064-d1e516",
+        "jacs34-w24064-d1e532",
+        "jacs34-w24064-d1e543",
+        "jacs34-w24064-d1e568",
+        "jacs34-w24064-d1e586",
+        "jacs34-w24064-d1e615",
+        "jacs34-w24064-d1e644",
+        "jacs34-w24064-d1e657",
+        "jacs34-w24064-d1e688",
+        "jacs34-w24064-d1e705",
+        "jacs34-w24064-d1e740",
+        "jacs34-w24064-d1e788",
+        "jacs34-w24064-d1e856",
+        "jacs34-w24064-d1e902",
+        "jacs34-w24064-d1e904",
+        "jacs34-w24064-d1e957",
+        "jacs34-w24064-d1e975",
+        "jacs34-w24064-d1e1021",
+        "jacs34-w24064-d1e1091",
+        "jacs34-w24064-d1e1202",
+        "jacs34-w24064-d1e1213",
+        "jacs34-w24064-d1e1240",
+        "jacs34-w24064-d1e1253",
+        "jacs34-w24064-d1e1303",
+        "jacs34-w24064-d1e1375",
+        "jacs34-w24064-d1e1440",
+        "jacs34-w24064-d1e1505",
+        "jacs34-w24064-d1e1556",
+        "jacs34-w24064-d1e1580",
+        "jacs34-w24064-d1e1806",
+        "jacs34-w24064-d1e1830",
+        "jacs34-w24064-d1e1965",
+        "jacs34-w24064-d1e1998",
+        "jacs34-w24064-d1e2038",
+        "jacs34-w24064-d1e2064",
+        "jacs34-w24064-d1e2097",
+        "jacs34-w24064-d1e2123",
+        "jacs34-w24064-d1e2154",
+        "jacs34-w24064-d1e2211",
+        "jacs34-w24064-d1e2249",
+        "jacs34-w24064-d1e2275",
+        "jacs34-w24064-d1e2299",
+        "jacs34-w24064-d1e2349",
+        "jacs34-w24064-d1e2549",
+        "jacs34-w24064-d1e2558",
+        "jacs34-w24064-d1e2598",
+        "jacs34-w24064-d1e2616",
+        "jacs34-w24064-d1e2642",
+        "jacs34-w24064-d1e2679",
+        "jacs34-w24064-d1e2708",
+        "jacs34-w24064-d1e2724",
+        "jacs34-w24064-d1e2905",
+        "jacs34-w24064-d1e2916",
+        "jacs34-w24064-d1e2975",
+        "jacs34-w24064-d1e2993",
+        "jacs34-w24064-d1e3035",
+        "jacs34-w24064-d1e3090",
+        "jacs34-w24064-d1e3135",
+        "jacs34-w24064-d1e3172",
+        "jacs34-w24064-d1e3246",
+        "jacs34-w24064-d1e3253",
+        "jacs34-w24064-d1e3292",
+        "jacs34-w24064-d1e3329",
+        "jacs34-w24064-d1e3389",
+        "jacs34-w24064-d1e3483",
+        "jacs34-w24064-d1e3499",
+        "jacs34-w24064-d1e3528",
+        "jacs34-w24064-d1e3598",
+        "jacs34-w24064-d1e3605",
+        "jacs34-w24064-d1e3704",
+        "jacs34-w24064-d1e3782",
+        "jacs34-w24064-d1e3850",
+        "jacs34-w24064-d1e3887",
+        "jacs34-w24064-d1e3950",
+        "jacs34-w24064-d1e4013",
+        "jacs34-w24064-d1e4086",
+        "jacs34-w24064-d1e4121",
+        "jacs34-w24064-d1e4290",
+        "jacs34-w24064-d1e4347",
+        "jacs34-w24064-d1e4562",
+        "jacs34-w24064-d1e4601",
+        "jacs34-w24064-d1e4683",
+        "jacs34-w24064-d1e4755",
+        "jacs34-w24064-d1e4775",
+        "jacs34-w24064-d1e4890",
+        "jacs34-w24064-d1e4971"
       ]
     }
   }

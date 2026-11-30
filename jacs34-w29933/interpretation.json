@@ -1,10 +1,11 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
     "generated_at": "2026-10-10T18:31:44Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-v1",
-    "source_commit": "f7b1390",
+    "source_commit": "f7b139042770edbf172cbbccc2baad132feda14b",
     "generation_method": "hierarchical",
     "source_file": "cod-jay12a_jacs34-w29933.xml"
   },
@@ -15,27 +16,40 @@
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-Hd1e101"]
+      "context_ids": [
+        "jacs34-w29933-Hd1e101"
+      ]
     }
   },
   "jacs34-w29933-d1e111": {
     "summary": "A transition: having treated acts and habits in general and the power they reside in, the commentary now turns specifically to the subject matter of this distinction, faith.",
     "claims": [],
-    "concepts": ["acts and habits", "faith"],
+    "concepts": [
+      "acts and habits",
+      "faith"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959"]
+      "context_ids": [
+        "jacs34-w28959"
+      ]
     }
   },
   "jacs34-w29933-d1e124": {
     "summary": "States the question: whether believing all the articles requires exactly one faith, or several.",
     "claims": [],
-    "concepts": ["unity of faith", "articles of faith", "habit of faith"],
+    "concepts": [
+      "unity of faith",
+      "articles of faith",
+      "habit of faith"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-Hd1e103"]
+      "context_ids": [
+        "jacs34-w29933-Hd1e103"
+      ]
     }
   },
   "jacs34-w29933-d1e136": {
@@ -44,21 +58,36 @@
       "'Faith' can signify the act of believing, the habit, or the object believed.",
       "There is one habitual faith; this is affirmed by all doctors and held by faith."
     ],
-    "concepts": ["act of faith", "habit of faith", "object of faith", "unity of faith"],
+    "concepts": [
+      "act of faith",
+      "habit of faith",
+      "object of faith",
+      "unity of faith"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e124"]
+      "context_ids": [
+        "jacs34-w29933-d1e124"
+      ]
     }
   },
   "jacs34-w29933-d1e160": {
     "summary": "Poses two subsidiary questions: whether repeated acts of believing that come from infused faith cause a habit, as repeated acts of fortitude cause the habit of fortitude, and if so, whether acts about different articles cause different habits of faith.",
     "claims": [],
-    "concepts": ["acquired faith", "infused faith", "generation of habit", "distinction of habits", "articles of faith"],
+    "concepts": [
+      "acquired faith",
+      "infused faith",
+      "generation of habit",
+      "distinction of habits",
+      "articles of faith"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e136"]
+      "context_ids": [
+        "jacs34-w29933-d1e136"
+      ]
     }
   },
   "jacs34-w29933-d1e176": {
@@ -68,11 +97,18 @@
       "According to Thomas, acts a power can perform only with supernatural elevation generate no habit.",
       "According to Thomas, acts a power can perform by its own nature do generate habits."
     ],
-    "concepts": ["infused faith", "supernatural elevation", "generation of habit", "natural power"],
+    "concepts": [
+      "infused faith",
+      "supernatural elevation",
+      "generation of habit",
+      "natural power"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e160"]
+      "context_ids": [
+        "jacs34-w29933-d1e160"
+      ]
     }
   },
   "jacs34-w29933-d1e211": {
@@ -80,11 +116,16 @@
     "claims": [
       "Thomas's view that acts of faith generate no habit is neither true nor easily defensible."
     ],
-    "concepts": ["acquired faith", "generation of habit"],
+    "concepts": [
+      "acquired faith",
+      "generation of habit"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e176"]
+      "context_ids": [
+        "jacs34-w29933-d1e176"
+      ]
     }
   },
   "jacs34-w29933-d1e220": {
@@ -93,11 +134,19 @@
       "A person who first assents to an article on testimony later assents to it without that testimony.",
       "Therefore the first assent leaves behind something that is a partial cause of later assent."
     ],
-    "concepts": ["acquired faith", "residual habit", "testimony of the community", "Scripture", "partial cause"],
+    "concepts": [
+      "acquired faith",
+      "residual habit",
+      "testimony of the community",
+      "Scripture",
+      "partial cause"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e211"]
+      "context_ids": [
+        "jacs34-w29933-d1e211"
+      ]
     }
   },
   "jacs34-w29933-d1e257": {
@@ -110,11 +159,20 @@
       "Agents corrupt opposing effects only incidentally, in producing their own effects.",
       "Acts of faith cause a habit, just as acts of temperance or fortitude do."
     ],
-    "concepts": ["acquired faith", "habit of unbelief", "formal vs virtual contrariety", "corruption of habit", "per accidens corruption"],
+    "concepts": [
+      "acquired faith",
+      "habit of unbelief",
+      "formal vs virtual contrariety",
+      "corruption of habit",
+      "per accidens corruption"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e220", "jacs34-w29933-d1e176"]
+      "context_ids": [
+        "jacs34-w29933-d1e220",
+        "jacs34-w29933-d1e176"
+      ]
     }
   },
   "jacs34-w29933-d1e365": {
@@ -122,11 +180,16 @@
     "claims": [
       "Besides infused faith there is an acquired habit of faith."
     ],
-    "concepts": ["acquired faith", "infused faith"],
+    "concepts": [
+      "acquired faith",
+      "infused faith"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e257"]
+      "context_ids": [
+        "jacs34-w29933-d1e257"
+      ]
     }
   },
   "jacs34-w29933-d1e376": {
@@ -137,11 +200,20 @@
       "The intellect assents to articles of faith because they are revealed, not for their own sake.",
       "According to the Thomists, all acts of faith share one formal object and so produce one habit."
     ],
-    "concepts": ["formal object", "material object", "specification of acts", "revelation as motive", "unity of habit", "fortitude"],
+    "concepts": [
+      "formal object",
+      "material object",
+      "specification of acts",
+      "revelation as motive",
+      "unity of habit",
+      "fortitude"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e160"]
+      "context_ids": [
+        "jacs34-w29933-d1e160"
+      ]
     }
   },
   "jacs34-w29933-d1e463": {
@@ -153,11 +225,19 @@
       "Assents to different articles differ in species despite sharing the motive of revelation.",
       "A distinct material object suffices for specific distinction of acts."
     ],
-    "concepts": ["distinction of habits", "acquired faith", "material object", "intensification of habit", "specific distinction"],
+    "concepts": [
+      "distinction of habits",
+      "acquired faith",
+      "material object",
+      "intensification of habit",
+      "specific distinction"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e376"]
+      "context_ids": [
+        "jacs34-w29933-d1e376"
+      ]
     }
   },
   "jacs34-w29933-d1e539": {
@@ -168,11 +248,20 @@
       "A purely natural cause cannot produce contrary effects.",
       "There are as many acquired habits of faith as there are articles assented to."
     ],
-    "concepts": ["acquired faith", "contrary assents", "Incarnation", "temporal change in articles", "natural cause", "distinction of habits"],
+    "concepts": [
+      "acquired faith",
+      "contrary assents",
+      "Incarnation",
+      "temporal change in articles",
+      "natural cause",
+      "distinction of habits"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e463"]
+      "context_ids": [
+        "jacs34-w29933-d1e463"
+      ]
     }
   },
   "jacs34-w29933-d1e596": {
@@ -180,11 +269,17 @@
     "claims": [
       "Faith is a habit inclining to assent to inevident propositions."
     ],
-    "concepts": ["definition of faith", "inevidence", "Peter Lombard"],
+    "concepts": [
+      "definition of faith",
+      "inevidence",
+      "Peter Lombard"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e365"]
+      "context_ids": [
+        "jacs34-w29933-d1e365"
+      ]
     }
   },
   "jacs34-w29933-d1e609": {
@@ -192,11 +287,18 @@
     "claims": [
       "Assent can be certain (without fear) or fearful (with some fear of the opposite)."
     ],
-    "concepts": ["certain assent", "fearful assent", "formido", "opinion"],
+    "concepts": [
+      "certain assent",
+      "fearful assent",
+      "formido",
+      "opinion"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e596"]
+      "context_ids": [
+        "jacs34-w29933-d1e596"
+      ]
     }
   },
   "jacs34-w29933-d1e623": {
@@ -208,11 +310,21 @@
       "Other certain assents are caused by the command of the will.",
       "Certain assents caused by the will are assents of faith, not evidence."
     ],
-    "concepts": ["evidence", "natural vs free cause", "command of the will", "first principles", "syllogism", "intuitive cognition", "assent of faith"],
+    "concepts": [
+      "evidence",
+      "natural vs free cause",
+      "command of the will",
+      "first principles",
+      "syllogism",
+      "intuitive cognition",
+      "assent of faith"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e609"]
+      "context_ids": [
+        "jacs34-w29933-d1e609"
+      ]
     }
   },
   "jacs34-w29933-d1e688": {
@@ -223,11 +335,21 @@
       "Faith is a habit inclining to certain inevident assent.",
       "Faith is above opinion because it is certain and below scientia because it is inevident."
     ],
-    "concepts": ["evidence", "inevidence", "definition of faith", "Hugh of St Victor", "opinion", "scientia"],
+    "concepts": [
+      "evidence",
+      "inevidence",
+      "definition of faith",
+      "Hugh of St Victor",
+      "opinion",
+      "scientia"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e623", "jacs34-w29933-d1e596"]
+      "context_ids": [
+        "jacs34-w29933-d1e623",
+        "jacs34-w29933-d1e596"
+      ]
     }
   },
   "jacs34-w29933-d1e696": {
@@ -238,11 +360,20 @@
       "'Argument of things not appearing' is the proper definition: certitude of inevident truths.",
       "'Substance' here means foundation, since faith is an accident."
     ],
-    "concepts": ["Hebrews 11:1", "definition of faith", "argumentum", "substantia as foundation", "inevidence", "hope"],
+    "concepts": [
+      "Hebrews 11:1",
+      "definition of faith",
+      "argumentum",
+      "substantia as foundation",
+      "inevidence",
+      "hope"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e688"]
+      "context_ids": [
+        "jacs34-w29933-d1e688"
+      ]
     }
   },
   "jacs34-w29933-d1e779": {
@@ -254,11 +385,21 @@
       "Opinative or doubtful acts are not faith but rather unbelief.",
       "According to Thomas and Augustine, faith is more certain than scientia."
     ],
-    "concepts": ["hope", "definition of faith", "adhesive cognition", "certainty", "revelation", "formed and unformed faith", "doubt"],
+    "concepts": [
+      "hope",
+      "definition of faith",
+      "adhesive cognition",
+      "certainty",
+      "revelation",
+      "formed and unformed faith",
+      "doubt"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e696"]
+      "context_ids": [
+        "jacs34-w29933-d1e696"
+      ]
     }
   },
   "jacs34-w29933-d1e847": {
@@ -269,11 +410,18 @@
       "Certitude of firmness is greater in faith than in scientia.",
       "Believers cannot be moved from faith by torments or flattery, while scientific assent can be shaken by sophisms."
     ],
-    "concepts": ["certitude of evidence", "certitude of firmness", "faith vs scientia", "martyrdom"],
+    "concepts": [
+      "certitude of evidence",
+      "certitude of firmness",
+      "faith vs scientia",
+      "martyrdom"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e779"]
+      "context_ids": [
+        "jacs34-w29933-d1e779"
+      ]
     }
   },
   "jacs34-w29933-d1e880": {
@@ -284,11 +432,19 @@
       "The assent of faith can be abandoned by a mere command of the will.",
       "Scientific assent cannot be abandoned while the premises are held."
     ],
-    "concepts": ["firmness", "certitude", "freedom of belief", "scientific assent", "Durandus"],
+    "concepts": [
+      "firmness",
+      "certitude",
+      "freedom of belief",
+      "scientific assent",
+      "Durandus"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e847"]
+      "context_ids": [
+        "jacs34-w29933-d1e847"
+      ]
     }
   },
   "jacs34-w29933-d1e932": {
@@ -300,11 +456,19 @@
       "Scientia can be more certain than faith in both evidence and firmness.",
       "However weakly one adheres in faith, one still satisfies its demands."
     ],
-    "concepts": ["certitude", "quoad nos vs in se", "first principles", "firmness", "faith vs scientia"],
+    "concepts": [
+      "certitude",
+      "quoad nos vs in se",
+      "first principles",
+      "firmness",
+      "faith vs scientia"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e880"]
+      "context_ids": [
+        "jacs34-w29933-d1e880"
+      ]
     }
   },
   "jacs34-w29933-d1e1024": {
@@ -315,11 +479,20 @@
       "One lacks evidence that a given assent is an act of faith.",
       "Otherwise one would have evidence of the truth of the articles, which one does not."
     ],
-    "concepts": ["self-knowledge", "intuitive cognition of acts", "experience", "evidence", "Augustine"],
+    "concepts": [
+      "self-knowledge",
+      "intuitive cognition of acts",
+      "experience",
+      "evidence",
+      "Augustine"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e779", "jacs34-w29933-d1e932"]
+      "context_ids": [
+        "jacs34-w29933-d1e779",
+        "jacs34-w29933-d1e932"
+      ]
     }
   },
   "jacs34-w29933-d1e1072": {
@@ -329,11 +502,20 @@
       "One can have certain, firm, inevident beliefs from testimony (e.g. that Rome exists) that are not theological faith.",
       "Theological faith concerns only truths pertaining to religion."
     ],
-    "concepts": ["actual faith", "testimony", "historical belief", "theological faith", "religion"],
+    "concepts": [
+      "actual faith",
+      "testimony",
+      "historical belief",
+      "theological faith",
+      "religion"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1024", "jacs34-w29933-d1e779"]
+      "context_ids": [
+        "jacs34-w29933-d1e1024",
+        "jacs34-w29933-d1e779"
+      ]
     }
   },
   "jacs34-w29933-d1e1111": {
@@ -345,11 +527,20 @@
       "A baptized child raised among pagans cannot believe an article by infused faith alone.",
       "An unbaptized child raised among Christians believes through acquired faith."
     ],
-    "concepts": ["infused faith", "acquired faith", "unity of infused faith", "inclination of habit", "baptism", "upbringing"],
+    "concepts": [
+      "infused faith",
+      "acquired faith",
+      "unity of infused faith",
+      "inclination of habit",
+      "baptism",
+      "upbringing"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e365"]
+      "context_ids": [
+        "jacs34-w29933-d1e365"
+      ]
     }
   },
   "jacs34-w29933-d1e1150": {
@@ -359,11 +550,19 @@
       "Infused charity concurs in the first act of loving God without an acquired habit.",
       "By parity, infused faith may concur in the first act of faith without acquired faith."
     ],
-    "concepts": ["infused faith", "first act of faith", "pia affectio", "infused charity", "inclination as partial causation"],
+    "concepts": [
+      "infused faith",
+      "first act of faith",
+      "pia affectio",
+      "infused charity",
+      "inclination as partial causation"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1111"]
+      "context_ids": [
+        "jacs34-w29933-d1e1111"
+      ]
     }
   },
   "jacs34-w29933-d1e1189": {
@@ -373,11 +572,18 @@
       "A natural partial cause necessarily concurs when applied with sufficient co-causes.",
       "Infused faith concurs in the first act of faith unless God prevents it."
     ],
-    "concepts": ["natural cause", "partial cause", "infused faith", "first act of faith"],
+    "concepts": [
+      "natural cause",
+      "partial cause",
+      "infused faith",
+      "first act of faith"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1150"]
+      "context_ids": [
+        "jacs34-w29933-d1e1150"
+      ]
     }
   },
   "jacs34-w29933-d1e1222": {
@@ -388,11 +594,21 @@
       "A scientific habit can be exercised without repeating the demonstration.",
       "Infused faith alone cannot produce belief from mere apprehension without a motive."
     ],
-    "concepts": ["infused faith", "acquired faith", "motive", "command of the will", "scientific habit", "partial cause"],
+    "concepts": [
+      "infused faith",
+      "acquired faith",
+      "motive",
+      "command of the will",
+      "scientific habit",
+      "partial cause"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1189", "jacs34-w29933-d1e1111"]
+      "context_ids": [
+        "jacs34-w29933-d1e1189",
+        "jacs34-w29933-d1e1111"
+      ]
     }
   },
   "jacs34-w29933-d1e1265": {
@@ -401,11 +617,17 @@
       "Acquired faith is multiple and diverse in its objects.",
       "Infused faith is one for all credibles."
     ],
-    "concepts": ["unity of infused faith", "multiplicity of acquired faith", "Ephesians 4:5"],
+    "concepts": [
+      "unity of infused faith",
+      "multiplicity of acquired faith",
+      "Ephesians 4:5"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1111"]
+      "context_ids": [
+        "jacs34-w29933-d1e1111"
+      ]
     }
   },
   "jacs34-w29933-d1e1276": {
@@ -415,11 +637,19 @@
       "On the first account, assent to other articles arises mediately, from assent to the primary object plus the premise that the article is revealed.",
       "Assent to major, minor, and consequence naturally causes assent to the conclusion."
     ],
-    "concepts": ["primary object of faith", "secondary objects", "infused faith", "divine veracity", "syllogistic assent"],
+    "concepts": [
+      "primary object of faith",
+      "secondary objects",
+      "infused faith",
+      "divine veracity",
+      "syllogistic assent"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1265"]
+      "context_ids": [
+        "jacs34-w29933-d1e1265"
+      ]
     }
   },
   "jacs34-w29933-d1e1322": {
@@ -429,11 +659,18 @@
       "A conclusion drawn from a premise not held by faith is not itself an assent of faith.",
       "If 'this is revealed' must itself be believed by faith, an infinite regress follows."
     ],
-    "concepts": ["primary object of faith", "false assent", "infinite regress", "revealed premise"],
+    "concepts": [
+      "primary object of faith",
+      "false assent",
+      "infinite regress",
+      "revealed premise"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1276"]
+      "context_ids": [
+        "jacs34-w29933-d1e1276"
+      ]
     }
   },
   "jacs34-w29933-d1e1392": {
@@ -441,11 +678,17 @@
     "claims": [
       "The habit of faith can mediately incline to a false assent, and this is not absurd."
     ],
-    "concepts": ["infused faith", "false assent", "mediate inclination"],
+    "concepts": [
+      "infused faith",
+      "false assent",
+      "mediate inclination"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1322"]
+      "context_ids": [
+        "jacs34-w29933-d1e1322"
+      ]
     }
   },
   "jacs34-w29933-d1e1410": {
@@ -454,11 +697,17 @@
       "The assent of faith, together with another cause, can be a sufficient cause of a false assent.",
       "Faith does not concur to false assent in the same way as to true assent."
     ],
-    "concepts": ["partial cause", "false assent", "mode of concurrence"],
+    "concepts": [
+      "partial cause",
+      "false assent",
+      "mode of concurrence"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1392"]
+      "context_ids": [
+        "jacs34-w29933-d1e1392"
+      ]
     }
   },
   "jacs34-w29933-d1e1421": {
@@ -469,11 +718,19 @@
       "That belief is a topical assent.",
       "Every assent of faith about secondary objects is partly caused by a topical assent."
     ],
-    "concepts": ["topical assent", "theological faith", "testimony", "infinite regress", "revealed premise"],
+    "concepts": [
+      "topical assent",
+      "theological faith",
+      "testimony",
+      "infinite regress",
+      "revealed premise"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1322"]
+      "context_ids": [
+        "jacs34-w29933-d1e1322"
+      ]
     }
   },
   "jacs34-w29933-d1e1457": {
@@ -481,11 +738,19 @@
     "claims": [
       "Faith is certain assent to inevident propositions, the foundation of things hoped for."
     ],
-    "concepts": ["definition of faith", "certitude", "infused and acquired faith", "concurrence of infused faith"],
+    "concepts": [
+      "definition of faith",
+      "certitude",
+      "infused and acquired faith",
+      "concurrence of infused faith"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e696", "jacs34-w29933-d1e1111"]
+      "context_ids": [
+        "jacs34-w29933-d1e696",
+        "jacs34-w29933-d1e1111"
+      ]
     }
   },
   "jacs34-w29933-d1e1465": {
@@ -495,11 +760,19 @@
       "On the first opinion, infused faith concurs mediately to all assents that follow from its immediate object.",
       "On this opinion, infused faith must be conceded to concur mediately to false assents as well."
     ],
-    "concepts": ["primary object of faith", "mediate concurrence", "false assent", "infused faith"],
+    "concepts": [
+      "primary object of faith",
+      "mediate concurrence",
+      "false assent",
+      "infused faith"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1457", "jacs34-w29933-d1e1322"]
+      "context_ids": [
+        "jacs34-w29933-d1e1457",
+        "jacs34-w29933-d1e1322"
+      ]
     }
   },
   "jacs34-w29933-d1e1495": {
@@ -509,11 +782,19 @@
       "Infused faith acts as a universal secondary cause of all acts of belief.",
       "Acquired habits act as particular causes alongside it."
     ],
-    "concepts": ["universal cause", "particular cause", "infused faith", "acquired faith", "immediate concurrence"],
+    "concepts": [
+      "universal cause",
+      "particular cause",
+      "infused faith",
+      "acquired faith",
+      "immediate concurrence"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1465"]
+      "context_ids": [
+        "jacs34-w29933-d1e1465"
+      ]
     }
   },
   "jacs34-w29933-d1e1566": {
@@ -521,11 +802,17 @@
     "claims": [
       "If infused faith concurs naturally, it must concur whenever the particular causes are present."
     ],
-    "concepts": ["universal cause", "natural concurrence", "infused faith"],
+    "concepts": [
+      "universal cause",
+      "natural concurrence",
+      "infused faith"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1495"]
+      "context_ids": [
+        "jacs34-w29933-d1e1495"
+      ]
     }
   },
   "jacs34-w29933-d1e1582": {
@@ -535,11 +822,18 @@
       "Once 'Antichrist will be born' becomes false, the acquired habit still inclines to it.",
       "So, on this opinion, infused faith would concur immediately in a false assent."
     ],
-    "concepts": ["universal cause", "false assent", "future contingents", "infused faith"],
+    "concepts": [
+      "universal cause",
+      "false assent",
+      "future contingents",
+      "infused faith"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1566"]
+      "context_ids": [
+        "jacs34-w29933-d1e1566"
+      ]
     }
   },
   "jacs34-w29933-d1e1621": {
@@ -548,11 +842,19 @@
       "Contrary assents are successively matters of faith.",
       "The same natural cause cannot concur immediately to contrary effects."
     ],
-    "concepts": ["contrary assents", "natural cause", "infused faith", "immediate concurrence"],
+    "concepts": [
+      "contrary assents",
+      "natural cause",
+      "infused faith",
+      "immediate concurrence"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1495", "jacs34-w29933-d1e539"]
+      "context_ids": [
+        "jacs34-w29933-d1e1495",
+        "jacs34-w29933-d1e539"
+      ]
     }
   },
   "jacs34-w29933-d1e1632": {
@@ -563,11 +865,20 @@
       "The infused virtues are instruments through which the Holy Spirit specially moves the soul.",
       "Infused faith concurs immediately only to the proposition 'everything revealed by God is true'."
     ],
-    "concepts": ["infused virtues", "special motion of the Holy Spirit", "instrumental causality", "primary object of faith", "infallibility of faith"],
+    "concepts": [
+      "infused virtues",
+      "special motion of the Holy Spirit",
+      "instrumental causality",
+      "primary object of faith",
+      "infallibility of faith"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1582", "jacs34-w29933-d1e1621"]
+      "context_ids": [
+        "jacs34-w29933-d1e1582",
+        "jacs34-w29933-d1e1621"
+      ]
     }
   },
   "jacs34-w29933-d1e1684": {
@@ -577,11 +888,18 @@
       "Assent to 'the proposition God is triune is true' is contingent, while assent to 'God is triune' is necessary; they differ in species.",
       "Aureolus accepts this consequence."
     ],
-    "concepts": ["primary object of faith", "semantic ascent", "necessary vs contingent propositions", "Peter Aureol"],
+    "concepts": [
+      "primary object of faith",
+      "semantic ascent",
+      "necessary vs contingent propositions",
+      "Peter Aureol"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1632"]
+      "context_ids": [
+        "jacs34-w29933-d1e1632"
+      ]
     }
   },
   "jacs34-w29933-d1e1720": {
@@ -591,11 +909,18 @@
       "'Because it is revealed' gives the reason for assent, not for truth.",
       "Belief that a proposition is revealed causes assent that it is true."
     ],
-    "concepts": ["revelation", "cause of truth", "reason for assent", "scope of qualification"],
+    "concepts": [
+      "revelation",
+      "cause of truth",
+      "reason for assent",
+      "scope of qualification"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1684"]
+      "context_ids": [
+        "jacs34-w29933-d1e1684"
+      ]
     }
   },
   "jacs34-w29933-d1e1746": {
@@ -607,11 +932,21 @@
       "A firm act of topical faith (trusting the speaker) must precede the first act of theological faith.",
       "Requiring a prior act of theological faith would lead to an infinite regress."
     ],
-    "concepts": ["acquired faith", "faith from hearing", "topical faith", "theological faith", "formal cause", "infinite regress"],
+    "concepts": [
+      "acquired faith",
+      "faith from hearing",
+      "topical faith",
+      "theological faith",
+      "formal cause",
+      "infinite regress"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1720", "jacs34-w29933-d1e1421"]
+      "context_ids": [
+        "jacs34-w29933-d1e1720",
+        "jacs34-w29933-d1e1421"
+      ]
     }
   },
   "jacs34-w29933-d1e1818": {
@@ -622,11 +957,20 @@
       "A non-baptized child raised among Christians would believe as Christians do.",
       "Experience suggests such belief can be as firm as that with infused faith."
     ],
-    "concepts": ["infused faith", "acquired faith", "natural reason", "firmness of belief", "upbringing"],
+    "concepts": [
+      "infused faith",
+      "acquired faith",
+      "natural reason",
+      "firmness of belief",
+      "upbringing"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1746", "jacs34-w29933-d1e1111"]
+      "context_ids": [
+        "jacs34-w29933-d1e1746",
+        "jacs34-w29933-d1e1111"
+      ]
     }
   },
   "jacs34-w29933-d1e1855": {
@@ -636,11 +980,18 @@
       "Baptized infants please God without acquired faith.",
       "An adult at the first act of conversion lacks acquired faith yet pleases God."
     ],
-    "concepts": ["infused faith", "Hebrews 11:6", "infant baptism", "conversion"],
+    "concepts": [
+      "infused faith",
+      "Hebrews 11:6",
+      "infant baptism",
+      "conversion"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1818"]
+      "context_ids": [
+        "jacs34-w29933-d1e1818"
+      ]
     }
   },
   "jacs34-w29933-d1e1875": {
@@ -649,11 +1000,18 @@
       "There can be acquired faith regarding everything infused faith concerns.",
       "Repeated acts about an object generate a habit."
     ],
-    "concepts": ["acquired faith", "infused faith", "generation of habit"],
+    "concepts": [
+      "acquired faith",
+      "infused faith",
+      "generation of habit"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1855", "jacs34-w29933-d1e257"]
+      "context_ids": [
+        "jacs34-w29933-d1e1855",
+        "jacs34-w29933-d1e257"
+      ]
     }
   },
   "jacs34-w29933-d1e1886": {
@@ -663,11 +1021,19 @@
       "That something is incompatible with one habit and not another does not by itself prove specific distinction among mental acts.",
       "Love of Socrates and love of Plato are of the same species."
     ],
-    "concepts": ["specific distinction", "acquired faith", "incompatibility", "mental acts"],
+    "concepts": [
+      "specific distinction",
+      "acquired faith",
+      "incompatibility",
+      "mental acts"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e463", "jacs34-w29933-d1e539"]
+      "context_ids": [
+        "jacs34-w29933-d1e463",
+        "jacs34-w29933-d1e539"
+      ]
     }
   },
   "jacs34-w29933-d1e1933": {
@@ -675,11 +1041,17 @@
     "claims": [
       "There is one single infused faith."
     ],
-    "concepts": ["unity of infused faith", "inclination of infused faith"],
+    "concepts": [
+      "unity of infused faith",
+      "inclination of infused faith"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1465", "jacs34-w29933-d1e1495"]
+      "context_ids": [
+        "jacs34-w29933-d1e1465",
+        "jacs34-w29933-d1e1495"
+      ]
     }
   },
   "jacs34-w29933-d1e1942": {
@@ -690,11 +1062,18 @@
       "A habit is a first act relative to the acts it produces.",
       "Acts produced with infused faith are more intense, firm, and certain."
     ],
-    "concepts": ["utility of infused faith", "first act", "perfection of habits", "divine wisdom"],
+    "concepts": [
+      "utility of infused faith",
+      "first act",
+      "perfection of habits",
+      "divine wisdom"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1818"]
+      "context_ids": [
+        "jacs34-w29933-d1e1818"
+      ]
     }
   },
   "jacs34-w29933-d1e1990": {
@@ -705,11 +1084,19 @@
       "Acquired faith is not effectively corrupted by the contrary habit.",
       "Acquired faith is corrupted by contrary acts."
     ],
-    "concepts": ["corruption of faith", "acquired faith", "infused faith", "contrary habit", "contrary act"],
+    "concepts": [
+      "corruption of faith",
+      "acquired faith",
+      "infused faith",
+      "contrary habit",
+      "contrary act"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e776"]
+      "context_ids": [
+        "jacs34-w28959-d1e776"
+      ]
     }
   },
   "jacs34-w29933-d1e2027": {
@@ -719,11 +1106,19 @@
       "Infused faith can coexist with an acquired habit of unbelief.",
       "Ockham holds it probable that infused faith is effectively corrupted by an act of unbelief formally incompatible with it."
     ],
-    "concepts": ["corruption of habit", "infused faith", "habit of unbelief", "formal incompatibility", "conversion"],
+    "concepts": [
+      "corruption of habit",
+      "infused faith",
+      "habit of unbelief",
+      "formal incompatibility",
+      "conversion"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1990"]
+      "context_ids": [
+        "jacs34-w29933-d1e1990"
+      ]
     }
   },
   "jacs34-w29933-d1e2079": {
@@ -735,11 +1130,19 @@
       "Unbelief about the primary object of faith is plausibly formally incompatible with infused faith.",
       "'Everything revealed by God is true' is the formal object of the other acts of faith."
     ],
-    "concepts": ["corruption of infused faith", "primary object of faith", "formal object", "error", "unbelief"],
+    "concepts": [
+      "corruption of infused faith",
+      "primary object of faith",
+      "formal object",
+      "error",
+      "unbelief"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e2027"]
+      "context_ids": [
+        "jacs34-w29933-d1e2027"
+      ]
     }
   },
   "jacs34-w29933-d1e2110": {
@@ -750,11 +1153,19 @@
       "What only God produces only God can annihilate.",
       "God corrupts infused faith by ceasing to conserve it because of our demerit."
     ],
-    "concepts": ["corruption of infused faith", "demerit", "divine conservation", "annihilation", "infused virtues"],
+    "concepts": [
+      "corruption of infused faith",
+      "demerit",
+      "divine conservation",
+      "annihilation",
+      "infused virtues"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e2079"]
+      "context_ids": [
+        "jacs34-w29933-d1e2079"
+      ]
     }
   },
   "jacs34-w29933-d1e2151": {
@@ -768,11 +1179,21 @@
       "Heresy consists of intellectual error plus a contumacious will.",
       "Whoever denies that whatever the Church holds or God reveals is true is a heretic."
     ],
-    "concepts": ["heresy", "pertinacity", "demerit", "loss of faith", "vincible ignorance", "venial vs mortal sin", "primary object of faith"],
+    "concepts": [
+      "heresy",
+      "pertinacity",
+      "demerit",
+      "loss of faith",
+      "vincible ignorance",
+      "venial vs mortal sin",
+      "primary object of faith"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e2110"]
+      "context_ids": [
+        "jacs34-w29933-d1e2110"
+      ]
     }
   },
   "jacs34-w29933-d1e2279": {
@@ -782,11 +1203,18 @@
       "Every sin of heresy demeritoriously destroys infused faith.",
       "Faith can be lost through doubt, which is the absence of both assent and dissent."
     ],
-    "concepts": ["pertinacity", "heresy", "doubt", "loss of faith"],
+    "concepts": [
+      "pertinacity",
+      "heresy",
+      "doubt",
+      "loss of faith"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e2151"]
+      "context_ids": [
+        "jacs34-w29933-d1e2151"
+      ]
     }
   },
   "jacs34-w29933-d1e2302": {
@@ -799,11 +1227,21 @@
       "The merit and demerit of faith lie in the will, not the intellect.",
       "One can firmly assent to every article and still lose infused faith through the demerit of heresy."
     ],
-    "concepts": ["doubt", "pertinacity", "heresy", "freedom of belief", "merit of faith", "demonstration", "authority of Scripture"],
+    "concepts": [
+      "doubt",
+      "pertinacity",
+      "heresy",
+      "freedom of belief",
+      "merit of faith",
+      "demonstration",
+      "authority of Scripture"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e2279"]
+      "context_ids": [
+        "jacs34-w29933-d1e2279"
+      ]
     }
   },
   "jacs34-w29933-d1e2396": {
@@ -812,11 +1250,17 @@
       "Infused faith is lost only through the demerit of heresy.",
       "Wherever the demerit of heresy is present, infused faith is lost, even alongside certain assent."
     ],
-    "concepts": ["loss of faith", "heresy", "demerit"],
+    "concepts": [
+      "loss of faith",
+      "heresy",
+      "demerit"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e2302"]
+      "context_ids": [
+        "jacs34-w29933-d1e2302"
+      ]
     }
   },
   "jacs34-w29933-d1e2409": {
@@ -826,11 +1270,18 @@
       "The precept to believe is affirmative.",
       "Not believing at a time when one is not obliged is not a sin."
     ],
-    "concepts": ["doubt", "affirmative precept", "time of obligation", "sin"],
+    "concepts": [
+      "doubt",
+      "affirmative precept",
+      "time of obligation",
+      "sin"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e2279"]
+      "context_ids": [
+        "jacs34-w29933-d1e2279"
+      ]
     }
   },
   "jacs34-w29933-d1e2438": {
@@ -839,11 +1290,18 @@
       "Whoever adverts to an article without assenting is a doubter.",
       "One is obliged to believe at every time one adverts to an article."
     ],
-    "concepts": ["doubt", "advertence", "obligation to believe", "Bonaventure"],
+    "concepts": [
+      "doubt",
+      "advertence",
+      "obligation to believe",
+      "Bonaventure"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e2409"]
+      "context_ids": [
+        "jacs34-w29933-d1e2409"
+      ]
     }
   },
   "jacs34-w29933-d1e2456": {
@@ -853,11 +1311,18 @@
       "Doubt as mere absence of assent and dissent is sinful only when one is obliged to believe.",
       "Both positions are defensible."
     ],
-    "concepts": ["doubt", "obligation", "rigorism", "affirmative precepts"],
+    "concepts": [
+      "doubt",
+      "obligation",
+      "rigorism",
+      "affirmative precepts"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e2438"]
+      "context_ids": [
+        "jacs34-w29933-d1e2438"
+      ]
     }
   },
   "jacs34-w29933-d1e2476": {
@@ -866,11 +1331,18 @@
       "Unformed faith is so called because it lacks charity.",
       "One in mortal sin other than unbelief has unformed faith."
     ],
-    "concepts": ["unformed faith", "formed faith", "charity", "mortal sin"],
+    "concepts": [
+      "unformed faith",
+      "formed faith",
+      "charity",
+      "mortal sin"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933"]
+      "context_ids": [
+        "jacs34-w29933"
+      ]
     }
   },
   "jacs34-w29933-d1e2495": {
@@ -882,11 +1354,20 @@
       "An intellectual habit can concur in a morally bad act.",
       "Infused faith concurs only as God's instrument, and God does not specially concur in sins."
     ],
-    "concepts": ["moral virtue", "acquired faith", "elicited vs commanded acts", "bad intention", "infused faith as instrument", "concurrence in sin"],
+    "concepts": [
+      "moral virtue",
+      "acquired faith",
+      "elicited vs commanded acts",
+      "bad intention",
+      "infused faith as instrument",
+      "concurrence in sin"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e1632"]
+      "context_ids": [
+        "jacs34-w29933-d1e1632"
+      ]
     }
   },
   "jacs34-w29933-d1e2565": {
@@ -896,11 +1377,18 @@
       "God does not concur with special motion in a sinful act.",
       "Infused faith acts only under God's special motion."
     ],
-    "concepts": ["infused faith", "special divine motion", "concurrence in sin"],
+    "concepts": [
+      "infused faith",
+      "special divine motion",
+      "concurrence in sin"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e2495", "jacs34-w29933-d1e1632"]
+      "context_ids": [
+        "jacs34-w29933-d1e2495",
+        "jacs34-w29933-d1e1632"
+      ]
     }
   },
   "jacs34-w29933-d1e2576": {
@@ -911,11 +1399,19 @@
       "Faith and hope increase only through their own acts.",
       "Every meritorious act is an act of charity, so charity increases through every meritorious act."
     ],
-    "concepts": ["formed and unformed faith", "augmentation of infused virtues", "merit", "charity", "hope"],
+    "concepts": [
+      "formed and unformed faith",
+      "augmentation of infused virtues",
+      "merit",
+      "charity",
+      "hope"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w29933-d1e2476"]
+      "context_ids": [
+        "jacs34-w29933-d1e2476"
+      ]
     }
   },
   "jacs34-w29933": {
@@ -933,27 +1429,92 @@
       "Heresy consists in pertinacity of the will and can occur through doubt as well as error.",
       "Formed and unformed faith are numerically the same."
     ],
-    "concepts": ["unity of faith", "infused faith", "acquired faith", "distinction of habits", "definition of faith", "certitude", "evidence", "primary object of faith", "topical assent", "universal cause", "special motion of the Holy Spirit", "heresy", "pertinacity", "doubt", "loss of faith", "formed and unformed faith"],
+    "concepts": [
+      "unity of faith",
+      "infused faith",
+      "acquired faith",
+      "distinction of habits",
+      "definition of faith",
+      "certitude",
+      "evidence",
+      "primary object of faith",
+      "topical assent",
+      "universal cause",
+      "special motion of the Holy Spirit",
+      "heresy",
+      "pertinacity",
+      "doubt",
+      "loss of faith",
+      "formed and unformed faith"
+    ],
     "_metadata": {
       "level": "question",
       "generation_method": "descendant_summaries",
       "input_ids": [
-        "jacs34-w29933-d1e106", "jacs34-w29933-d1e111", "jacs34-w29933-d1e124", "jacs34-w29933-d1e136",
-        "jacs34-w29933-d1e160", "jacs34-w29933-d1e176", "jacs34-w29933-d1e211", "jacs34-w29933-d1e220",
-        "jacs34-w29933-d1e257", "jacs34-w29933-d1e365", "jacs34-w29933-d1e376", "jacs34-w29933-d1e463",
-        "jacs34-w29933-d1e539", "jacs34-w29933-d1e596", "jacs34-w29933-d1e609", "jacs34-w29933-d1e623",
-        "jacs34-w29933-d1e688", "jacs34-w29933-d1e696", "jacs34-w29933-d1e779", "jacs34-w29933-d1e847",
-        "jacs34-w29933-d1e880", "jacs34-w29933-d1e932", "jacs34-w29933-d1e1024", "jacs34-w29933-d1e1072",
-        "jacs34-w29933-d1e1111", "jacs34-w29933-d1e1150", "jacs34-w29933-d1e1189", "jacs34-w29933-d1e1222",
-        "jacs34-w29933-d1e1265", "jacs34-w29933-d1e1276", "jacs34-w29933-d1e1322", "jacs34-w29933-d1e1392",
-        "jacs34-w29933-d1e1410", "jacs34-w29933-d1e1421", "jacs34-w29933-d1e1457", "jacs34-w29933-d1e1465",
-        "jacs34-w29933-d1e1495", "jacs34-w29933-d1e1566", "jacs34-w29933-d1e1582", "jacs34-w29933-d1e1621",
-        "jacs34-w29933-d1e1632", "jacs34-w29933-d1e1684", "jacs34-w29933-d1e1720", "jacs34-w29933-d1e1746",
-        "jacs34-w29933-d1e1818", "jacs34-w29933-d1e1855", "jacs34-w29933-d1e1875", "jacs34-w29933-d1e1886",
-        "jacs34-w29933-d1e1933", "jacs34-w29933-d1e1942", "jacs34-w29933-d1e1990", "jacs34-w29933-d1e2027",
-        "jacs34-w29933-d1e2079", "jacs34-w29933-d1e2110", "jacs34-w29933-d1e2151", "jacs34-w29933-d1e2279",
-        "jacs34-w29933-d1e2302", "jacs34-w29933-d1e2396", "jacs34-w29933-d1e2409", "jacs34-w29933-d1e2438",
-        "jacs34-w29933-d1e2456", "jacs34-w29933-d1e2476", "jacs34-w29933-d1e2495", "jacs34-w29933-d1e2565",
+        "jacs34-w29933-d1e106",
+        "jacs34-w29933-d1e111",
+        "jacs34-w29933-d1e124",
+        "jacs34-w29933-d1e136",
+        "jacs34-w29933-d1e160",
+        "jacs34-w29933-d1e176",
+        "jacs34-w29933-d1e211",
+        "jacs34-w29933-d1e220",
+        "jacs34-w29933-d1e257",
+        "jacs34-w29933-d1e365",
+        "jacs34-w29933-d1e376",
+        "jacs34-w29933-d1e463",
+        "jacs34-w29933-d1e539",
+        "jacs34-w29933-d1e596",
+        "jacs34-w29933-d1e609",
+        "jacs34-w29933-d1e623",
+        "jacs34-w29933-d1e688",
+        "jacs34-w29933-d1e696",
+        "jacs34-w29933-d1e779",
+        "jacs34-w29933-d1e847",
+        "jacs34-w29933-d1e880",
+        "jacs34-w29933-d1e932",
+        "jacs34-w29933-d1e1024",
+        "jacs34-w29933-d1e1072",
+        "jacs34-w29933-d1e1111",
+        "jacs34-w29933-d1e1150",
+        "jacs34-w29933-d1e1189",
+        "jacs34-w29933-d1e1222",
+        "jacs34-w29933-d1e1265",
+        "jacs34-w29933-d1e1276",
+        "jacs34-w29933-d1e1322",
+        "jacs34-w29933-d1e1392",
+        "jacs34-w29933-d1e1410",
+        "jacs34-w29933-d1e1421",
+        "jacs34-w29933-d1e1457",
+        "jacs34-w29933-d1e1465",
+        "jacs34-w29933-d1e1495",
+        "jacs34-w29933-d1e1566",
+        "jacs34-w29933-d1e1582",
+        "jacs34-w29933-d1e1621",
+        "jacs34-w29933-d1e1632",
+        "jacs34-w29933-d1e1684",
+        "jacs34-w29933-d1e1720",
+        "jacs34-w29933-d1e1746",
+        "jacs34-w29933-d1e1818",
+        "jacs34-w29933-d1e1855",
+        "jacs34-w29933-d1e1875",
+        "jacs34-w29933-d1e1886",
+        "jacs34-w29933-d1e1933",
+        "jacs34-w29933-d1e1942",
+        "jacs34-w29933-d1e1990",
+        "jacs34-w29933-d1e2027",
+        "jacs34-w29933-d1e2079",
+        "jacs34-w29933-d1e2110",
+        "jacs34-w29933-d1e2151",
+        "jacs34-w29933-d1e2279",
+        "jacs34-w29933-d1e2302",
+        "jacs34-w29933-d1e2396",
+        "jacs34-w29933-d1e2409",
+        "jacs34-w29933-d1e2438",
+        "jacs34-w29933-d1e2456",
+        "jacs34-w29933-d1e2476",
+        "jacs34-w29933-d1e2495",
+        "jacs34-w29933-d1e2565",
         "jacs34-w29933-d1e2576"
       ]
     }

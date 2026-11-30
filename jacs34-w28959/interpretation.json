@@ -1,10 +1,11 @@
 {
   "_metadata": {
-    "schema_version": "1.0",
+    "schema_version": "2.0",
+    "schema": "https://raw.githubusercontent.com/scta/scta-interpretation-schema/main/src/interpretation.schema.json",
     "generated_at": "2026-10-10T18:31:44Z",
     "model": "claude-opus-5-5",
     "prompt_version": "interpretation-v1",
-    "source_commit": "f7b1390",
+    "source_commit": "f7b139042770edbf172cbbccc2baad132feda14b",
     "generation_method": "hierarchical",
     "source_file": "cod-jay12a_jacs34-w28959.xml"
   },
@@ -15,17 +16,26 @@
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-Hd1e101"]
+      "context_ids": [
+        "jacs34-w28959-Hd1e101"
+      ]
     }
   },
   "jacs34-w28959-d1e115": {
     "summary": "States the question on the production of habit: whether every act produces a habit, and whether every virtuous act, however intense or weak, is enough to produce the quality that is a habit, or a part of it, or something of the same species as it.",
     "claims": [],
-    "concepts": ["habit", "generation of habit", "virtuous act", "intensity and remission"],
+    "concepts": [
+      "habit",
+      "generation of habit",
+      "virtuous act",
+      "intensity and remission"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-Hd1e103"]
+      "context_ids": [
+        "jacs34-w28959-Hd1e103"
+      ]
     }
   },
   "jacs34-w28959-d1e144": {
@@ -34,11 +44,17 @@
       "According to the older view, early weak acts produce nothing toward a habit.",
       "On that view, a habit is produced by a later act in virtue of many preceding acts."
     ],
-    "concepts": ["generation of habit", "cumulative causation", "intensity of act"],
+    "concepts": [
+      "generation of habit",
+      "cumulative causation",
+      "intensity of act"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e115"]
+      "context_ids": [
+        "jacs34-w28959-d1e115"
+      ]
     }
   },
   "jacs34-w28959-d1e167": {
@@ -50,11 +66,20 @@
       "If the first act produced nothing lasting, a series of equal acts would never produce a habit.",
       "Since the soul contains only acts, passions, and habits, what a first act leaves behind must be of the same species as the habit."
     ],
-    "concepts": ["generation of habit", "partial habit", "gradual difference", "resistance of the patient", "species specialissima", "act, passion, habit"],
+    "concepts": [
+      "generation of habit",
+      "partial habit",
+      "gradual difference",
+      "resistance of the patient",
+      "species specialissima",
+      "act, passion, habit"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e144"]
+      "context_ids": [
+        "jacs34-w28959-d1e144"
+      ]
     }
   },
   "jacs34-w28959-d1e267": {
@@ -63,11 +88,18 @@
       "Close intuitive cognition causes the judgment that Socrates is a man, while distant intuitive cognition does not.",
       "The principle that the weaker of two things of one species can produce a weaker effect of the same kind therefore appears false."
     ],
-    "concepts": ["intuitive cognition", "judgment", "distance", "gradual difference"],
+    "concepts": [
+      "intuitive cognition",
+      "judgment",
+      "distance",
+      "gradual difference"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e167"]
+      "context_ids": [
+        "jacs34-w28959-d1e167"
+      ]
     }
   },
   "jacs34-w28959-d1e298": {
@@ -75,11 +107,19 @@
     "claims": [
       "Intense heat suffices to produce the substantial form of fire, but weak heat does not, even without resistance."
     ],
-    "concepts": ["heat", "substantial form", "disposition", "gradual difference"],
+    "concepts": [
+      "heat",
+      "substantial form",
+      "disposition",
+      "gradual difference"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e167", "jacs34-w28959-d1e267"]
+      "context_ids": [
+        "jacs34-w28959-d1e167",
+        "jacs34-w28959-d1e267"
+      ]
     }
   },
   "jacs34-w28959-d1e316": {
@@ -89,11 +129,19 @@
       "A partial cause can concur in one effect at a distance and not in another.",
       "The distant cognition fails to cause the judgment 'this is a man' because one of the concurring causes is missing."
     ],
-    "concepts": ["partial cause", "contingent judgment", "intuitive cognition", "object as cause", "distance"],
+    "concepts": [
+      "partial cause",
+      "contingent judgment",
+      "intuitive cognition",
+      "object as cause",
+      "distance"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e267"]
+      "context_ids": [
+        "jacs34-w28959-d1e267"
+      ]
     }
   },
   "jacs34-w28959-d1e364": {
@@ -102,11 +150,17 @@
       "Weak intuitive cognition of a nearby Socrates would still yield the judgment that he is a man.",
       "Intense cognition of a distant Socrates would not suffice, because one required cause is insufficient."
     ],
-    "concepts": ["intuitive cognition", "partial cause", "judgment"],
+    "concepts": [
+      "intuitive cognition",
+      "partial cause",
+      "judgment"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e316"]
+      "context_ids": [
+        "jacs34-w28959-d1e316"
+      ]
     }
   },
   "jacs34-w28959-d1e382": {
@@ -116,11 +170,19 @@
       "The principle that a weaker agent can produce a weaker effect applies only to effects that admit of degrees.",
       "Every act suffices to produce something of the same species as the habit."
     ],
-    "concepts": ["substantial form", "intension and remission", "gradual difference", "generation of habit"],
+    "concepts": [
+      "substantial form",
+      "intension and remission",
+      "gradual difference",
+      "generation of habit"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e298", "jacs34-w28959-d1e167"]
+      "context_ids": [
+        "jacs34-w28959-d1e298",
+        "jacs34-w28959-d1e167"
+      ]
     }
   },
   "jacs34-w28959-d1e418": {
@@ -130,11 +192,19 @@
       "The small quality produced by one act is easily corrupted and so is not called a habit or virtue.",
       "'Habit' and 'virtue' are connotative, not absolute, terms."
     ],
-    "concepts": ["habit", "virtue", "connotative term", "extrinsic denomination", "stability of habit"],
+    "concepts": [
+      "habit",
+      "virtue",
+      "connotative term",
+      "extrinsic denomination",
+      "stability of habit"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e382"]
+      "context_ids": [
+        "jacs34-w28959-d1e382"
+      ]
     }
   },
   "jacs34-w28959-d1e442": {
@@ -144,11 +214,18 @@
       "A virtuous act has finite power to produce a certain amount of habit.",
       "An act intensifies a habit only if it exceeds the habit it proceeds from."
     ],
-    "concepts": ["intensification of habit", "finite activity", "agent and patient", "augmentation of virtue"],
+    "concepts": [
+      "intensification of habit",
+      "finite activity",
+      "agent and patient",
+      "augmentation of virtue"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e167"]
+      "context_ids": [
+        "jacs34-w28959-d1e167"
+      ]
     }
   },
   "jacs34-w28959-d1e507": {
@@ -158,11 +235,19 @@
       "Thomas places the passion-moderating virtues in the sensitive appetite, not in the will.",
       "When one power acts as moved by another, a perfect effect requires both powers to be well disposed."
     ],
-    "concepts": ["subject of virtue", "moral virtue", "will", "sensitive appetite", "instrumental causality"],
+    "concepts": [
+      "subject of virtue",
+      "moral virtue",
+      "will",
+      "sensitive appetite",
+      "instrumental causality"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959"]
+      "context_ids": [
+        "jacs34-w28959"
+      ]
     }
   },
   "jacs34-w28959-d1e549": {
@@ -171,11 +256,19 @@
       "Acts of temperance and fortitude come from the sensitive appetite as moved by reason.",
       "What perfects the irascible or concupiscible power is a virtue, so virtue must be located in the sensitive power."
     ],
-    "concepts": ["temperance", "fortitude", "irascible", "concupiscible", "subject of virtue"],
+    "concepts": [
+      "temperance",
+      "fortitude",
+      "irascible",
+      "concupiscible",
+      "subject of virtue"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e507"]
+      "context_ids": [
+        "jacs34-w28959-d1e507"
+      ]
     }
   },
   "jacs34-w28959-d1e569": {
@@ -184,11 +277,20 @@
       "Habits must be posited in the sensitive power because it can produce contrary acts.",
       "A habit in the sensitive power is called a virtue only on account of a virtue in the will."
     ],
-    "concepts": ["habit", "sensitive appetite", "will", "denomination", "subject of virtue"],
+    "concepts": [
+      "habit",
+      "sensitive appetite",
+      "will",
+      "denomination",
+      "subject of virtue"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e507", "jacs34-w28959-d1e549"]
+      "context_ids": [
+        "jacs34-w28959-d1e507",
+        "jacs34-w28959-d1e549"
+      ]
     }
   },
   "jacs34-w28959-d1e600": {
@@ -199,11 +301,20 @@
       "An act of virtue requires free choice (electio).",
       "A sensitive habit is called a virtue or vice only by derivation from a habit of the will."
     ],
-    "concepts": ["freedom", "electio", "denomination by derivation", "sensitive appetite", "will", "virtue"],
+    "concepts": [
+      "freedom",
+      "electio",
+      "denomination by derivation",
+      "sensitive appetite",
+      "will",
+      "virtue"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e569"]
+      "context_ids": [
+        "jacs34-w28959-d1e569"
+      ]
     }
   },
   "jacs34-w28959-d1e636": {
@@ -214,11 +325,19 @@
       "Moral goodness or malice arises from referral to an end.",
       "All goodness in a sensitive act derives from the goodness of an act of the will."
     ],
-    "concepts": ["end of virtue", "referral to an end", "moral goodness", "sensitive appetite", "will"],
+    "concepts": [
+      "end of virtue",
+      "referral to an end",
+      "moral goodness",
+      "sensitive appetite",
+      "will"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e600"]
+      "context_ids": [
+        "jacs34-w28959-d1e600"
+      ]
     }
   },
   "jacs34-w28959-d1e665": {
@@ -228,11 +347,19 @@
       "The same sensitive act can accompany a good or a bad act of the will.",
       "No act of the sensitive appetite is good except by conformity to an act of the will."
     ],
-    "concepts": ["moral goodness", "object of an act", "intention", "vainglory", "sensitive appetite"],
+    "concepts": [
+      "moral goodness",
+      "object of an act",
+      "intention",
+      "vainglory",
+      "sensitive appetite"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e636"]
+      "context_ids": [
+        "jacs34-w28959-d1e636"
+      ]
     }
   },
   "jacs34-w28959-d1e707": {
@@ -241,11 +368,19 @@
       "A habit of the sensitive power is good only through conformity with a good habit of the will.",
       "In every kind of virtue, the primary and principal virtue is located in the will."
     ],
-    "concepts": ["subject of virtue", "primary virtue", "will", "habit"],
+    "concepts": [
+      "subject of virtue",
+      "primary virtue",
+      "will",
+      "habit"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e665", "jacs34-w28959-d1e507"]
+      "context_ids": [
+        "jacs34-w28959-d1e665",
+        "jacs34-w28959-d1e507"
+      ]
     }
   },
   "jacs34-w28959-d1e723": {
@@ -253,11 +388,17 @@
     "claims": [
       "Virtue is primarily in the will and secondarily in the sensitive power."
     ],
-    "concepts": ["subject of virtue", "will", "sensitive appetite"],
+    "concepts": [
+      "subject of virtue",
+      "will",
+      "sensitive appetite"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e707"]
+      "context_ids": [
+        "jacs34-w28959-d1e707"
+      ]
     }
   },
   "jacs34-w28959-d1e732": {
@@ -266,21 +407,35 @@
       "The will is sufficiently inclined to its own good and needs a habit only regarding another's good.",
       "The sensitive power is not sufficiently disposed to its proper good and therefore needs a habit."
     ],
-    "concepts": ["natural inclination", "will", "sensitive appetite", "need for habit"],
+    "concepts": [
+      "natural inclination",
+      "will",
+      "sensitive appetite",
+      "need for habit"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e507", "jacs34-w28959-d1e723"]
+      "context_ids": [
+        "jacs34-w28959-d1e507",
+        "jacs34-w28959-d1e723"
+      ]
     }
   },
   "jacs34-w28959-d1e752": {
     "summary": "Raises the sixth doubt: how virtue, and habit generally, is corrupted, whether by mere cessation from acting or only by a contrary act.",
     "claims": [],
-    "concepts": ["corruption of habit", "cessation from acting", "contrary act"],
+    "concepts": [
+      "corruption of habit",
+      "cessation from acting",
+      "contrary act"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959"]
+      "context_ids": [
+        "jacs34-w28959"
+      ]
     }
   },
   "jacs34-w28959-d1e760": {
@@ -289,11 +444,17 @@
       "A virtuous habit is not efficiently corrupted by the opposing vicious habit.",
       "In successive corruption, the corrupting and the corrupted must coexist at the same time."
     ],
-    "concepts": ["corruption of habit", "contrary habit", "successive corruption"],
+    "concepts": [
+      "corruption of habit",
+      "contrary habit",
+      "successive corruption"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e752"]
+      "context_ids": [
+        "jacs34-w28959-d1e752"
+      ]
     }
   },
   "jacs34-w28959-d1e776": {
@@ -303,11 +464,18 @@
       "An act that naturally produces a habit first destroys the contrary habit and then introduces its own.",
       "A habit is corrupted by the productive causes of the contrary habit, not by the contrary habit itself."
     ],
-    "concepts": ["corruption of habit", "contrary act", "formal vs virtual contrariety", "generation and corruption"],
+    "concepts": [
+      "corruption of habit",
+      "contrary act",
+      "formal vs virtual contrariety",
+      "generation and corruption"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e760"]
+      "context_ids": [
+        "jacs34-w28959-d1e760"
+      ]
     }
   },
   "jacs34-w28959-d1e809": {
@@ -315,11 +483,19 @@
     "claims": [
       "In brutes, habits are corrupted through the corruption of their subject."
     ],
-    "concepts": ["corruption of habit", "cessation", "rational soul", "intellect", "will"],
+    "concepts": [
+      "corruption of habit",
+      "cessation",
+      "rational soul",
+      "intellect",
+      "will"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e752"]
+      "context_ids": [
+        "jacs34-w28959-d1e752"
+      ]
     }
   },
   "jacs34-w28959-d1e829": {
@@ -331,11 +507,19 @@
       "Without a contrary, a habit would never be corrupted.",
       "Thomas's claim that cessation corrupts a habit holds only accidentally, because cessation usually brings in contrary acts."
     ],
-    "concepts": ["corruption of habit", "conservation", "contrary cause", "cessation", "per accidens"],
+    "concepts": [
+      "corruption of habit",
+      "conservation",
+      "contrary cause",
+      "cessation",
+      "per accidens"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e809"]
+      "context_ids": [
+        "jacs34-w28959-d1e809"
+      ]
     }
   },
   "jacs34-w28959-d1e903": {
@@ -344,11 +528,19 @@
       "Forgetting is due to the loss of something in the imagination required for consideration, not to the corruption of the intellectual habit.",
       "A habit is never corrupted by cessation unless a contrary supervenes."
     ],
-    "concepts": ["memory", "forgetting", "imagination", "intellectual habit", "corruption of habit"],
+    "concepts": [
+      "memory",
+      "forgetting",
+      "imagination",
+      "intellectual habit",
+      "corruption of habit"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e829"]
+      "context_ids": [
+        "jacs34-w28959-d1e829"
+      ]
     }
   },
   "jacs34-w28959-d1e927": {
@@ -358,11 +550,21 @@
       "According to Scotus, deformity is the privation of the rightness due to an act.",
       "According to Scotus, an act is not its own rightness."
     ],
-    "concepts": ["rectitude", "deformity", "privation", "substance of the act", "right reason", "circumstances", "relation"],
+    "concepts": [
+      "rectitude",
+      "deformity",
+      "privation",
+      "substance of the act",
+      "right reason",
+      "circumstances",
+      "relation"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959"]
+      "context_ids": [
+        "jacs34-w28959"
+      ]
     }
   },
   "jacs34-w28959-d1e957": {
@@ -372,11 +574,19 @@
       "No one is obliged to the impossible.",
       "So rectitude is not owed to an act of hatred of God, and its deformity cannot be the lack of rectitude owed to that act."
     ],
-    "concepts": ["hatred of God", "deformity", "rectitude", "obligation", "ought implies can"],
+    "concepts": [
+      "hatred of God",
+      "deformity",
+      "rectitude",
+      "obligation",
+      "ought implies can"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e927"]
+      "context_ids": [
+        "jacs34-w28959-d1e927"
+      ]
     }
   },
   "jacs34-w28959-d1e979": {
@@ -388,11 +598,21 @@
       "In sins of omission, deformity is a lack of rectitude.",
       "In other sins, deformity is the positive act itself elicited contrary to right reason."
     ],
-    "concepts": ["deformity", "rectitude", "indifferent act", "sin of omission", "right reason", "obligation"],
+    "concepts": [
+      "deformity",
+      "rectitude",
+      "indifferent act",
+      "sin of omission",
+      "right reason",
+      "obligation"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e957", "jacs34-w28959-d1e927"]
+      "context_ids": [
+        "jacs34-w28959-d1e957",
+        "jacs34-w28959-d1e927"
+      ]
     }
   },
   "jacs34-w28959-d1e1049": {
@@ -402,11 +622,19 @@
       "Rectitude is sometimes a positive act and sometimes a mere privation.",
       "Deformity is likewise sometimes a positive act and sometimes a mere privation."
     ],
-    "concepts": ["rectitude", "deformity", "divine will", "voluntas signi / preceptive will", "privation"],
+    "concepts": [
+      "rectitude",
+      "deformity",
+      "divine will",
+      "voluntas signi / preceptive will",
+      "privation"
+    ],
     "_metadata": {
       "level": "paragraph",
       "generation_method": "source_text_with_context",
-      "context_ids": ["jacs34-w28959-d1e979"]
+      "context_ids": [
+        "jacs34-w28959-d1e979"
+      ]
     }
   },
   "jacs34-w28959": {
@@ -421,19 +649,52 @@
       "A habit in the rational soul is never corrupted by mere cessation unless a contrary supervenes.",
       "Deformity is not always a privation of owed rectitude; sometimes it is the positive act elicited against right reason."
     ],
-    "concepts": ["generation of habit", "intensification of habit", "subject of virtue", "will", "sensitive appetite", "corruption of habit", "rectitude", "deformity", "connotative term", "partial cause"],
+    "concepts": [
+      "generation of habit",
+      "intensification of habit",
+      "subject of virtue",
+      "will",
+      "sensitive appetite",
+      "corruption of habit",
+      "rectitude",
+      "deformity",
+      "connotative term",
+      "partial cause"
+    ],
     "_metadata": {
       "level": "question",
       "generation_method": "descendant_summaries",
       "input_ids": [
-        "jacs34-w28959-d1e110", "jacs34-w28959-d1e115", "jacs34-w28959-d1e144", "jacs34-w28959-d1e167",
-        "jacs34-w28959-d1e267", "jacs34-w28959-d1e298", "jacs34-w28959-d1e316", "jacs34-w28959-d1e364",
-        "jacs34-w28959-d1e382", "jacs34-w28959-d1e418", "jacs34-w28959-d1e442", "jacs34-w28959-d1e507",
-        "jacs34-w28959-d1e549", "jacs34-w28959-d1e569", "jacs34-w28959-d1e600", "jacs34-w28959-d1e636",
-        "jacs34-w28959-d1e665", "jacs34-w28959-d1e707", "jacs34-w28959-d1e723", "jacs34-w28959-d1e732",
-        "jacs34-w28959-d1e752", "jacs34-w28959-d1e760", "jacs34-w28959-d1e776", "jacs34-w28959-d1e809",
-        "jacs34-w28959-d1e829", "jacs34-w28959-d1e903", "jacs34-w28959-d1e927", "jacs34-w28959-d1e957",
-        "jacs34-w28959-d1e979", "jacs34-w28959-d1e1049"
+        "jacs34-w28959-d1e110",
+        "jacs34-w28959-d1e115",
+        "jacs34-w28959-d1e144",
+        "jacs34-w28959-d1e167",
+        "jacs34-w28959-d1e267",
+        "jacs34-w28959-d1e298",
+        "jacs34-w28959-d1e316",
+        "jacs34-w28959-d1e364",
+        "jacs34-w28959-d1e382",
+        "jacs34-w28959-d1e418",
+        "jacs34-w28959-d1e442",
+        "jacs34-w28959-d1e507",
+        "jacs34-w28959-d1e549",
+        "jacs34-w28959-d1e569",
+        "jacs34-w28959-d1e600",
+        "jacs34-w28959-d1e636",
+        "jacs34-w28959-d1e665",
+        "jacs34-w28959-d1e707",
+        "jacs34-w28959-d1e723",
+        "jacs34-w28959-d1e732",
+        "jacs34-w28959-d1e752",
+        "jacs34-w28959-d1e760",
+        "jacs34-w28959-d1e776",
+        "jacs34-w28959-d1e809",
+        "jacs34-w28959-d1e829",
+        "jacs34-w28959-d1e903",
+        "jacs34-w28959-d1e927",
+        "jacs34-w28959-d1e957",
+        "jacs34-w28959-d1e979",
+        "jacs34-w28959-d1e1049"
       ]
     }
   }
